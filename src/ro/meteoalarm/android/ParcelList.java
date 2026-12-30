@@ -358,7 +358,7 @@ final class ParcelList {
 		TextView note = k.text(select ? Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
 				"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor.")
 				: Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), 12, k.dim, false);
-		note.setPadding(k.px(20), k.px(6), k.px(HelpButton.SIZE + 4), k.px(14)); // the (?) button stands at its right
+		note.setPadding(k.px(20), k.px(6), k.px(HelpButton.SIZE + 4 + 37), k.px(14)); // the (?) button and the robot's stand at its right
 		if (!select && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) { // fixed at the bottom edge: two lines at most, the text shrinks to fit
 			note.setMaxLines(2);
 			note.setEllipsize(android.text.TextUtils.TruncateAt.END);

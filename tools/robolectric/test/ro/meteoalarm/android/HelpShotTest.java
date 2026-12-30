@@ -205,6 +205,14 @@ public class HelpShotTest {
 		if (Math.abs(r.left - want0.left) > 4 || Math.abs(r.top - want0.top) > 4 || Math.abs(r.width() - want0.width()) > 4) fail("the robot button " + r + " is not where it belongs " + want0);
 		if (Rect.intersects(r, q)) fail("the robot button " + r + " over the (?) " + q);
 		checkBox(r, "robot button");
+		// the robot's own panel (the question, the works) never covers the (?) or the robot's button: both stay touchable
+		Object comp0 = Companion.of(a);
+		View pn = comp0 == null ? null : (View) get(comp0, "panel");
+		if (pn != null && pn.getVisibility() == View.VISIBLE && pn.isShown() && pn.getWidth() > 0) {
+			Rect pr = at(pn);
+			if (Rect.intersects(pr, q)) fail("the guide's panel " + pr + " covers the (?) " + q);
+			if (Rect.intersects(pr, r)) fail("the guide's panel " + pr + " covers the robot button " + r);
+		}
 		tr("ROBOTBTN " + name + " " + r.flattenToString() + " (?) " + q.flattenToString());
 	}
 
@@ -261,6 +269,7 @@ public class HelpShotTest {
 		top.invalidate();
 		settle(3);
 		top.draw(new Canvas(canvas()));
+		ShadowLooper.idleMainLooper(7000, java.util.concurrent.TimeUnit.MILLISECONDS); // the guest robot goes away again
 	}
 
 	private RobotButton firstRobot() {
@@ -630,6 +639,8 @@ public class HelpShotTest {
 			tr("HELPQ " + name + " " + at(b.get(0)).flattenToString() + " dp " + a.getResources().getDisplayMetrics().density);
 			if (System.getProperty("noguide") != null) { Object cc = compOf(a); if (cc != null) ((View) get(cc, "layer")).setVisibility(View.GONE); }
 			shot("before");
+			b.clear(); // the page may have been built again while the robot was tried
+			all(top, HelpButton.class, b);
 			b.get(0).performClick();
 		}
 		walk();

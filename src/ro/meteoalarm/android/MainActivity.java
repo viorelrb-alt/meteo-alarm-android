@@ -4005,6 +4005,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	/** Beside the canvas (?): 8 dp (14 canvas units) to its left, its size, only while the (?) shows and no tutorial runs. */
 	private void robotMainPlace() {
 		if (robotMain == null) return;
+		// the guest robot takes the screen's theme (the bubble is dark on the dark screens)
+		if (guest != null && guest.dark() != s.dark && tourRoot instanceof android.widget.FrameLayout) {
+			guest.release();
+			guest = Companion.guest(this, (android.widget.FrameLayout) tourRoot, s.dark);
+		}
 		android.graphics.RectF r = view.getVisibility() == View.VISIBLE && !s.helpHidden && s.helpArea[2] > 0 ? view.part(s.helpArea, false, 0) : null;
 		if (r == null || !RobotButton.wanted(this) || tour != null && tour.active()) {
 			if (robotMain.getVisibility() != View.GONE) robotMain.setVisibility(View.GONE);

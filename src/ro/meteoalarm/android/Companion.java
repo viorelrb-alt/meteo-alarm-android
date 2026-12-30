@@ -137,6 +137,8 @@ final class Companion {
 	void release() {
 		Tour.watchers.remove(myWatch);
 		BY.remove(ctx);
+		layer.removeCallbacks(bubbleOff);
+		if (layer.getParent() instanceof ViewGroup) ((ViewGroup) layer.getParent()).removeView(layer);
 	}
 
 	/** v3.031: the robot of an activity (the Farmer pages' or the weather screens' guest), for the button beside (?). */
@@ -235,6 +237,17 @@ final class Companion {
 	}
 
 	private final boolean guest;
+
+	private FrameLayout parent;
+
+	/** A page that clears its root and builds again puts the robot's layer back. */
+	void reattach() {
+		if (layer.getParent() == null && parent != null) parent.addView(layer, new FrameLayout.LayoutParams(-1, -1));
+	}
+
+	boolean dark() {
+		return dark;
+	}
 
 	private Companion(Context ctx, FrameLayout parent, boolean dark, Host host, boolean guest) {
 		this.guest = guest;
@@ -370,6 +383,7 @@ final class Companion {
 		layer.addView(panel);
 		layer.addView(book);
 		layer.addView(bubble);
+		this.parent = parent;
 		parent.addView(layer, new FrameLayout.LayoutParams(-1, -1));
 		layer.setVisibility(View.GONE);
 	}
@@ -644,7 +658,7 @@ final class Companion {
 			int availW = w - getPaddingLeft() - getPaddingRight() - 2 * px(MARGIN_DP), availH = h - getPaddingTop() - getPaddingBottom() - 2 * px(MARGIN_DP);
 			if (band(w, h)) {
 				// v3.031: a band at the bottom, left of the (?) button; the text beyond the cap scrolls, in whole lines
-				int bw = Math.max(px(160), availW - px(HelpButton.SIZE + 14)), cap = Math.round(h * (scale() >= 1.8f ? 0.38f : 0.42f));
+				int bw = Math.max(px(160), availW - px(HelpButton.SIZE + 14 + 37)), cap = Math.round(h * (scale() >= 1.8f ? 0.38f : 0.42f));
 				panel.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
 				// never lower than the head, the foot and two whole lines of text (the text scrolls between them)
 				int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + headH() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
@@ -717,6 +731,7 @@ final class Companion {
 			// hint speaks of, the labels), near the book; always inside the screen. When no place of the full size touches none of the
 			// buttons, fields and named parts, the panel is made narrower and lower (its text scrolls) until one does.
 			List<Obs> obs = obstacles();
+			buttonObs(layer.getParent() instanceof ViewGroup ? (ViewGroup) layer.getParent() : null, obs); // (?) and the robot's button stay free to touch
 			int gap = px(6), step = px(12);
 			int natW = pw, natH = ph;
 			int bestX = left(), bestY = top(), bestW = natW, bestH = natH;
@@ -841,7 +856,8 @@ final class Companion {
 		boolean leftOfRobot = ax + aw / 2f > W / 2f;
 		int tailW = px(9);
 		int avail = leftOfRobot ? Math.round(ax) - air - tailW - px(10) : W - Math.round(ax + aw) - air - tailW - px(10);
-		int maxW = Math.min(px(230) + (scale() >= 1.5f ? px(30) : 0), avail);
+		// the guest robot on the weather screens, and a tip laid over the page: narrower (about 3 lines), so it covers little
+		int maxW = Math.min((guest || relaxPlace) && !tour ? px(150) + (scale() >= 1.5f ? px(30) : 0) : px(230) + (scale() >= 1.5f ? px(30) : 0), avail);
 		if (maxW < px(130)) return false;
 		bubble.setText(text);
 		bubbleBg.tail(leftOfRobot, 0);
