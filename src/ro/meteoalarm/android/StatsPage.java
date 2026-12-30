@@ -1193,7 +1193,7 @@ final class StatsPage {
 		r.addView(stat(Tr.t("Wind", "Vânt"), kmh(d.wind[i]), Tr.t("gusts ", "rafale ") + kmh(d.gust[i])), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		r.addView(stat("ΔT", degDelta(dt), dl >= 0 ? words[dl] : ""), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		r.addView(stat(Tr.t("Temp.", "Temp."), deg(d.temp[i]), Tr.t("RH ", "UR ") + Math.round(nz(d.hum[i])) + "%"), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		r.addView(stat(Tr.t("Rain", "Ploaie"), Math.round(nz(d.prob[i])) + "%", mm(nz(d.precip[i]))), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		r.addView(stat(Tr.t("Rain", "Ploaie"), Double.isNaN(d.prob[i]) ? "–" : Math.round(d.prob[i]) + "%", mm(nz(d.precip[i]))), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		box.addView(r, wide(12));
 		bubble(Tr.t("Hour ", "Ora ") + dayHour(i), box, new Runnable() {
 			public void run() {
@@ -2395,7 +2395,7 @@ final class StatsPage {
 			title = Tr.t("Heat stress", "Stres termic");
 			text = Tr.t("The highest temperature of the next 7 days: ", "Cea mai mare temperatură din următoarele 7 zile: ") + deg(mt[0]) + "C"
 					+ (mt[1] >= 0 ? " (" + dayHour((int) mt[1]) + ")" : "") + Tr.t(". Over 32 °C the crop suffers", ". Peste 32 °C cultura suferă")
-					+ (crop != null ? Tr.t(", critically at ", ", critic la ") + crop.heatStage() : "") + ".";
+					+ (crop != null && !crop.noGdd() ? Tr.t(", critically at ", ", critic la ") + crop.heatStage() : "") + ".";
 			b1l = Tr.t("Hottest hour", "Ora cea mai caldă");
 			b1 = mt[1] >= 0 ? dayHour((int) mt[1]) : "–";
 			b2l = Tr.t("Hours over 32 °C", "Ore peste 32 °C");

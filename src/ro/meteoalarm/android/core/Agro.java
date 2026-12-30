@@ -99,7 +99,7 @@ public final class Agro {
 	public static final Crop[] CROPS = {
 			new Crop("wheat", "Wheat", "Grâu", WINTER, 0, 9, 10, 5, "Septoria", "Septorioză", "grain filling", "umplerea bobului"),
 			new Crop("barley", "Barley", "Orz", WINTER, 0, 9, 10, 5, "Net blotch", "Pătarea în rețea", "grain filling", "umplerea bobului"),
-			new Crop("oats", "Oats", "Ovăz", WINTER, 0, 3, 4, 2, "Crown rust", "Rugină coronată", "heading and flowering", "înspicare-înflorire"),
+			new Crop("oats", "Oats", "Ovăz", WINTER, 0, 3, 4, 2, "Fungal diseases", "Boli fungice", "", ""),
 			new Crop("triticale", "Triticale", "Triticale", WINTER, 0, 10, 10, 5, "Septoria", "Septorioză", "grain filling", "umplerea bobului"),
 			new Crop("rapeseed", "Rapeseed", "Rapiță", WINTER, 0, 8, 9, 5, "Phoma", "Phoma", "flowering", "înflorire"),
 			new Crop("maize", "Maize", "Porumb", SPRING, 10, 4, 5, 10, "Fusarium", "Fuzarioză", "pollination", "polenizare"),
@@ -571,7 +571,8 @@ public final class Agro {
 	public static double reserve(Farm.Data d, Days days, Crop c, String from, String today, double lat, java.util.Map<String, Double> irrig, int mat) {
 		int t = d == null ? -1 : d.dayIndex(today);
 		if (t < 0) return Double.NaN;
-		boolean crop = c != null && from != null && from.length() == 10 && days != null;
+		// v3.030: oats have no confirmed thresholds for the winter curve: the general coefficient, like a crop without a rule
+		boolean crop = c != null && !c.noGdd() && from != null && from.length() == 10 && days != null;
 		List<double[]> cum = crop ? days.cum(from, today, c.base, c.cap) : null;
 		double s = SOIL_CAP_MM / 2;
 		int at = 0;

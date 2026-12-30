@@ -144,7 +144,7 @@ final class StatsExport {
 		if (s.cur < 0) return out;
 		for (int k = s.cur; k < Math.min(d.size(), s.cur + 72); k++)
 			out.add(new String[] { s.dayMonth(d.dateOf(k)) + " " + s.clock(k), s.deg(d.temp[k]), Math.round(nz(d.hum[k])) + "%", s.kmh(d.wind[k]), s.kmh(d.gust[k]),
-					s.f1(Agro.deltaT(d, k)), String.valueOf(Math.max(0, Agro.score(d, k))), Math.round(nz(d.prob[k])) + "%", s.f1(nz(d.precip[k])),
+					s.f1(Agro.deltaT(d, k)), String.valueOf(Math.max(0, Agro.score(d, k))), Double.isNaN(d.prob[k]) ? "–" : Math.round(d.prob[k]) + "%", s.f1(nz(d.precip[k])),
 					Agro.wet(d, k) ? Tr.t("yes", "da") : "–" });
 		return out;
 	}
@@ -161,7 +161,7 @@ final class StatsExport {
 			String date = d.dDate[k];
 			if (date == null || date.compareTo(Agro.plus(s.today, 7)) > 0) continue;
 			out.add(new String[] { s.dayMonth(date) + (date.compareTo(s.today) > 0 ? " *" : ""), s.deg(d.dMax[k]), s.deg(d.dMin[k]), s.mm(d.dRain[k]), s.f1(Agro.et0(d, k, s.p.lat)),
-					s.f1(Agro.gdd(d.dMax[k], d.dMin[k], base, cap)) });
+					s.crop != null && s.crop.noGdd() ? "–" : s.f1(Agro.gdd(d.dMax[k], d.dMin[k], base, cap)) });
 		}
 		return out;
 	}

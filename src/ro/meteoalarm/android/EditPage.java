@@ -712,9 +712,11 @@ final class EditPage {
 		if (c != null && k == 0 || c != null && st.split()) {
 			LinearLayout th = card();
 			th.addView(caps(Tr.t("Thresholds for ", "Praguri pentru ") + c.name(), dim));
-			th.addView(tv(Tr.t("GDD base ", "GDD bază ") + Math.round(c.base) + " °C" + Tr.t(", ceiling ", ", plafon ") + Math.round(c.cap) + " °C · "
-					+ Tr.t("disease watched: ", "boală urmărită: ") + c.disease().toLowerCase(Locale.getDefault()) + " · " + Tr.t("critical heat at ", "arșiță critică la ")
-					+ c.heatStage() + " (> 32 °C) · " + Tr.t("sowing soil ", "sol pentru semănat ") + Math.round(c.soilMin) + " °C", 13, false, dim), wide(6));
+			// v3.030: oats show only what a source confirms (no degree days, no heat-critical stage)
+			th.addView(tv((c.noGdd() ? "" : Tr.t("GDD base ", "GDD bază ") + Math.round(c.base) + " °C" + Tr.t(", ceiling ", ", plafon ") + Math.round(c.cap) + " °C · ")
+					+ Tr.t("disease watched: ", "boală urmărită: ") + c.disease().toLowerCase(Locale.getDefault()) + " · "
+					+ (c.noGdd() ? "" : Tr.t("critical heat at ", "arșiță critică la ") + c.heatStage() + " (> 32 °C) · ")
+					+ Tr.t("sowing soil ", "sol pentru semănat ") + Math.round(c.soilMin) + " °C", 13, false, dim), wide(6));
 			body.addView(th, wide(10));
 		}
 	}

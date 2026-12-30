@@ -224,6 +224,34 @@ public class F3FullShotTest {
 		return all;
 	}
 
+	/** The statistics of parcel ID: the first tab, one hour's bubble, then the other tabs. */
+	private void statistics(long id, String name) throws Exception {
+		Method show = FarmActivity.class.getDeclaredMethod("openStats", long.class);
+		show.setAccessible(true);
+		show.invoke(a, id);
+		ShadowLooper.idleMainLooper();
+		Field f = FarmActivity.class.getDeclaredField("stats");
+		f.setAccessible(true);
+		StatsPage st = (StatsPage) f.get(a);
+		for (int k = 0; k < 4; k++) {
+			st.tab = k;
+			show.invoke(a, id);
+			ShadowLooper.idleMainLooper();
+			end(name + "-fila" + k);
+		}
+		st.tab = 0;
+		show.invoke(a, id);
+		ShadowLooper.idleMainLooper();
+		Method bubble = StatsPage.class.getDeclaredMethod("hourBubble", int.class, View.class);
+		bubble.setAccessible(true);
+		bubble.invoke(st, st.d.nowIndex(Crops.now()) + 3, new View(a));
+		ShadowLooper.idleMainLooper();
+		shot(name + "-ora");
+		check(find(root(), "–") != null && find(root(), "0%") == null, "an hour without a chance of rain shows –");
+		a.onBackPressed();
+		ShadowLooper.idleMainLooper();
+	}
+
 	@Test
 	public void run() throws Exception {
 		AssetManager am = RuntimeEnvironment.getApplication().getAssets();
@@ -359,7 +387,7 @@ public class F3FullShotTest {
 		check(Parcels.data(a, id) == null, "the weather of today was thrown away");
 		int shift = Agro.between(today(), day);
 		for (Parcels.Parcel p : Parcels.all(app)) {
-			Fetcher.write(app, Parcels.dataFile(p.id), Agro.shiftDates(TodayShotTest.weatherJson(), shift));
+			Fetcher.write(app, Parcels.dataFile(p.id), Agro.shiftDates(TodayShotTest.weatherJson(), shift).replace("\"precipitation_probability", "\"no_probability"));
 			Fetcher.prefs(app).edit().putLong("pf_" + p.id, System.currentTimeMillis()).commit();
 		}
 		open(id, 0);
@@ -369,6 +397,12 @@ public class F3FullShotTest {
 			open(id, k);
 			shot("13-proba-fila" + k);
 		}
+		// the archive has no chance of rain: "–", never 0 %
+		statistics(id, "15-statistici");
+		statistics(880005, "16-statistici-ovaz");
+		check(find(root(), Tr.t("Fungal diseases", "Boli fungice").toLowerCase(Locale.getDefault())) != null && find(root(), Tr.t("Crown rust", "Rugină coronată")) == null, "oats: the general disease name");
+		Agro.Crop oc = Agro.crop("oats");
+		check(oc.disease().equals(Tr.t("Fungal diseases", "Boli fungice")), "oats disease");
 		Method list = FarmActivity.class.getDeclaredMethod("showList");
 		list.setAccessible(true);
 		list.invoke(a);
