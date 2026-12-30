@@ -1,5 +1,6 @@
-Obecna wersja: v.3.030.01 · 30.12.2026
+Obecna wersja: v.3.031 · 30.12.2026
 » W skrócie, co przynosi ta wersja:
+»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030 @f3 Pełniejszy dziennik|Przy siewie i zbiorze zapiszesz więcej oraz to, co widzisz w polu (Fermier 3.0).
 »+ 3.020 @f3 Rolnik 3.0|Zapisz oprysk, siew i zbiór kilkoma dotknięciami.
 »+ 2.334 @houses Cała Europa i USA|Dodawaj miejscowości z Europy i USA, z mapami działającymi bez internetu.
@@ -8,10 +9,12 @@ Obecna wersja: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain Rzeźba działki|Zobacz, gdzie może stać woda i jaki jest spadek.
 »+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
 »+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+»* 3.031 Guide for the farmer
 »* 3.030.01 Poprawki i stabilniejsze działanie
 »* 3.029.01 Ulepszenia interfejsu
 »* 3.029 Ulepszenia interfejsu
 »* 3.028.02 Poprawki i stabilniejsze działanie
+»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@f3 Fermier 3.0 · pełny dziennik|Przy siewie możesz dodać obsadę, rzędy i nawóz; „Notatka” ma Obserwację dla chwastów, chorób, szkodników i roślin na m²; przy zbiorze możesz zapisać wilgotność i straty. Owies jest na liście upraw.
 »@today Data próbna|„Data próbna” pozwala przykładom żyć w wybranym dniu.
 »@info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.

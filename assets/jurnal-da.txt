@@ -1,5 +1,6 @@
-Nuværende version: v.3.030.01 · 30.12.2026
+Nuværende version: v.3.031 · 30.12.2026
 » Kort fortalt, hvad denne version bringer:
+»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030 @f3 En fyldigere journal|Skriv mere ved såning og høst, og notér hvad du ser i marken (Fermier 3.0).
 »+ 3.020 @f3 Landmand 3.0|Notér sprøjtning, såning og høst med få tryk.
 »+ 2.334 @houses Hele Europa og USA|Tilføj byer i Europa og USA, med kort der virker uden internet.
@@ -8,10 +9,12 @@ Nuværende version: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain Markens terræn|Se hvor vandet kan samle sig, og hvor stejlt der er.
 »+ 3.027 @flag Ikon for en by|Kend hjemmet, arbejdet eller hytten på et øjeblik.
 »+ 3.029 @info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
+»* 3.031 Guide for the farmer
 »* 3.030.01 Rettelser og mere stabil drift
 »* 3.029.01 Forbedringer af brugerfladen
 »* 3.029 Forbedringer af brugerfladen
 »* 3.028.02 Rettelser og mere stabil drift
+»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@f3 Fermier 3.0 · den fulde journal|Ved såning kan du tilføje plantetæthed, rækker og gødning; “Note” har Observation for ukrudt, sygdomme, skadedyr og planter pr. m²; ved høst kan du skrive vandindhold og tab. Havre er på afgrødelisten.
 »@today Testdato|“Testdato” lader eksemplerne leve på en dag, du vælger.
 »@info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.

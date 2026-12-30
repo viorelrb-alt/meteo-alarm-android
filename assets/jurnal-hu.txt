@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.3.030.01 · 30.12.2026
+Jelenlegi verzió: v.3.031 · 30.12.2026
 » Röviden, mit hoz ez a verzió:
+»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030 @f3 Teljesebb napló|Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
 »+ 3.020 @f3 Gazda 3.0|A permetezést, vetést és aratást néhány érintéssel jegyezheti fel.
 »+ 2.334 @houses Egész Európa és az USA|Adjon hozzá településeket Európából és az USA-ból, offline is működő térképekkel.
@@ -8,10 +9,12 @@ Jelenlegi verzió: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain A parcella domborzata|Látja, hol gyűlhet össze a víz, és milyen a lejtés.
 »+ 3.027 @flag Ikon a településhez|Egy pillantással felismeri az otthont, a munkahelyet vagy a nyaralót.
 »+ 3.029 @info Újdonságok röviden|Először ami segít; a teljes lista a „Részletek” alatt van.
+»* 3.031 Guide for the farmer
 »* 3.030.01 Javítások és stabilabb működés
 »* 3.029.01 A felület fejlesztései
 »* 3.029 A felület fejlesztései
 »* 3.028.02 Javítások és stabilabb működés
+»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@f3 Fermier 3.0 · a teljes napló|Vetéskor megadhatod a tőszámot, a sorokat és a műtrágyát; a „Jegyzet” alatt a Megfigyelés a gyomoké, betegségeké, kártevőké és a m²-enkénti növényeké; aratáskor beírhatod a nedvességet és a veszteséget. A zab szerepel a kultúrák listáján.
 »@today Próbadátum|A „Próbadátum” a példákat egy választott napon élteti.
 »@info Újdonságok röviden|Először ami segít; a teljes lista a „Részletek” alatt van.

@@ -1,5 +1,6 @@
-Aktuelle Version: v.3.030.01 · 30.12.2026
+Aktuelle Version: v.3.031 · 30.12.2026
 » Kurz gesagt, was diese Version bringt:
+»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030 @f3 Volleres Journal|Bei Saat und Ernte mehr eintragen und notieren, was Sie im Feld sehen (Fermier 3.0).
 »+ 3.020 @f3 Landwirt 3.0|Spritzen, Säen und Ernte mit wenigen Tipps notieren.
 »+ 2.334 @houses Ganz Europa und die USA|Orte in Europa und den USA hinzufügen, mit Karten, die offline funktionieren.
@@ -8,10 +9,12 @@ Aktuelle Version: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain Relief des Feldes|Sehen, wo sich Wasser sammeln kann und wie steil es ist.
 »+ 3.027 @flag Symbol für einen Ort|Zuhause, Arbeit oder Hütte auf einen Blick erkennen.
 »+ 3.029 @info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+»* 3.031 Guide for the farmer
 »* 3.030.01 Korrekturen und stabilerer Betrieb
 »* 3.029.01 Verbesserungen der Oberfläche
 »* 3.029 Verbesserungen der Oberfläche
 »* 3.028.02 Korrekturen und stabilerer Betrieb
+»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@f3 Fermier 3.0 · das volle Journal|Bei der Saat kannst du Saatdichte, Reihen und Dünger ergänzen; „Notiz“ hat Beobachtung für Unkraut, Krankheiten, Schädlinge und Pflanzen pro m²; bei der Ernte kannst du Feuchte und Verluste eintragen. Hafer steht in der Kulturliste.
 »@today Testdatum|„Testdatum“ lässt die Beispiele an einem Tag deiner Wahl leben.
 »@info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.

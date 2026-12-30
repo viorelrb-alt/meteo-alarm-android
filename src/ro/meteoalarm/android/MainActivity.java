@@ -4800,6 +4800,16 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					onMenu();
 				}
 			});
+			// v3.031 (Viorel 30.12): the farmer's guide, the round book; "Oprește ghidul" in it switches it off, here it comes back
+			final boolean gd = Companion.on(this);
+			p.toggle("book", Tr.t("Guide for the farmer", "Ghid pentru fermier"), gd ? Tr.t("On · the round book asks what you want to do", "Pornit · cartea rotundă te întreabă ce vrei să faci")
+					: Tr.t("Off · switch it on to have the guide back", "Oprit · pornește-l ca să revină ghidul"), gd, new Runnable() {
+				public void run() {
+					Companion.set(MainActivity.this, !Companion.on(MainActivity.this));
+					Log.i(MainActivity.this, "MENIU", "ghid fermier " + Companion.on(MainActivity.this));
+					onMenu();
+				}
+			});
 		}
 		// The hidden US test mode (not in Help nor in the change log): only while it is on.
 		if (Region.test(this)) {
@@ -5721,6 +5731,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Tr.t("Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.", "Ține apăsat pe ecranul de pornire › Widgeturi › Meteo Alarm. Trage-l unde vrei; trage de margini ca să schimbi modelul."));
 		help.brief(Tr.t("Turn on Farmer mode, then press ＋ on the Parcels page.", "Pornește Modul Fermier, apoi apasă ＋ pe pagina Parcele."), "farmer:plus").entry(mini("parcel"), Tr.t("How do I add a parcel?", "Cum adaug o parcelă?"),
 				Tr.t("⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.", "⚙︎ › Parcele, apoi cardul cu harta sau ＋. Pui acul pe teren și apeși Salvează. Apoi alegi cultura și data semănatului."));
+		help.brief(Tr.t("The round book asks what you want to do.", "Cartea rotundă te întreabă ce vrei să faci."), "farmer:guide").entry(mini("book"), Tr.t("The guide for the farmer", "Ghidul pentru fermier"),
+				Tr.t("On the Farmer pages a round book asks what you want to do, takes you to the right window (parcel, crop, sowing, record) and, after you save, asks what else. Touch it for What does it mean, Where does the number come from, When was it updated and Take me to. Hold it and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.",
+						"Pe paginile Fermierului o carte rotundă te întreabă ce vrei să faci, te duce la fereastra potrivită (parcelă, cultură, semănat, înregistrare) și, după ce salvezi, te întreabă ce mai dorești. Atinge-o pentru Ce înseamnă, De unde vine cifra, Când s-a actualizat și Du-mă la. Ține-o apăsată și trage ca s-o muți. „Oprește ghidul” din ea, sau ⚙︎ › Ghid pentru fermier, o oprește și o pornește. Nu scrie niciodată nimic singură: salvezi doar tu."));
 		help.brief(Tr.t("Open the parcel and choose Treatment.", "Deschide parcela și alege Tratament."), "farmer:record").entry(line("spray"), Tr.t("How do I record a spraying?", "Cum notez un stropit?"),
 				Tr.t("In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.", "În Statisticile parcelei, sub Înregistrează, apasă Tratament: produsul, tipul și doza."));
 		help.brief(Tr.t("Check the internet, then pull the page down.", "Verifică internetul, apoi trage pagina în jos."), HelpPanel.READ).entry(mini("refresh"), Tr.t("What if it does not update?", "Ce fac dacă nu se actualizează?"),

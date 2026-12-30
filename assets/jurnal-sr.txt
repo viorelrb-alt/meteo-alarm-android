@@ -1,5 +1,6 @@
-Тренутна верзија: v.3.030.01 · 30.12.2026
+Тренутна верзија: v.3.031 · 30.12.2026
 » Укратко, шта доноси ова верзија:
+»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030 @f3 Потпунији дневник|При сетви и жетви упишите више и забележите шта видите у пољу (Fermier 3.0).
 »+ 3.020 @f3 Фармер 3.0|Забележите прскање, сетву и жетву са неколико додира.
 »+ 2.334 @houses Цела Европа и САД|Додајте места у Европи и САД, са картама које раде без интернета.
@@ -8,10 +9,12 @@
 »+ 3.012 @mountain Рељеф парцеле|Видите где може да се скупља вода и колики је нагиб.
 »+ 3.027 @flag Икона за место|Кућу, посао или викендицу препознајете на први поглед.
 »+ 3.029 @info Новости укратко|Прво оно што вам помаже; потпуни списак је под „Детаљи“.
+»* 3.031 Guide for the farmer
 »* 3.030.01 Исправке и стабилнији рад
 »* 3.029.01 Побољшања интерфејса
 »* 3.029 Побољшања интерфејса
 »* 3.028.02 Исправке и стабилнији рад
+»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@f3 Fermier 3.0 · потпуни дневник|При сетви можете додати густину, редове и ђубриво; „Белешка“ има Запажање за корове, болести, штеточине и биљке по m²; при жетви можете уписати влагу и губитке. Овас је на списку усева.
 »@today Пробни датум|„Пробни датум“ пушта примере да живе у дану који изаберете.
 »@info Новости укратко|Прво оно што вам помаже; потпуни списак је под „Детаљи“.

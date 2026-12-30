@@ -280,6 +280,11 @@ final class LineIcon extends Drawable {
 			h.moveTo(6.5f, 11.5f); h.lineTo(6.5f, 16.5f); h.cubicTo(9, 19.5f, 15, 19.5f, 17.5f, 16.5f); h.lineTo(17.5f, 11.5f);
 			poly(h, 22, 9, 22, 15);
 			break;
+		case "book": // v3.031: the farmer's guide, an open book
+			h.moveTo(12, 6.5f); h.cubicTo(9.5f, 4.5f, 6, 4.5f, 3, 5.5f); h.lineTo(3, 18.5f); h.cubicTo(6, 17.5f, 9.5f, 17.5f, 12, 19.5f);
+			h.cubicTo(14.5f, 17.5f, 18, 17.5f, 21, 18.5f); h.lineTo(21, 5.5f); h.cubicTo(18, 4.5f, 14.5f, 4.5f, 12, 6.5f);
+			h.moveTo(12, 6.5f); h.lineTo(12, 19.5f);
+			break;
 		case "houses": // v2.211: the towns (two houses, as the main screen's Towns button)
 			h.moveTo(10.5f, 8.5f); h.lineTo(15.5f, 4); h.lineTo(21.5f, 9.5f);
 			h.moveTo(20, 8.5f); h.lineTo(20, 20); h.lineTo(14, 20);

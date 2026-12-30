@@ -141,6 +141,71 @@ public final class FarmActivity extends Activity {
 		FrameLayout.LayoutParams fl = new FrameLayout.LayoutParams(fs, fs, Gravity.BOTTOM | Gravity.RIGHT);
 		fl.rightMargin = px(4);
 		outer.addView(fab, fl);
+		// v3.031 (Viorel 30.12): the companion, the round book that guides the farmer (Fermier 2.0 and 3.0)
+		companion = new Companion(this, outer, dark, new Companion.Host() {
+			public String screen() {
+				return screen;
+			}
+
+			public int tab() {
+				return screen.equals("farm3") && farm3 != null ? farm3.tab() : stats != null ? stats.tab : 0;
+			}
+
+			public boolean f3() {
+				return Demo3.on(FarmActivity.this);
+			}
+
+			public long curParcel() {
+				return curId;
+			}
+
+			public List<Parcels.Parcel> parcels() {
+				return Parcels.sorted(FarmActivity.this);
+			}
+
+			public void goParcels() {
+				home();
+			}
+
+			public void addParcel() {
+				newOpen = true;
+				showList();
+				centerMe = false;
+				locate();
+			}
+
+			public void work(int kind, Parcels.Parcel p) {
+				companionWork(kind, p);
+			}
+
+			public void look(Parcels.Parcel p) {
+				if (Demo3.on(FarmActivity.this)) showFarm3(p.id, Farm3Page.TODAY);
+				else showStats(p.id);
+			}
+
+			public void edit(Parcels.Parcel p) {
+				editBack = 0;
+				showEdit(p);
+			}
+
+			public void backup() {
+				FarmActivity.this.porter().backup(kit(), root);
+			}
+
+			public void exit() {
+				Log.i(FarmActivity.this, "GHID", "„Ies din Modul Fermier”");
+				finish();
+			}
+
+			public String updated(Parcels.Parcel p) {
+				long f = Parcels.fetched(FarmActivity.this, p.id);
+				return f > 0 ? time(f) : "";
+			}
+
+			public boolean keys() {
+				return keys;
+			}
+		});
 		root.setOnHierarchyChangeListener(new ViewGroup.OnHierarchyChangeListener() {
 			public void onChildViewAdded(View p, View c) {
 				fabSync();
@@ -223,12 +288,15 @@ public final class FarmActivity extends Activity {
 	}
 
 	private DemoPage demo;
+	/** v3.031: the farmer's companion. */
+	private Companion companion;
 	private HelpButton fab;
 	private FrameLayout outerView;
 	/** The keyboard is open: no (?) over it. */
 	private boolean keys;
 
 	private void scr(String name) {
+		if (!"plist".equals(name)) askedPlist = false;
 		screen = name;
 		fabSync();
 	}
@@ -238,6 +306,11 @@ public final class FarmActivity extends Activity {
 		if (fab == null) return;
 		boolean on = (windowOnTop() || ("plist list map pedit split stats plot farm3".indexOf(screen) >= 0) && screen.length() > 0 && root.getChildCount() == 1) && !keys;
 		fab.setVisibility(on ? View.VISIBLE : View.GONE);
+		// v3.031: the book follows the same pages as (?) and the bars' padding; it folds when the keyboard opens
+		if (companion != null) {
+			companion.pad(root.getPaddingLeft(), root.getPaddingTop(), root.getPaddingRight(), root.getPaddingBottom());
+			companion.sync("plist stats pedit farm3".indexOf(screen) >= 0 && screen.length() > 0);
+		}
 		fab.setTranslationX(-Math.max(root.getPaddingRight(), screen.equals("list") ? sideR : 0));
 		// v3.023.03: on the Today page upright, above its row of tabs (it covered "History")
 		int over = screen.equals("farm3") && farm3 != null && !windowOnTop() ? farm3.barRoom() : 0;
@@ -301,6 +374,10 @@ public final class FarmActivity extends Activity {
 			if (Demo3.on(this) && !plist.selecting()) l.add(step("Fermier 3.0", Tr.t("While Fermier 3.0 is on, you see 5 example parcels near Călărași. Yours are hidden and safe, and come back when you turn it off in Settings. “Start the examples again” puts the examples back as they were; the Trial log holds only what Fermier 3.0 does, to be saved and sent.",
 					"Cât Fermier 3.0 e pornit, vezi 5 parcele de exemplu lângă Călărași. Ale tale sunt ascunse și în siguranță, și revin când îl oprești din Setări. „Reia exemplele” le pune la loc cum erau; Jurnalul de probă ține doar ce face Fermier 3.0, ca să-l salvezi și să-l trimiți.") + " " + Tr.t("“Trial date” lets the examples live on a day you choose.", "„Data de probă” le face pe exemple să trăiască într-o zi aleasă de tine."), "f3card"));
 			if (!plist.selecting()) l.add(step(Tr.t("The map card", "Cardul hărții"), Tr.t("The drawing of a parcel opens the map. Tap its white line or drag it up to fold the card into a thin line; tap the line to unfold it. With no parcel, the card stays open and starts your first parcel.", "Desenul unei parcele deschide harta. Atinge linia albă sau trage-o în sus ca să strângi cardul într-o linie subțire; atinge linia ca să-l desfaci. Fără nicio parcelă, cardul rămâne deschis și pornește prima ta parcelă.") + " " + Tr.t("The map opens on the parcel you opened last, or where you are.", "Harta se deschide pe parcela deschisă ultima dată sau pe locul unde ești."), "mapcard"));
+			// v3.031: the round book (the farmer's guide)
+			if (!plist.selecting() && companion != null && companion.visible()) l.add(step(Tr.t("The guide (round book)", "Ghidul (cartea rotundă)"),
+					Tr.t("The round book asks what you want to do and takes you to the right window. Touch it to open its panel: What does it mean, Where does the number come from, When was it updated, Take me to. Hold it and drag to move it; its panel always stays on the screen. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.",
+							"Cartea rotundă te întreabă ce vrei să faci și te duce la fereastra potrivită. Atinge-o ca să-i deschizi panoul: Ce înseamnă, De unde vine cifra, Când s-a actualizat, Du-mă la. Ține-o apăsată și trage ca s-o muți; panoul ei rămâne mereu în ecran. „Oprește ghidul” o oprește; ⚙︎ › Ghid pentru fermier o aduce înapoi."), "book"));
 			if (!Parcels.all(this).isEmpty()) l.add(step(parcels, Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), "row"));
 			if (!plist.selecting()) {
 				l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă."), "plus"));
@@ -380,6 +457,8 @@ public final class FarmActivity extends Activity {
 			}
 
 			public android.graphics.RectF rect(Tour.Step s, float bottom) {
+				// v3.031: the round book is not in the page: its place on the window
+				if ("book".equals(s.mark) && companion != null) return companion.bookRect();
 				return null;
 			}
 
@@ -429,6 +508,7 @@ public final class FarmActivity extends Activity {
 
 	@Override
 	public void onBackPressed() {
+		if (companion != null && companion.back()) return;
 		if (stats != null && stats.touring()) {
 			stats.endTour();
 			return;
@@ -654,7 +734,19 @@ public final class FarmActivity extends Activity {
 			}
 		}, imp);
 		plist.show();
+		// v3.031: every time the farmer comes to the Parcels, the companion asks what he wants to do
+		if (companion != null && Companion.on(this) && !askedPlist) {
+			askedPlist = true;
+			ui.post(new Runnable() {
+				public void run() {
+					if ("plist".equals(screen) && !isFinishing() && !keys) companion.ask(companion.entryHead());
+				}
+			});
+		}
 	}
+
+	/** v3.031: the companion has asked on this visit to the Parcels page. */
+	private boolean askedPlist;
 
 	/** Parcel ID picked: its main screen (v2.60). */
 	private void select(long id) {
@@ -5079,9 +5171,13 @@ public final class FarmActivity extends Activity {
 				listLat = Double.NaN;
 				TerrainLayer.sync(FarmActivity.this, Parcels.all(FarmActivity.this), terrainCame);
 				if (editBack == 2) finish();
-				else if (editBack == 3) showFarm3(q.id, Math.max(0, f3));
-				else if (editBack == 1) showStats(q.id);
-				else home();
+				else if (editBack == 3) {
+					showFarm3(q.id, Math.max(0, f3));
+					if (companion != null) companion.saved();
+				} else if (editBack == 1) {
+					showStats(q.id);
+					if (companion != null) companion.saved();
+				} else home(); // the Parcels page asks "What else?" itself while the companion waits
 			}
 
 			public void map(Parcels.Parcel q) {
@@ -5335,8 +5431,34 @@ public final class FarmActivity extends Activity {
 				exportStats(q, kind);
 			}
 		});
+		farm3.changed = new Runnable() {
+			public void run() {
+				if (companion != null) companion.saved();
+			}
+		};
 		TerrainLayer.sync(this, Parcels.all(this), null);
 		farm3.show(id, tab);
+	}
+
+	/** v3.031: the companion opens the window of a kind of record on a parcel (Fermier 3.0: the "Note" choices; 2.0: the "Înregistrează" row). */
+	private void companionWork(int kind, Parcels.Parcel p) {
+		if (Demo3.on(this)) {
+			showFarm3(p.id, Farm3Page.TODAY);
+			farm3.noteKind(kind, p);
+			return;
+		}
+		if (kind == CompanionText.SOW) {
+			editBack = 0;
+			showEdit(p);
+			return;
+		}
+		showStats(p.id);
+		crops().attach(root);
+		if (kind == CompanionText.HARVEST) crops().harvestAsk(p, -1);
+		else if (kind == CompanionText.IRRIG) crops().irrigation(p, null);
+		else if (kind == CompanionText.MEAS) crops().measurement(p, null);
+		else if (kind == CompanionText.TREAT) crops().treatment(p, null);
+		else crops().note(p, null);
 	}
 
 	/** v2.280: the crops of the parcel page (records, phases, harvest). */
@@ -5345,6 +5467,7 @@ public final class FarmActivity extends Activity {
 			public void run() {
 				if (screen.equals("stats")) showStats(curId);
 				else if (screen.equals("farm3") && farm3 != null) farm3.refresh();
+				if (companion != null) companion.saved();
 			}
 		});
 		crops.onMap = new CropUi.OnMap() {

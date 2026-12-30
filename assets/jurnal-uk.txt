@@ -1,5 +1,6 @@
-Поточна версія: v.3.030.01 · 30.12.2026
+Поточна версія: v.3.031 · 30.12.2026
 » Коротко про те, що дає ця версія:
+»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030 @f3 Повніший журнал|Під час сівби й жнив записуйте більше та те, що бачите в полі (Fermier 3.0).
 »+ 3.020 @f3 Фермер 3.0|Записуйте обприскування, сівбу та врожай кількома дотиками.
 »+ 2.334 @houses Уся Європа та США|Додавайте населені пункти Європи та США, карти працюють без інтернету.
@@ -8,10 +9,12 @@
 »+ 3.012 @mountain Рельєф ділянки|Видно, де може збиратися вода і який нахил.
 »+ 3.027 @flag Значок населеного пункту|Дім, роботу чи дачу видно з першого погляду.
 »+ 3.029 @info Новини коротко|Спершу те, що допоможе; повний список — у «Докладніше».
+»* 3.031 Guide for the farmer
 »* 3.030.01 Виправлення та стабільніша робота
 »* 3.029.01 Покращення інтерфейсу
 »* 3.029 Покращення інтерфейсу
 »* 3.028.02 Виправлення та стабільніша робота
+»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@f3 Fermier 3.0 · повний журнал|Під час сівби можна додати густоту, рядки й добриво; у «Нотатка» є Спостереження для бур'янів, хвороб, шкідників і рослин на м²; під час жнив можна записати вологість і втрати. Овес є у списку культур.
 »@today Пробна дата|«Пробна дата» дає прикладам жити у вибраний вами день.
 »@info Новини коротко|Спершу те, що допоможе; повний список — у «Докладніше».

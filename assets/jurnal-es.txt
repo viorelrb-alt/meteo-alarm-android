@@ -1,5 +1,6 @@
-Versión actual: v.3.030.01 · 30.12.2026
+Versión actual: v.3.031 · 30.12.2026
 » En resumen, lo que trae esta versión:
+»+ 3.031 @book Guide for the farmer|The round book asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030 @f3 Un diario más completo|Anota más en la siembra y la cosecha, y lo que ves en el campo (Fermier 3.0).
 »+ 3.020 @f3 Agricultor 3.0|Anota fumigación, siembra y cosecha con pocos toques.
 »+ 2.334 @houses Toda Europa y EE. UU.|Añade localidades de Europa y EE. UU., con mapas que funcionan sin internet.
@@ -8,10 +9,12 @@ Versión actual: v.3.030.01 · 30.12.2026
 »+ 3.012 @mountain Relieve de la parcela|Ves dónde puede acumularse el agua y cuánta pendiente hay.
 »+ 3.027 @flag Icono para una localidad|Distingues de un vistazo tu casa, trabajo o cabaña.
 »+ 3.029 @info Novedades en breve|Primero lo que te ayuda; la lista completa está en «Detalles».
+»* 3.031 Guide for the farmer
 »* 3.030.01 Correcciones y funcionamiento más estable
 »* 3.029.01 Mejoras de la interfaz
 »* 3.029 Mejoras de la interfaz
 »* 3.028.02 Correcciones y funcionamiento más estable
+»@book Guide for the farmer|The round book asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@f3 Fermier 3.0 · el diario completo|En la siembra puedes añadir la densidad, las hileras y el abono; «Nota» tiene Observación para malas hierbas, enfermedades, plagas y plantas por m²; en la cosecha puedes anotar la humedad y las pérdidas. La avena está en la lista de cultivos.
 »@today Fecha de prueba|«Fecha de prueba» hace que los ejemplos vivan el día que elijas.
 »@info Novedades en breve|Primero lo que te ayuda; la lista completa está en «Detalles».
