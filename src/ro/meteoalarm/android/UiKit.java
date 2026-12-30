@@ -803,7 +803,8 @@ final class UiKit {
 				}
 			}
 			int end = h + (aboutText != null || help != null ? px(HelpButton.SIZE + 8) : h > 0 ? 0 : px(18));
-			if (body.getPaddingBottom() != end) body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), end);
+			// v3.031: while a tour (or its lift) has added room under the page, the window does not take it away on the next layout
+			if (body.getPaddingBottom() != end && lifted == null && !Tour.holds(body)) body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), end);
 			return h;
 		}
 

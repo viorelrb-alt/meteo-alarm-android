@@ -183,6 +183,40 @@ public class TourShotTest {
 	private int covered, coverFails, tall, robotSeen;
 
 	/** The lit zone is not under the card, a floating button or the (?) (v3.030.06: asked by the coordinator). */
+	/** The ring drawn (after everything settled) must go around the very view the step marks. */
+	private int ringFails;
+	private void probeRing(String name, int step) throws Exception {
+		ro.meteoalarm.android.Tour t = ro.meteoalarm.android.Tour.current;
+		if (t == null) return;
+		String mk = t.stepMark();
+		android.graphics.RectF ring = t.ring();
+		if (System.getProperty("replace") != null) { // the ring placed again from a settled page
+			java.lang.reflect.Method pl = ro.meteoalarm.android.Tour.class.getDeclaredMethod("place");
+			pl.setAccessible(true);
+			ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
+			layout();
+			pl.invoke(t);
+			ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
+			layout();
+			ring = t.ring();
+		}
+		if (mk == null || ring == null || "book".equals(mk)) return;
+		View tv = null;
+		android.widget.FrameLayout rt = (android.widget.FrameLayout) a.findViewById(android.R.id.content);
+		for (int i = 0; i < rt.getChildCount() && tv == null; i++) tv = ro.meteoalarm.android.Tour.find(rt.getChildAt(i), mk);
+		if (tv == null || tv.getWidth() == 0) return;
+		int[] l = new int[2];
+		tv.getLocationInWindow(l);
+		android.graphics.RectF tr = new android.graphics.RectF(l[0], l[1], l[0] + tv.getWidth(), l[1] + tv.getHeight());
+		float tol = 60;
+		// a part taller than the room is rung only as far as it shows: its top and sides must still match
+		boolean ok = ring.left <= tr.left + 2 && ring.left >= tr.left - tol && ring.right >= tr.right - 2 && ring.right <= tr.right + tol && ring.top <= tr.top + 2 && ring.top >= tr.top - tol && (ring.bottom >= tr.bottom - 2 || ring.height() > 0) && ring.bottom <= tr.bottom + tol;
+		if (!ok) {
+			ringFails++;
+			System.out.println("TOUR RING " + name + " step " + step + " mark " + mk + ": ring " + ring + " target " + tr);
+		}
+	}
+
 	private void probeCover(String name, int step) throws Exception {
 		ro.meteoalarm.android.Tour t = ro.meteoalarm.android.Tour.current;
 		if (t == null) return;
@@ -280,6 +314,10 @@ public class TourShotTest {
 			System.out.println("DBG bin_list found=" + (bl != null) + " shown=" + (bl != null && bl.isShown()) + " w=" + (bl == null ? 0 : bl.getWidth()) + " h=" + (bl == null ? 0 : bl.getHeight()) + " hb=" + hb.size());
 		}
 		int wBefore = hb.get(0).getRootView() == null ? 0 : hb.get(0).getWidth(), parentBefore = ((View) hb.get(0).getParent()).getWidth();
+		List<android.widget.ScrollView> svs0 = new ArrayList<android.widget.ScrollView>();
+		all(top(), android.widget.ScrollView.class, svs0);
+		List<Integer> pads0 = new ArrayList<Integer>();
+		for (android.widget.ScrollView q : svs0) pads0.add(q.getChildCount() > 0 ? q.getChildAt(0).getPaddingBottom() : -1);
 		hb.get(name.equals("bin") ? hb.size() - 1 : 0).performClick();
 		ShadowLooper.idleMainLooper();
 		layout();
@@ -289,9 +327,13 @@ public class TourShotTest {
 		}
 		int n = 0;
 		for (; n < 14; n++) {
-			ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
-			layout();
+			// like the real app: a layout pass between the tour's own delayed steps (scroll, then ring), not all at once
+			for (int k = 0; k < 40; k++) {
+				ShadowLooper.idleMainLooper(60, java.util.concurrent.TimeUnit.MILLISECONDS);
+				layout();
+			}
 			probeCover(name, n + 1);
+			probeRing(name, n + 1);
 			shot(name + "-" + (n + 1));
 			TextView nx = find((View) a.findViewById(android.R.id.content), ro.meteoalarm.android.core.Tr.t("Next", "Înainte") + " ›");
 			if (nx == null) nx = find((View) a.findViewById(android.R.id.content), "\u0000" + ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
@@ -312,13 +354,20 @@ public class TourShotTest {
 			all(top(), HelpButton.class, hb3);
 			all(top(), RobotButton.class, rb3);
 			int hs = 0, rs = 0;
-			for (HelpButton x : hb3) if (x.isShown() && x.getParent() instanceof android.widget.FrameLayout) hs++;
+			for (HelpButton x : hb3) if (x.isShown()) hs++;
 			for (RobotButton x : rb3) if (x.isShown()) rs++;
 			check(hs == rs, name + ": after the tour " + hs + " (?) and " + rs + " robot buttons are shown");
 		}
+		{ // the room the tour added under the page and the scroll are given back when it ends
+			List<android.widget.ScrollView> svs1 = new ArrayList<android.widget.ScrollView>();
+			all(top(), android.widget.ScrollView.class, svs1);
+			for (int q = 0; q < svs0.size() && q < svs1.size(); q++) if (svs0.get(q) == svs1.get(q) && svs1.get(q).getChildCount() > 0)
+				check(svs1.get(q).getChildAt(0).getPaddingBottom() == pads0.get(q), name + ": the page's bottom room is " + svs1.get(q).getChildAt(0).getPaddingBottom() + " after the tour, was " + pads0.get(q));
+		}
 		check(ro.meteoalarm.android.Tour.besideW() == 0, name + ": the column is still taken after the tour (" + ro.meteoalarm.android.Tour.besideW() + ")");
 		check(((View) hb.get(0).getParent()).getWidth() == parentBefore, name + ": the window is " + ((View) hb.get(0).getParent()).getWidth() + " px wide after the tour, was " + parentBefore);
-		System.out.println("TOUR " + name + ": " + (n + 1) + " steps; checked so far " + covered + ", covers " + coverFails + ", robot seen " + robotSeen);
+		System.out.println("TOUR " + name + ": " + (n + 1) + " steps; checked so far " + covered + ", covers " + coverFails + ", ring off " + ringFails + ", robot seen " + robotSeen);
+		check(ringFails == 0, name + ": the ring is off the marked part " + ringFails + " times");
 		check(n + 1 >= 1, name + ": too few steps");
 	}
 

@@ -240,6 +240,12 @@ final class Tour {
 		end0();
 	}
 
+	/** v3.031: C is the content of a scroll view to which the running tour has added room (the window leaves its bottom padding alone). */
+	static boolean holds(View c) {
+		Tour t = current;
+		return t != null && t.padded != null && t.padded.getChildCount() > 0 && t.padded.getChildAt(0) == c;
+	}
+
 	private void unpad() {
 		if (padded != null && padded.getChildCount() > 0) {
 			View c = padded.getChildAt(0);
@@ -515,6 +521,30 @@ final class Tour {
 		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) relay(((ViewGroup) v).getChildAt(i));
 	}
 
+	private int watchTok;
+
+	/**
+	 * v3.031: the page may move after the ring was placed (the window sets its own bottom room again on the next layout, and the
+	 * page scrolls back). The part is looked at once more after the layout: if it moved, the ring is placed again.
+	 */
+	private void watchPart(final Step s, final View t, final float l, final float tp) {
+		final int me = ++watchTok;
+		final int[] o0 = new int[2];
+		ov.getLocationInWindow(o0);
+		ov.postDelayed(new Runnable() {
+			public void run() {
+				if (!active() || me != watchTok || steps.get(at) != s || !t.isAttachedToWindow()) return;
+				int[] o = new int[2], r = new int[2];
+				ov.getLocationInWindow(o);
+				t.getLocationInWindow(r);
+				if (Math.abs((r[0] - o[0]) - l) + Math.abs((r[1] - o[1]) - tp) > px(3)) {
+					tries = 0;
+					later(30);
+				}
+			}
+		}, 220);
+	}
+
 	/** Rings the step's part (scrolled into view) and places the card, always whole on the screen and off the ring. */
 	private void place() {
 		if (!active()) return;
@@ -582,6 +612,7 @@ final class Tour {
 						return;
 					}
 				}
+				watchPart(s, t, l, tp);
 				hole = new RectF(l - px(6), tp - px(6), l + t.getWidth() + px(6), tp + t.getHeight() + px(6));
 				if (sv != null) { // only what is seen of it
 					int[] s0 = new int[2];
