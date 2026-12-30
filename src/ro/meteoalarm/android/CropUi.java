@@ -1624,7 +1624,10 @@ final class CropUi {
 						cards.get(i).setSelected(on);
 						if (android.os.Build.VERSION.SDK_INT >= 30) cards.get(i).setStateDescription(on ? Tr.t("ticked", "bifat") : Tr.t("not ticked", "nebifat"));
 					}
-					go.setAlpha(picked.size() == 2 ? 1f : 0.45f);
+					// Viorel 30.12: matte also when it waits: an opaque pill and the dimmer words, nothing shows through
+					boolean ready = picked.size() == 2;
+					go.setBackground(ready ? k.round(k.accent, k.px(25), 0) : k.round(UiKit.solid(Glass.disc(k.dark), k.page), k.px(25), k.edge));
+					go.setTextColor(ready ? k.onAcc : k.dim);
 				}
 			};
 			show[0].run();

@@ -513,6 +513,7 @@ final class BackupPanel {
 		};
 		sv.setVerticalScrollBarEnabled(true);
 		sv.setScrollbarFadingEnabled(false);
+		sv.setScrollBarStyle(View.SCROLLBARS_OUTSIDE_INSET); // Viorel 30.12: the bar beside the rows
 		sv.addView(items);
 		box.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, names.length > 5 ? px(5 * 46) : ViewGroup.LayoutParams.WRAP_CONTENT));
 		LinearLayout wrap = new LinearLayout(ctx);

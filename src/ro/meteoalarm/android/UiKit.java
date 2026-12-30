@@ -149,6 +149,15 @@ final class UiKit {
 	}
 
 	/** A big button: FILLED in the theme's accent, or framed. */
+	/** FRONT (maybe translucent) over BACK, as one opaque colour. */
+	static int solid(int front, int back) {
+		int a = front >>> 24;
+		int r = ((front >> 16 & 255) * a + (back >> 16 & 255) * (255 - a)) / 255;
+		int g = ((front >> 8 & 255) * a + (back >> 8 & 255) * (255 - a)) / 255;
+		int b = ((front & 255) * a + (back & 255) * (255 - a)) / 255;
+		return 0xFF000000 | r << 16 | g << 8 | b;
+	}
+
 	TextView button(String t, boolean filled) {
 		TextView v = text(t, 16, filled ? onAcc : ink, true);
 		v.setGravity(Gravity.CENTER);
@@ -829,6 +838,8 @@ final class UiKit {
 					close();
 				}
 			});
+			// Viorel 30.12: matte also over a list: the Cancel pill is one solid colour (the veil laid on the page's)
+			cancel.setBackground(round(UiKit.solid(Glass.disc(dark), page), px(25), edge));
 			save = button(saveLabel, true);
 			save.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {

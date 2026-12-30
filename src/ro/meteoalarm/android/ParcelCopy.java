@@ -540,13 +540,15 @@ final class ParcelCopy {
 		sheet = k.new Sheet(root, "transfer", Tr.t("Import from a copy", "Importă dintr-o copie"));
 		sheet.full = true;
 		LinearLayout c = k.col();
+		// Viorel 30.12: each group is one block, so a wide screen never splits it between two columns
+		LinearLayout g1 = k.col(), g2 = k.col(), g3 = k.col();
 		List<java.io.File> mine = copies(a);
-		c.addView(k.caps(Tr.t("Automatic copies", "Copii automate")));
-		if (mine.isEmpty()) c.addView(k.text(Tr.t("No copy yet.", "Nicio copie încă."), 14, k.dim, false), k.lp(-1, -2, 0));
+		g1.addView(k.caps(Tr.t("Automatic copies", "Copii automate")));
+		if (mine.isEmpty()) g1.addView(k.text(Tr.t("No copy yet.", "Nicio copie încă."), 14, k.dim, false), k.lp(-1, -2, 0));
 		java.text.SimpleDateFormat show = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US);
 		for (int i = 0; i < mine.size(); i++) {
 			final java.io.File f = mine.get(i);
-			c.addView(button(k, show.format(new java.util.Date(f.lastModified())), false, new Runnable() { // v3.030.04: none is picked beforehand, a tap imports that one
+			g1.addView(button(k, show.format(new java.util.Date(f.lastModified())), false, new Runnable() { // v3.030.04: none is picked beforehand, a tap imports that one
 				public void run() {
 					drop();
 					host.restore(f);
@@ -555,11 +557,11 @@ final class ParcelCopy {
 		}
 		List<Mine> saved = mine(a);
 		if (!saved.isEmpty()) {
-			c.addView(k.caps(Tr.t("Your copies", "Copiile tale")));
+			g2.addView(k.caps(Tr.t("Your copies", "Copiile tale")));
 			for (int i = 0; i < saved.size(); i++) {
 				final Mine m = saved.get(i);
 				String when = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", java.util.Locale.US).format(new java.util.Date(m.at));
-				c.addView(button(k, m.name + "\n" + Tr.t("saved ", "salvată ") + when + (m.parcels > 0 ? " · " + m.parcels + " " + Tr.t("parcels", "parcele") : ""), false, new Runnable() {
+				g2.addView(button(k, m.name + "\n" + Tr.t("saved ", "salvată ") + when + (m.parcels > 0 ? " · " + m.parcels + " " + Tr.t("parcels", "parcele") : ""), false, new Runnable() {
 					public void run() {
 						drop();
 						host.restoreUri(m.uri);
@@ -567,14 +569,17 @@ final class ParcelCopy {
 				}), k.lp(-2, -2, i == 0 ? 0 : 8));
 			}
 		}
-		c.addView(k.caps(Tr.t("From elsewhere", "Din altă parte")));
-		c.addView(k.text(Tr.t("Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.",
+		g3.addView(k.caps(Tr.t("From elsewhere", "Din altă parte")));
+		g3.addView(k.text(Tr.t("Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.",
 				"Alt fișier: fereastra se deschide unde ai salvat ultima copie. O copie din Google Drive: în fereastra care se deschide, atinge meniul și alege Drive."), 13, k.dim, false), k.lp(-1, -2, 0));
-		c.addView(button(k, Tr.t("Choose a file", "Alege un fișier"), false, new Runnable() {
+		g3.addView(button(k, Tr.t("Choose a file", "Alege un fișier"), false, new Runnable() {
 			public void run() {
 				host.restore(null);
 			}
 		}), k.lp(-2, -2, 8));
+		c.addView(g1, k.lp(-1, -2, 0));
+		if (g2.getChildCount() > 0) c.addView(g2, k.lp(-1, -2, 0));
+		c.addView(g3, k.lp(-1, -2, 0));
 		TextView back = k.text(Tr.t("‹ Backup copy", "‹ Copie de rezervă"), 15, k.accent, true);
 		back.setGravity(android.view.Gravity.CENTER);
 		back.setMinHeight(k.px(48));

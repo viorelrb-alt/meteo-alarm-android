@@ -286,9 +286,14 @@ public class F3JourneyShotTest {
 				note(Tr.t("Sprayed", "Stropit"));
 				tap(Tr.t("Another product, more details", "Alt produs, mai multe detalii"));
 				field(Tr.t("Product", "Produs")).setText("Erbicid nou");
+				field(Tr.t("Dose (optional)", "Doză (opțional)")).setText("2,5");
 				button(Tr.t("Save", "Salvează"));
 				check(find(top(), Tr.t("Sprayed", "Stropit") + " · " + Parcels.get(app, id).name) != null, "back to Sprayed after a new product");
 				check(find(top(), "Erbicid nou") != null, "the new product is chosen");
+								TextView ask = find(top(), Tr.t("Write the dose and its unit, to be able to save.", "Scrie doza și unitatea, ca să poți salva."));
+				check(ask == null || ask.getVisibility() != android.view.View.VISIBLE, "a product defined with its dose does not ask for it again");
+				check(find(top(), "2.5 l/ha") != null || find(top(), "2,5 l/ha") != null, "its dose shows, as last time");
+				System.out.println("DBG spray new product dose shown: " + (find(top(), "2,5") != null));
 				end(n + "-dupa-produs-nou");
 				close();
 			}

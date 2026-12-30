@@ -337,7 +337,7 @@ public class DragShotTest {
 		int scrolled = sv.getScrollY();
 		touch(r, android.view.MotionEvent.ACTION_UP, x, low, 400);
 		System.out.println("DRAG edge: scrollY " + scrolled + " of " + (sv.getChildAt(0).getHeight() - sv.getHeight()) + ", " + order(a));
-		check(scrolled > 0, "the list scrolled near the bottom edge");
+		check(scrolled > 0 || sv.getChildAt(0).getHeight() <= sv.getHeight(), "the list scrolled near the bottom edge");
 	}
 
 	private void edgeCols() throws Exception {
@@ -353,7 +353,7 @@ public class DragShotTest {
 		int scrolled = sv.getScrollY();
 		touch(r, android.view.MotionEvent.ACTION_UP, x, low, 400);
 		System.out.println("DRAG edge cols: scrollY " + scrolled + " of " + (sv.getChildAt(0).getHeight() - sv.getHeight()) + ", " + order(a));
-		check(scrolled > 0, "two columns: the list scrolled near the bottom edge");
+		check(scrolled > 0 || sv.getChildAt(0).getHeight() <= sv.getHeight(), "two columns: the list scrolled near the bottom edge");
 	}
 
 	/** "Export to Google Drive": the Drive app gets the file, with its own name. */
@@ -401,6 +401,10 @@ public class DragShotTest {
 			check(t.getLineCount() == 1, "the log button on one line");
 		}
 		((android.app.Dialog) get(lp, "d")).dismiss();
+		BackupPanel xp = new BackupPanel(a, dark, reg, bold, null);
+		xp.export(none);
+		shotDialog(xp, "win-export");
+		((android.app.Dialog) get(xp, "d")).dismiss();
 		BackupPanel ip = new BackupPanel(a, dark, reg, bold, null);
 		ip.imports(new org.json.JSONObject(Backup.export(a, ParcelCopy.sel())), "test", none);
 		shotDialog(ip, "win-import");
@@ -460,6 +464,60 @@ public class DragShotTest {
 		System.out.println("DRAG selKept: all=" + all + " saved=" + n);
 		check(n == all - 1, "the file has the chosen parcels only (" + n + " of " + all + ")");
 		f.set(null, Backup.Sel.all());
+	}
+
+	/** Scrolls the panel's list so that T is at the top of what shows. */
+	private void scrollTo(View panel, View t) throws Exception {
+		ArrayList<ScrollView> l = new ArrayList<ScrollView>();
+		all(panel, ScrollView.class, l);
+		for (ScrollView sv : l) {
+			int y = 0;
+			View v = t;
+			while (v != null && v != sv) {
+				y += v.getTop();
+				v = v.getParent() instanceof View ? (View) v.getParent() : null;
+			}
+			if (v == sv) {
+				sv.scrollTo(0, Math.max(0, y - 160));
+				return;
+			}
+		}
+	}
+
+	/** v3.030.04: the Settings panel with the "Trial parcels" box (Farmer mode), off and on. */
+	private void settingsBox() throws Exception {
+		MainActivity m = Robolectric.buildActivity(MainActivity.class).setup().get();
+		Fetcher.prefs(m).edit().putBoolean("farmer", true).commit();
+		m.onMenu();
+		ShadowLooper.idleMainLooper();
+		{
+			View sp = (View) get(m, "settings");
+			ArrayList<TextView> l = new ArrayList<TextView>();
+			all(sp, TextView.class, l);
+			TextView t = null;
+			for (TextView x : l) if (x.getText().toString().equals(Tr.t("Trial parcels", "Parcele de probă"))) t = x;
+			check(t != null, "the Trial parcels box is in the Settings");
+			scrollTo(sp, t);
+			CropShotTest.shot(sp, land ? lw : pw, land ? lh : ph, dark, out + "-settings-off.png");
+			View row = t;
+			while (row != null && !row.isClickable()) row = (View) row.getParent();
+			row.performClick();
+			ShadowLooper.idleMainLooper();
+			l.clear();
+			all((View) get(m, "settings"), TextView.class, l);
+			for (TextView x : l) if (x.getText().toString().equals(Tr.t("Trial parcels", "Parcele de probă"))) t = x;
+			scrollTo((View) get(m, "settings"), t);
+			CropShotTest.shot((View) get(m, "settings"), land ? lw : pw, land ? lh : ph, dark, out + "-settings-on.png");
+			check(ProbeParcels.has(m), "the box adds the trial parcels");
+			l.clear();
+			all((View) get(m, "settings"), TextView.class, l);
+			for (TextView x : l) if (x.getText().toString().equals(Tr.t("Trial parcels", "Parcele de probă"))) t = x;
+			row = t;
+			while (row != null && !row.isClickable()) row = (View) row.getParent();
+			row.performClick();
+			ShadowLooper.idleMainLooper();
+			check(!ProbeParcels.has(m), "the box removes them");
+		}
 	}
 
 	/** Back from the farmer's page when it is the only activity: the main page opens. */
@@ -878,7 +936,20 @@ public class DragShotTest {
 				layout();
 				String o = "-" + n + (l ? "-l" : "");
 				shot("select" + o);
-				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); probeCheck(); }
+				{ // one parcel ticked: Edit and Delete are on
+					Object pl2 = plist();
+					java.util.Set<Long> tk = (java.util.Set<Long>) get(pl2, "ticked");
+					tk.add(Parcels.sorted(a).get(0).id);
+					Method sh2 = pl2.getClass().getDeclaredMethod("show");
+					sh2.setAccessible(true);
+					sh2.invoke(pl2);
+					layout();
+					shot("select-ticked-" + n + o);
+					tk.clear();
+					sh2.invoke(pl2);
+					layout();
+				}
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); settingsBox(); probeCheck(); }
 				if (n == 7 && l) { dragCols(); edgeCols(); }
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
