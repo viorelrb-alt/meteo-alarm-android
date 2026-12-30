@@ -2090,7 +2090,7 @@ Parcels page	Page Parcelles
 The map shows all the parcels (see Parcels below).	La carte montre toutes les parcelles (voir Parcelles ci-dessous).
 The bin keeps deleted parcels 15 days; its red dot counts them.	La corbeille garde les parcelles supprimées 15 jours ; son point rouge les compte.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Le signe de déplacement, ou un appui long sur une carte, ouvre l'édition : coche des parcelles, fais glisser une carte vers le haut ou le bas, Modifier et Supprimer en bas.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Export / Import : transfère localités, parcelles avec leur historique de cultures et réglages vers un autre téléphone par un fichier.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import : transfère localités, parcelles avec leur historique de cultures et réglages vers un autre téléphone par un fichier.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Toucher une carte ouvre la page de la parcelle ; « Récolté ? › » demande pour la récolte.
 Parcel page: crops	Page de la parcelle : cultures
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	CULTURE ACTUELLE : une carte par sous-parcelle avec son stade, la barre de la saison et la récolte estimée.
@@ -2724,13 +2724,13 @@ Days	Jours
 Google Drive is not on this phone	Google Drive n'est pas sur ce téléphone
 The copy is saved	La copie est enregistrée
 Backup copy	Copie de sauvegarde
-📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲 : une copie de sauvegarde des parcelles, à la main ou automatique, et Exporter / Importer.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	: une copie de sauvegarde des parcelles, à la main ou automatique, et Exporter / Importer.
 Backup late	Copie en retard
 Back up your parcels	Sauvegardez vos parcelles
 Data not saved. Tap to export	Données non sauvegardées. Toucher
 Tap to export	Toucher pour exporter
 Update available: 	Mise à jour disponible : 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Copie de sauvegarde : des parcelles et de leur historique, à la main ou automatique (tous les 14 jours, chaque mois, tous les 2 mois), et import. Dans la même fenêtre, Exporter / Importer déplace aussi les localités et les réglages.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Copie de sauvegarde : des parcelles et de leur historique, à la main ou automatique (tous les 14 jours, chaque mois, tous les 2 mois), et import. Dans la même fenêtre, Exporter / Importer déplace aussi les localités et les réglages.
 Active substance (optional) goes into the treatment register of the PDF.	La substance active (facultatif) figure dans le registre des traitements du PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Dans l'historique, Saisons montre chaque récolte avec sa pluie, ses degrés-jours, l'irrigation et les traitements, et en compare deux.
 Backup copy, Export / Import	Copie de sauvegarde, Exporter / Importer
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	En dessous, « Parcelles d’essai » ajoute 3 parcelles nommées PROBĂ avec plusieurs années d’historique, pour essayer Comparer les saisons ; il ne supprime qu’elles.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	En dessous, « Parcelles d’essai » ajoute 3 parcelles avec plusieurs années d’historique.
 Nothing to import in this file	Il n’y a rien à importer dans ce fichier
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Tant que le doigt reste appuyé, la carte passe par autant de places que vous voulez ; elle est enregistrée quand vous levez le doigt, et « Retour » la remet à sa place.
+Save opens where you saved last time.	Enregistrer s’ouvre là où vous avez enregistré la dernière fois.

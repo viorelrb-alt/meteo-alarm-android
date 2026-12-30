@@ -272,6 +272,7 @@ final class BackupPanel {
 		}
 		LinearLayout bs = new LinearLayout(ctx);
 		bs.setPadding(side ? px(14) : 0, side || full ? 0 : px(14), 0, 0);
+		if (!side && !full) bs.setGravity(Gravity.CENTER_HORIZONTAL);
 		if (side) {
 			bs.setOrientation(LinearLayout.VERTICAL);
 			bs.setGravity(Gravity.CENTER);
@@ -294,8 +295,7 @@ final class BackupPanel {
 				}
 			});
 			if (full && !side) b.setPadding(px(22), 0, px(22), 0);
-			LinearLayout.LayoutParams bl = side || full ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48))
-					: new LinearLayout.LayoutParams(0, px(48), 1);
+			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48)); // Viorel 30.12: only as wide as the words
 			if (i > 0) {
 				if (side) bl.topMargin = px(12);
 				else bl.leftMargin = px(12);
@@ -620,10 +620,13 @@ final class BackupPanel {
 	 */
 	void imports(org.json.JSONObject o, String line, Done done) {
 		final Backup.Sel sel = new Backup.Sel();
-		frame(Tr.t("Import", "Import"), line, Tr.t("Add", "Adaugă"), Tr.t("Replace", "Înlocuiește"), done, sel,
-				Tr.t("Add keeps what you have; Replace makes it as in the file, only for the rows switched on.",
-						"Adaugă păstrează ce ai pe telefon; Înlocuiește face totul ca în fișier, doar pentru rândurile pornite."), false);
 		int[] n = Backup.what(ctx, o);
+		boolean any = false;
+		for (int k : Backup.ORDER) if (k != Backup.LOG && n[k] > 0) any = true;
+		// Viorel 30.12: with nothing to import, Add and Replace have nothing to do: only the words and the ✕
+		frame(Tr.t("Import", "Import"), line, any ? Tr.t("Add", "Adaugă") : null, any ? Tr.t("Replace", "Înlocuiește") : null, done, sel,
+				any ? Tr.t("Add keeps what you have; Replace makes it as in the file, only for the rows switched on.",
+						"Adaugă păstrează ce ai pe telefon; Înlocuiește face totul ca în fișier, doar pentru rândurile pornite.") : null, false);
 		String[] ti = titles(), su = subs();
 		String in = Tr.t("in the file: ", "în fișier: ");
 		int shown = 0;

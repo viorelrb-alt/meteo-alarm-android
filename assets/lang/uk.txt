@@ -2090,7 +2090,7 @@ Parcels page	Сторінка Ділянки
 The map shows all the parcels (see Parcels below).	Мапа показує всі ділянки (див. Ділянки нижче).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Кошик зберігає видалені ділянки 15 днів; червона крапка їх рахує.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Знак переміщення або довге натискання картки відкриває редагування: познач ділянки, перетягни картку вгору чи вниз, Змінити й Видалити внизу.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Експорт / Імпорт: переносить пункти, ділянки з історією культур і налаштування на інший телефон через файл.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Експорт / Імпорт: переносить пункти, ділянки з історією культур і налаштування на інший телефон через файл.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Дотик до картки відкриває сторінку ділянки; «Зібрав урожай? ›» питає про збирання.
 Parcel page: crops	Сторінка ділянки: культури
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	ПОТОЧНА КУЛЬТУРА: картка для кожної підділянки з фазою, смугою сезону й очікуваним збиранням.
@@ -2730,7 +2730,7 @@ Back up your parcels	Збережіть ділянки
 Data not saved. Tap to export	Дані не збережено. Торкніться
 Tap to export	Торкніться для експорту
 Update available: 	Доступне оновлення: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Резервна копія: ділянок та їхньої історії, вручну або автоматично (раз на 14 днів, на місяць, на 2 місяці), та зворотний імпорт. У тому ж вікні Експорт / Імпорт переносить також населені пункти й налаштування.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Резервна копія: ділянок та їхньої історії, вручну або автоматично (раз на 14 днів, на місяць, на 2 місяці), та зворотний імпорт. У тому ж вікні Експорт / Імпорт переносить також населені пункти й налаштування.
 Active substance (optional) goes into the treatment register of the PDF.	Діюча речовина (необов'язково) потрапляє до журналу обробок у PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	В історії «Сезони» показують кожен урожай з дощем, сумою температур, поливом і обробками та порівнюють два.
 Backup copy, Export / Import	Резервна копія, Експорт / Імпорт
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Нижче «Пробні ділянки» додають 3 ділянки з назвою PROBĂ з історією за кілька років, щоб спробувати «Порівняти сезони»; видаляють лише їх.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Нижче «Пробні ділянки» додають 3 ділянки з історією за кілька років.
 Nothing to import in this file	У цьому файлі нічого імпортувати
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Поки палець притиснутий, картка проходить через скільки завгодно місць; вона зберігається, коли ви піднімаєте палець, а «Назад» повертає її на місце.
+Save opens where you saved last time.	«Зберегти» відкривається там, де ви зберігали минулого разу.

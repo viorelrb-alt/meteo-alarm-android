@@ -318,7 +318,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 						"Butonul hartă de pe pagina Parcele: harta cu casetele parcelelor (în portret un rând jos, în peisaj o coloană la dreapta). Rămân doar în acest telefon."), "map"));
 				l.add(step(Tr.t("Bin", "Coș de gunoi"), Tr.t("The bin keeps deleted parcels 15 days; its red dot counts them.", "Coșul păstrează parcelele șterse 15 zile; bulina roșie le numără."), "bin"));
 				l.add(step(Tr.t("Edit", "Editează"), Tr.t("The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.",
-						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos."), "move"));
+						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos.") + " " + Tr.t("Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.", "Cât ții degetul jos, caseta trece peste oricâte locuri vrei; se salvează când ridici degetul, iar „Înapoi” o pune la loc."), "move"));
 				l.add(step(Tr.t("Backup copy", "Copie de rezervă"), Tr.t("📲: a backup copy of the parcels, by hand or by itself, and Export / Import.",
 						"📲: copie de rezervă a parcelelor, cu mâna sau singură, și Export / Import."), "transfer"));
 			}

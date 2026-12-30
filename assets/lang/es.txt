@@ -2208,7 +2208,7 @@ Parcels page	Página Parcelas
 The map shows all the parcels (see Parcels below).	El mapa muestra todas las parcelas (ver Parcelas abajo).
 The bin keeps deleted parcels 15 days; its red dot counts them.	La papelera guarda las parcelas borradas 15 días; su punto rojo las cuenta.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	El signo de mover, o una pulsación larga en una tarjeta, abre la edición: marca parcelas, arrastra una tarjeta arriba o abajo, Editar y Borrar abajo.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Exportar / Importar: pasa localidades, parcelas con su historial de cultivos y ajustes a otro teléfono mediante un archivo.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Exportar / Importar: pasa localidades, parcelas con su historial de cultivos y ajustes a otro teléfono mediante un archivo.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Un toque en una tarjeta abre la página de la parcela; «¿Cosechado? ›» pregunta por la cosecha.
 Parcel page: crops	Página de la parcela: cultivos
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	CULTIVO ACTUAL: una tarjeta por subparcela con su fase, la barra de la temporada y la cosecha estimada.
@@ -2847,7 +2847,7 @@ Back up your parcels	Haz copia de tus parcelas
 Data not saved. Tap to export	Datos sin guardar. Toca
 Tap to export	Toca para exportar
 Update available: 	Actualización disponible: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Copia de seguridad: de las parcelas y su historial, a mano o automática (cada 14 días, mensual, cada 2 meses), e importación. En la misma ventana, Exportar / Importar mueve también localidades y ajustes.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Copia de seguridad: de las parcelas y su historial, a mano o automática (cada 14 días, mensual, cada 2 meses), e importación. En la misma ventana, Exportar / Importar mueve también localidades y ajustes.
 Active substance (optional) goes into the treatment register of the PDF.	La sustancia activa (opcional) va al registro de tratamientos del PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	En el historial, Temporadas muestra cada cosecha con su lluvia, grados-día, riego y tratamientos, y compara dos.
 Backup copy, Export / Import	Copia de seguridad, Exportar / Importar
@@ -3533,3 +3533,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Debajo, «Parcelas de prueba» añade 3 parcelas llamadas PROBĂ con varios años de historial, para probar Comparar campañas; solo borra esas.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Debajo, «Parcelas de prueba» añade 3 parcelas con varios años de historial.
 Nothing to import in this file	No hay nada que importar en este archivo
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Mientras mantienes el dedo abajo, la tarjeta pasa por tantos lugares como quieras; se guarda al levantar el dedo y «Atrás» la devuelve a su sitio.
+Save opens where you saved last time.	Guardar se abre donde guardaste la última vez.

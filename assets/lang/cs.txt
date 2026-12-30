@@ -2090,7 +2090,7 @@ Parcels page	Stránka Pozemky
 The map shows all the parcels (see Parcels below).	Mapa ukazuje všechny parcely (viz Pozemky níže).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Koš uchovává smazané parcely 15 dní; červená tečka je počítá.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Značka přesunu nebo dlouhé stisknutí karty otevře úpravy: zaškrtni parcely, přetáhni kartu nahoru či dolů, Upravit a Smazat dole.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Export / Import: přenese obce, parcely s historií plodin a nastavení do jiného telefonu přes soubor.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import: přenese obce, parcely s historií plodin a nastavení do jiného telefonu přes soubor.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Klepnutí na kartu otevře stránku parcely; „Sklizeno? ›“ se ptá na sklizeň.
 Parcel page: crops	Stránka parcely: plodiny
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	SOUČASNÁ PLODINA: karta pro každou dílčí parcelu s fází, pruhem sezóny a odhadem sklizně.
@@ -2730,7 +2730,7 @@ Back up your parcels	Zálohujte pozemky
 Data not saved. Tap to export	Data neuložena. Klepněte
 Tap to export	Klepnutím exportujte
 Update available: 	Dostupná aktualizace: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Záložní kopie: pozemků a jejich historie, ručně nebo automaticky (po 14 dnech, měsíčně, po 2 měsících), a import zpět. Ve stejném okně Export / Import přenese i obce a nastavení.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Záložní kopie: pozemků a jejich historie, ručně nebo automaticky (po 14 dnech, měsíčně, po 2 měsících), a import zpět. Ve stejném okně Export / Import přenese i obce a nastavení.
 Active substance (optional) goes into the treatment register of the PDF.	Účinná látka (nepovinné) se zapisuje do evidence ošetření v PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	V historii Sezóny ukazují každou sklizeň s deštěm, sumou teplot, závlahou a ošetřeními a porovnají dvě.
 Backup copy, Export / Import	Záložní kopie, Export / Import
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Pod tím „Zkušební pozemky“ přidají 3 pozemky s názvem PROBĂ s historií několika let, abyste vyzkoušeli Porovnat sezony; odstraní jen je.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Pod tím „Zkušební pozemky“ přidají 3 pozemky s historií několika let.
 Nothing to import in this file	V tomto souboru není nic k importu
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dokud držíte prst dole, karta přejde přes tolik míst, kolik chcete; uloží se, když prst zvednete, a „Zpět“ ji vrátí na místo.
+Save opens where you saved last time.	Uložit se otevře tam, kam jste uložili naposledy.

@@ -2090,7 +2090,7 @@ Parcels page	Sidan Skiften
 The map shows all the parcels (see Parcels below).	Kartan visar alla skiften (se Skiften nedan).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Papperskorgen sparar raderade skiften i 15 dagar; den röda pricken räknar dem.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Flyttecknet eller ett långt tryck på ett kort öppnar redigeringen: bocka för skiften, dra ett kort upp eller ner, Redigera och Radera längst ner.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Export / Import: flyttar orter, skiften med sin grödhistorik och inställningar till en annan telefon via en fil.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import: flyttar orter, skiften med sin grödhistorik och inställningar till en annan telefon via en fil.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Ett tryck på ett kort öppnar skiftets sida; ”Skördat? ›” frågar om skörden.
 Parcel page: crops	Skiftessida: grödor
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NUVARANDE GRÖDA: ett kort för varje delskifte med stadium, säsongsstapel och uppskattad skörd.
@@ -2730,7 +2730,7 @@ Back up your parcels	Säkra dina skiften
 Data not saved. Tap to export	Data ej sparad. Tryck
 Tap to export	Tryck för att exportera
 Update available: 	Uppdatering finns: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Säkerhetskopia: av skiftena och deras historik, för hand eller automatiskt (var 14:e dag, varje månad, varannan månad), och import tillbaka. I samma fönster flyttar Export / Import även orter och inställningar.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Säkerhetskopia: av skiftena och deras historik, för hand eller automatiskt (var 14:e dag, varje månad, varannan månad), och import tillbaka. I samma fönster flyttar Export / Import även orter och inställningar.
 Active substance (optional) goes into the treatment register of the PDF.	Verksamt ämne (valfritt) tas med i behandlingsjournalen i PDF:en.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historiken visar Säsonger varje skörd med regn, graddagar, bevattning och behandlingar och jämför två.
 Backup copy, Export / Import	Säkerhetskopia, Export / Import
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Under den lägger ”Provskiften” till 3 skiften med namnet PROBĂ med flera års historik, för att prova Jämför säsonger; bara de tas bort.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Under den lägger ”Provskiften” till 3 skiften med flera års historik.
 Nothing to import in this file	Det finns inget att importera i den här filen
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Så länge fingret är nere passerar kortet så många platser du vill; det sparas när du lyfter fingret och „Tillbaka” ställer tillbaka det.
+Save opens where you saved last time.	Spara öppnas där du sparade senast.

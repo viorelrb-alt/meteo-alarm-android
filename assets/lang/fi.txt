@@ -2090,7 +2090,7 @@ Parcels page	Lohkot-sivu
 The map shows all the parcels (see Parcels below).	Kartta näyttää kaikki lohkot (katso Lohkot alla).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Roskakori säilyttää poistettuja lohkoja 15 päivää; punainen piste laskee ne.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Siirtomerkki tai pitkä painallus kortilla avaa muokkauksen: valitse lohkoja, vedä korttia ylös tai alas, Muokkaa ja Poista alhaalla.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Vienti / Tuonti: siirtää paikkakunnat, lohkot viljelyhistorioineen ja asetukset toiseen puhelimeen tiedoston avulla.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Vienti / Tuonti: siirtää paikkakunnat, lohkot viljelyhistorioineen ja asetukset toiseen puhelimeen tiedoston avulla.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Kortin napautus avaa lohkon sivun; ”Korjattu? ›” kysyy sadonkorjuusta.
 Parcel page: crops	Lohkon sivu: viljelykasvit
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NYKYINEN VILJELYKASVI: kortti jokaiselle osalohkolle, jossa vaihe, kauden palkki ja arvioitu sadonkorjuu.
@@ -2730,7 +2730,7 @@ Back up your parcels	Varmuuskopioi lohkot
 Data not saved. Tap to export	Tietoja ei tallennettu. Napauta
 Tap to export	Vie napauttamalla
 Update available: 	Päivitys saatavilla: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Varmuuskopio: lohkoista ja niiden historiasta, käsin tai automaattisesti (14 päivän, kuukauden tai 2 kuukauden välein), ja tuonti takaisin. Samassa ikkunassa Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Varmuuskopio: lohkoista ja niiden historiasta, käsin tai automaattisesti (14 päivän, kuukauden tai 2 kuukauden välein), ja tuonti takaisin. Samassa ikkunassa Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
 Active substance (optional) goes into the treatment register of the PDF.	Tehoaine (valinnainen) tulee PDF:n käsittelykirjanpitoon.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Historiassa Kaudet näyttää jokaisen sadon sateineen, lämpösummineen, kasteluineen ja käsittelyineen ja vertaa kahta.
 Backup copy, Export / Import	Varmuuskopio, Vienti / Tuonti
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Sen alla ”Koelohkot” lisää 3 lohkoa nimeltä PROBĂ usean vuoden historialla, jotta voit kokeilla Vertaa kausia; vain ne poistetaan.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Sen alla ”Koelohkot” lisää 3 lohkoa usean vuoden historialla.
 Nothing to import in this file	Tiedostossa ei ole mitään tuotavaa
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Niin kauan kuin sormi on alhaalla, kortti kulkee niin monen paikan yli kuin haluat; se tallentuu, kun nostat sormen, ja „Takaisin“ palauttaa sen paikalleen.
+Save opens where you saved last time.	Tallenna avautuu siihen, minne viimeksi tallensit.

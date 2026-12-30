@@ -2090,7 +2090,7 @@ Parcels page	Lapa Lauki
 The map shows all the parcels (see Parcels below).	Karte rāda visus laukus (sk. Lauki zemāk).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Atkritne glabā izdzēstos laukus 15 dienas; sarkanais punkts tos skaita.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Pārvietošanas zīme vai ilgs spiediens uz kartītes atver rediģēšanu: atzīmē laukus, velc kartīti uz augšu vai leju, apakšā Rediģēt un Dzēst.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Eksports / Imports: pārnes vietas, laukus ar to kultūru vēsturi un iestatījumus uz citu tālruni ar failu.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Eksports / Imports: pārnes vietas, laukus ar to kultūru vēsturi un iestatījumus uz citu tālruni ar failu.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Pieskāriens kartītei atver lauka lapu; “Novākts? ›” jautā par ražu.
 Parcel page: crops	Lauka lapa: kultūras
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	PAŠREIZĒJĀ KULTŪRA: kartīte katram apakšlaukam ar fāzi, sezonas joslu un aplēsto ražu.
@@ -2730,7 +2730,7 @@ Back up your parcels	Saglabājiet laukus
 Data not saved. Tap to export	Dati nav saglabāti. Pieskarieties
 Tap to export	Pieskarieties, lai eksportētu
 Update available: 	Pieejams atjauninājums: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Rezerves kopija: laukiem un to vēsturei, ar roku vai automātiska (ik pēc 14 dienām, mēneša, 2 mēnešiem), un importēšana atpakaļ. Tajā pašā logā Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Rezerves kopija: laukiem un to vēsturei, ar roku vai automātiska (ik pēc 14 dienām, mēneša, 2 mēnešiem), un importēšana atpakaļ. Tajā pašā logā Eksports / Imports pārnes arī apdzīvotas vietas un iestatījumus.
 Active substance (optional) goes into the treatment register of the PDF.	Aktīvā viela (neobligāti) nonāk PDF apstrāžu reģistrā.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Vēsturē Sezonas rāda katru ražu ar lietu, aktīvo temperatūru summu, laistīšanu un apstrādēm un salīdzina divas.
 Backup copy, Export / Import	Rezerves kopija, Eksports / Imports
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Zem tā “Izmēģinājuma lauki” pievieno 3 laukus ar nosaukumu PROBĂ ar vairāku gadu vēsturi, lai izmēģinātu Salīdzināt sezonas; noņem tikai tos.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Zem tā “Izmēģinājuma lauki” pievieno 3 laukus ar vairāku gadu vēsturi.
 Nothing to import in this file	Šajā failā nav ko importēt
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kamēr pirksts ir nospiests, kartīte pāriet pāri tik daudz vietām, cik vēlaties; tā tiek saglabāta, kad pacelat pirkstu, un „Atpakaļ“ to atgriež vietā.
+Save opens where you saved last time.	Saglabāt atveras tur, kur pēdējoreiz saglabājāt.

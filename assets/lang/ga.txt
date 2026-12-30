@@ -2090,7 +2090,7 @@ Parcels page	Leathanach na bPáirceanna
 The map shows all the parcels (see Parcels below).	Taispeánann an léarscáil na páirceanna go léir (féach Páirceanna thíos).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Coinníonn an bosca bruscair páirceanna scriosta 15 lá; comhaireann a phonc dearg iad.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Osclaíonn an comhartha bogtha, nó brú fada ar chárta, an t-eagarthóireacht: cuir tic le páirceanna, tarraing cárta suas nó síos, Cuir in eagar agus Scrios thíos.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Easpórtáil / Iompórtáil: aistríonn sé bailte, páirceanna lena stair bharr agus socruithe chuig fón eile trí chomhad.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Easpórtáil / Iompórtáil: aistríonn sé bailte, páirceanna lena stair bharr agus socruithe chuig fón eile trí chomhad.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Osclaíonn tapáil ar chárta leathanach na páirce; fiafraíonn "Bainte? ›" faoin bhfómhar.
 Parcel page: crops	Leathanach na páirce: barra
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	BARR REATHA: cárta do gach fophháirc lena céim, barra an tséasúir agus an fómhar measta.
@@ -2730,7 +2730,7 @@ Back up your parcels	Cuir páirceanna i dtaisce
 Data not saved. Tap to export	Gan sábháil. Tapáil
 Tap to export	Tapáil chun easpórtáil
 Update available: 	Nuashonrú ar fáil: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Cóip chúltaca: de na páirceanna agus a stair, de láimh nó go huathoibríoch (gach 14 lá, gach mí, gach 2 mhí), agus iad a iompórtáil ar ais. Ón bhfuinneog chéanna, aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Cóip chúltaca: de na páirceanna agus a stair, de láimh nó go huathoibríoch (gach 14 lá, gach mí, gach 2 mhí), agus iad a iompórtáil ar ais. Ón bhfuinneog chéanna, aistríonn Easpórtáil / Iompórtáil bailte agus socruithe freisin.
 Active substance (optional) goes into the treatment register of the PDF.	Téann an tsubstaint ghníomhach (roghnach) i gclár cóireálacha an PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Sa stair, taispeánann Séasúir gach fómhar leis an mbáisteach, céimlaethanta, uisciú agus cóireálacha, agus cuireann sé dhá cheann i gcomparáid.
 Backup copy, Export / Import	Cóip chúltaca, Easpórtáil / Iompórtáil
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Faoi bhun, cuireann “Paistí tástála” 3 phaiste darb ainm PROBĂ le stair roinnt blianta leis, chun Compáraigh séasúir a thriail; bainíonn sé siúd amháin.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Faoi bhun, cuireann “Paistí tástála” 3 phaiste le stair roinnt blianta leis.
 Nothing to import in this file	Níl aon rud le hiompórtáil sa chomhad seo
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Cé go bhfuil do mhéar síos, téann an cárta thar an oiread áiteanna is mian leat; sábháiltear é nuair a ardaíonn tú do mhéar, agus cuireann „Ar ais“ ar ais é.
+Save opens where you saved last time.	Osclaíonn Sábháil san áit ar shábháil tú an uair dheireanach.

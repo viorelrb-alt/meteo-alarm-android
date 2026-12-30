@@ -2090,7 +2090,7 @@ Parcels page	Pagina Percelen
 The map shows all the parcels (see Parcels below).	De kaart toont alle percelen (zie Percelen hieronder).
 The bin keeps deleted parcels 15 days; its red dot counts them.	De prullenbak bewaart verwijderde percelen 15 dagen; de rode stip telt ze.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Het verplaatsteken, of lang drukken op een kaart, opent het bewerken: percelen aanvinken, een kaart omhoog of omlaag slepen, Bewerken en Verwijderen onderaan.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Export / Import: zet plaatsen, percelen met hun gewasgeschiedenis en instellingen via een bestand over naar een andere telefoon.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import: zet plaatsen, percelen met hun gewasgeschiedenis en instellingen via een bestand over naar een andere telefoon.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Een tik op een kaart opent de pagina van het perceel; „Geoogst? ›” vraagt naar de oogst.
 Parcel page: crops	Perceelpagina: gewassen
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	HUIDIG GEWAS: een kaart per deelperceel met stadium, seizoensbalk en geschatte oogst.
@@ -2730,7 +2730,7 @@ Back up your parcels	Bewaar je percelen
 Data not saved. Tap to export	Niet bewaard. Tik
 Tap to export	Tik om te exporteren
 Update available: 	Update beschikbaar: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Reservekopie: van de percelen en hun geschiedenis, handmatig of automatisch (elke 14 dagen, maandelijks, elke 2 maanden), en weer importeren. In hetzelfde venster verplaatst Export / Import ook plaatsen en instellingen.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Reservekopie: van de percelen en hun geschiedenis, handmatig of automatisch (elke 14 dagen, maandelijks, elke 2 maanden), en weer importeren. In hetzelfde venster verplaatst Export / Import ook plaatsen en instellingen.
 Active substance (optional) goes into the treatment register of the PDF.	De werkzame stof (optioneel) komt in het behandelingsregister van de PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	In de geschiedenis toont Seizoenen elke oogst met regen, graaddagen, beregening en behandelingen, en vergelijkt er twee.
 Backup copy, Export / Import	Reservekopie, Export / Import
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Daaronder voegt ‘Proefpercelen’ 3 percelen genaamd PROBĂ met meerdere jaren geschiedenis toe, om Seizoenen vergelijken uit te proberen; alleen die worden verwijderd.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Daaronder voegt ‘Proefpercelen’ 3 percelen met meerdere jaren geschiedenis toe.
 Nothing to import in this file	Er valt niets te importeren in dit bestand
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Zolang je vinger omlaag blijft, gaat de kaart over zoveel plaatsen als je wilt; ze wordt opgeslagen als je loslaat en „Terug” zet haar terug.
+Save opens where you saved last time.	Opslaan opent waar je de vorige keer hebt opgeslagen.

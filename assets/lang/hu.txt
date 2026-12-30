@@ -2090,7 +2090,7 @@ Parcels page	Parcellák oldal
 The map shows all the parcels (see Parcels below).	A térkép mutatja az összes parcellát (lásd lent: Parcellák).
 The bin keeps deleted parcels 15 days; its red dot counts them.	A kuka 15 napig őrzi a törölt parcellákat; piros pontja számolja őket.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Az áthelyezés jele vagy egy kártya hosszú megnyomása megnyitja a szerkesztést: jelöld be a parcellákat, húzz egy kártyát fel vagy le, lent Szerkesztés és Törlés.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Export / Import: fájlon keresztül átviszi a településeket, a parcellákat a kultúra-előzményeikkel és a beállításokat egy másik telefonra.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Export / Import: fájlon keresztül átviszi a településeket, a parcellákat a kultúra-előzményeikkel és a beállításokat egy másik telefonra.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Egy kártyára koppintva megnyílik a parcella oldala; a „Betakarítottál? ›” a betakarításra kérdez.
 Parcel page: crops	Parcella oldala: kultúrák
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	JELENLEGI KULTÚRA: részparcellánként egy kártya a fázissal, a szezon sávjával és a becsült betakarítással.
@@ -2730,7 +2730,7 @@ Back up your parcels	Mentse a parcellákat
 Data not saved. Tap to export	Nincs mentve. Koppintson
 Tap to export	Koppintson az exporthoz
 Update available: 	Frissítés érhető el: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Biztonsági másolat: a parcellákról és előzményeikről, kézzel vagy automatikusan (14 naponta, havonta, 2 havonta), és visszaimportálás. Ugyanitt az Export / Import a településeket és beállításokat is átviszi.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Biztonsági másolat: a parcellákról és előzményeikről, kézzel vagy automatikusan (14 naponta, havonta, 2 havonta), és visszaimportálás. Ugyanitt az Export / Import a településeket és beállításokat is átviszi.
 Active substance (optional) goes into the treatment register of the PDF.	A hatóanyag (nem kötelező) bekerül a PDF kezelési naplójába.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Az előzményekben a Szezonok minden betakarítást mutat esővel, hőösszeggel, öntözéssel és kezelésekkel, és kettőt összehasonlít.
 Backup copy, Export / Import	Biztonsági másolat, Export / Import
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Alatta a „Próbaparcellák” 3 PROBĂ nevű parcellát ad hozzá többéves előzménnyel, a Szezonok összehasonlításának kipróbálásához; csak ezeket törli.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Alatta a „Próbaparcellák” 3 parcellát ad hozzá többéves előzménnyel.
 Nothing to import in this file	Ebben a fájlban nincs mit importálni
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Amíg az ujjad lent van, a kártya annyi helyen halad át, amennyit akarsz; az ujj felemelésekor mentődik, a „Vissza” pedig a helyére teszi.
+Save opens where you saved last time.	A Mentés ott nyílik meg, ahová utoljára mentettél.

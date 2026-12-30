@@ -2090,7 +2090,7 @@ Parcels page	Siden Marker
 The map shows all the parcels (see Parcels below).	Kortet viser alle marker (se Marker nedenfor).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Papirkurven gemmer slettede marker i 15 dage; den røde prik tæller dem.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Flyttetegnet eller et langt tryk på et kort åbner redigering: sæt flueben ved marker, træk et kort op eller ned, Rediger og Slet nederst.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Eksport / Import: flytter byer, marker med deres afgrødehistorik og indstillinger til en anden telefon via en fil.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Eksport / Import: flytter byer, marker med deres afgrødehistorik og indstillinger til en anden telefon via en fil.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Et tryk på et kort åbner markens side; "Høstet? ›" spørger til høsten.
 Parcel page: crops	Markside: afgrøder
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NUVÆRENDE AFGRØDE: et kort for hver delmark med stadie, sæsonbjælke og anslået høst.
@@ -2730,7 +2730,7 @@ Back up your parcels	Gem dine marker
 Data not saved. Tap to export	Data ikke gemt. Tryk
 Tap to export	Tryk for at eksportere
 Update available: 	Opdatering klar: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Sikkerhedskopi: af markerne og deres historik, manuelt eller automatisk (hver 14. dag, månedligt, hver 2. måned), og import tilbage. I samme vindue flytter Eksport / Import også byer og indstillinger.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Sikkerhedskopi: af markerne og deres historik, manuelt eller automatisk (hver 14. dag, månedligt, hver 2. måned), og import tilbage. I samme vindue flytter Eksport / Import også byer og indstillinger.
 Active substance (optional) goes into the treatment register of the PDF.	Aktivstoffet (valgfrit) kommer med i behandlingsjournalen i PDF'en.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historikken viser Sæsoner hver høst med regn, graddage, vanding og behandlinger og sammenligner to.
 Backup copy, Export / Import	Sikkerhedskopi, Eksport / Import
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Under den tilføjer »Prøvemarker« 3 marker med navnet PROBĂ med flere års historik, så du kan prøve Sammenlign sæsoner; kun de fjernes.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Under den tilføjer »Prøvemarker« 3 marker med flere års historik.
 Nothing to import in this file	Der er intet at importere i denne fil
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Så længe fingeren er nede, passerer kortet så mange pladser, du vil; det gemmes, når du løfter fingeren, og „Tilbage“ sætter det tilbage.
+Save opens where you saved last time.	Gem åbner, hvor du sidst gemte.

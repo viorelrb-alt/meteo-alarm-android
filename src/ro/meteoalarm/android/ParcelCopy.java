@@ -413,7 +413,7 @@ final class ParcelCopy {
 		c.addView(k.text(Tr.t("At import you choose: Add keeps what you have, Replace makes it as in the copy.",
 				"La import alegi: „Adaugă” păstrează ce ai, „Înlocuiește” face ca în copie."), 13, k.dim, false), k.lp(-1, -2, 8));
 		TextView all = k.text(Tr.t("Export / Import: towns and settings too ›", "Export / Import: și localități, setări ›"), 15, k.accent, true);
-		all.setGravity(android.view.Gravity.CENTER);
+		all.setGravity(android.view.Gravity.CENTER_VERTICAL | android.view.Gravity.START);
 		all.setMinHeight(k.px(48));
 		all.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
@@ -421,7 +421,7 @@ final class ParcelCopy {
 				host.all();
 			}
 		});
-		c.addView(all, k.lp(-1, -2, 6));
+		c.addView(all, k.lp(-2, -2, 6));
 		sheet.show(c);
 		if (again) sheet.stay(keepY);
 	}

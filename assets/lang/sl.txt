@@ -2090,7 +2090,7 @@ Parcels page	Stran Parcele
 The map shows all the parcels (see Parcels below).	Zemljevid kaže vse parcele (glej Parcele spodaj).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Koš hrani izbrisane parcele 15 dni; rdeča pika jih šteje.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Znak za premik ali dolg pritisk na kartico odpre urejanje: označi parcele, povleci kartico gor ali dol, Uredi in Izbriši spodaj.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Izvoz / Uvoz: prenese kraje, parcele z zgodovino kultur in nastavitve na drug telefon prek datoteke.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Izvoz / Uvoz: prenese kraje, parcele z zgodovino kultur in nastavitve na drug telefon prek datoteke.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Tap na kartico odpre stran parcele; »Si požel? ›« vpraša za žetev.
 Parcel page: crops	Stran parcele: kulture
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	TRENUTNA KULTURA: kartica za vsako podparcelo s fazo, trakom sezone in ocenjeno žetvijo.
@@ -2730,7 +2730,7 @@ Back up your parcels	Shranite svoje parcele
 Data not saved. Tap to export	Podatki neshranjeni. Tapnite
 Tap to export	Tapnite za izvoz
 Update available: 	Na voljo je posodobitev: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Varnostna kopija: parcel in njihove zgodovine, ročna ali samodejna (vsakih 14 dni, mesečno, vsaka 2 meseca), in ponoven uvoz. V istem oknu Izvoz / Uvoz prenese tudi kraje in nastavitve.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Varnostna kopija: parcel in njihove zgodovine, ročna ali samodejna (vsakih 14 dni, mesečno, vsaka 2 meseca), in ponoven uvoz. V istem oknu Izvoz / Uvoz prenese tudi kraje in nastavitve.
 Active substance (optional) goes into the treatment register of the PDF.	Aktivna snov (neobvezno) se vpiše v evidenco škropljenj v PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	V zgodovini Sezone pokažejo vsako žetev z dežjem, vsoto temperatur, namakanjem in škropljenji ter primerjajo dve.
 Backup copy, Export / Import	Varnostna kopija, Izvoz / Uvoz
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Pod tem »Preizkusne parcele« dodajo 3 parcele z imenom PROBĂ z večletno zgodovino, da preizkusite Primerjaj sezone; odstranijo samo njih.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Pod tem »Preizkusne parcele« dodajo 3 parcele z večletno zgodovino.
 Nothing to import in this file	V tej datoteki ni ničesar za uvoz
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dokler držite prst dol, kartica preide čez toliko mest, kot želite; shrani se, ko dvignete prst, »Nazaj« pa jo vrne na mesto.
+Save opens where you saved last time.	Shrani se odpre tam, kjer ste nazadnje shranili.

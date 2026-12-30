@@ -430,7 +430,7 @@ final class ParcelList {
 			c.drawBitmap(small, null, r, p);
 			c.restore();
 			p.setStyle(android.graphics.Paint.Style.FILL);
-			p.setColor(Glass.alpha(k.card, 0.96f)); // v3.030.04 (Viorel 30.12): matte, the cards under it no longer show through
+			p.setColor(solid(k.card, k.page)); // v3.030.04 (Viorel 30.12): matte, the cards under it no longer show through
 			c.drawRoundRect(r, rad, rad, p);
 			p.setStyle(android.graphics.Paint.Style.STROKE);
 			p.setStrokeWidth(k.px(2));
@@ -439,6 +439,15 @@ final class ParcelList {
 			c.drawRoundRect(r, rad, rad, p);
 			p.setStyle(android.graphics.Paint.Style.FILL);
 			p.setColor(0xFF000000);
+		}
+
+		/** FRONT (maybe translucent) over BACK, as one opaque colour. */
+		private int solid(int front, int back) {
+			int a = front >>> 24;
+			int r = ((front >> 16 & 255) * a + (back >> 16 & 255) * (255 - a)) / 255;
+			int g = ((front >> 8 & 255) * a + (back >> 8 & 255) * (255 - a)) / 255;
+			int b = ((front & 255) * a + (back & 255) * (255 - a)) / 255;
+			return 0xFF000000 | r << 16 | g << 8 | b;
 		}
 
 		@Override
@@ -486,7 +495,7 @@ final class ParcelList {
 		TextView t = k.text(name, 13, on ? col : k.dim, true); // v3.030.04: bolder, the colour of its icon
 		t.setGravity(Gravity.CENTER);
 		c.addView(t, k.lp(-2, -2, 2));
-		c.setAlpha(on ? 1f : 0.72f);
+		c.setAlpha(on ? 1f : 0.8f);
 		c.setContentDescription(name);
 		c.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
@@ -955,6 +964,8 @@ final class ParcelList {
 						setTranslationX(e.getRawX() - dragX + startX);
 						setTranslationY(e.getRawY() - dragY + startTop);
 					}
+					startTop += edgeScroll(e.getRawY(), this); // Viorel 30.12: near the top or bottom edge the list scrolls
+					setTranslationY(e.getRawY() - dragY + startTop);
 					return true;
 				}
 				float dy = e.getRawY() - dragY + startTop;

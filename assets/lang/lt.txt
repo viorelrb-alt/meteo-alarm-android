@@ -2090,7 +2090,7 @@ Parcels page	Puslapis Laukai
 The map shows all the parcels (see Parcels below).	Žemėlapis rodo visus laukus (žr. Laukai žemiau).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Šiukšlinė laiko ištrintus laukus 15 dienų; raudonas taškas juos skaičiuoja.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Perkėlimo ženklas arba ilgas kortelės paspaudimas atidaro redagavimą: pažymėk laukus, vilk kortelę aukštyn ar žemyn, apačioje Redaguoti ir Ištrinti.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Eksportas / Importas: perkelia vietoves, laukus su jų kultūrų istorija ir nustatymus į kitą telefoną per failą.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Eksportas / Importas: perkelia vietoves, laukus su jų kultūrų istorija ir nustatymus į kitą telefoną per failą.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Palietus kortelę atidaromas lauko puslapis; „Nuimta? ›“ klausia apie derlių.
 Parcel page: crops	Lauko puslapis: kultūros
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	DABARTINĖ KULTŪRA: kortelė kiekvienam daliniam laukui su faze, sezono juosta ir numatomu derliaus nuėmimu.
@@ -2730,7 +2730,7 @@ Back up your parcels	Išsaugokite sklypus
 Data not saved. Tap to export	Duomenys neišsaugoti. Palieskite
 Tap to export	Palieskite eksportui
 Update available: 	Yra atnaujinimas: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Atsarginė kopija: sklypų ir jų istorijos, rankinė ar automatinė (kas 14 dienų, mėnesį, 2 mėnesius), ir importavimas atgal. Tame pačiame lange Eksportas / Importas perkelia ir vietoves bei nustatymus.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Atsarginė kopija: sklypų ir jų istorijos, rankinė ar automatinė (kas 14 dienų, mėnesį, 2 mėnesius), ir importavimas atgal. Tame pačiame lange Eksportas / Importas perkelia ir vietoves bei nustatymus.
 Active substance (optional) goes into the treatment register of the PDF.	Veiklioji medžiaga (neprivaloma) įrašoma į PDF purškimų registrą.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Istorijoje Sezonai rodo kiekvieną derlių su lietumi, temperatūrų suma, laistymu ir purškimais ir palygina du.
 Backup copy, Export / Import	Atsarginė kopija, Eksportas / Importas
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Žemiau „Bandomieji sklypai“ prideda 3 sklypus pavadinimu PROBĂ su kelerių metų istorija, kad išbandytumėte Palyginti sezonus; pašalina tik juos.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Žemiau „Bandomieji sklypai“ prideda 3 sklypus su kelerių metų istorija.
 Nothing to import in this file	Šiame faile nėra ką importuoti
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kol pirštas nuspaustas, kortelė pereina per tiek vietų, kiek norite; ji išsaugoma pakėlus pirštą, o „Atgal“ grąžina ją į vietą.
+Save opens where you saved last time.	Išsaugoti atsidaro ten, kur paskutinį kartą išsaugojote.

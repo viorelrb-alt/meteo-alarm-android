@@ -2090,7 +2090,7 @@ Parcels page	Leht Põllud
 The map shows all the parcels (see Parcels below).	Kaart näitab kõiki põlde (vt Põllud allpool).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Prügikast hoiab kustutatud põlde 15 päeva; punane täpp loeb neid.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Liigutamismärk või pikk vajutus kaardil avab muutmise: märgi põllud, lohista kaarti üles või alla, all Muuda ja Kustuta.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Eksport / Import: viib asulad, põllud koos kultuuride ajalooga ja seaded faili kaudu teise telefoni.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Eksport / Import: viib asulad, põllud koos kultuuride ajalooga ja seaded faili kaudu teise telefoni.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Kaardi puudutus avab põllu lehe; „Koristatud? ›“ küsib koristuse kohta.
 Parcel page: crops	Põllu leht: kultuurid
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	PRAEGUNE KULTUUR: kaart iga osapõllu kohta faasi, hooaja riba ja hinnangulise koristusega.
@@ -2730,7 +2730,7 @@ Back up your parcels	Varunda põllud
 Data not saved. Tap to export	Andmed salvestamata. Puuduta
 Tap to export	Puuduta eksportimiseks
 Update available: 	Uuendus saadaval: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Varukoopia: põldudest ja nende ajaloost, käsitsi või automaatselt (iga 14 päeva, kuu või 2 kuu tagant), ja tagasi importimine. Samas aknas viib Eksport / Import üle ka asulad ja seaded.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Varukoopia: põldudest ja nende ajaloost, käsitsi või automaatselt (iga 14 päeva, kuu või 2 kuu tagant), ja tagasi importimine. Samas aknas viib Eksport / Import üle ka asulad ja seaded.
 Active substance (optional) goes into the treatment register of the PDF.	Toimeaine (valikuline) läheb PDF-i pritsimiste registrisse.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Ajaloos näitab Hooajad iga saaki koos vihma, efektiivsete temperatuuride summa, kastmise ja pritsimistega ning võrdleb kahte.
 Backup copy, Export / Import	Varukoopia, Eksport / Import
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Selle all lisab „Katsepõllud” 3 põldu nimega PROBĂ mitme aasta ajalooga, et proovida Võrdle hooaegu; eemaldab ainult need.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Selle all lisab „Katsepõllud” 3 põldu mitme aasta ajalooga.
 Nothing to import in this file	Selles failis pole midagi importida
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kuni sõrm on all, liigub kaart üle nii paljude kohtade, kui soovid; see salvestatakse sõrme tõstmisel ja „Tagasi“ viib selle oma kohale.
+Save opens where you saved last time.	Salvesta avaneb seal, kuhu viimati salvestasid.

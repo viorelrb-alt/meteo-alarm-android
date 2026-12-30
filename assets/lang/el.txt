@@ -2090,7 +2090,7 @@ Parcels page	Σελίδα Αγροτεμάχια
 The map shows all the parcels (see Parcels below).	Ο χάρτης δείχνει όλα τα αγροτεμάχια (δες Αγροτεμάχια πιο κάτω).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Ο κάδος κρατά τα διαγραμμένα αγροτεμάχια 15 ημέρες· η κόκκινη τελεία τα μετρά.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Το σήμα μετακίνησης ή ένα παρατεταμένο πάτημα σε κάρτα ανοίγει την επεξεργασία: σημείωσε αγροτεμάχια, σύρε μια κάρτα πάνω ή κάτω, Επεξεργασία και Διαγραφή κάτω.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Εξαγωγή / Εισαγωγή: μεταφέρει τοποθεσίες, αγροτεμάχια με το ιστορικό καλλιεργειών και ρυθμίσεις σε άλλο τηλέφωνο μέσω αρχείου.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Εξαγωγή / Εισαγωγή: μεταφέρει τοποθεσίες, αγροτεμάχια με το ιστορικό καλλιεργειών και ρυθμίσεις σε άλλο τηλέφωνο μέσω αρχείου.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Ένα πάτημα σε κάρτα ανοίγει τη σελίδα του αγροτεμαχίου· το «Συγκόμισες; ›» ρωτά για τη συγκομιδή.
 Parcel page: crops	Σελίδα αγροτεμαχίου: καλλιέργειες
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	ΤΡΕΧΟΥΣΑ ΚΑΛΛΙΕΡΓΕΙΑ: μια κάρτα για κάθε υποτεμάχιο με το στάδιο, τη μπάρα της σεζόν και την εκτιμώμενη συγκομιδή.
@@ -2730,7 +2730,7 @@ Back up your parcels	Αποθηκεύστε τα χωράφια
 Data not saved. Tap to export	Μη αποθηκευμένα. Πατήστε
 Tap to export	Πατήστε για εξαγωγή
 Update available: 	Διαθέσιμη ενημέρωση: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Αντίγραφο ασφαλείας: των αγροτεμαχίων και του ιστορικού τους, χειροκίνητα ή αυτόματα (κάθε 14 ημέρες, μήνα, 2 μήνες), και εισαγωγή τους. Από το ίδιο παράθυρο η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Αντίγραφο ασφαλείας: των αγροτεμαχίων και του ιστορικού τους, χειροκίνητα ή αυτόματα (κάθε 14 ημέρες, μήνα, 2 μήνες), και εισαγωγή τους. Από το ίδιο παράθυρο η Εξαγωγή / Εισαγωγή μεταφέρει και τοποθεσίες και ρυθμίσεις.
 Active substance (optional) goes into the treatment register of the PDF.	Η δραστική ουσία (προαιρετικό) μπαίνει στο μητρώο ψεκασμών του PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Στο ιστορικό, οι Περίοδοι δείχνουν κάθε συγκομιδή με βροχή, ημεροβαθμούς, άρδευση και ψεκασμούς και συγκρίνουν δύο.
 Backup copy, Export / Import	Αντίγραφο ασφαλείας, Εξαγωγή / Εισαγωγή
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Από κάτω, τα «Δοκιμαστικά αγροτεμάχια» προσθέτουν 3 αγροτεμάχια με όνομα PROBĂ με ιστορικό πολλών ετών, για να δοκιμάσετε τη Σύγκριση περιόδων· διαγράφουν μόνο αυτά.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Από κάτω, τα «Δοκιμαστικά αγροτεμάχια» προσθέτουν 3 αγροτεμάχια με ιστορικό πολλών ετών.
 Nothing to import in this file	Δεν υπάρχει τίποτα για εισαγωγή σε αυτό το αρχείο
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Όσο κρατάτε το δάχτυλο κάτω, η κάρτα περνά πάνω από όσες θέσεις θέλετε· αποθηκεύεται όταν σηκώσετε το δάχτυλο και το «Πίσω» την επαναφέρει.
+Save opens where you saved last time.	Η Αποθήκευση ανοίγει εκεί που αποθηκεύσατε την προηγούμενη φορά.

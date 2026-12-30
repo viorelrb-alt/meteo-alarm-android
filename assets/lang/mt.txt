@@ -2090,7 +2090,7 @@ Parcels page	Paġna Għelieqi
 The map shows all the parcels (see Parcels below).	Il-mappa turi l-għelieqi kollha (ara Għelieqi hawn taħt).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Il-barmil iżomm l-għelieqi mħassra għal 15-il jum; it-tikka ħamra tgħoddhom.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Is-sinjal taċ-ċaqliq jew tagħfisa twila fuq karta tiftaħ l-editjar: immarka għelieqi, kaxkar karta 'l fuq jew 'l isfel, Editja u Ħassar isfel.
-📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Esporta / Importa: tgħaddi l-lokalitajiet, l-għelieqi bl-istorja tal-għelejjel tagħhom u s-settings għal telefon ieħor permezz ta' fajl.
+Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	Esporta / Importa: tgħaddi l-lokalitajiet, l-għelieqi bl-istorja tal-għelejjel tagħhom u s-settings għal telefon ieħor permezz ta' fajl.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Tagħfisa fuq karta tiftaħ il-paġna tal-għalqa; "Ħsadt? ›" tistaqsi dwar il-ħsad.
 Parcel page: crops	Paġna tal-għalqa: għelejjel
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	GĦALLA ATTWALI: karta għal kull sub-għalqa bil-fażi, il-linja tal-istaġun u l-ħsad stmat.
@@ -2730,7 +2730,7 @@ Back up your parcels	Ssejvja l-għelieqi
 Data not saved. Tap to export	Dejta mhux salvata. Tektek
 Tap to export	Tektek biex tesporta
 Update available: 	Aġġornament disponibbli: 
-📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Kopja ta' riżerva: tal-għelieqi u l-istorja tagħhom, bl-idejn jew awtomatika (kull 14-il jum, kull xahar, kull xahrejn), u importazzjoni lura. Mill-istess tieqa, Esporta / Importa jmexxi wkoll lokalitajiet u settings.
+Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	Kopja ta' riżerva: tal-għelieqi u l-istorja tagħhom, bl-idejn jew awtomatika (kull 14-il jum, kull xahar, kull xahrejn), u importazzjoni lura. Mill-istess tieqa, Esporta / Importa jmexxi wkoll lokalitajiet u settings.
 Active substance (optional) goes into the treatment register of the PDF.	Is-sustanza attiva (mhux obbligatorja) tidħol fir-reġistru tat-trattamenti tal-PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Fl-istorja, Staġuni juri kull ħsad bix-xita, gradi-jiem, tisqija u trattamenti, u jqabbel tnejn.
 Backup copy, Export / Import	Kopja ta' riżerva, Esporta / Importa
@@ -3416,3 +3416,5 @@ Export to Google Drive opens the Drive app straight away. “Import from a copy�
 Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Taħtu, “Biċċiet ta’ prova” iżid 3 biċċiet jismu PROBĂ b’storja ta’ diversi snin, biex tipprova Qabbel l-istaġuni; ineħħi lil dawn biss.
 Below it, “Trial parcels” adds 3 parcels with several years of history.	Taħtu, “Biċċiet ta’ prova” iżid 3 biċċiet b’storja ta’ diversi snin.
 Nothing to import in this file	M’hemm xejn x’timporta f’dan il-fajl
+Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Sakemm tibqa’ minfud subgħajk, il-kard tgħaddi minn kemm trid postijiet; tiġi ssejvjata meta tgħolli subgħajk, u „Lura“ terġa’ tpoġġiha fil-post.
+Save opens where you saved last time.	Issejvja tinfetaħ fejn issejvjajt l-aħħar darba.

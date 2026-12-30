@@ -340,6 +340,22 @@ public class DragShotTest {
 		check(scrolled > 0, "the list scrolled near the bottom edge");
 	}
 
+	private void edgeCols() throws Exception {
+		ScrollView sv = (ScrollView) get(plist(), "listSv");
+		sv.scrollTo(0, 0);
+		int[] at = new int[2];
+		sv.getLocationOnScreen(at);
+		View r = rowAt(0);
+		float x = r.getWidth() - 20, y = 100;
+		float low = at[1] + sv.getHeight() - 10; // inside the 72 dp zone
+		touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+		for (int i = 1; i <= 30; i++) touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + (low - y) * Math.min(1f, i / 5f), i * 10);
+		int scrolled = sv.getScrollY();
+		touch(r, android.view.MotionEvent.ACTION_UP, x, low, 400);
+		System.out.println("DRAG edge cols: scrollY " + scrolled + " of " + (sv.getChildAt(0).getHeight() - sv.getHeight()) + ", " + order(a));
+		check(scrolled > 0, "two columns: the list scrolled near the bottom edge");
+	}
+
 	/** "Export to Google Drive": the Drive app gets the file, with its own name. */
 	private void driveIntent() throws Exception {
 		DataPorter dp = new DataPorter(a, false, 1, 2, null);
@@ -423,6 +439,29 @@ public class DragShotTest {
 		MainActivity.subs = keep;
 	}
 
+	/** v3.030.04: the choice of parcels survives the screen being built again under the save window (a second DataPorter saves the same choice). */
+	private void selKept() throws Exception {
+		int all = Parcels.real(a).size();
+		Backup.Sel sel = Backup.Sel.all();
+		sel.offParcels.add(7L);
+		Field f = DataPorter.class.getDeclaredField("exportSel");
+		f.setAccessible(true);
+		f.set(null, sel); // a static: fails on the old code, where it belonged to one screen
+		DataPorter second = new DataPorter(a, false, 1, 2, null); // the rebuilt screen
+		Method m = DataPorter.class.getDeclaredMethod("saveData", Uri.class);
+		m.setAccessible(true);
+		File out = File.createTempFile("sel", ".json");
+		m.invoke(second, Uri.fromFile(out));
+		java.io.FileInputStream in = new java.io.FileInputStream(out);
+		byte[] b = new byte[(int) out.length()];
+		in.read(b);
+		in.close();
+		int n = Backup.fileParcels(new org.json.JSONObject(new String(b, "UTF-8"))).size();
+		System.out.println("DRAG selKept: all=" + all + " saved=" + n);
+		check(n == all - 1, "the file has the chosen parcels only (" + n + " of " + all + ")");
+		f.set(null, Backup.Sel.all());
+	}
+
 	/** Back from the farmer's page when it is the only activity: the main page opens. */
 	private void taskRoot() throws Exception {
 		org.robolectric.Shadows.shadowOf(a).clearNextStartedActivities();
@@ -447,7 +486,9 @@ public class DragShotTest {
 		String after = order(a);
 		System.out.println("DRAG cols: " + before + " -> " + after);
 		String[] b = before.split(" \\| "), c = after.split(" \\| ");
-		check(c[4].equals(b[1]), "two columns: the card reached the cell under the finger: " + after);
+		// the finger ends in the edge zone of this small screen, so the list scrolls under it too: the card went on past its cell
+		int to = Arrays.asList(c).indexOf(b[1]);
+		check(to != 1 && c.length == b.length, "two columns: the card moved to another cell: " + after);
 	}
 
 	/** v3.030.04: a card dragged with the finger down goes over as many places as the finger does; a cancel gives it back. */
@@ -837,8 +878,8 @@ public class DragShotTest {
 				layout();
 				String o = "-" + n + (l ? "-l" : "");
 				shot("select" + o);
-				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); taskRoot(); keepOpen(); probeCheck(); }
-				if (n == 7 && l) dragCols();
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); panels(); selKept(); taskRoot(); keepOpen(); probeCheck(); }
+				if (n == 7 && l) { dragCols(); edgeCols(); }
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);
