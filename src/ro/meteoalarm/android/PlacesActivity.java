@@ -263,7 +263,8 @@ public final class PlacesActivity extends Activity {
 						}
 						ui.post(new Runnable() {
 							public void run() {
-								if (found == null && mode != null && !"map".equals(mode) && !isFinishing()) showList();
+								// not under a running tutorial: the page built again would end it
+								if (found == null && mode != null && !"map".equals(mode) && !isFinishing() && !(tour != null && tour.active())) showList();
 							}
 						});
 					}

@@ -41,6 +41,8 @@ final class RobotButton extends View {
 
 	/** The button is drawn in the middle of the view (the weather screen's own (?)); else at the corner of a HelpButton's 48 dp view. */
 	boolean centered;
+	/** In a window's title row (a LinearLayout): it has its own place there, no translation. */
+	boolean inRow;
 
 	RobotButton(Context c, boolean dark) {
 		super(c);
@@ -60,11 +62,18 @@ final class RobotButton extends View {
 	static void attach(final HelpButton h) {
 		h.post(new Runnable() {
 			public void run() {
-				if (h.robot != null || !(h.getParent() instanceof FrameLayout) || !h.isAttachedToWindow()) return;
-				FrameLayout fp = (FrameLayout) h.getParent();
+				if (h.robot != null || !h.isAttachedToWindow()) return;
 				final RobotButton r = new RobotButton(h.getContext(), h.dark);
 				ViewGroup.LayoutParams lp = h.getLayoutParams();
-				fp.addView(r, fp.indexOfChild(h) + 1, new FrameLayout.LayoutParams((FrameLayout.LayoutParams) lp));
+				if (h.getParent() instanceof FrameLayout) {
+					FrameLayout fp = (FrameLayout) h.getParent();
+					fp.addView(r, fp.indexOfChild(h) + 1, new FrameLayout.LayoutParams((FrameLayout.LayoutParams) lp));
+				} else if (h.getParent() instanceof android.widget.LinearLayout && lp instanceof android.widget.LinearLayout.LayoutParams) {
+					// the (?) in a window's title row: the robot's button stands in the row, left of it
+					android.widget.LinearLayout lr = (android.widget.LinearLayout) h.getParent();
+					r.inRow = true;
+					lr.addView(r, lr.indexOfChild(h), new android.widget.LinearLayout.LayoutParams((android.widget.LinearLayout.LayoutParams) lp));
+				} else return;
 				h.robot = r;
 				r.help = h;
 				h.followRobot = new android.view.ViewTreeObserver.OnPreDrawListener() {
@@ -101,8 +110,10 @@ final class RobotButton extends View {
 	void follow(View help) {
 		boolean show = help.getVisibility() == View.VISIBLE && help.getAlpha() > 0 && wanted(getContext());
 		if (show != (getVisibility() == View.VISIBLE)) setVisibility(show ? View.VISIBLE : View.GONE);
-		setTranslationX(help.getTranslationX() - (SIDE + GAP) * dp);
-		setTranslationY(help.getTranslationY());
+		if (!inRow) {
+			setTranslationX(help.getTranslationX() - (SIDE + GAP) * dp);
+			setTranslationY(help.getTranslationY());
+		}
 		setAlpha(help.getAlpha());
 	}
 

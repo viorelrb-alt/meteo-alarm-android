@@ -668,6 +668,21 @@ public class HelpShotTest {
 				continue;
 			}
 			shot("sheet-" + which);
+			// v3.031: the robot's button stands in the title row, left of the (?), the same size, and calls the robot
+			{
+				android.widget.LinearLayout row = (android.widget.LinearLayout) q.getParent();
+				int iq = row.indexOfChild(q);
+				View prev = iq > 0 ? row.getChildAt(iq - 1) : null;
+				if (!(prev instanceof RobotButton) || !prev.isShown()) fail("window " + which + ": no robot button left of the (?)");
+				else {
+					float d3 = a.getResources().getDisplayMetrics().density;
+					Rect rq = at(q), rr = at(prev);
+					if (rr.right > rq.left + 1 || rr.width() != rq.width()) fail("window " + which + ": the robot button " + rr + " is not left of the (?) " + rq + " at its size");
+					Rect qd = new Rect(Math.round(rq.right - 39 * d3), Math.round(rq.bottom - 35 * d3), Math.round(rq.right - 9 * d3), Math.round(rq.bottom - 5 * d3));
+					tr("SHEETROBOT " + name + " " + which + " robot " + rr.flattenToString() + " (?) " + rq.flattenToString());
+					if (System.getProperty("robottap") != null) tapRobot(prev, qd);
+				}
+			}
 			Tour.current = null; // a tutorial of the window before (another activity of this run) is not this one's
 			q.performClick();
 			settle(2);
@@ -875,8 +890,19 @@ public class HelpShotTest {
 		tr("HELPQ " + name + " " + at(b.get(0)).flattenToString() + " dp " + a.getResources().getDisplayMetrics().density);
 			if (System.getProperty("noguide") != null) { Object cc = compOf(a); if (cc != null) ((View) get(cc, "layer")).setVisibility(View.GONE); }
 		shot("before");
+		// the question about the maps ("Download the map for ...?") comes by itself, at a time that varies: with it open the (?) does nothing
+		if (a instanceof PlacesActivity && get(a, "ask") != null) {
+			call(a, "askDone", new Class<?>[] { boolean.class }, false);
+			settle(2);
+		}
+		// the page may be built again by itself meanwhile (the list of towns): click the (?) that is there now
+		settle(3);
+		List<HelpButton> b2 = new ArrayList<HelpButton>();
+		all(top, HelpButton.class, b2);
+		if (!b2.isEmpty()) b = b2;
 		b.get(0).performClick();
 		settle(4);
+		if (a instanceof PlacesActivity) tr("PLACESDBG " + name + " ask=" + get(a, "ask") + " tour=" + get(a, "tour") + " mode=" + get(a, "mode") + " btnShown=" + b.get(0).isShown() + " attached=" + b.get(0).isAttachedToWindow() + " clickable=" + b.get(0).hasOnClickListeners());
 		return true;
 	}
 
