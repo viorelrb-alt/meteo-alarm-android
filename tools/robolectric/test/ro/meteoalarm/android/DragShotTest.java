@@ -1,0 +1,675 @@
+package ro.meteoalarm.android;
+
+import android.app.Activity;
+import android.content.Intent;
+import android.content.res.AssetManager;
+import android.net.Uri;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.EditText;
+import android.widget.FrameLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
+import org.junit.Test;
+import org.junit.runner.RunWith;
+import org.robolectric.Robolectric;
+import org.robolectric.RobolectricTestRunner;
+import org.robolectric.RuntimeEnvironment;
+import org.robolectric.android.controller.ActivityController;
+import org.robolectric.annotation.Config;
+import org.robolectric.annotation.GraphicsMode;
+import org.robolectric.shadows.ShadowLooper;
+import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Crops;
+import ro.meteoalarm.android.core.Farm;
+import java.io.File;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import ro.meteoalarm.android.core.Tr;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Locale;
+
+/**
+ * v3.030.02: the windows on the whole screen, what stays in place on a choice (Statistics), the buttons floating over
+ * the list while ticking parcels, and the Terrain window with its tutorial.
+ */
+@RunWith(RobolectricTestRunner.class)
+@GraphicsMode(GraphicsMode.Mode.NATIVE)
+@Config(sdk = 33, manifest = Config.NONE)
+public class DragShotTest {
+	private int pw = 1152, ph = 2400, lw = 2410, lh = 1017;
+	private Activity a;
+	private boolean dark, land;
+	private String out, lang;
+
+	private void size() {
+		int w = land ? lw : pw, h = land ? lh : ph;
+		RuntimeEnvironment.setQualifiers((lang.equals("ro") ? "ro-rRO-" : lang + "-") + "w" + w / 3 + "dp-h" + h / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
+		a.getResources().getDisplayMetrics().widthPixels = w;
+		a.getResources().getDisplayMetrics().heightPixels = h;
+	}
+
+	private void turn(boolean l) {
+		land = l;
+		// the test's window takes the turned screen's size too, else it lays the page out again as upright
+		int w = l ? lw : pw, h = l ? lh : ph;
+		RuntimeEnvironment.setQualifiers("ro-rRO-w" + w / 3 + "dp-h" + h / 3 + "dp-" + (l ? "land" : "port") + "-xxhdpi");
+		size();
+		a.onConfigurationChanged(a.getResources().getConfiguration());
+		ShadowLooper.idleMainLooper();
+	}
+
+	private FrameLayout root() throws Exception {
+		Field f = FarmActivity.class.getDeclaredField("root");
+		f.setAccessible(true);
+		return (FrameLayout) f.get(a);
+	}
+
+	private void shot(String name) throws Exception {
+		CropShotTest.shot(root(), land ? lw : pw, land ? lh : ph, dark, out + "-" + name + ".png");
+	}
+
+	/** Lays the page out at the screen's size, as a phone would between two taps. */
+
+	private static <T> void all(View v, Class<T> c, List<T> to) {
+		if (c.isInstance(v)) to.add(c.cast(v));
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) all(((ViewGroup) v).getChildAt(i), c, to);
+	}
+
+	private static void check(boolean ok, String what) {
+		if (!ok) throw new AssertionError(what);
+	}
+
+	private void layout() throws Exception {
+		View r = root();
+		int w = land ? lw : pw, h = land ? lh : ph;
+		for (int k = 0; k < 2; k++) {
+			r.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
+			r.layout(0, 0, w, h);
+			r.getViewTreeObserver().dispatchOnPreDraw();
+			ShadowLooper.idleMainLooper();
+		}
+	}
+
+	private TextView find(View in, String text) {
+		List<TextView> l = new ArrayList<TextView>();
+		all(in, TextView.class, l);
+		for (TextView t : l) if (t.getText().toString().equals(text)) return t;
+		return null;
+	}
+
+	private void tap(String text) throws Exception {
+		TextView t = find(root(), text);
+		check(t != null, "no text " + text);
+		View v = t;
+		while (v != null && !v.hasOnClickListeners()) v = (View) v.getParent();
+		v.performClick();
+		ShadowLooper.idleMainLooper();
+		layout();
+	}
+
+	/** The tallest scrolling part of the top of the screen. */
+	/** v3.030.02: scrolled to the end, the content stands over the (?) and the floating buttons, which do not touch. */
+	private void over(String what, UiKit.Sheet w) throws Exception {
+		layout();
+		ScrollView s = (ScrollView) get(w, "scroll");
+		s.scrollTo(0, 100000);
+		View body = (View) get(w, "body"), dock = (View) get(w, "dock"), q = (View) get(w, "about");
+		int[] b = new int[2], d = new int[2], h = new int[2];
+		body.getLocationInWindow(b);
+		dock.getLocationInWindow(d);
+		if (q != null) q.getLocationInWindow(h);
+		int end = b[1] + body.getHeight() - body.getPaddingBottom();
+		boolean buttons = dock.getHeight() > dock.getPaddingTop() + dock.getPaddingBottom();
+		System.out.println("END " + what + " content " + end + " (?) " + h[1] + ".." + (q == null ? 0 : h[1] + q.getHeight()) + " buttons " + (buttons ? d[1] + dock.getPaddingTop() : -1) + " scroll " + s.getScrollY());
+		List<TextView> words = new ArrayList<TextView>();
+		all(dock, TextView.class, words);
+		for (TextView t : words) check(t.getWidth() <= t.getPaint().measureText(t.getText().toString()) + t.getPaddingLeft() + t.getPaddingRight() + 6, what + ": " + t.getText() + " is as wide as its words, " + t.getWidth());
+		if (q != null) check(end <= h[1] + 1, what + ": the last field stands over the (?)");
+		else check(!buttons || end <= d[1] + dock.getPaddingTop() + 1, what + ": the last row stands over the buttons");
+		if (q != null && buttons) check(h[1] + q.getHeight() <= d[1] + dock.getPaddingTop() + 1, what + ": the (?) stands over the buttons");
+	}
+
+	/**
+	 * v3.030.02 (Viorel 30.12: "the buttons must not be the whole width"): every button (a text with a background that is
+	 * tapped) is only as wide as its words and the usual margin. Fails the test and names the button.
+	 */
+	private void narrow(String what, View in) {
+		List<TextView> l = new ArrayList<TextView>();
+		all(in, TextView.class, l);
+		int wide = 0;
+		StringBuilder who = new StringBuilder();
+		for (TextView t : l) {
+			if (t.getBackground() == null || !t.hasOnClickListeners() || t instanceof android.widget.EditText || t.getWidth() == 0 || t.getLayout() == null) continue;
+			if (t.getLineCount() != 1 || t.getText().length() == 0) continue;
+			float words = t.getPaint().measureText(t.getText().toString()) + t.getCompoundPaddingLeft() + t.getCompoundPaddingRight();
+			if (t.getWidth() > Math.max(words, t.getMinimumWidth()) + 24 * 3) { // 24 dp: never more than the usual margin
+				wide++;
+				who.append(" [").append(t.getText()).append(' ').append(t.getWidth()).append(" > ").append((int) words).append(']');
+			}
+		}
+		check(wide == 0, what + ": buttons wider than their words:" + who);
+	}
+
+	private ScrollView scroll() throws Exception {
+		List<ScrollView> l = new ArrayList<ScrollView>();
+		all(root().getChildAt(root().getChildCount() - 1), ScrollView.class, l);
+		ScrollView best = null;
+		for (ScrollView s : l) if (best == null || s.getHeight() > best.getHeight()) best = s;
+		return best;
+	}
+
+	private static Object staticOf(Class<?> c, String f) throws Exception {
+		Field x = c.getDeclaredField(f);
+		x.setAccessible(true);
+		return x.get(null);
+	}
+
+	private static Object callStatic(Class<?> c, String name, Object... args) throws Exception {
+		for (Method m : c.getDeclaredMethods())
+			if (m.getName().equals(name) && m.getParameterTypes().length == args.length) {
+				m.setAccessible(true);
+				return m.invoke(null, args);
+			}
+		throw new NoSuchMethodException(name);
+	}
+
+	private static Object get(Object o, String f) throws Exception {
+		Field x = o.getClass().getDeclaredField(f);
+		x.setAccessible(true);
+		return x.get(o);
+	}
+
+	private static void set(Object o, String f, Object v) throws Exception {
+		Field x = o.getClass().getDeclaredField(f);
+		x.setAccessible(true);
+		x.set(o, v);
+	}
+
+	private static Object call(Object o, String f, Class<?>[] c, Object... v) throws Exception {
+		Method m = o.getClass().getDeclaredMethod(f, c);
+		m.setAccessible(true);
+		return m.invoke(o, v);
+	}
+
+	/** Scrolls so that AT stays on the screen, chooses, and checks the page did not move. */
+	private void keeps(String choice, String what) throws Exception {
+		layout();
+		TextView t = find(root(), choice);
+		check(t != null, "no choice " + choice);
+		ScrollView s = scroll();
+		View v = t;
+		int y = 0;
+		while (v != s.getChildAt(0) && v.getParent() instanceof View) {
+			y += v.getTop();
+			v = (View) v.getParent();
+		}
+		s.scrollTo(0, Math.max(0, y - 200));
+		int before = s.getScrollY(), content = s.getChildAt(0).getHeight();
+		shot(what + "-before");
+		s.scrollTo(0, before);
+		tap(choice);
+		int after = scroll().getScrollY();
+		System.out.println("SCROLL " + what + " " + before + " -> " + after + (scroll() == s ? " (same page)" : " (page built again)") + " content " + content + " -> " + scroll().getChildAt(0).getHeight() + " of " + s.getHeight());
+		check(scroll() == s && after == before, what + " moved: " + before + " -> " + after);
+		shot(what + "-after");
+	}
+
+	private Parcels.Parcel parcel(long id, String name, Activity app) {
+		Parcels.Parcel p = new Parcels.Parcel();
+		p.id = id;
+		p.name = name;
+		p.lat = 44.2;
+		p.lon = 27.3;
+		p.crop = "maize";
+		p.sow = Agro.plus(String.format(Locale.US, "%tF", new java.util.Date()), -80);
+		p.ctype = Agro.crop("maize").type;
+		p.corners = new double[] { 44.199, 27.298, 44.199, 27.302, 44.202, 27.302, 44.202, 27.298 };
+		Parcels.put(app, p);
+		return p;
+	}
+
+	/** The farmer's Statistics, started anew upright or sideways. */
+	private ActivityController<FarmActivity> start(ActivityController<FarmActivity> ctl, boolean l) throws Exception {
+		ctl.pause().stop().destroy();
+		land = l;
+		RuntimeEnvironment.setQualifiers("ro-rRO-w" + (l ? lw : pw) / 3 + "dp-h" + (l ? lh : ph) / 3 + "dp-" + (l ? "land" : "port") + "-xxhdpi");
+		ctl = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("open", "stats").putExtra("id", 7L).putExtra("dark", dark));
+		a = ctl.get();
+		size();
+		ctl.setup();
+		ShadowLooper.idleMainLooper();
+		return ctl;
+	}
+
+	private String order(Activity x) throws Exception {
+		Object pl0 = get(x, "plist");
+		java.lang.reflect.Field lf = pl0.getClass().getDeclaredField("list");
+		lf.setAccessible(true);
+		StringBuilder b = new StringBuilder();
+		for (Object q : (List<?>) lf.get(pl0)) b.append(((Parcels.Parcel) q).name).append(" | ");
+		return b.toString();
+	}
+
+	private View rowAt(int idx) throws Exception {
+		List<ViewGroup> g = new ArrayList<ViewGroup>();
+		all(root(), ViewGroup.class, g);
+		for (ViewGroup v : g) if (v.getClass().getName().endsWith("CardGrid")) {
+			int c = 0;
+			for (int i = 0; i < v.getChildCount(); i++) if (v.getChildAt(i).getClass().getName().contains("ParcelList$Row")) {
+				if (c == idx) return v.getChildAt(i);
+				c++;
+			}
+		}
+		throw new AssertionError("no row " + idx);
+	}
+
+	private void touch(View row, int action, float x, float y, long t) {
+		android.view.MotionEvent e = android.view.MotionEvent.obtain(t, t, action, x, y, 0);
+		row.dispatchTouchEvent(e);
+		e.recycle();
+	}
+
+	/** v3.030.04: a card dragged with the finger down goes over as many places as the finger does; a cancel gives it back. */
+	private void dragCheck() throws Exception {
+		String before = order(a);
+		View r = rowAt(1);
+		System.out.println("DRAG row " + r.getWidth() + "x" + r.getHeight() + " " + r.getClass().getName());
+		float x = r.getWidth() - 20, y = 100, step = r.getHeight() + 36, t = 1000;
+		touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+		for (int i = 1; i <= 20; i++) touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + step * 3.2f * i / 20, i * 10);
+		touch(r, android.view.MotionEvent.ACTION_UP, x, y + step * 3.2f, 300);
+		String after = order(a);
+		Object pl0 = get(a, "plist");
+		java.lang.reflect.Field lf = pl0.getClass().getDeclaredField("list");
+		lf.setAccessible(true);
+		StringBuilder lb = new StringBuilder();
+		for (Object q : (List<?>) lf.get(pl0)) lb.append(((Parcels.Parcel) q).name).append(" | ");
+		System.out.println("DRAG inner list " + lb + " ty=" + r.getTranslationY() + " sel=" + get(pl0, "select"));
+		System.out.println("DRAG down 3 places: " + before + " -> " + after);
+		String[] b = before.split(" \\| "), c = after.split(" \\| ");
+		check(c[4].equals(b[1]) && c[1].equals(b[2]), "the card passed 3 places: " + after);
+		// up again, 2 places
+		before = after;
+		View r2 = rowAt(4);
+		touch(r2, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+		for (int i = 1; i <= 20; i++) touch(r2, android.view.MotionEvent.ACTION_MOVE, x, y - step * 2.2f * i / 20, i * 10);
+		touch(r2, android.view.MotionEvent.ACTION_UP, x, y - step * 2.2f, 300);
+		after = order(a);
+		System.out.println("DRAG up 2 places: " + after);
+		b = before.split(" \\| ");
+		c = after.split(" \\| ");
+		check(c[2].equals(b[4]), "the card went up 2 places: " + after);
+		// a cancel: the old place, nothing saved
+		before = after;
+		View r3 = rowAt(0);
+		touch(r3, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+		for (int i = 1; i <= 10; i++) touch(r3, android.view.MotionEvent.ACTION_MOVE, x, y + step * 2.2f * i / 10, i * 10);
+		touch(r3, android.view.MotionEvent.ACTION_CANCEL, x, y + step * 2.2f, 200);
+		after = order(a);
+		System.out.println("DRAG cancel: " + after);
+		check(after.equals(before), "a cancelled drag keeps the order: " + after);
+	}
+
+	@Test
+	public void run() throws Exception {
+		AssetManager am = RuntimeEnvironment.getApplication().getAssets();
+		Method m = AssetManager.class.getDeclaredMethod("addAssetPath", String.class);
+		m.setAccessible(true);
+		m.invoke(am, System.getProperty("apk"));
+		dark = Boolean.getBoolean("dark");
+		out = System.getProperty("out", "/tmp/w");
+		lang = System.getProperty("lang", "ro");
+		if (Boolean.getBoolean("tablet")) {
+			pw = 2400;
+			ph = 3780;
+			lw = 3840;
+			lh = 2250;
+		}
+		if (Boolean.getBoolean("small")) {
+			pw = 1080;
+			ph = 1848;
+			lw = 1920;
+			lh = 1008;
+		}
+		RuntimeEnvironment.setQualifiers("ro-rRO-port-xxhdpi");
+		java.util.Locale.setDefault(new java.util.Locale("ro", "RO"));
+		Activity app = Robolectric.buildActivity(Activity.class).setup().get();
+		TextSize.set(app, Float.parseFloat(System.getProperty("ts", "1")), false);
+		Fetcher.prefs(app).edit().putBoolean("dark", dark).putBoolean("farmer", true).putString("lang", lang).commit();
+		TerrainLayer.auto = false;
+		Lang.apply(app);
+		Parcels.Parcel p = parcel(7, "Parcela 4", app);
+		for (int i = 1; i <= 6; i++) parcel(100 + i, "Lot " + i, app);
+		Fetcher.write(app, Parcels.dataFile(7), TodayShotTest.weatherJson());
+		// a made up relief, falling towards the south-east
+		ParcelData3.Terrain t = new ParcelData3.Terrain();
+		t.w = 16;
+		t.h = 16;
+		t.lat0 = 44.202;
+		t.lon0 = 27.298;
+		t.dLat = -0.0002;
+		t.dLon = 0.00027;
+		t.cellM = 27;
+		t.at = System.currentTimeMillis();
+		t.key = TerrainLayer.key(p.corners);
+		t.z = new float[256];
+		t.inside = new boolean[256];
+		t.low = new boolean[256];
+		for (int y = 0; y < 16; y++) for (int x = 0; x < 16; x++) {
+			t.z[y * 16 + x] = 40 - x * 0.4f - y * 0.3f;
+			t.inside[y * 16 + x] = x > 0 && x < 15 && y > 0 && y < 15;
+			t.low[y * 16 + x] = x > 11 && y > 11 && x < 14 && y < 14;
+		}
+		t.slopeLo = 1;
+		t.slopeMean = 2.1;
+		t.slopeHi = 3;
+		t.aspect = 135;
+		t.lowHa = 0.3;
+		t.lowZones = 1;
+		Fetcher.write(app, ParcelData3.Terrain.file(7), t.text());
+
+		ActivityController<FarmActivity> ctl = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("open", "stats").putExtra("id", 7L).putExtra("dark", dark));
+		a = ctl.get();
+		size();
+		ctl.setup();
+		ShadowLooper.idleMainLooper();
+		Object stats = get(a, "stats");
+		for (boolean l : new boolean[] { false, true }) {
+			// a new start in each position: the test cannot turn its window under an open page
+			ctl = start(ctl, l);
+			stats = get(a, "stats");
+			String o = l ? "-l" : "";
+			for (int tab = 0; tab < 4; tab++) {
+				set(stats, "tab", tab);
+				call(a, "showStats", new Class<?>[] { long.class }, 7L);
+				layout();
+				scroll().scrollTo(0, 100000);
+				shot("stats" + tab + "-end" + o);
+			}
+			set(stats, "tab", 0);
+			set(stats, "hours", 24);
+			call(a, "showStats", new Class<?>[] { long.class }, 7L);
+			keeps("72 h", "spray72" + o);
+			keeps("24 h", "spray24" + o);
+			set(stats, "tab", 1);
+			set(stats, "span", 7);
+			call(a, "showStats", new Class<?>[] { long.class }, 7L);
+			keeps(Tr.t("14 d", "14 z"), "rain14" + o);
+			keeps(Tr.t("28 d", "28 z"), "rain28" + o);
+			keeps(Tr.t("7 d", "7 z"), "rain7" + o);
+		}
+		ctl = start(ctl, false);
+		stats = get(a, "stats");
+		set(stats, "tab", 0);
+		call(a, "showStats", new Class<?>[] { long.class }, 7L);
+		layout();
+
+		// the Terrain window, over the whole screen, and its tutorial
+		CropUi ui = (CropUi) get(a, "crops");
+		ui.terrain(Parcels.get(a, 7), (FrameLayout) root());
+		layout();
+		shot("terrain");
+		scroll().scrollTo(0, 100000);
+		shot("terrain-end");
+		turn(true);
+		layout();
+		shot("terrain-l");
+		turn(false);
+		layout();
+		Object pd3 = get(ui, "pd3");
+		UiKit.Sheet sh = (UiKit.Sheet) get(pd3, "sheet");
+		check(sh.full && sh.help != null, "the Terrain window has its tutorial");
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			ui.terrain(Parcels.get(a, 7), (FrameLayout) root());
+			layout();
+			sh = (UiKit.Sheet) get(get(ui, "pd3"), "sheet");
+			sh.help.run();
+			for (int step = 0; step < 4; step++) {
+				for (int k = 0; k < 8; k++) {
+					layout();
+					ShadowLooper.idleMainLooper(120, java.util.concurrent.TimeUnit.MILLISECONDS);
+				}
+				shot("tour" + (step + 1) + (l ? "-l" : ""));
+				View part = Tour.find(sh.scrim.getChildAt(0), new String[] { "tpic", "tlegend", "tfacts", "tlow" }[step]);
+				int[] xy = new int[2];
+				part.getLocationInWindow(xy);
+				Object card = get(sh.tour, "card"), dim = get(sh.tour, "dimView");
+				View cv = (View) card;
+				System.out.println("SCROLL tour" + (step + 1) + (l ? "-l" : "") + " part y " + xy[1] + " h " + part.getHeight() + " sv " + scroll().getScrollY() + " card y " + cv.getTranslationY() + " h " + cv.getHeight() + " ring " + get(dim, "hole"));
+				if (step < 3) tap(Tr.t("Next", "Înainte") + " ›");
+			}
+			a.onBackPressed();
+			ShadowLooper.idleMainLooper();
+			check(sh.open() && !sh.tour.active(), "Back ends only the tutorial");
+		}
+		a.onBackPressed();
+		check(!sh.open(), "Back closes the Terrain window");
+		ctl = start(ctl, false);
+		ui = (CropUi) get(a, "crops");
+
+		// the other windows of the parcel
+		String[] names = { "irrigation", "measure", "note" };
+		for (int i = 0; i < names.length; i++) {
+			if (i == 0) ui.irrigation(Parcels.get(a, 7), null);
+			else if (i == 1) ui.measurement(Parcels.get(a, 7), null);
+			else ui.note(Parcels.get(a, 7), null);
+			layout();
+			shot("win-" + names[i]);
+			scroll().scrollTo(0, 100000);
+			shot("win-" + names[i] + "-end");
+			turn(true);
+			layout();
+			shot("win-" + names[i] + "-l");
+			turn(false);
+			ui.closeSheet();
+		}
+
+		// every window with buttons: they float, the (?) above them
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			String o = l ? "-l" : "";
+			String[] all = { "irrigation", "measure", "treatment", "note", "phase", "harvest", "lost", "which" };
+			for (String n : all) {
+				Parcels.Parcel x = Parcels.get(a, 7);
+				if (n.equals("irrigation")) ui.irrigation(x, null);
+				else if (n.equals("measure")) ui.measurement(x, null);
+				else if (n.equals("treatment")) ui.treatment(x, null);
+				else if (n.equals("note")) ui.note(x, null);
+				else if (n.equals("phase")) ui.phase(x, 0);
+				else if (n.equals("harvest")) ui.harvest(x, 0);
+				else if (n.equals("lost")) ui.lost(x, 0);
+				else {
+					ParcelCopy.showPick(a, (UiKit) get(ui, "k"), (FrameLayout) root(), null);
+				}
+				layout();
+				UiKit.Sheet w = (UiKit.Sheet) (n.equals("which") ? staticOf(ParcelCopy.class, "sheet") : get(ui, "sheet"));
+				check(w != null && w.open() && w.full, n + " is a whole window");
+				narrow(n + o, w.scrim);
+				shot("btn-" + n + o);
+				over(n + o, w);
+				shot("btn-" + n + "-end" + o);
+				if (n.equals("which")) ((FrameLayout) root()).removeView(w.scrim);
+				else ui.closeSheet();
+			}
+		}
+		ctl = start(ctl, false);
+		ui = (CropUi) get(a, "crops");
+
+		// the copy window, the import from a copy, the history: no button as wide as the window
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			String o = l ? "-l" : "";
+			Class<?> host = Class.forName("ro.meteoalarm.android.ParcelCopy$Host");
+			Object none = java.lang.reflect.Proxy.newProxyInstance(host.getClassLoader(), new Class<?>[] { host }, new java.lang.reflect.InvocationHandler() {
+				public Object invoke(Object x, Method m, Object[] v) {
+					return null;
+				}
+			});
+			java.io.File dir = (java.io.File) callStatic(ParcelCopy.class, "dir", a);
+			dir.mkdirs();
+			java.nio.file.Files.write(new java.io.File(dir, "MeteoAlarm-parcele-20261229-1200.json").toPath(), Backup.export(a).getBytes("UTF-8"));
+			for (String n : new String[] { "copy", "restore", "history", "seasons", "terrain" }) {
+				if (n.equals("history")) ui.history(Parcels.get(a, 7));
+				else if (n.equals("seasons")) ui.seasons(Parcels.get(a, 7), new ArrayList<Integer>());
+				else if (n.equals("terrain")) ui.terrain(Parcels.get(a, 7), (FrameLayout) root());
+				else callStatic(ParcelCopy.class, n.equals("copy") ? "show" : "showRestore", a, get(ui, "k"), root(), none);
+				layout();
+				boolean mine = !n.equals("copy") && !n.equals("restore");
+				UiKit.Sheet w = (UiKit.Sheet) (n.equals("terrain") ? get(get(ui, "pd3"), "sheet") : mine ? get(ui, "sheet") : staticOf(ParcelCopy.class, "sheet"));
+				check(w != null && w.open() && w.full, n + " is a whole window");
+				narrow(n + o, w.scrim);
+				shot("all-" + n + o);
+				ScrollView sv = (ScrollView) get(w, "scroll");
+				sv.scrollTo(0, 100000);
+				shot("all-" + n + "-end" + o);
+				if (mine) ui.closeSheet();
+				else ((FrameLayout) root()).removeView(w.scrim);
+			}
+		}
+		ctl = start(ctl, false);
+		ui = (CropUi) get(a, "crops");
+
+		// "Parcel data" and the lower place of the map: whole windows too, Save clear of the (?)
+		Method low = FarmActivity.class.getDeclaredMethod("terrainDetails", TerrainLayer.Item.class);
+		low.setAccessible(true);
+		Parcels.Parcel pp = Parcels.get(a, 7);
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			String o = l ? "-l" : "";
+			ui.parcelData(Parcels.get(a, 7), (FrameLayout) root());
+			layout();
+			UiKit.Sheet w = (UiKit.Sheet) get(get(ui, "pd3"), "sheet");
+			check(w.full, "Parcel data is a whole window");
+			narrow("data" + o, w.scrim);
+			shot("win-data" + o);
+			scroll().scrollTo(0, 100000);
+			shot("win-data-end" + o);
+			over("data" + o, w);
+			TextView save = find(root(), Tr.t("Save", "Salvează"));
+			View q = (View) get(w, "about");
+			int[] sa = new int[2], qa = new int[2];
+			save.getLocationInWindow(sa);
+			q.getLocationInWindow(qa);
+			check(save.getLineCount() == 1, "Save stays on one line");
+			check(sa[0] + save.getWidth() <= qa[0] || sa[0] >= qa[0] + q.getWidth() || sa[1] >= qa[1] + q.getHeight() || qa[1] >= sa[1] + save.getHeight(), "Save is clear of the (?)");
+			ui.closeSheet();
+			low.invoke(a, TerrainLayer.item(a, 7, pp.name, pp.corners));
+			layout();
+			shot("win-low" + o);
+			a.onBackPressed();
+			ShadowLooper.idleMainLooper();
+
+			java.io.File f = new java.io.File(a.getCacheDir(), "copy.json");
+			java.nio.file.Files.write(f.toPath(), Backup.export(a).getBytes("UTF-8"));
+			Method porter = FarmActivity.class.getDeclaredMethod("porter");
+			porter.setAccessible(true);
+			Method open = DataPorter.class.getDeclaredMethod("openData", android.net.Uri.class);
+			open.setAccessible(true);
+			open.invoke(porter.invoke(a), android.net.Uri.fromFile(f));
+			ShadowLooper.idleMainLooper();
+			android.app.Dialog d = org.robolectric.shadows.ShadowDialog.getLatestDialog();
+			View dv = d.getWindow().getDecorView();
+			int sw = land ? lw : pw, sh2 = land ? lh : ph;
+			CropShotTest.shot(dv, sw, sh2, dark, out + "-win-import" + o + ".png");
+			List<ScrollView> svs = new ArrayList<ScrollView>();
+			all(dv, ScrollView.class, svs);
+			svs.get(0).scrollTo(0, 100000);
+			CropShotTest.shot(dv, sw, sh2, dark, out + "-win-import-end" + o + ".png");
+			List<HelpButton> hb = new ArrayList<HelpButton>();
+			all(dv, HelpButton.class, hb);
+			check(hb.size() == 1, "one (?) in the import window");
+			int[] ha = new int[2], ra = new int[2];
+			hb.get(0).getLocationInWindow(ha);
+			for (String label : new String[] { Tr.t("Add", "Adaugă"), Tr.t("Replace", "Înlocuiește") }) {
+				TextView b = find(dv, label);
+				b.getLocationInWindow(ra);
+				check(b.getHeight() > 0 && (ra[0] + b.getWidth() <= ha[0] || ra[0] >= ha[0] + hb.get(0).getWidth() || ra[1] >= ha[1] + hb.get(0).getHeight() || ha[1] >= ra[1] + b.getHeight()), label + " is clear of the (?)");
+			}
+			if (!l) {
+				svs.get(0).scrollTo(0, 100000);
+				View words = svs.get(0).getChildAt(0);
+				int[] wa = new int[2], ta = new int[2];
+				words.getLocationInWindow(wa);
+				find(dv, Tr.t("Add", "Adaugă")).getLocationInWindow(ta);
+				hb.get(0).getLocationInWindow(ha);
+				System.out.println("END import content " + (wa[1] + words.getHeight()) + " (?) " + ha[1] + " buttons " + ta[1]);
+				check(wa[1] + words.getHeight() <= ha[1] + 1, "the last row of Import stands over the (?)");
+				check(ha[1] + hb.get(0).getHeight() <= ta[1] + 1, "the (?) stands over Add and Replace");
+			}
+			for (String label : new String[] { Tr.t("Add", "Adaugă"), Tr.t("Replace", "Înlocuiește") }) {
+				TextView b = find(dv, label);
+				check(b.getWidth() <= b.getPaint().measureText(label) + b.getPaddingLeft() + b.getPaddingRight() + 6, label + " is as wide as its words, " + b.getWidth());
+			}
+			if (l) {
+				int[] left = new int[2];
+				svs.get(0).getLocationInWindow(left);
+				hb.get(0).getLocationInWindow(ha);
+				check(ha[0] >= left[0] + svs.get(0).getWidth(), "sideways the (?) is beside the list, over nothing");
+			}
+			d.dismiss();
+		}
+		ctl = start(ctl, false);
+		ui = (CropUi) get(a, "crops");
+
+		// Farmer 3.0 opens the same windows: they keep their own look there
+		Object was = get(a, "screen");
+		set(a, "screen", "farm3");
+		ui.note(Parcels.get(a, 7), null);
+		check(!((UiKit.Sheet) get(ui, "sheet")).full, "in Farmer 3.0 the window stays as before");
+		ui.closeSheet();
+		ui.parcelData(Parcels.get(a, 7), (FrameLayout) root());
+		check(!((UiKit.Sheet) get(get(ui, "pd3"), "sheet")).full, "3.0: Parcel data as before");
+		ui.closeSheet();
+		ui.terrain(Parcels.get(a, 7), (FrameLayout) root());
+		check(!((UiKit.Sheet) get(get(ui, "pd3"), "sheet")).full, "3.0: Terrain as before");
+		ui.closeSheet();
+		set(a, "screen", was);
+
+		// ticking parcels: the buttons float over the list
+		call(a, "showList", new Class<?>[] {});
+		Method pl = null;
+		ctl.pause().stop().destroy();
+		ctl = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("dark", dark));
+		a = ctl.get();
+		size();
+		ctl.setup();
+		ShadowLooper.idleMainLooper();
+		if (!"plist".equals(get(a, "screen"))) call(a, "home", new Class<?>[] {});
+		for (int n : new int[] { 7, 2 }) {
+			if (n == 2) for (int i = 2; i <= 6; i++) Parcels.delete(a, 100 + i);
+			for (boolean l : new boolean[] { false, true }) {
+				turn(l);
+				Object list = get(a, "plist");
+				set(list, "select", true);
+				call(list, "show", new Class<?>[] {});
+				layout();
+				String o = "-" + n + (l ? "-l" : "");
+				shot("select" + o);
+				if (n == 7 && !l) dragCheck();
+				ScrollView s = scroll();
+				s.scrollTo(0, 100000);
+				shot("select-end" + o);
+				s.scrollTo(0, 100000); // the picture lays the page out again at another size, which drops a short scroll
+				TextView note = find(root(), Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
+						"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor."));
+				View bar = (View) find(root(), Tr.t("Edit", "Editează")).getParent().getParent();
+				int[] at = new int[2], bt = new int[2];
+				note.getLocationInWindow(at);
+				bar.getLocationInWindow(bt);
+				int gap = bt[1] - (at[1] + note.getHeight() - note.getPaddingBottom());
+				System.out.println("GAP" + o + " " + gap + " px, bar " + bar.getWidth() + "x" + bar.getHeight() + ", scroll " + s.getScrollY());
+				check(gap >= 0 && (s.getScrollY() == 0 || gap < 60), "the text ends just above the buttons: " + gap);
+			}
+		}
+		turn(false);
+		System.out.println("OK windows");
+	}
+}
