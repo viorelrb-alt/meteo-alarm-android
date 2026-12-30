@@ -629,6 +629,9 @@ final class UiKit {
 						if (aboutText != null) SheetHelp.show((android.app.Activity) a, dark, aboutName, aboutText);
 						return;
 					}
+					// v3.030.06: sideways on a phone the window narrows to the left column while the tour runs
+					Tour.makeRoom(root);
+					if (holder != null && Tour.besideW() > 0) holder.setLayoutParams(place());
 					tour = new Tour((android.app.Activity) a, scrim, dark, l, new Tour.Driver() {
 						public void prepare(Tour.Step st, Runnable ready) {
 							ready.run();
@@ -639,6 +642,7 @@ final class UiKit {
 						}
 
 						public void ended() {
+							giveRoom();
 						}
 					});
 					tour.start(0);
@@ -808,7 +812,7 @@ final class UiKit {
 		/** The window's width and place for the screen as it is now. */
 		private FrameLayout.LayoutParams place() {
 			android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
-			two = dm.widthPixels >= px(600);
+			two = dm.widthPixels >= px(600) && Tour.besideW() == 0; // narrowed beside a tour: Cancel and Save go down
 			// a phone on its side: less empty room, so more of the form shows
 			boolean low = dm.heightPixels < px(520);
 			if (full) {
@@ -816,6 +820,8 @@ final class UiKit {
 				((LinearLayout.LayoutParams) head.getLayoutParams()).bottomMargin = px(low ? 2 : 8);
 				arrange();
 				lift();
+				// v3.030.06: a phone sideways, a tour runs: the window keeps to the left column, the card has the right one
+				if (Tour.besideW() > 0) return new FrameLayout.LayoutParams(Tour.besideW(), ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.LEFT);
 				return new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
 			}
 			body.setPadding(px(18), px(low ? 6 : 10), px(18), px(18));
@@ -823,6 +829,10 @@ final class UiKit {
 			arrange();
 			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(dm.widthPixels - px(32), px(1100)) : Math.min(dm.widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
 			sl.topMargin = low ? px(4) : two ? px(8) : px(40);
+			if (Tour.besideW() > 0) {
+				sl.width = Math.min(sl.width, Tour.besideW());
+				sl.gravity = Gravity.BOTTOM | Gravity.LEFT;
+			}
 			return sl;
 		}
 
@@ -898,8 +908,18 @@ final class UiKit {
 			});
 		}
 
+		/** The tour is over: the window has its width again (v3.030.06). */
+		private void giveRoom() {
+			boolean was = Tour.besideW() > 0;
+			Tour.giveBack();
+			if (was && holder != null) holder.setLayoutParams(place());
+		}
+
 		void close() {
-			if (tour != null) tour.drop();
+			if (tour != null) {
+				tour.drop();
+				Tour.giveBack();
+			}
 			if (fit != null && scrim.getViewTreeObserver().isAlive()) scrim.getViewTreeObserver().removeOnGlobalLayoutListener(fit);
 			hideKeys(scrim);
 			root.removeView(scrim);

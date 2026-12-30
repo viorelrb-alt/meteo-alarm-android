@@ -3624,3 +3624,9 @@ The low of the day, in °C.	Nejnižší teplota dne, v °C.
 The yield times the area of the subparcel. It is only shown, you do not write it.	Výnos krát plocha podparcely. Jen se zobrazuje, nepíšeš ho.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Píšeš ho v t/ha; celek se spočítá sám. Vstupuje do porovnání sezón.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Vše“ nebo „Část“. U části napíšeš procento ztráty (1–100); zasažená plocha se spočítá.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Název z lahve nebo pytle. Dříve použité přípravky jsou pod „Dříve použité:“ a vybereš je dotykem.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Říká, zda byl vhodný čas na postřik, podle větru, ΔT a deště v následujících 12 hodinách.
+The lines, newest first. A long tap selects text, which you can copy.	Řádky, nejnovější první. Dlouhý dotyk vybere text, který můžeš zkopírovat.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Nedávná zemětřesení: nejdřív posledních 7 dní v zemi zobrazené obce, pak posledních 48 hodin v Evropě a Turecku.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Nejvýš tři dříve použité přípravky: klepneš na jeden. Poprvé přípravek napíšeš v úplném formuláři.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Zobrazí se jen při zapnutém testovacím režimu (USA). Vypnutý: aplikace se vrátí do Evropy a tato karta zmizí.

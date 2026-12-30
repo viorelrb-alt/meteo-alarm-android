@@ -3624,3 +3624,9 @@ The low of the day, in °C.	A mínima do dia, em °C.
 The yield times the area of the subparcel. It is only shown, you do not write it.	A produtividade vezes a área da subparcela. Só é mostrada, não a escreves.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Escreves em t/ha; o total calcula-se sozinho. Entra na comparação das campanhas.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Tudo” ou “Uma parte”. Numa parte escreves a percentagem perdida (1–100); a área afetada calcula-se.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	O nome da garrafa ou do saco. Os produtos usados antes estão em «Usados antes:» e escolhes com um toque.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Diz se era boa altura para pulverizar, pelo vento, o ΔT e a chuva das 12 horas seguintes.
+The lines, newest first. A long tap selects text, which you can copy.	As linhas, as mais recentes primeiro. Um toque longo seleciona texto que podes copiar.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Os sismos recentes: primeiro os últimos 7 dias no país da localidade mostrada, depois as últimas 48 horas na Europa e Turquia.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Até três produtos usados antes: tocas num. À primeira vez escreves o produto no formulário completo.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Só aparece enquanto o modo de teste (EUA) está ligado. Desligado: a app volta à Europa e este cartão desaparece.

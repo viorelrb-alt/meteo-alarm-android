@@ -3624,3 +3624,9 @@ The low of the day, in °C.	Íosteocht an lae, i °C.
 The yield times the area of the subparcel. It is only shown, you do not write it.	An táirgeacht méadaithe faoi limistéar an fho-phíosa. Ní thaispeántar é ach, ní scríobhann tú é.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Scríobhann tú i t/ha é; áirítear an iomlán é féin. Téann sé isteach i gcomparáid na séasúr.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Uile” nó “Cuid”. I gcás cuid, scríobhann tú an céatadán caillte (1–100); áirítear an limistéar a cuireadh i gcrích.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	An t-ainm ón mbuidéal nó ón mála. Taispeántar táirgí a úsáideadh roimhe faoi “Úsáidte roimhe:” agus roghnaíonn tú iad le tadhall.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Insíonn sé an raibh sé in am maith le spraeáil, de réir na gaoithe, ΔT agus báisteach na 12 uair an chloig seo chugainn.
+The lines, newest first. A long tap selects text, which you can copy.	Na línte, na cinn is nuaí ar dtús. Roghnaíonn tadhall fada téacs ar féidir leat é a chóipeáil.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Crith talún le déanaí: ar dtús na 7 lá is déanaí i dtír an bhaile a thaispeántar, ansin na 48 uair is déanaí san Eoraip agus sa Tuirc.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Suas le trí tháirge a úsáideadh roimhe: tadhlaíonn tú ceann. An chéad uair, scríobhann tú an táirge sa fhoirm iomlán.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Ní thaispeántar é ach amháin nuair atá an mód tástála (SAM) ar siúl. As: filleann an aip ar an Eoraip agus imíonn an cárta.

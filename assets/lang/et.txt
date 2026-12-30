@@ -3624,3 +3624,9 @@ The low of the day, in °C.	Päeva madalaim, °C.
 The yield times the area of the subparcel. It is only shown, you do not write it.	Saak korrutatud alamlapi pindalaga. Seda ainult näidatakse, sa ei kirjuta seda.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Kirjutad selle t/ha; kogusumma arvutatakse ise. See läheb hooaegade võrdlusse.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Kõik“ või „Osa“. Osa korral kirjutad kaotatud protsendi (1–100); mõjutatud pind arvutatakse.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Nimi pudelilt või kotilt. Varem kasutatud tooted on „Varem kasutatud:“ all ja valid need puudutusega.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Ütleb, kas oli hea aeg pritsimiseks, tuule, ΔT ja järgmise 12 tunni vihma järgi.
+The lines, newest first. A long tap selects text, which you can copy.	Read, uuemad enne. Pikk vajutus valib teksti, mida saad kopeerida.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Hiljutised maavärinad: kõigepealt viimased 7 päeva näidatud asula riigis, siis viimased 48 tundi Euroopas ja Türgis.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Kuni kolm varem kasutatud toodet: puudutad ühte. Esimesel korral kirjutad toote täisvormis.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Näidatakse ainult siis, kui testrežiim (USA) on sees. Väljas: rakendus naaseb Euroopasse ja kaart kaob.

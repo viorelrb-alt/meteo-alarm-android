@@ -3558,3 +3558,9 @@ The low of the day, in °C.	Најнижа температура дана, у �
 The yield times the area of the subparcel. It is only shown, you do not write it.	Принос помножен површином подпарцеле. Само се приказује, не уписујеш га.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Уписујеш у t/ha; укупно се израчуна само. Улази у поређење сезона.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Све“ или „Део“. За део упишеш изгубљени проценат (1–100); захваћена површина се израчуна.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Назив са боце или џака. Раније коришћени производи су под „Коришћени раније:“ и бираш их додиром.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Каже да ли је било добро време за прскање, према ветру, ΔT и киши у наредних 12 сати.
+The lines, newest first. A long tap selects text, which you can copy.	Редови, најновији први. Дуги додир бира текст који можеш копирати.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Недавни земљотреси: прво последњих 7 дана у земљи приказаног места, затим последњих 48 сати у Европи и Турској.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	До три раније коришћена производа: додирнеш један. Први пут производ уписујеш у пуном обрасцу.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Приказује се само док је тестни режим (САД) укључен. Искључен: апликација се враћа у Европу и картица нестаје.

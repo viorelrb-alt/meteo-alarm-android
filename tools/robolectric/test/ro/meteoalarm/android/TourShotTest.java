@@ -189,6 +189,7 @@ public class TourShotTest {
 			View bl = Tour.find((android.widget.FrameLayout) a.findViewById(android.R.id.content), "bin_list");
 			System.out.println("DBG bin_list found=" + (bl != null) + " shown=" + (bl != null && bl.isShown()) + " w=" + (bl == null ? 0 : bl.getWidth()) + " h=" + (bl == null ? 0 : bl.getHeight()) + " hb=" + hb.size());
 		}
+		int wBefore = hb.get(0).getRootView() == null ? 0 : hb.get(0).getWidth(), parentBefore = ((View) hb.get(0).getParent()).getWidth();
 		hb.get(name.equals("bin") ? hb.size() - 1 : 0).performClick();
 		ShadowLooper.idleMainLooper();
 		layout();
@@ -211,6 +212,10 @@ public class TourShotTest {
 			ShadowLooper.idleMainLooper();
 			if (last) break;
 		}
+		ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
+		layout();
+		check(ro.meteoalarm.android.Tour.besideW() == 0, name + ": the column is still taken after the tour (" + ro.meteoalarm.android.Tour.besideW() + ")");
+		check(((View) hb.get(0).getParent()).getWidth() == parentBefore, name + ": the window is " + ((View) hb.get(0).getParent()).getWidth() + " px wide after the tour, was " + parentBefore);
 		System.out.println("TOUR " + name + ": " + (n + 1) + " steps");
 		check(n + 1 >= 1, name + ": too few steps");
 	}

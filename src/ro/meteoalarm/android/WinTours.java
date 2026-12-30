@@ -39,7 +39,7 @@ final class WinTours {
 		add(l, Tr.t("Soil moisture", "Umiditatea solului"), Tr.t("The percent read with your own device.", "Procentul citit cu aparatul tău."), "m_soil");
 		add(l, Tr.t("Minimum temperature", "Temperatura minimă"), Tr.t("The low of the day, in °C.", "Minima zilei, în °C."), "m_tmin");
 		add(l, Tr.t("Maximum temperature", "Temperatura maximă"), Tr.t("The high of the day, in °C.", "Maxima zilei, în °C."), "m_tmax");
-		add(l, Tr.t("You saw", "Ai văzut"), Tr.t("Tap what you noticed: frost, hail, glaze ice or standing water.", "Atinge ce ai observat: brumă, grindină, polei sau băltire."), "m_seen");
+		add(l, Tr.t("You saw", "Ai văzut"), Tr.t("Tap what you noticed: hoarfrost, hail, glaze ice or pooling.", "Atinge ce ai observat: brumă, grindină, polei sau băltire."), "m_seen");
 		add(l, Tr.t("The estimate for today", "Estimarea pentru azi"), Tr.t("The rain and the low the app estimated for that day, to compare with what you measured.",
 				"Ploaia și minima estimate de aplicație pentru ziua aceea, ca să le compari cu ce ai măsurat."), "m_est");
 		save(l, "At least one value is needed. Yours replace the estimate of that day in the statistics.", "Trebuie cel puțin o valoare. Ale tale înlocuiesc estimarea zilei în statistici.");
@@ -49,14 +49,14 @@ final class WinTours {
 	static List<Tour.Step> treatment() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("Date and time", "Data și ora"), Tr.t("When you sprayed. It is now unless you change it.", "Când ai stropit. Implicit e acum."), "date");
-		add(l, Tr.t("Product", "Produsul"), Tr.t("The name on the bottle or the bag. Products used before show under “Used:” and you pick them with a tap.",
+		add(l, Tr.t("Product", "Produsul"), Tr.t("The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.",
 				"Numele de pe sticlă sau pungă. Produsele folosite înainte apar sub „Folosite:” și le alegi dintr-o atingere."), "tr_product");
 		add(l, Tr.t("Active substance", "Substanța activă"), Tr.t("It is on the label. It helps keep the record of treatments.", "O găsești pe etichetă. Ajută la evidența tratamentelor."), "tr_active");
 		add(l, Tr.t("Type", "Tipul"), Tr.t("Fungicide, insecticide, herbicide or foliar.", "Fungicid, insecticid, erbicid sau foliar."), "tr_type");
 		add(l, Tr.t("Dose", "Doza"), Tr.t("Write the amount and pick the unit: l/ha or kg/ha.", "Scrie cantitatea și alege unitatea: l/ha sau kg/ha."), "tr_dose");
 		add(l, Tr.t("Pre-harvest interval", "Timpul de pauză"), Tr.t("The days that must pass between spraying and harvest, from 0 to 365. The app remembers it and warns you.",
 				"Zilele care trebuie să treacă între stropit și recoltare, de la 0 la 365. Aplicația îl ține minte și te avertizează."), "tr_phi");
-		add(l, Tr.t("The weather", "Cum a fost vremea"), Tr.t("Says whether it was a good time to spray: the wind and whether it rained within 12 hours.", "Spune dacă a fost vreme bună de stropit: vântul și dacă a plouat în 12 ore."), "tr_verdict");
+		add(l, Tr.t("The weather", "Cum a fost vremea"), Tr.t("Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.", "Spune dacă a fost vreme bună de stropit, după vânt, ΔT și ploaia din următoarele 12 ore."), "tr_verdict");
 		save(l, "The treatment goes into the history and into the record of treatments.", "Tratamentul intră în istoric și în registrul de tratamente.");
 		return l;
 	}
@@ -155,7 +155,7 @@ final class WinTours {
 
 	static List<Tour.Step> spray() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
-		add(l, Tr.t("The product", "Produsul"), Tr.t("Pick one of the products you used before. The first one is written in the full form.", "Alegi unul din produsele folosite înainte. Primul îl scrii în formularul complet."), "sp_product");
+		add(l, Tr.t("The product", "Produsul"), Tr.t("Up to three products you used before: tap one. The first time, you write the product in the full form.", "Cel mult trei produse folosite înainte: atingi unul. Prima dată, produsul îl scrii în formularul complet."), "sp_product");
 		add(l, Tr.t("The dose", "Doza"), Tr.t("If you used the product before, last time's dose is already filled in. Otherwise you write the amount and the unit. It is required to save. It is sprayed now, on the whole parcel.", "Dacă ai mai folosit produsul, doza de data trecută este deja pusă. Altfel, scrii cantitatea și unitatea. E obligatorie ca să salvezi. Se stropește acum, pe toată parcela."), "sp_dose");
 		add(l, Tr.t("Another product", "Alt produs"), Tr.t("Opens the full form: product, active substance, type, date and the pre-harvest interval.", "Deschide formularul complet: produs, substanță activă, tip, dată și timp de pauză."), "sp_more");
 		save(l, "You see “Sprayed: noted in the journal” and can undo it at once.", "Vezi „Stropit: notat în jurnal” și poți anula imediat.");
@@ -254,7 +254,7 @@ final class WinTours {
 		add(l, Tr.t("Alerts & behaviour", "Alerte și comportament"), Tr.t("Notifications, the update mode, the widgets and the other things the app does by itself.", "Notificările, modul de actualizare, widget-urile și ce mai face aplicația singură."), "st_alerts");
 		add(l, Tr.t("Preferences & display", "Preferințe și afișaj"), Tr.t("Temperature unit, the clock, the language, the theme and the icons.", "Unitatea de temperatură, ceasul, limba, tema și iconurile."), "st_prefs");
 		add(l, "Fermier 3.0", Tr.t("Shows while the examples are on: the example parcels and the trial day.", "Apare cât timp exemplele sunt pornite: parcelele de exemplu și ziua de probă."), "st_f3");
-		add(l, Tr.t("Hidden mode", "Mod ascuns"), Tr.t("Settings for tests, kept apart.", "Setări pentru teste, ținute deoparte."), "st_hidden");
+		add(l, Tr.t("Hidden mode", "Mod ascuns"), Tr.t("Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.", "Apare doar cât timp modul de test (SUA) e pornit. Oprit: aplicația revine la Europa, iar cardul dispare."), "st_hidden");
 		add(l, Tr.t("System & support", "Sistem și suport"), Tr.t("Farmer mode, permissions, the log, the update, sharing the app, the Help and About.", "Modul fermier, permisiunile, jurnalul, actualizarea, partajarea aplicației, Ajutorul și Despre."), "st_system");
 		return l;
 	}
@@ -271,7 +271,7 @@ final class WinTours {
 	static List<Tour.Step> log() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("Size and errors", "Mărimea și erorile"), Tr.t("What the app did in the last 30 days, with its size. Errors stay longer.", "Ce a făcut aplicația în ultimele 30 de zile, cu mărimea. Erorile rămân mai mult."), "lg_size");
-		add(l, Tr.t("The log", "Jurnalul"), Tr.t("The lines, newest first. A long tap copies a line.", "Liniile, cele noi primele. Atingerea lungă copiază o linie."), "lg_see");
+		add(l, Tr.t("The log", "Jurnalul"), Tr.t("The lines, newest first. A long tap selects text, which you can copy.", "Liniile, cele noi primele. Atingerea lungă selectează textul, ca să-l poți copia."), "lg_see");
 		add(l, Tr.t("Send and Save", "Trimite și Salvează"), Tr.t("Send the log to someone or save it on the phone. Save opens where you saved last time.", "Trimite jurnalul cuiva sau salvează-l în telefon. Salvează se deschide unde ai salvat data trecută."), "lg_share");
 		return l;
 	}
@@ -307,7 +307,7 @@ final class WinTours {
 	static List<Tour.Step> quakes() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("Update the list", "Actualizează lista"), Tr.t("The round arrow downloads the list again. Under it you see when it was last updated.", "Săgeata rotundă descarcă lista din nou. Sub ea vezi când a fost actualizată ultima dată."), "hp_refresh");
-		add(l, Tr.t("The earthquakes", "Cutremurele"), Tr.t("The recent earthquakes: Romania first, then Europe and Turkey.", "Cutremurele recente: întâi România, apoi Europa și Turcia."), "hp_list");
+		add(l, Tr.t("The earthquakes", "Cutremurele"), Tr.t("The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.", "Cutremurele recente: întâi ultimele 7 zile din țara localității afișate, apoi ultimele 48 de ore din Europa și Turcia."), "hp_list");
 		return l;
 	}
 

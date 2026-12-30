@@ -3624,3 +3624,9 @@ The low of the day, in °C.	Η χαμηλότερη τιμή της ημέρας
 The yield times the area of the subparcel. It is only shown, you do not write it.	Η απόδοση επί την έκταση του υποτεμαχίου. Μόνο εμφανίζεται, δεν την γράφεις.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Τη γράφεις σε t/ha· το σύνολο υπολογίζεται μόνο του. Μπαίνει στη σύγκριση των σεζόν.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	«Όλο» ή «Ένα μέρος». Για μέρος γράφεις το ποσοστό που χάθηκε (1–100)· η έκταση υπολογίζεται.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Το όνομα από το μπουκάλι ή το σακί. Τα προϊόντα που χρησιμοποίησες πριν είναι κάτω από «Χρησιμοποιήθηκαν πριν:» και τα διαλέγεις με ένα άγγιγμα.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Λέει αν ήταν καλή ώρα για ψεκασμό, από τον άνεμο, το ΔΤ και τη βροχή των επόμενων 12 ωρών.
+The lines, newest first. A long tap selects text, which you can copy.	Οι γραμμές, οι νεότερες πρώτες. Το παρατεταμένο άγγιγμα επιλέγει κείμενο που μπορείς να αντιγράψεις.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Οι πρόσφατοι σεισμοί: πρώτα οι τελευταίες 7 ημέρες στη χώρα της πόλης που φαίνεται, μετά οι τελευταίες 48 ώρες στην Ευρώπη και την Τουρκία.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Έως τρία προϊόντα που χρησιμοποίησες πριν: αγγίζεις ένα. Την πρώτη φορά γράφεις το προϊόν στην πλήρη φόρμα.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Εμφανίζεται μόνο όσο είναι ενεργή η δοκιμαστική λειτουργία (ΗΠΑ). Κλειστή: η εφαρμογή επιστρέφει στην Ευρώπη και η κάρτα φεύγει.

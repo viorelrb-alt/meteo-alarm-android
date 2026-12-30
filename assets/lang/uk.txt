@@ -3624,3 +3624,9 @@ The low of the day, in °C.	Мінімум дня, у °C.
 The yield times the area of the subparcel. It is only shown, you do not write it.	Урожайність, помножена на площу підділянки. Лише показується, ти її не пишеш.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Пишеш у т/га; підсумок рахується сам. Входить у порівняння сезонів.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	«Усе» або «Частина». Для частини пишеш відсоток втрати (1–100); уражена площа рахується сама.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Назва з пляшки чи мішка. Раніше застосовані препарати стоять під «Використовувались раніше:», обираєш дотиком.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Каже, чи був час придатним для обприскування, за вітром, ΔT і дощем у наступні 12 годин.
+The lines, newest first. A long tap selects text, which you can copy.	Рядки, нові першими. Довгий дотик виділяє текст, який можна скопіювати.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Недавні землетруси: спочатку останні 7 днів у країні показаного населеного пункту, потім останні 48 годин у Європі та Туреччині.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	До трьох препаратів, застосованих раніше: торкаєшся одного. Вперше препарат пишеш у повній формі.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Показується лише поки ввімкнено тестовий режим (США). Вимкнено: застосунок повертається до Європи, картка зникає.

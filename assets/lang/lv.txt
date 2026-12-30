@@ -3624,3 +3624,9 @@ The low of the day, in °C.	Dienas zemākā, °C.
 The yield times the area of the subparcel. It is only shown, you do not write it.	Raža, reizināta ar apakšlauka platību. To tikai parāda, tu to nerakstī.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	Raksti t/ha; kopsumma tiek aprēķināta pati. Tā iet sezonu salīdzinājumā.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	“Viss” vai “Daļa”. Daļai ieraksti zaudēto procentu (1–100); skartā platība tiek aprēķināta.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	Nosaukums no pudeles vai maisa. Agrāk lietotie produkti ir zem „Lietoti iepriekš:“, un tos izvēlies ar pieskārienu.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Pasaka, vai bija piemērots laiks smidzināšanai, pēc vēja, ΔT un nākamo 12 stundu lietus.
+The lines, newest first. A long tap selects text, which you can copy.	Rindas, jaunākās pirmās. Ilgs pieskāriens atlasa tekstu, ko vari kopēt.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Nesenās zemestrīces: vispirms pēdējās 7 dienas parādītās vietas valstī, tad pēdējās 48 stundas Eiropā un Turcijā.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Līdz trim agrāk lietotiem produktiem: pieskaries vienam. Pirmo reizi produktu ieraksti pilnajā veidlapā.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Redzams tikai, kamēr ieslēgts testa režīms (ASV). Izslēgts: lietotne atgriežas Eiropā un kartīte pazūd.

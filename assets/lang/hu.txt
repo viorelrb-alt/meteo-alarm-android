@@ -3624,3 +3624,9 @@ The low of the day, in °C.	A nap legalacsonyabb értéke, °C-ban.
 The yield times the area of the subparcel. It is only shown, you do not write it.	A hozam szorozva az alparcella területével. Csak megjelenik, nem te írod.
 You write it in t/ha; the total is worked out by itself. It goes into the comparison of seasons.	t/ha-ban írod; az összeget magától számolja. Beleszámít a szezonok összehasonlításába.
 “All” or “A part”. For a part you write the percent lost (1–100); the area affected is worked out.	„Minden” vagy „Egy rész”. Résznél a elvesztett százalékot írod (1–100); az érintett terület kiszámolódik.
+The name on the bottle or the bag. Products used before show under “Used before:” and you pick them with a tap.	A neve az üvegről vagy zsákról. A korábban használt szerek a „Korábban használt:” alatt vannak, érintéssel választod.
+Says whether it was a good time to spray, from the wind, the ΔT and the rain in the next 12 hours.	Megmondja, jó idő volt-e a permetezésre, a szél, a ΔT és a következő 12 óra esője alapján.
+The lines, newest first. A long tap selects text, which you can copy.	A sorok, az újabbak elöl. Hosszú érintés szöveget jelöl ki, amit másolhatsz.
+The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	A friss földrengések: először az elmúlt 7 nap a megjelenített település országában, aztán az elmúlt 48 óra Európában és Törökországban.
+Up to three products you used before: tap one. The first time, you write the product in the full form.	Legfeljebb három korábban használt szer: egyet megérintesz. Először a szert a teljes űrlapon írod be.
+Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Csak akkor látszik, amíg a tesztmód (USA) be van kapcsolva. Kikapcsolva: az app visszatér Európába, és a kártya eltűnik.

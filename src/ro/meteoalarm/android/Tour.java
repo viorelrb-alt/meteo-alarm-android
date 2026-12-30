@@ -229,6 +229,11 @@ final class Tour {
 		return beside > 0;
 	}
 
+	/** The width of the column a page has beside a tour; 0: the whole screen. */
+	static int besideW() {
+		return beside;
+	}
+
 	static void giveBack() {
 		beside = 0;
 	}
