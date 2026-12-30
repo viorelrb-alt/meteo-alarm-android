@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Salvesta avaneb seal, kuhu viimati salvestasid.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Prooviparcellid (PROBĂ) ei ole automaatsetes koopiates; ise tehtud koopia säilitab need.
 A parcels copy ends in .mpj; older .json copies still import.	Kruntide koopia lõpeb laiendiga .mpj; vanemad .json koopiad imporditakse endiselt.
+Call the guide	Kutsu juhend
+Don't know what to do? Touch (?)	Ei tea, mida teha? Puuduta (?)
+Touch (?) to find out what you can do here.	Puuduta (?), et teada, mida siin teha saab.
+You can turn the guide off in Settings › Guide for the farmer.	Juhendi saab välja lülitada jaotises Seaded › Põllumehe juhend.
+Touch a parcel to open it.	Puuduta krunti, et seda avada.
+Choose "Note a work" to add a work.	Valige „Märgi töö“, et lisada töö.
+The button with the robot's face beside (?) calls the guide with a short tip.	Roboti näoga nupp (?) kõrval kutsub juhendi lühikese nõuandega.

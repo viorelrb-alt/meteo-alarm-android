@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Shrani se odpre tam, kjer ste nazadnje shranili.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Preskusne parcele (PROBĂ) niso v samodejnih kopijah; kopija, ki jo naredite sami, jih ohrani.
 A parcels copy ends in .mpj; older .json copies still import.	Kopija parcel se konča na .mpj; starejše kopije .json se še vedno uvozijo.
+Call the guide	Pokliči vodnika
+Don't know what to do? Touch (?)	Ne veste, kaj storiti? Tapnite (?)
+Touch (?) to find out what you can do here.	Tapnite (?), da izveste, kaj lahko tu storite.
+You can turn the guide off in Settings › Guide for the farmer.	Vodnik lahko izklopite v Nastavitve › Vodnik za kmeta.
+Touch a parcel to open it.	Tapnite parcelo, da jo odprete.
+Choose "Note a work" to add a work.	Izberite „Zapiši delo“, da dodate delo.
+The button with the robot's face beside (?) calls the guide with a short tip.	Gumb z obrazom robota ob (?) pokliče vodnika s kratkim nasvetom.

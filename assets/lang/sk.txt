@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Uložiť sa otvorí tam, kam ste naposledy ukladali.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Skúšobné parcely (PROBĂ) nie sú v automatických kópiách; kópia, ktorú urobíte sami, ich zachová.
 A parcels copy ends in .mpj; older .json copies still import.	Kópia parciel končí na .mpj; staršie kópie .json sa dajú naďalej importovať.
+Call the guide	Zavolať sprievodcu
+Don't know what to do? Touch (?)	Neviete, čo robiť? Ťuknite na (?)
+Touch (?) to find out what you can do here.	Ťuknutím na (?) zistíte, čo tu môžete robiť.
+You can turn the guide off in Settings › Guide for the farmer.	Sprievodcu môžete vypnúť v Nastavenia › Sprievodca pre farmára.
+Touch a parcel to open it.	Ťuknutím na parcelu ju otvoríte.
+Choose "Note a work" to add a work.	Vyberte „Zapísať prácu“ a pridajte prácu.
+The button with the robot's face beside (?) calls the guide with a short tip.	Tlačidlo s tvárou robota vedľa (?) zavolá sprievodcu s krátkou radou.

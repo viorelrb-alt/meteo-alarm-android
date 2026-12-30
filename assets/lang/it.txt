@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Salva si apre dove hai salvato l’ultima volta.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Le particelle di prova (PROBĂ) non sono nelle copie automatiche; una copia fatta da te le conserva.
 A parcels copy ends in .mpj; older .json copies still import.	Una copia delle parcelle termina in .mpj; le vecchie copie .json si importano ancora.
+Call the guide	Chiama la guida
+Don't know what to do? Touch (?)	Non sai cosa fare? Tocca (?)
+Touch (?) to find out what you can do here.	Tocca (?) per scoprire cosa puoi fare qui.
+You can turn the guide off in Settings › Guide for the farmer.	Puoi disattivare la guida in Impostazioni › Guida per l'agricoltore.
+Touch a parcel to open it.	Tocca una parcella per aprirla.
+Choose "Note a work" to add a work.	Scegli «Annota un lavoro» per aggiungere un lavoro.
+The button with the robot's face beside (?) calls the guide with a short tip.	Il pulsante con la faccia del robot accanto a (?) chiama la guida con un breve consiglio.

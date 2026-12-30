@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Saglabāt atveras tur, kur pēdējoreiz saglabājāt.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Izmēģinājuma parcelas (PROBĂ) nav automātiskajās kopijās; pašu veidota kopija tās saglabā.
 A parcels copy ends in .mpj; older .json copies still import.	Lauku kopija beidzas ar .mpj; vecākas .json kopijas joprojām var importēt.
+Call the guide	Izsaukt ceļvedi
+Don't know what to do? Touch (?)	Nezināt, ko darīt? Pieskarieties (?)
+Touch (?) to find out what you can do here.	Pieskarieties (?), lai uzzinātu, ko šeit varat darīt.
+You can turn the guide off in Settings › Guide for the farmer.	Ceļvedi var izslēgt sadaļā Iestatījumi › Lauksaimnieka pavadonis.
+Touch a parcel to open it.	Pieskarieties laukam, lai to atvērtu.
+Choose "Note a work" to add a work.	Izvēlieties „Atzīmēt darbu”, lai pievienotu darbu.
+The button with the robot's face beside (?) calls the guide with a short tip.	Poga ar robota seju blakus (?) izsauc ceļvedi ar īsu padomu.

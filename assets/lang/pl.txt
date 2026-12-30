@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Zapisz otwiera się tam, gdzie ostatnio zapisano.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Działki próbne (PROBĂ) nie trafiają do kopii automatycznych; kopia wykonana przez ciebie je zachowuje.
 A parcels copy ends in .mpj; older .json copies still import.	Kopia działek kończy się na .mpj; starsze kopie .json nadal można importować.
+Call the guide	Wywołaj przewodnika
+Don't know what to do? Touch (?)	Nie wiesz, co robić? Dotknij (?)
+Touch (?) to find out what you can do here.	Dotknij (?), aby zobaczyć, co możesz tu zrobić.
+You can turn the guide off in Settings › Guide for the farmer.	Przewodnik możesz wyłączyć w Ustawienia › Przewodnik dla rolnika.
+Touch a parcel to open it.	Dotknij działki, aby ją otworzyć.
+Choose "Note a work" to add a work.	Wybierz „Zapisz pracę”, aby dodać pracę.
+The button with the robot's face beside (?) calls the guide with a short tip.	Przycisk z twarzą robota obok (?) przywołuje przewodnika z krótką wskazówką.

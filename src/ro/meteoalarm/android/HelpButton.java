@@ -44,6 +44,22 @@ final class HelpButton extends View {
 		return b;
 	}
 
+	/** v3.031: the button with the robot's face beside this one (RobotButton), and the listener that keeps it at its side. */
+	RobotButton robot;
+	android.view.ViewTreeObserver.OnPreDrawListener followRobot;
+
+	@Override
+	protected void onAttachedToWindow() {
+		super.onAttachedToWindow();
+		RobotButton.attach(this);
+	}
+
+	@Override
+	protected void onDetachedFromWindow() {
+		RobotButton.detach(this);
+		super.onDetachedFromWindow();
+	}
+
 	/** The rounded square of Screen.roundRectPoly: each corner a quadratic curve as long as half the side. */
 	private static Path shape(float cx, float cy, float s) {
 		float h = s / 2;

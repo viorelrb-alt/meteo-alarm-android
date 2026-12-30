@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Gem åbner, hvor du sidst gemte.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Prøveparcellerne (PROBĂ) er ikke med i de automatiske kopier; en kopi, du selv laver, beholder dem.
 A parcels copy ends in .mpj; older .json copies still import.	En kopi af parcellerne ender på .mpj; ældre .json-kopier kan stadig importeres.
+Call the guide	Kald guiden
+Don't know what to do? Touch (?)	Ved du ikke, hvad du skal gøre? Tryk på (?)
+Touch (?) to find out what you can do here.	Tryk på (?) for at se, hvad du kan her.
+You can turn the guide off in Settings › Guide for the farmer.	Du kan slå guiden fra i Indstillinger › Guide til landmanden.
+Touch a parcel to open it.	Tryk på en parcel for at åbne den.
+Choose "Note a work" to add a work.	Vælg „Notér arbejde“ for at tilføje et arbejde.
+The button with the robot's face beside (?) calls the guide with a short tip.	Knappen med robottens ansigt ved siden af (?) kalder guiden frem med et kort tip.

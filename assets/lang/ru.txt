@@ -3421,3 +3421,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	«Сохранить» открывается там, где вы сохраняли в прошлый раз.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробные участки (PROBĂ) не входят в автоматические копии; копия, сделанная вами вручную, их сохраняет.
 A parcels copy ends in .mpj; older .json copies still import.	Копия участков заканчивается на .mpj; старые копии .json по-прежнему импортируются.
+Call the guide	Вызвать помощника
+Don't know what to do? Touch (?)	Не знаете, что делать? Нажмите (?)
+Touch (?) to find out what you can do here.	Нажмите (?), чтобы узнать, что можно делать здесь.
+You can turn the guide off in Settings › Guide for the farmer.	Руководство можно отключить в Настройки › Помощник фермера.
+Touch a parcel to open it.	Нажмите на участок, чтобы открыть его.
+Choose "Note a work" to add a work.	Выберите «Записать работу», чтобы добавить работу.
+The button with the robot's face beside (?) calls the guide with a short tip.	Кнопка с лицом робота рядом с (?) вызывает помощника с короткой подсказкой.

@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Išsaugoti atsidaro ten, kur paskutinį kartą išsaugojote.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Bandomieji sklypai (PROBĂ) nepatenka į automatines kopijas; pačių padaryta kopija juos išsaugo.
 A parcels copy ends in .mpj; older .json copies still import.	Sklypų kopija baigiasi .mpj; senesnės .json kopijos vis dar importuojamos.
+Call the guide	Iškviesti vadovą
+Don't know what to do? Touch (?)	Nežinote, ką daryti? Palieskite (?)
+Touch (?) to find out what you can do here.	Palieskite (?), kad sužinotumėte, ką čia galite daryti.
+You can turn the guide off in Settings › Guide for the farmer.	Vadovą galite išjungti skiltyje Nustatymai › Ūkininko gidas.
+Touch a parcel to open it.	Palieskite sklypą, kad jį atidarytumėte.
+Choose "Note a work" to add a work.	Pasirinkite „Užrašyti darbą“, kad pridėtumėte darbą.
+The button with the robot's face beside (?) calls the guide with a short tip.	Mygtukas su roboto veidu šalia (?) iškviečia vadovą su trumpu patarimu.

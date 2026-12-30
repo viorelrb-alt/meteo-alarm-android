@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Tallenna avautuu siihen, minne viimeksi tallensit.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Kokeilulohkot (PROBĂ) eivät ole automaattisissa kopioissa; itse tekemäsi kopio säilyttää ne.
 A parcels copy ends in .mpj; older .json copies still import.	Tilusten kopio päättyy .mpj; vanhat .json-kopiot voi yhä tuoda.
+Call the guide	Kutsu opas
+Don't know what to do? Touch (?)	Etkö tiedä mitä tehdä? Napauta (?)
+Touch (?) to find out what you can do here.	Napauta (?) nähdäksesi, mitä täällä voi tehdä.
+You can turn the guide off in Settings › Guide for the farmer.	Voit sammuttaa oppaan kohdassa Asetukset › Viljelijän opas.
+Touch a parcel to open it.	Napauta tilaa avataksesi sen.
+Choose "Note a work" to add a work.	Valitse ”Kirjaa työ” lisätäksesi työn.
+The button with the robot's face beside (?) calls the guide with a short tip.	Robotin kasvoilla varustettu painike (?):n vieressä kutsuu oppaan lyhyen vinkin kera.

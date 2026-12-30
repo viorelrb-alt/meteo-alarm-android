@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Opslaan opent waar je de vorige keer hebt opgeslagen.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	De proefpercelen (PROBĂ) zitten niet in de automatische kopieën; een kopie die je zelf maakt bewaart ze.
 A parcels copy ends in .mpj; older .json copies still import.	Een kopie van de percelen eindigt op .mpj; oudere .json-kopieën kun je nog steeds importeren.
+Call the guide	Gids oproepen
+Don't know what to do? Touch (?)	Weet je niet wat je moet doen? Tik op (?)
+Touch (?) to find out what you can do here.	Tik op (?) om te zien wat je hier kunt doen.
+You can turn the guide off in Settings › Guide for the farmer.	Je kunt de gids uitzetten in Instellingen › Gids voor de boer.
+Touch a parcel to open it.	Tik op een perceel om het te openen.
+Choose "Note a work" to add a work.	Kies „Een werkzaamheid noteren” om een werkzaamheid toe te voegen.
+The button with the robot's face beside (?) calls the guide with a short tip.	De knop met het gezicht van de robot naast (?) roept de gids op met een korte tip.

@@ -209,6 +209,17 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		final android.widget.FrameLayout root = new android.widget.FrameLayout(this);
 		tourRoot = root;
 		root.addView(view);
+		// v3.031 (Viorel 30.12): the button with the robot's face beside the weather screen's own (?), which is drawn on the canvas
+		robotMain = new RobotButton(this, s.dark);
+		robotMain.centered = true;
+		robotMain.setVisibility(View.GONE);
+		root.addView(robotMain, new android.widget.FrameLayout.LayoutParams(1, 1));
+		view.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+			public boolean onPreDraw() {
+				robotMainPlace();
+				return true;
+			}
+		});
 		statsBox = new android.widget.FrameLayout(this);
 		statsBox.setVisibility(View.GONE);
 		root.addView(statsBox, new android.widget.FrameLayout.LayoutParams(0, 0));
@@ -3989,6 +4000,40 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	/** v2.354 (Viorel 26.12): the (?) of the compass and of the map, over them; the main screen's hides meanwhile. */
 	private HelpButton panelHelp;
+	private RobotButton robotMain;
+
+	/** Beside the canvas (?): 8 dp (14 canvas units) to its left, its size, only while the (?) shows and no tutorial runs. */
+	private void robotMainPlace() {
+		if (robotMain == null) return;
+		android.graphics.RectF r = view.getVisibility() == View.VISIBLE && !s.helpHidden && s.helpArea[2] > 0 ? view.part(s.helpArea, false, 0) : null;
+		if (r == null || !RobotButton.wanted(this) || tour != null && tour.active()) {
+			if (robotMain.getVisibility() != View.GONE) robotMain.setVisibility(View.GONE);
+			return;
+		}
+		if (robotMain.dark != s.dark) {
+			ViewGroup.LayoutParams lp = robotMain.getLayoutParams();
+			int at = tourRoot.indexOfChild(robotMain);
+			tourRoot.removeViewAt(at);
+			robotMain = new RobotButton(this, s.dark);
+			robotMain.centered = true;
+			tourRoot.addView(robotMain, at, lp);
+		}
+		float d = getResources().getDisplayMetrics().density, sc = r.width() / 72f, side = 52 * sc, step = (52 + 14.3f) * sc;
+		int[] at = new int[2];
+		tourRoot.getLocationInWindow(at);
+		int sz = Math.round(Math.max(48 * d, side + 16 * d));
+		ViewGroup.LayoutParams lp = robotMain.getLayoutParams();
+		if (lp.width != sz || lp.height != sz) {
+			lp.width = sz;
+			lp.height = sz;
+			robotMain.setLayoutParams(lp);
+		}
+		robotMain.side = side;
+		robotMain.setX(r.centerX() - step - at[0] - sz / 2f);
+		robotMain.setY(r.centerY() - at[1] - sz / 2f);
+		if (robotMain.getVisibility() != View.VISIBLE) robotMain.setVisibility(View.VISIBLE);
+		robotMain.invalidate();
+	}
 
 	private void panelHelpSync() {
 		boolean on = navPanel != null && navPanel.isOpen() || compassPanel != null && compassPanel.isOpen();
@@ -5759,7 +5804,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Tr.t("⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.", "⚙︎ › Parcele, apoi cardul cu harta sau ＋. Pui acul pe teren și apeși Salvează. Apoi alegi cultura și data semănatului."));
 		help.brief(Tr.t("The robot asks what you want to do.", "Robotul te întreabă ce vrei să faci."), "farmer:guide").entry(mini("book"), Tr.t("The guide for the farmer", "Ghidul pentru fermier"),
 				Tr.t("On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.",
-						"Pe paginile Fermierului un robot te întreabă ce vrei să faci, te duce la fereastra potrivită și, după ce salvezi, te întreabă ce mai dorești. Atinge-l ca să întrebi ce înseamnă o cifră, de unde vine și când s-a actualizat. Ține-l apăsat și trage ca să-l muți. „Oprește ghidul” din el, sau ⚙︎ › Ghid pentru fermier, îl oprește și îl pornește. Nu scrie niciodată nimic singur: salvezi doar tu.") + " " + Tr.t("It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.", "Te salută și în tutoriale și când pornește Modul Fermier; atins într-un tutorial, își ia rămas-bun. Câteva indicii scurte apar o singură dată pentru fiecare ecran."));
+						"Pe paginile Fermierului un robot te întreabă ce vrei să faci, te duce la fereastra potrivită și, după ce salvezi, te întreabă ce mai dorești. Atinge-l ca să întrebi ce înseamnă o cifră, de unde vine și când s-a actualizat. Ține-l apăsat și trage ca să-l muți. „Oprește ghidul” din el, sau ⚙︎ › Ghid pentru fermier, îl oprește și îl pornește. Nu scrie niciodată nimic singur: salvezi doar tu.") + " " + Tr.t("It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.", "Te salută și în tutoriale și când pornește Modul Fermier; atins într-un tutorial, își ia rămas-bun. Câteva indicii scurte apar o singură dată pentru fiecare ecran.")
+				+ " " + Tr.t("The button with the robot's face beside (?) calls the guide with a short tip.", "Butonul cu fața robotului de lângă (?) cheamă ghidul cu un sfat scurt."));
 		help.brief(Tr.t("Open the parcel and choose Treatment.", "Deschide parcela și alege Tratament."), "farmer:record").entry(line("spray"), Tr.t("How do I record a spraying?", "Cum notez un stropit?"),
 				Tr.t("In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.", "În Statisticile parcelei, sub Înregistrează, apasă Tratament: produsul, tipul și doza."));
 		help.brief(Tr.t("Check the internet, then pull the page down.", "Verifică internetul, apoi trage pagina în jos."), HelpPanel.READ).entry(mini("refresh"), Tr.t("What if it does not update?", "Ce fac dacă nu se actualizează?"),

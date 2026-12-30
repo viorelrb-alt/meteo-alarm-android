@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Issejvja tinfetaħ fejn issejvjajt l-aħħar darba.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Il-parcelli tat-test (PROBĂ) mhumiex fil-kopji awtomatiċi; kopja li tagħmel int tżommhom.
 A parcels copy ends in .mpj; older .json copies still import.	Kopja tal-parcelli tintemm b'.mpj; il-kopji l-antiki .json għadhom jiġu importati.
+Call the guide	Sejjaħ il-gwida
+Don't know what to do? Touch (?)	Ma tafx x'għandek tagħmel? Mess (?)
+Touch (?) to find out what you can do here.	Mess (?) biex issir taf x'tista' tagħmel hawn.
+You can turn the guide off in Settings › Guide for the farmer.	Tista' tfaqqa' l-gwida f'Settings › Gwida għall-bidwi.
+Touch a parcel to open it.	Mess parcella biex tiftaħha.
+Choose "Note a work" to add a work.	Agħżel “Ikteb xogħol” biex iżżid xogħol.
+The button with the robot's face beside (?) calls the guide with a short tip.	Il-buttuna bil-wiċċ tar-robot ħdejn (?) issejjaħ il-gwida b'parir qasir.

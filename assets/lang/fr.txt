@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Enregistrer s’ouvre là où vous avez enregistré la dernière fois.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Les parcelles d’essai (PROBĂ) ne sont pas dans les copies automatiques ; une copie que vous faites vous-même les garde.
 A parcels copy ends in .mpj; older .json copies still import.	Une copie des parcelles se termine par .mpj ; les anciennes copies .json s'importent toujours.
+Call the guide	Appeler le guide
+Don't know what to do? Touch (?)	Vous ne savez pas quoi faire ? Touchez (?)
+Touch (?) to find out what you can do here.	Touchez (?) pour savoir ce que vous pouvez faire ici.
+You can turn the guide off in Settings › Guide for the farmer.	Le guide se désactive dans Paramètres › Guide de l'agriculteur.
+Touch a parcel to open it.	Touchez une parcelle pour l'ouvrir.
+Choose "Note a work" to add a work.	Choisissez « Noter un travail » pour ajouter un travail.
+The button with the robot's face beside (?) calls the guide with a short tip.	Le bouton au visage du robot, à côté de (?), appelle le guide avec un court conseil.

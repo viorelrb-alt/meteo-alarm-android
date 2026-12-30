@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Osclaíonn Sábháil san áit ar shábháil tú an uair dheireanach.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Níl na paiste turgnamhacha (PROBĂ) sna cóipeanna uathoibríocha; coinníonn cóip a dhéanann tú féin iad.
 A parcels copy ends in .mpj; older .json copies still import.	Críochnaíonn cóip de na paistí le .mpj; is féidir seanchóipeanna .json a iompórtáil i gcónaí.
+Call the guide	Glaoigh ar an treoir
+Don't know what to do? Touch (?)	Níl a fhios agat cad atá le déanamh? Tadhaill (?)
+Touch (?) to find out what you can do here.	Tadhaill (?) chun a fháil amach cad is féidir leat a dhéanamh anseo.
+You can turn the guide off in Settings › Guide for the farmer.	Is féidir leat an treoir a mhúchadh in Socruithe › Treoir don fheirmeoir.
+Touch a parcel to open it.	Tadhaill paiste chun é a oscailt.
+Choose "Note a work" to add a work.	Roghnaigh “Taifead obair” chun obair a chur leis.
+The button with the robot's face beside (?) calls the guide with a short tip.	Glaonn an cnaipe le haghaidh an róbait in aice le (?) ar an treoir le leid ghearr.

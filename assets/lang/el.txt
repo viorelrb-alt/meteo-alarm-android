@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Η Αποθήκευση ανοίγει εκεί που αποθηκεύσατε την προηγούμενη φορά.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Τα δοκιμαστικά αγροτεμάχια (PROBĂ) δεν περιλαμβάνονται στα αυτόματα αντίγραφα· ένα αντίγραφο που φτιάχνετε εσείς τα κρατά.
 A parcels copy ends in .mpj; older .json copies still import.	Το αντίγραφο των αγροτεμαχίων τελειώνει σε .mpj· τα παλιά αντίγραφα .json εισάγονται ακόμη.
+Call the guide	Κάλεσε τον οδηγό
+Don't know what to do? Touch (?)	Δεν ξέρεις τι να κάνεις; Πάτα το (?)
+Touch (?) to find out what you can do here.	Πάτα το (?) για να δεις τι μπορείς να κάνεις εδώ.
+You can turn the guide off in Settings › Guide for the farmer.	Μπορείτε να απενεργοποιήσετε τον οδηγό στις Ρυθμίσεις › Οδηγός για τον αγρότη.
+Touch a parcel to open it.	Πάτα ένα αγροτεμάχιο για να το ανοίξεις.
+Choose "Note a work" to add a work.	Επιλέξτε «Καταγραφή εργασίας» για να προσθέσετε εργασία.
+The button with the robot's face beside (?) calls the guide with a short tip.	Το κουμπί με το πρόσωπο του ρομπότ δίπλα στο (?) καλεί τον οδηγό με μια σύντομη συμβουλή.

@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	«Зберегти» відкривається там, де ви зберігали минулого разу.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробні ділянки (PROBĂ) не входять в автоматичні копії; копія, зроблена вами, їх зберігає.
 A parcels copy ends in .mpj; older .json copies still import.	Копія ділянок закінчується на .mpj; старі копії .json досі імпортуються.
+Call the guide	Викликати помічника
+Don't know what to do? Touch (?)	Не знаєте, що робити? Торкніться (?)
+Touch (?) to find out what you can do here.	Торкніться (?), щоб дізнатися, що тут можна робити.
+You can turn the guide off in Settings › Guide for the farmer.	Посібник можна вимкнути в Налаштування › Помічник фермера.
+Touch a parcel to open it.	Торкніться ділянки, щоб її відкрити.
+Choose "Note a work" to add a work.	Виберіть «Записати роботу», щоб додати роботу.
+The button with the robot's face beside (?) calls the guide with a short tip.	Кнопка з обличчям робота поруч із (?) викликає помічника з короткою підказкою.

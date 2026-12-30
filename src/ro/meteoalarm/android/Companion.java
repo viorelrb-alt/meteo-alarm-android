@@ -89,6 +89,7 @@ final class Companion {
 
 	static void set(Context c, boolean v) {
 		Fetcher.prefs(c).edit().putBoolean(PREF, v).apply();
+		RobotButton.refreshAll();
 	}
 
 	private final Context ctx;
@@ -135,6 +136,33 @@ final class Companion {
 	/** The activity goes away: its robot stops watching the tutorials. */
 	void release() {
 		Tour.watchers.remove(myWatch);
+		BY.remove(ctx);
+	}
+
+	/** v3.031: the robot of an activity (the Farmer pages' or the weather screens' guest), for the button beside (?). */
+	private static final java.util.Map<Context, Companion> BY = new java.util.WeakHashMap<Context, Companion>();
+
+	static Companion of(Context c) {
+		return BY.get(c);
+	}
+
+	boolean touring() {
+		return tourOn();
+	}
+
+	/** The robot's face (hat and head), for the button beside (?). */
+	private static Bitmap face;
+
+	static synchronized Bitmap face(Context c) {
+		if (face == null) {
+			Bitmap[] r = robot(c);
+			if (r != null) {
+				Bitmap b = r[0];
+				int w = b.getWidth(), h = b.getHeight();
+				face = Bitmap.createBitmap(b, Math.round(w * 0.116f), Math.round(h * 0.055f), Math.round(w * 0.772f), Math.round(h * 0.566f));
+			}
+		}
+		return face;
 	}
 
 	Companion(Context ctx, FrameLayout parent, boolean dark, Host host) {
@@ -211,6 +239,7 @@ final class Companion {
 	private Companion(Context ctx, FrameLayout parent, boolean dark, Host host, boolean guest) {
 		this.guest = guest;
 		this.ctx = ctx;
+		BY.put(ctx, this);
 		this.host = host;
 		this.dark = dark;
 		dp = ctx.getResources().getDisplayMetrics().density;
@@ -823,6 +852,13 @@ final class Companion {
 		int bw = bubble.getMeasuredWidth(), bh = bubble.getMeasuredHeight();
 		int x = leftOfRobot ? Math.round(ax) - air - bw : Math.round(ax + aw) + air;
 		List<Obs> obs = obstacles();
+		// v3.031: a tip from the button may lie over the page's text for its few seconds (Viorel 30.12), never over the buttons, Save or a tutorial's card
+		if (relaxPlace) {
+			List<Obs> keep = new ArrayList<Obs>();
+			for (Obs o : obs) if (o.w >= 4000) keep.add(o);
+			obs = keep;
+			buttonObs(layer.getParent() instanceof ViewGroup ? (ViewGroup) layer.getParent() : null, obs);
+		}
 		if (panel.getVisibility() == View.VISIBLE && panel.getWidth() > 0) obs.add(new Obs(panel.getLeft(), panel.getTop(), panel.getRight(), panel.getBottom(), 5000));
 		// the ring of the step, also the one round the robot itself (the bubble never covers it)
 		if (tourOn()) {
@@ -861,6 +897,25 @@ final class Companion {
 		bubbleBg.tail(leftOfRobot, cy - best);
 		bubble.measure(View.MeasureSpec.makeMeasureSpec(bw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(bh, View.MeasureSpec.EXACTLY));
 		return true;
+	}
+
+	private boolean relaxPlace;
+
+	/** The (?) and the robot's button: a tip never covers them. */
+	private void buttonObs(ViewGroup g, List<Obs> out) {
+		if (g == null) return;
+		int[] at = new int[2];
+		layer.getLocationInWindow(at);
+		for (int i = 0; i < g.getChildCount(); i++) {
+			View c = g.getChildAt(i);
+			if (c instanceof ViewGroup) buttonObs((ViewGroup) c, out);
+			if ((c instanceof HelpButton || c instanceof RobotButton) && c.getVisibility() == View.VISIBLE && c.getWidth() > 0) {
+				int[] cl = new int[2];
+				c.getLocationInWindow(cl);
+				int g2 = px(6);
+				out.add(new Obs(cl[0] - at[0] - g2, cl[1] - at[1] - g2, cl[0] - at[0] + c.getWidth() + g2, cl[1] - at[1] + c.getHeight() + g2, 5000));
+			}
+		}
 	}
 
 	/** Says TEXT for MS milliseconds; WAVE: the robot waves meanwhile. False (nothing shown) when another bubble is showing or there is no place. */
@@ -1273,6 +1328,66 @@ final class Companion {
 						if (!tourOn()) layer.setVisibility(View.GONE);
 					}
 				}, ok ? 5600 : 600);
+			}
+		}, 300);
+	}
+
+	/** Where the tips go round, for each place; each call of the button says the next one. */
+	private int tipNo;
+
+	/** v3.031 (Viorel 30.12): the short tips of the robot button: the first one always the same, then those of the place. */
+	private String nextTip() {
+		String sc = host.screen();
+		java.util.ArrayList<String> l = new java.util.ArrayList<String>();
+		l.add(Tr.t("Don't know what to do? Touch (?)", "Nu știi ce să faci? Apasă (?)"));
+		if ("main".equals(sc)) {
+			l.add(Tr.t("Touch (?) to find out what you can do here.", "Atinge (?) ca să afli ce poți face aici."));
+			l.add(Tr.t("You can turn the guide off in Settings › Guide for the farmer.", "Poți opri ghidul din Setări › Ghid pentru fermier."));
+		} else if ("farm3".equals(sc) && host.tab() == 0) {
+			l.add(Tr.t("Touch \"%1\" to add a work.", "Atinge „%1” ca să adaugi o lucrare.").replace("%1", Tr.t("Note", "Notează")));
+		} else if ("stats".equals(sc) && !host.f3()) {
+			l.add(Tr.t("Touch a tab to see another part.", "Atinge o filă ca să vezi altă parte."));
+		} else if ("plist".equals(sc) || "list".equals(sc)) {
+			l.add(Tr.t("Touch a parcel to open it.", "Atinge o parcelă ca s-o deschizi."));
+			l.add(Tr.t("Choose \"Note a work\" to add a work.", "Alege „Notez o lucrare” ca să adaugi o lucrare."));
+		}
+		if (hintMarks.length > 0) l.add(Tr.t("Touch a lit field to fill it in.", "Atinge un câmp luminat ca să-l completezi."));
+		return l.get(tipNo++ % l.size());
+	}
+
+	/**
+	 * v3.031 (Viorel 30.12, the button beside (?)): the robot comes to the front, waves and says a short tip for 4-5 seconds. The guest robot
+	 * (the weather screens) shows for the while and goes away again. A small phone on its side with a very large text has no room for a
+	 * bubble: the robot only waves.
+	 */
+	void summon() {
+		if (!on(ctx) || tourOn() || saying || byeRunning || welcoming) return;
+		final String tip = nextTip();
+		final boolean noBubble = layer.getWidth() > layer.getHeight() && layer.getHeight() < px(420) && scale() >= 1.8f;
+		welcoming = guest;
+		layer.setVisibility(View.VISIBLE);
+		layer.bringToFront();
+		book.setVisibility(View.VISIBLE);
+		layer.postDelayed(new Runnable() {
+			public void run() {
+				dodge();
+						boolean ok = !noBubble && say(tip, false, 4500, true);
+				if (!ok && !noBubble) {
+					relaxPlace = true;
+					try {
+						ok = say(tip, false, 4500, true);
+					} finally {
+						relaxPlace = false;
+					}
+				}
+				if (!ok) book.wave(true);
+				if (guest) layer.postDelayed(new Runnable() {
+					public void run() {
+						welcoming = false;
+						hideBubble();
+						if (!tourOn()) layer.setVisibility(View.GONE);
+					}
+				}, ok ? 5600 : 3400);
 			}
 		}, 300);
 	}

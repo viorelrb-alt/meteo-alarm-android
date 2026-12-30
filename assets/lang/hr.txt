@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Spremi se otvara tamo gdje ste zadnji put spremili.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Probne parcele (PROBĂ) nisu u automatskim kopijama; kopija koju napravite sami ih zadržava.
 A parcels copy ends in .mpj; older .json copies still import.	Kopija parcela završava na .mpj; starije .json kopije i dalje se uvoze.
+Call the guide	Pozovi vodiča
+Don't know what to do? Touch (?)	Ne znate što učiniti? Dodirnite (?)
+Touch (?) to find out what you can do here.	Dodirnite (?) da saznate što ovdje možete učiniti.
+You can turn the guide off in Settings › Guide for the farmer.	Vodič možete isključiti u Postavke › Vodič za poljoprivrednika.
+Touch a parcel to open it.	Dodirnite parcelu da je otvorite.
+Choose "Note a work" to add a work.	Odaberite „Zapiši radove” za dodavanje radnje.
+The button with the robot's face beside (?) calls the guide with a short tip.	Gumb s licem robota pokraj (?) poziva vodiča s kratkim savjetom.

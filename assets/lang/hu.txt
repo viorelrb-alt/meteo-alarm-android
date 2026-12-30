@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	A Mentés ott nyílik meg, ahová utoljára mentettél.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	A próbaparcellák (PROBĂ) nincsenek benne az automatikus másolatokban; a saját kezűleg készített másolat megtartja őket.
 A parcels copy ends in .mpj; older .json copies still import.	A parcellák másolata .mpj végződésű; a régebbi .json másolatok továbbra is importálhatók.
+Call the guide	Útmutató hívása
+Don't know what to do? Touch (?)	Nem tudod, mit tegyél? Érintsd meg a (?) gombot
+Touch (?) to find out what you can do here.	Érintsd meg a (?) gombot, és megtudod, mit tehetsz itt.
+You can turn the guide off in Settings › Guide for the farmer.	Az útmutatót itt kapcsolhatod ki: Beállítások › Útmutató gazdáknak.
+Touch a parcel to open it.	Érints meg egy parcellát a megnyitásához.
+Choose "Note a work" to add a work.	A munka hozzáadásához válaszd: „Munka rögzítése”.
+The button with the robot's face beside (?) calls the guide with a short tip.	A robot arcát mutató gomb a (?) mellett előhívja az útmutatót egy rövid tanáccsal.

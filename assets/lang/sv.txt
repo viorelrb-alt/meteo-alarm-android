@@ -3487,3 +3487,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Spara öppnas där du sparade senast.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Provparcellerna (PROBĂ) finns inte i de automatiska kopiorna; en kopia du gör själv behåller dem.
 A parcels copy ends in .mpj; older .json copies still import.	En kopia av skiften slutar på .mpj; äldre .json-kopior kan fortfarande importeras.
+Call the guide	Kalla på guiden
+Don't know what to do? Touch (?)	Vet du inte vad du ska göra? Tryck på (?)
+Touch (?) to find out what you can do here.	Tryck på (?) för att se vad du kan göra här.
+You can turn the guide off in Settings › Guide for the farmer.	Du kan stänga av guiden i Inställningar › Guide för lantbrukaren.
+Touch a parcel to open it.	Tryck på ett skifte för att öppna det.
+Choose "Note a work" to add a work.	Välj ”Notera arbete” för att lägga till ett arbete.
+The button with the robot's face beside (?) calls the guide with a short tip.	Knappen med robotens ansikte bredvid (?) kallar fram guiden med ett kort tips.

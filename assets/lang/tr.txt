@@ -3421,3 +3421,10 @@ Keep your finger down while you drag: the card passes over as many places as you
 Save opens where you saved last time.	Kaydet, en son kaydettiğiniz yerde açılır.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Deneme parselleri (PROBĂ) otomatik kopyalarda yer almaz; kendi aldığınız kopya onları korur.
 A parcels copy ends in .mpj; older .json copies still import.	Parsel kopyası .mpj ile biter; eski .json kopyaları hâlâ içe aktarılır.
+Call the guide	Rehberi çağır
+Don't know what to do? Touch (?)	Ne yapacağını bilmiyor musun? (?) simgesine dokun
+Touch (?) to find out what you can do here.	Burada neler yapabileceğini öğrenmek için (?) simgesine dokun.
+You can turn the guide off in Settings › Guide for the farmer.	Rehberi Ayarlar › Çiftçi rehberi bölümünden kapatabilirsin.
+Touch a parcel to open it.	Açmak için bir parsele dokun.
+Choose "Note a work" to add a work.	Bir iş eklemek için “İş kaydet” seçeneğine dokun.
+The button with the robot's face beside (?) calls the guide with a short tip.	(?) simgesinin yanındaki robot yüzlü düğme rehberi kısa bir ipucuyla çağırır.
