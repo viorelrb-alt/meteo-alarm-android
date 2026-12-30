@@ -111,12 +111,36 @@ public class WinShotTest {
 	}
 
 	/** The tallest scrolling part of the top of the screen. */
+	/** v3.030.02: scrolled to the end, the content stands over the (?) and the floating buttons, which do not touch. */
+	private void over(String what, UiKit.Sheet w) throws Exception {
+		layout();
+		ScrollView s = (ScrollView) get(w, "scroll");
+		s.scrollTo(0, 100000);
+		View body = (View) get(w, "body"), dock = (View) get(w, "dock"), q = (View) get(w, "about");
+		int[] b = new int[2], d = new int[2], h = new int[2];
+		body.getLocationInWindow(b);
+		dock.getLocationInWindow(d);
+		if (q != null) q.getLocationInWindow(h);
+		int end = b[1] + body.getHeight() - body.getPaddingBottom();
+		boolean buttons = dock.getHeight() > dock.getPaddingTop() + dock.getPaddingBottom();
+		System.out.println("END " + what + " content " + end + " (?) " + h[1] + ".." + (q == null ? 0 : h[1] + q.getHeight()) + " buttons " + (buttons ? d[1] + dock.getPaddingTop() : -1) + " scroll " + s.getScrollY());
+		if (q != null) check(end <= h[1] + 1, what + ": the last field stands over the (?)");
+		else check(!buttons || end <= d[1] + dock.getPaddingTop() + 1, what + ": the last row stands over the buttons");
+		if (q != null && buttons) check(h[1] + q.getHeight() <= d[1] + dock.getPaddingTop() + 1, what + ": the (?) stands over the buttons");
+	}
+
 	private ScrollView scroll() throws Exception {
 		List<ScrollView> l = new ArrayList<ScrollView>();
 		all(root().getChildAt(root().getChildCount() - 1), ScrollView.class, l);
 		ScrollView best = null;
 		for (ScrollView s : l) if (best == null || s.getHeight() > best.getHeight()) best = s;
 		return best;
+	}
+
+	private static Object staticOf(Class<?> c, String f) throws Exception {
+		Field x = c.getDeclaredField(f);
+		x.setAccessible(true);
+		return x.get(null);
 	}
 
 	private static Object get(Object o, String f) throws Exception {
@@ -343,6 +367,37 @@ public class WinShotTest {
 			ui.closeSheet();
 		}
 
+		// every window with buttons: they float, the (?) above them
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			String o = l ? "-l" : "";
+			String[] all = { "irrigation", "measure", "treatment", "note", "phase", "harvest", "lost", "which" };
+			for (String n : all) {
+				Parcels.Parcel x = Parcels.get(a, 7);
+				if (n.equals("irrigation")) ui.irrigation(x, null);
+				else if (n.equals("measure")) ui.measurement(x, null);
+				else if (n.equals("treatment")) ui.treatment(x, null);
+				else if (n.equals("note")) ui.note(x, null);
+				else if (n.equals("phase")) ui.phase(x, 0);
+				else if (n.equals("harvest")) ui.harvest(x, 0);
+				else if (n.equals("lost")) ui.lost(x, 0);
+				else {
+					ParcelCopy.showPick(a, (UiKit) get(ui, "k"), (FrameLayout) root(), null);
+				}
+				layout();
+				UiKit.Sheet w = (UiKit.Sheet) (n.equals("which") ? staticOf(ParcelCopy.class, "sheet") : get(ui, "sheet"));
+				check(w != null && w.open() && w.full, n + " is a whole window");
+				shot("btn-" + n + o);
+				over(n + o, w);
+				shot("btn-" + n + "-end" + o);
+				if (n.equals("which")) ((FrameLayout) root()).removeView(w.scrim);
+				else ui.closeSheet();
+			}
+		}
+		ctl = start(ctl, false);
+		ui = (CropUi) get(a, "crops");
+
 		// "Parcel data" and the lower place of the map: whole windows too, Save clear of the (?)
 		Method low = FarmActivity.class.getDeclaredMethod("terrainDetails", TerrainLayer.Item.class);
 		low.setAccessible(true);
@@ -358,6 +413,7 @@ public class WinShotTest {
 			shot("win-data" + o);
 			scroll().scrollTo(0, 100000);
 			shot("win-data-end" + o);
+			over("data" + o, w);
 			TextView save = find(root(), Tr.t("Save", "Salvează"));
 			View q = (View) get(w, "about");
 			int[] sa = new int[2], qa = new int[2];
@@ -397,6 +453,17 @@ public class WinShotTest {
 				TextView b = find(dv, label);
 				b.getLocationInWindow(ra);
 				check(b.getHeight() > 0 && (ra[0] + b.getWidth() <= ha[0] || ra[0] >= ha[0] + hb.get(0).getWidth() || ra[1] >= ha[1] + hb.get(0).getHeight() || ha[1] >= ra[1] + b.getHeight()), label + " is clear of the (?)");
+			}
+			if (!l) {
+				svs.get(0).scrollTo(0, 100000);
+				View words = svs.get(0).getChildAt(0);
+				int[] wa = new int[2], ta = new int[2];
+				words.getLocationInWindow(wa);
+				find(dv, Tr.t("Add", "Adaugă")).getLocationInWindow(ta);
+				hb.get(0).getLocationInWindow(ha);
+				System.out.println("END import content " + (wa[1] + words.getHeight()) + " (?) " + ha[1] + " buttons " + ta[1]);
+				check(wa[1] + words.getHeight() <= ha[1] + 1, "the last row of Import stands over the (?)");
+				check(ha[1] + hb.get(0).getHeight() <= ta[1] + 1, "the (?) stands over Add and Replace");
 			}
 			d.dismiss();
 		}

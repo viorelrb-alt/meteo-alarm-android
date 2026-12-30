@@ -233,6 +233,9 @@ final class BackupPanel {
 			split.addView(body, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1));
 			col.addView(split, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		} else col.addView(body, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
+		View q = null;
+		ScrollView list = null;
+		LinearLayout words = null;
 		if (full && ctx instanceof android.app.Activity) {
 			// the (?) floats over the end of the list, never over the buttons
 			android.view.ViewGroup holder = (android.view.ViewGroup) body.getParent();
@@ -243,7 +246,7 @@ final class BackupPanel {
 			area.addView(body, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 			holder.addView(area, at, lp);
 			final String about = title;
-			HelpButton.add((android.app.Activity) ctx, area, dark, new View.OnClickListener() {
+			q = HelpButton.add((android.app.Activity) ctx, area, dark, new View.OnClickListener() {
 				public void onClick(View v) {
 					SheetHelp.show((android.app.Activity) ctx, dark, about, SheetHelp.backup());
 				}
@@ -254,16 +257,20 @@ final class BackupPanel {
 			rows = new LinearLayout(ctx);
 			rows.setOrientation(LinearLayout.VERTICAL);
 			rows.setBackground(Glass.cardBg(dark, 18 * dp, dp));
-			sv.addView(rows);
 			if (full) {
-				// room at the end, so the last row comes up over the floating (?)
+				// room at the end, so the last row comes up over the floating (?) and buttons
+				list = sv;
+				words = new LinearLayout(ctx);
+				words.setOrientation(LinearLayout.VERTICAL);
+				words.addView(rows);
+				sv.addView(words);
 				sv.setClipToPadding(false);
 				sv.setPadding(0, 0, 0, px(HelpButton.SIZE + 8));
-			}
+			} else sv.addView(rows);
 			body.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 		}
 		LinearLayout bs = new LinearLayout(ctx);
-		bs.setPadding(side ? px(14) : 0, side ? 0 : px(14), 0, 0);
+		bs.setPadding(side ? px(14) : 0, side || full ? 0 : px(14), 0, 0);
 		if (side) {
 			bs.setOrientation(LinearLayout.VERTICAL);
 			bs.setGravity(Gravity.CENTER);
@@ -294,13 +301,21 @@ final class BackupPanel {
 			bs.addView(b, bl);
 		}
 		if (side) split.addView(bs, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.MATCH_PARENT));
-		else if (b1 != null) col.addView(bs);
+		else if (b1 != null && full && q != null) {
+			// v3.030.02 (Viorel 30.12): the buttons float over the list, the (?) above them
+			((android.view.ViewGroup) body.getParent()).addView(bs, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM));
+			((FrameLayout.LayoutParams) q.getLayoutParams()).bottomMargin = px(56);
+			bs.getChildAt(1).setBackground(new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[] {
+					Glass.pill(Theme.page(dark), 0, 24 * dp, dp), bs.getChildAt(1).getBackground() }));
+			list.setPadding(0, 0, 0, px(HelpButton.SIZE + 8 + 56));
+		} else if (b1 != null) col.addView(bs);
 		if (foot != null) {
 			TextView f = text(12, false, dim());
 			f.setText(foot);
 			f.setGravity(Gravity.CENTER);
 			f.setPadding(0, px(8), 0, 0);
-			col.addView(f);
+			if (full && !side && list != null) words.addView(f);
+			else col.addView(f);
 		}
 		if (sizer != null) root.addView(sizer, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		d.setContentView(root);
