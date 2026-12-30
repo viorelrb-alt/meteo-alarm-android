@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Legend selgitab pildi värve ja märke.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Kõrguste vahe, kalle ja suund, kuhu maa langeb. Kõik on reljeefi põhjal antud hinnangud.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Kuhu võib vesi koguneda. Kas see seal seisab, märgid sina „Põllu andmetes“.
+Hi! The tutorial shows you what you can do.	Tere! Õpetus näitab, mida sa teha saad.
+Touch a lit field to fill it in.	Puuduta esiletõstetud välja, et see täita.
+Touch "%1" to add a work.	Puuduta „%1“, et lisada töö.
+Touch a tab to see another part.	Puuduta sakki, et näha teist osa.
+See you later!	Nägemist hiljem!
+Welcome! Good luck with the harvest!	Tere tulemast! Edu lõikusel!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	See tervitab sind ka õpetustes ja põllumehe režiimi alguses; õpetuses puudutatuna jätab ta hüvasti. Mõned lühikesed vihjed ilmuvad üks kord iga ekraani kohta.

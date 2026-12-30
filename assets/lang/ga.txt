@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Míníonn an eochair dathanna agus comharthaí na pictiúir.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Difríocht airde, fána agus an taobh a dtiteann an talamh. Meastacháin ón rilíf iad uile.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Cá bhféadfadh uisce bailiú. Má sheasann sé ann, abair é in „Sonraí na páirce“.
+Hi! The tutorial shows you what you can do.	Haigh! Taispeánann an teagasc duit cad is féidir leat a dhéanamh.
+Touch a lit field to fill it in.	Teagmháil le réimse soilsithe chun é a líonadh.
+Touch "%1" to add a work.	Teagmháil le “%1” chun obair a chur leis.
+Touch a tab to see another part.	Teagmháil le cluaisín chun cuid eile a fheiceáil.
+See you later!	Slán go fóill!
+Welcome! Good luck with the harvest!	Fáilte! Go n-éirí leat leis an bhfómhar!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Beannaíonn sé duit sna teagaisc agus nuair a thosaíonn mód an fheirmeora; má bhainfidh tú leis i dteagasc, deir sé slán. Tagann cúpla leid ghairid aníos uair amháin ar gach scáileán.

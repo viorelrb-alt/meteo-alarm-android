@@ -3395,3 +3395,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Lejant resimdeki renkleri ve işaretleri açıklar.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Yükseklik farkı, eğim ve arazinin indiği yön. Hepsi kabartmadan yapılan tahminlerdir.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Suyun birikebileceği yer. Orada durup durmadığını “Tarla verileri”nde siz belirtirsiniz.
+Hi! The tutorial shows you what you can do.	Merhaba! Rehber ne yapabileceğini gösterir.
+Touch a lit field to fill it in.	Doldurmak için ışıklı bir alana dokun.
+Touch "%1" to add a work.	İş eklemek için “%1” öğesine dokun.
+Touch a tab to see another part.	Başka bir bölümü görmek için bir sekmeye dokun.
+See you later!	Sonra görüşürüz!
+Welcome! Good luck with the harvest!	Hoş geldin! Hasatta bol şans!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Seni rehberlerde ve çiftçi modu başladığında da selamlar; bir rehberde dokunursan veda eder. Birkaç kısa ipucu her ekranda bir kez görünür.

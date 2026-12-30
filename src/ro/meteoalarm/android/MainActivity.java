@@ -343,7 +343,11 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		backdrop.watch(root);
 		cutout(root);
 		setContentView(root);
+		// v3.031 (Viorel 30.12): the farmer's robot is a guest here: in the tutorials, and for a few seconds when the farmer mode starts
+		guest = Companion.guest(this, root, s.dark);
 	}
+
+	private Companion guest;
 
 	/**
 	 * v3.61 (Viorel): the page reaches up into the band of the camera (the hidden status bar was a
@@ -3490,6 +3494,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		handler.removeCallbacks(offClose);
 		handler.removeCallbacks(offQuit);
 		watchScreen(false);
+		if (guest != null) guest.release();
 		super.onDestroy();
 	}
 
@@ -3884,6 +3889,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		note(on ? Tr.t("Farmer mode: tap an hour or a rain box for details", "Mod Fermier: atinge o oră sau o casetă de ploaie pentru detalii")
 				: Tr.t("Normal mode", "Mod Normal"), 2500);
 		if (on && s.farm == null) fetchFarm();
+		if (on && guest != null) guest.welcome();
 	}
 
 	/** Downloads only the farmer's forecast for the town shown. */
@@ -5733,7 +5739,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Tr.t("⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.", "⚙︎ › Parcele, apoi cardul cu harta sau ＋. Pui acul pe teren și apeși Salvează. Apoi alegi cultura și data semănatului."));
 		help.brief(Tr.t("The robot asks what you want to do.", "Robotul te întreabă ce vrei să faci."), "farmer:guide").entry(mini("book"), Tr.t("The guide for the farmer", "Ghidul pentru fermier"),
 				Tr.t("On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.",
-						"Pe paginile Fermierului un robot te întreabă ce vrei să faci, te duce la fereastra potrivită și, după ce salvezi, te întreabă ce mai dorești. Atinge-l ca să întrebi ce înseamnă o cifră, de unde vine și când s-a actualizat. Ține-l apăsat și trage ca să-l muți. „Oprește ghidul” din el, sau ⚙︎ › Ghid pentru fermier, îl oprește și îl pornește. Nu scrie niciodată nimic singur: salvezi doar tu."));
+						"Pe paginile Fermierului un robot te întreabă ce vrei să faci, te duce la fereastra potrivită și, după ce salvezi, te întreabă ce mai dorești. Atinge-l ca să întrebi ce înseamnă o cifră, de unde vine și când s-a actualizat. Ține-l apăsat și trage ca să-l muți. „Oprește ghidul” din el, sau ⚙︎ › Ghid pentru fermier, îl oprește și îl pornește. Nu scrie niciodată nimic singur: salvezi doar tu.") + " " + Tr.t("It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.", "Te salută și în tutoriale și când pornește Modul Fermier; atins într-un tutorial, își ia rămas-bun. Câteva indicii scurte apar o singură dată pentru fiecare ecran."));
 		help.brief(Tr.t("Open the parcel and choose Treatment.", "Deschide parcela și alege Tratament."), "farmer:record").entry(line("spray"), Tr.t("How do I record a spraying?", "Cum notez un stropit?"),
 				Tr.t("In the parcel's Statistics, under Record, press Treatment: the product, the type and the dose.", "În Statisticile parcelei, sub Înregistrează, apasă Tratament: produsul, tipul și doza."));
 		help.brief(Tr.t("Check the internet, then pull the page down.", "Verifică internetul, apoi trage pagina în jos."), HelpPanel.READ).entry(mini("refresh"), Tr.t("What if it does not update?", "Ce fac dacă nu se actualizează?"),

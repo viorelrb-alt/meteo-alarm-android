@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Legenda paaiškina paveikslo spalvas ir ženklus.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Aukščių skirtumas, nuolydis ir pusė, į kurią leidžiasi žemė. Tai įverčiai iš reljefo.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Kur gali kauptis vanduo. Ar jis ten laikosi, nurodote „Sklypo duomenyse“.
+Hi! The tutorial shows you what you can do.	Sveiki! Mokymas parodo, ką galite daryti.
+Touch a lit field to fill it in.	Palieskite paryškintą lauką, kad jį užpildytumėte.
+Touch "%1" to add a work.	Palieskite „%1“, kad pridėtumėte darbą.
+Touch a tab to see another part.	Palieskite skirtuką, kad pamatytumėte kitą dalį.
+See you later!	Iki pasimatymo!
+Welcome! Good luck with the harvest!	Sveiki atvykę! Sėkmės su derliumi!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Jis pasveikina ir mokymuose, ir paleidus ūkininko režimą; paliestas mokyme atsisveikina. Keli trumpi patarimai parodomi vieną kartą kiekviename ekrane.

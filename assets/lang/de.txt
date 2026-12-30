@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Die Legende erklärt die Farben und Zeichen im Bild.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Höhenunterschied, Neigung und die Seite, zu der das Gelände fällt. Alles sind Schätzungen aus dem Relief.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Wo sich Wasser sammeln kann. Ob es dort steht, gibst du unter „Daten der Parzelle“ an.
+Hi! The tutorial shows you what you can do.	Hallo! Die Anleitung zeigt dir, was du tun kannst.
+Touch a lit field to fill it in.	Tippe auf ein markiertes Feld, um es auszufüllen.
+Touch "%1" to add a work.	Tippe auf „%1“, um eine Arbeit hinzuzufügen.
+Touch a tab to see another part.	Tippe auf einen Reiter, um einen anderen Teil zu sehen.
+See you later!	Bis später!
+Welcome! Good luck with the harvest!	Willkommen! Viel Erfolg bei der Ernte!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Er begrüßt dich auch in den Anleitungen und wenn der Landwirt-Modus startet; in einer Anleitung angetippt, verabschiedet er sich. Ein paar kurze Hinweise erscheinen einmal pro Bildschirm.

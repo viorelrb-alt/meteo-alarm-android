@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Легендата обяснява цветовете и знаците върху картината.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Денивелация, наклон и посоката, към която пада теренът. Всичко са оценки от релефа.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Къде може да се събере вода. Дали се задържа там, казвате вие в „Данни за участъка“.
+Hi! The tutorial shows you what you can do.	Здравей! Урокът ти показва какво можеш да правиш.
+Touch a lit field to fill it in.	Докосни осветено поле, за да го попълниш.
+Touch "%1" to add a work.	Докосни „%1“, за да добавиш работа.
+Touch a tab to see another part.	Докосни раздел, за да видиш друга част.
+See you later!	До скоро!
+Welcome! Good luck with the harvest!	Добре дошъл! Късмет с реколтата!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Поздравява те и в уроците, и когато се включи режимът за фермер; докосната в урок, се сбогува. Няколко кратки съвета се показват по веднъж за всеки екран.

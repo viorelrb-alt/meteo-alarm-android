@@ -93,7 +93,21 @@ final class Tour {
 		void ended(Tour t);
 	}
 
-	static Watch watch;
+	static final java.util.List<Watch> watchers = new java.util.concurrent.CopyOnWriteArrayList<Watch>();
+	/** Tells every watcher (the robot of each open activity). */
+	static final Watch watch = new Watch() {
+		public void started(Tour t) {
+			for (Watch w : watchers) w.started(t);
+		}
+
+		public void placed(Tour t) {
+			for (Watch w : watchers) w.placed(t);
+		}
+
+		public void ended(Tour t) {
+			for (Watch w : watchers) w.ended(t);
+		}
+	};
 	/** The tutorial that is shown now (null: none). */
 	static Tour current;
 
@@ -595,9 +609,9 @@ final class Tour {
 			}
 		}
 		dimView.set(hole != null && hole.width() > px(16) && hole.height() > px(16) ? hole : null, dark, accent, dp);
-		if (watch != null) ov.post(new Runnable() {
+		if (!watchers.isEmpty()) ov.post(new Runnable() {
 			public void run() {
-				if (watch != null && current == Tour.this) watch.placed(Tour.this);
+				if (current == Tour.this) watch.placed(Tour.this);
 			}
 		});
 		card.setLayoutParams(new FrameLayout.LayoutParams(cw, ch, Gravity.TOP | Gravity.LEFT));

@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Signaturforklaringen forklarer farver og tegn på billedet.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Højdeforskel, hældning og den side, terrænet falder mod. Alt er skøn ud fra reliefet.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Hvor vand kan samle sig. Om det bliver stående, angiver du i „Markens data“.
+Hi! The tutorial shows you what you can do.	Hej! Vejledningen viser dig, hvad du kan gøre.
+Touch a lit field to fill it in.	Tryk på et lyst felt for at udfylde det.
+Touch "%1" to add a work.	Tryk på „%1“ for at tilføje et arbejde.
+Touch a tab to see another part.	Tryk på en fane for at se en anden del.
+See you later!	Vi ses senere!
+Welcome! Good luck with the harvest!	Velkommen! Held og lykke med høsten!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Den hilser også på dig i vejledningerne og når landmandstilstanden starter; rører du den i en vejledning, siger den farvel. Nogle få korte tip vises én gang for hver skærm.

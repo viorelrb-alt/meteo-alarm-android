@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Apzīmējumi izskaidro attēla krāsas un zīmes.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Augstuma starpība, slīpums un puse, uz kuru zeme krīt. Tie visi ir aprēķini no reljefa.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Kur var krāties ūdens. Vai tas tur stāv, norādāt sadaļā „Lauka dati“.
+Hi! The tutorial shows you what you can do.	Sveiki! Pamācība parāda, ko varat darīt.
+Touch a lit field to fill it in.	Pieskarieties izceltam laukam, lai to aizpildītu.
+Touch "%1" to add a work.	Pieskarieties „%1”, lai pievienotu darbu.
+Touch a tab to see another part.	Pieskarieties cilnei, lai redzētu citu daļu.
+See you later!	Uz tikšanos!
+Welcome! Good luck with the harvest!	Laipni lūdzam! Veiksmi ar ražu!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Tas sveicina arī pamācībās un tad, kad sākas lauksaimnieka režīms; pieskaroties pamācībā, tas atvadās. Daži īsi padomi tiek parādīti vienu reizi katrā ekrānā.

@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	A jelmagyarázat a kép színeit és jeleit magyarázza.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Szintkülönbség, lejtés és az oldal, amerre a terep lejt. Mind a domborzatból becsült érték.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Hol gyűlhet össze a víz. Hogy ott megáll-e, a „Parcella adatai” között adhatja meg.
+Hi! The tutorial shows you what you can do.	Szia! Az útmutató megmutatja, mit tehetsz.
+Touch a lit field to fill it in.	Érints meg egy kivilágított mezőt a kitöltéshez.
+Touch "%1" to add a work.	Érintsd meg a(z) „%1” gombot munka hozzáadásához.
+Touch a tab to see another part.	Érints meg egy fület, hogy másik részt láss.
+See you later!	Később találkozunk!
+Welcome! Good luck with the harvest!	Isten hozott! Sok sikert az aratáshoz!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Köszönt az útmutatókban és a gazda mód indításakor is; útmutatóban megérintve elköszön. Néhány rövid tipp képernyőnként egyszer jelenik meg.

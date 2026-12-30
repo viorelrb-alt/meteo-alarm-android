@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Il-leġġenda tispjega l-kuluri u s-sinjali fl-istampa.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Differenza fl-għoli, inklinazzjoni u n-naħa lejn fejn tinżel l-art. Kollha stimi mir-riljiev.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Fejn jista’ jinġabar l-ilma. Jekk joqgħod hemm, tgħidu int f’„Dejta tal-għalqa“.
+Hi! The tutorial shows you what you can do.	Bongu! It-tutorjal juriek x'tista' tagħmel.
+Touch a lit field to fill it in.	Messu qasam imdawwal biex timlih.
+Touch "%1" to add a work.	Messu “%1” biex iżżid xogħol.
+Touch a tab to see another part.	Messu tab biex tara parti oħra.
+See you later!	Narawk aktar tard!
+Welcome! Good luck with the harvest!	Merħba! Xorti tajba bil-ħsad!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Jsellmek ukoll fit-tutorjals u meta jibda l-mod tal-bidwi; jekk tmessu f'tutorjal, jgħidlek ċaw. Ftit suġġerimenti qosra jidhru darba għal kull skrin.

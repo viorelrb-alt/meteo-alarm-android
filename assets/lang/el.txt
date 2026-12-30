@@ -3461,3 +3461,10 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Το υπόμνημα εξηγεί τα χρώματα και τα σύμβολα της εικόνας.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Υψομετρική διαφορά, κλίση και η πλευρά προς την οποία κατηφορίζει το έδαφος. Όλα είναι εκτιμήσεις από το ανάγλυφο.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Πού μπορεί να μαζευτεί νερό. Αν λιμνάζει εκεί, το δηλώνετε στα «Δεδομένα αγροτεμαχίου».
+Hi! The tutorial shows you what you can do.	Γεια! Ο οδηγός σου δείχνει τι μπορείς να κάνεις.
+Touch a lit field to fill it in.	Άγγιξε ένα φωτισμένο πεδίο για να το συμπληρώσεις.
+Touch "%1" to add a work.	Άγγιξε «%1» για να προσθέσεις μια εργασία.
+Touch a tab to see another part.	Άγγιξε μια καρτέλα για να δεις άλλο μέρος.
+See you later!	Τα λέμε αργότερα!
+Welcome! Good luck with the harvest!	Καλώς ήρθες! Καλή επιτυχία με τη σοδειά!
+It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.	Σε χαιρετά και στους οδηγούς και όταν ξεκινά η λειτουργία αγρότη· αν τον αγγίξεις σε οδηγό, αποχαιρετά. Μερικές σύντομες υποδείξεις εμφανίζονται μία φορά σε κάθε οθόνη.

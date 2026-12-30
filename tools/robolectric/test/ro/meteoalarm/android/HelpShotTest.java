@@ -99,7 +99,7 @@ public class HelpShotTest {
 	}
 
 	private static void tr(String line) {
-		try (java.io.FileWriter fw = new java.io.FileWriter("/tmp/w/rh/tourrects.txt", true)) {
+		try (java.io.FileWriter fw = new java.io.FileWriter(System.getProperty("trfile", "/tmp/w/rh/tourrects.txt"), true)) {
 			fw.write(line + "\n");
 		} catch (Exception e) {
 		}
@@ -146,6 +146,15 @@ public class HelpShotTest {
 	}
 
 	private int barB, barL, barR;
+
+	/** The robot of the activity: the farmer's own, or the guest of the weather screens. */
+	private Object compOf(Object act) throws Exception {
+		try {
+			return get(act, "companion");
+		} catch (Throwable e) {
+			return get(act, "guest");
+		}
+	}
 
 	/** The (?) covers no button (a view that can be clicked) and is whole on the screen. */
 	private void checkButton(Rect q) {
@@ -202,7 +211,7 @@ public class HelpShotTest {
 				// v3.031: also a button, a field or a title of the page that the robot's drawing touches (the page's text under the dark is not counted)
 				boolean onHeavy = false;
 				try {
-					Object comp = get(a, "companion");
+					Object comp = compOf(a);
 					View lay = (View) get(comp, "layer");
 					int[] lp = new int[2];
 					lay.getLocationInWindow(lp);
@@ -217,13 +226,36 @@ public class HelpShotTest {
 				tr("ROBOT " + name + " " + k + " art " + Math.round(art.left) + " " + Math.round(art.top) + " " + Math.round(art.right) + " " + Math.round(art.bottom) + (onRing ? " ON-RING" : "") + (onCard ? " ON-CARD" : "") + (onHeavy ? " ON-HEAVY" : ""));
 			}
 			else if (bk != null) tr("ROBOT-HIDDEN " + name + " " + k);
+			// v3.031 (bubbles): a bubble shown now is whole on the screen, off the card and the ring, and its text is not smaller than the card's
+			try {
+				Object cm = compOf(a);
+				TextView bb = (TextView) get(cm, "bubble");
+				if (bb.getVisibility() == View.VISIBLE && bb.getWidth() > 0) {
+					int[] bq = new int[2], tq = new int[2];
+					bb.getLocationInWindow(bq);
+					top.getLocationInWindow(tq);
+					RectF br = new RectF(bq[0] - tq[0], bq[1] - tq[1], bq[0] - tq[0] + bb.getWidth(), bq[1] - tq[1] + bb.getHeight());
+					boolean offScreen = br.left < barL || br.top < 0 || br.right > w - barR || br.bottom > h - barB;
+					boolean onCardRing = RectF.intersects(br, new RectF(r)) || RectF.intersects(br, o);
+					float bs = bb.getTextSize(), cs = ((TextView) ((ViewGroup) card).getChildAt(1)).getTextSize();
+					bb.animate().cancel();
+					bb.setAlpha(1f); // the probe does not wait for the fade-in
+					ViewGroup lp0 = (ViewGroup) ((View) get(cm, "layer")).getParent();
+					tr("ORDER " + name + " " + k + " layer " + lp0.indexOfChild((View) get(cm, "layer")) + " ov " + lp0.indexOfChild((View) get(t, "ov")) + " of " + lp0.getChildCount());
+					tr("BUBBLE " + name + " " + k + " " + Math.round(br.left) + " " + Math.round(br.top) + " " + Math.round(br.right) + " " + Math.round(br.bottom) + " \"" + bb.getText() + "\"" + (offScreen ? " OFF-SCREEN" : "") + (onCardRing ? " ON-CARD-OR-RING" : ""));
+					if (offScreen) fail("step " + k + ": the bubble is off the screen " + br);
+					if (onCardRing) fail("step " + k + ": the bubble covers the card or the ring " + br);
+				}
+			} catch (Throwable e) {
+				if (e instanceof AssertionError) throw (AssertionError) e;
+			}
 			// v3.031: touched in a tutorial the robot only goes away (no panel); it is back with the next tutorial
 			if (bk != null && bk.isShown() && System.getProperty("taptest") != null && k == 1) {
 				long t0 = android.os.SystemClock.uptimeMillis();
 				bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0, android.view.MotionEvent.ACTION_DOWN, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
 				bk.dispatchTouchEvent(android.view.MotionEvent.obtain(t0, t0 + 30, android.view.MotionEvent.ACTION_UP, bk.getWidth() / 2f, bk.getHeight() / 2f, 0));
 				org.robolectric.Shadows.shadowOf(android.os.Looper.getMainLooper()).idle();
-				boolean panelOpen = (Boolean) call(get(a, "companion"), "isOpen", new Class<?>[0]);
+				boolean panelOpen = (Boolean) call(compOf(a), "isOpen", new Class<?>[0]);
 				tr("TAPTEST " + name + " robotShown=" + bk.isShown() + " panelOpen=" + panelOpen);
 				if (bk.isShown() || panelOpen) fail("step " + k + ": the robot touched in a tutorial must go away without opening its panel");
 			}

@@ -118,13 +118,98 @@ final class Companion {
 	/** The panel shows option buttons (not text): its window ends at a whole option, and at least three show when they fit. */
 	private boolean rows;
 	private Tour.Watch myWatch;
+	/** v3.031 (Viorel 30.12): the speech bubble beside the robot: greeting, short hints, goodbye. One at a time, never on a card or a ring. */
+	private final TextView bubble;
+	private final BubbleBg bubbleBg;
+	private int bubL, bubT;
+	private boolean saying, byeRunning, bubbleTour, bubbleStrict;
+	private Tour greeted;
+	/** The guest robot shows its welcome at the start of the farmer mode. */
+	private boolean welcoming;
+	private final Runnable bubbleOff = new Runnable() {
+		public void run() {
+			hideBubble();
+		}
+	};
 
 	/** The activity goes away: its robot stops watching the tutorials. */
 	void release() {
-		if (Tour.watch == myWatch) Tour.watch = null;
+		Tour.watchers.remove(myWatch);
 	}
 
 	Companion(Context ctx, FrameLayout parent, boolean dark, Host host) {
+		this(ctx, parent, dark, host, false);
+	}
+
+	/**
+	 * v3.031: a GUEST robot on the weather screens (Viorel 30.12): it shows only while a tutorial runs there, and at the welcome of the farmer
+	 * mode; no panel, no hints.
+	 */
+	static Companion guest(final android.app.Activity a, FrameLayout parent, boolean dark) {
+		return new Companion(a, parent, dark, new Host() {
+			public String screen() {
+				return "main";
+			}
+
+			public int tab() {
+				return 0;
+			}
+
+			public boolean f3() {
+				return false;
+			}
+
+			public long curParcel() {
+				return 0;
+			}
+
+			public List<Parcels.Parcel> parcels() {
+				return new ArrayList<Parcels.Parcel>();
+			}
+
+			public void goParcels() {
+			}
+
+			public void addParcel() {
+			}
+
+			public void work(int kind, Parcels.Parcel p) {
+			}
+
+			public void look(Parcels.Parcel p) {
+			}
+
+			public void edit(Parcels.Parcel p) {
+			}
+
+			public void backup() {
+			}
+
+			public void exit() {
+			}
+
+			public String updated(Parcels.Parcel p) {
+				return "";
+			}
+
+			public boolean keys() {
+				return false;
+			}
+
+			public void room(int bottomPx) {
+			}
+
+			public List<RectF> zones() {
+				Tour t = Tour.current;
+				return t != null && t.activity() == a && t.active() ? t.zones() : null;
+			}
+		}, true);
+	}
+
+	private final boolean guest;
+
+	private Companion(Context ctx, FrameLayout parent, boolean dark, Host host, boolean guest) {
+		this.guest = guest;
 		this.ctx = ctx;
 		this.host = host;
 		this.dark = dark;
@@ -138,9 +223,14 @@ final class Companion {
 		fx = sp.getFloat("cmpX", 1f); // the right edge, everywhere, until the farmer moves it
 		fy = sp.getFloat("cmpY", 0.72f);
 		layer = new Layer(ctx);
-		Tour.watch = myWatch = new Tour.Watch() {
+		myWatch = new Tour.Watch() {
 			public void started(Tour t) {
 				if (t.activity() != Companion.this.ctx) return;
+				if (guest) {
+					if (!on(Companion.this.ctx)) return;
+					layer.setVisibility(View.VISIBLE);
+					layer.bringToFront();
+				}
 				tourGone = false;
 				tourNoRoom = false;
 				close(); // the robot's panel does not stay open under a tutorial's card
@@ -148,16 +238,21 @@ final class Companion {
 			}
 
 			public void placed(Tour t) {
-				if (t.activity() == Companion.this.ctx) dodgeSoon();
+				if (t.activity() != Companion.this.ctx) return;
+				if (guest && visible()) layer.bringToFront(); // above the tutorial's dark
+				dodgeSoon();
 			}
 
 			public void ended(Tour t) {
 				if (t.activity() != Companion.this.ctx) return;
 				tourGone = false;
 				tourNoRoom = false;
+				hideBubble();
+				if (guest && !welcoming) layer.setVisibility(View.GONE);
 				dodgeSoon();
 			}
 		};
+		Tour.watchers.add(myWatch);
 		layer.setClipChildren(false);
 		panel = new LinearLayout(ctx) {
 			// the head and the foot (Got it, Stop the guide) keep their place; only the text between them scrolls
@@ -231,8 +326,17 @@ final class Companion {
 		panel.addView(foot, new LinearLayout.LayoutParams(-1, -2));
 		panel.setVisibility(View.GONE);
 		book = new Book(ctx);
+		bubble = text("", 15, ink, false); // not smaller than the tutorial card (14.5)
+		bubble.setLineSpacing(0, 1.1f);
+		bubbleBg = new BubbleBg(card, line, ink);
+		bubble.setBackground(bubbleBg);
+		bubble.setElevation(px(8));
+		bubble.setClickable(false); // touches go through it
+		bubble.setFocusable(false);
+		bubble.setVisibility(View.GONE);
 		layer.addView(panel);
 		layer.addView(book);
+		layer.addView(bubble);
 		parent.addView(layer, new FrameLayout.LayoutParams(-1, -1));
 		layer.setVisibility(View.GONE);
 	}
@@ -323,9 +427,14 @@ final class Companion {
 
 		/** The robot waves for 3 seconds when it appears (not again within 10 seconds; not at all when the phone has animations off). */
 		void wave() {
+			wave(false);
+		}
+
+		/** FORCE: for the greeting and the goodbye (the 10 seconds between two waves do not apply). */
+		void wave(boolean force) {
 			if (System.getProperty("companion.nowave") != null || waving != null) return;
 			long now = android.os.SystemClock.uptimeMillis();
-			if (waved != 0 && now - waved < 10000) return;
+			if (!force && waved != 0 && now - waved < 10000) return;
 			if (android.provider.Settings.Global.getFloat(getContext().getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f) return;
 			waved = now;
 			waving = android.animation.ValueAnimator.ofFloat(0f, 1f);
@@ -418,10 +527,14 @@ final class Companion {
 					save();
 				} else if (open) close();
 				else if (tourOn()) {
-					// in a tutorial the robot only gets out of the way; it is back with the next tutorial
-					tourGone = true;
-					applyBook();
-				} else openMenu();
+					// in a tutorial the robot says goodbye and gets out of the way; it is back with the next tutorial
+					bye(new Runnable() {
+						public void run() {
+							tourGone = true;
+							applyBook();
+						}
+					});
+				} else if (!guest) openMenu();
 				return true;
 			case MotionEvent.ACTION_CANCEL:
 				down = false;
@@ -526,6 +639,12 @@ final class Companion {
 
 		@Override
 		protected void onLayout(boolean ch, int l, int t, int r, int b) {
+			layoutMain(ch, l, t, r, b);
+			if (bubble.getVisibility() == View.VISIBLE && bubble.getMeasuredWidth() > 0)
+				bubble.layout(bubL, bubT, bubL + bubble.getMeasuredWidth(), bubT + bubble.getMeasuredHeight());
+		}
+
+		private void layoutMain(boolean ch, int l, int t, int r, int b) {
 			int w = r - l, h = b - t, bp = bookPx();
 			boolean turned = (w != lastW || h != lastH) && lastW != 0;
 			boolean unplaced = book.getX() == 0 && book.getY() == 0;
@@ -609,6 +728,189 @@ final class Companion {
 			panel.measure(MeasureSpec.makeMeasureSpec(bestW, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(bestH, MeasureSpec.EXACTLY));
 			panel.layout(bestX, bestY, bestX + bestW, bestY + bestH);
 		}
+	}
+
+	// --- the speech bubble (v3.031, Viorel 30.12) -----------------------------------------------------
+
+	/** The bubble's drawing: a rounded card with a small tail towards the robot (on its left or right edge). */
+	private final class BubbleBg extends android.graphics.drawable.Drawable {
+		private final Paint fill = new Paint(Paint.ANTI_ALIAS_FLAG), edge = new Paint(Paint.ANTI_ALIAS_FLAG);
+		private boolean tailRight;
+		private float tailY;
+
+		BubbleBg(int card, int line, int ink) {
+			fill.setColor(card);
+			edge.setColor(0xFF78AA8C);
+			edge.setStyle(Paint.Style.STROKE);
+			edge.setStrokeWidth(Math.max(2, px(1.2f)));
+		}
+
+		void tail(boolean right, float y) {
+			tailRight = right;
+			tailY = y;
+			invalidateSelf();
+		}
+
+		@Override
+		public void draw(Canvas c) {
+			int tw = px(9);
+			android.graphics.Rect b = getBounds();
+			RectF r = new RectF(b.left + (tailRight ? 0 : tw), b.top, b.right - (tailRight ? tw : 0), b.bottom);
+			c.drawRoundRect(r, px(12), px(12), fill);
+			c.drawRoundRect(r, px(12), px(12), edge);
+			float y = Math.max(r.top + px(14), Math.min(b.top + tailY, r.bottom - px(14)));
+			android.graphics.Path p = new android.graphics.Path();
+			float x0 = tailRight ? r.right : r.left, x1 = tailRight ? r.right + tw : r.left - tw;
+			p.moveTo(x0, y - tw);
+			p.lineTo(x1, y);
+			p.lineTo(x0, y + tw);
+			c.drawPath(p, fill);
+			Paint e = new Paint(edge);
+			c.drawLine(x0, y - tw, x1, y, e);
+			c.drawLine(x1, y, x0, y + tw, e);
+			Paint cover = new Paint(fill);
+			cover.setStrokeWidth(edge.getStrokeWidth() + 2);
+			c.drawLine(x0, y - tw + px(1), x0, y + tw - px(1), cover);
+		}
+
+		@Override
+		public void setAlpha(int a) {
+			fill.setAlpha(a);
+			edge.setAlpha(a);
+		}
+
+		@Override
+		public void setColorFilter(android.graphics.ColorFilter f) {
+		}
+
+		@Override
+		public int getOpacity() {
+			return android.graphics.PixelFormat.TRANSLUCENT;
+		}
+
+		@Override
+		public boolean getPadding(android.graphics.Rect out) {
+			int tw = px(9);
+			out.set(px(12) + (tailRight ? 0 : tw), px(10), px(12) + (tailRight ? tw : 0), px(10));
+			return true;
+		}
+	}
+
+	boolean saying() {
+		return saying;
+	}
+
+	/** Sets the bubble's text and puts it beside the robot where it touches nothing it must not; false when there is no such place. */
+	private boolean placeBubble(String text, boolean tour) {
+		if (!visible() || book.getVisibility() != View.VISIBLE || layer.getWidth() == 0) return false;
+		int W = layer.getWidth(), H = layer.getHeight(), bp = layer.bookPx(), pd = px(PAD_DP), air = px(6);
+		float ax = book.getX() + pd, ay = book.getY() + pd, aw = bp - 2 * pd;
+		boolean leftOfRobot = ax + aw / 2f > W / 2f;
+		int tailW = px(9);
+		int avail = leftOfRobot ? Math.round(ax) - air - tailW - px(10) : W - Math.round(ax + aw) - air - tailW - px(10);
+		int maxW = Math.min(px(230) + (scale() >= 1.5f ? px(30) : 0), avail);
+		if (maxW < px(130)) return false;
+		bubble.setText(text);
+		bubbleBg.tail(leftOfRobot, 0);
+		android.graphics.Rect pad = new android.graphics.Rect();
+		bubbleBg.getPadding(pad);
+		bubble.setPadding(pad.left, pad.top, pad.right, pad.bottom);
+		bubble.measure(View.MeasureSpec.makeMeasureSpec(maxW, View.MeasureSpec.AT_MOST), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+		int bw = bubble.getMeasuredWidth(), bh = bubble.getMeasuredHeight();
+		int x = leftOfRobot ? Math.round(ax) - air - bw : Math.round(ax + aw) + air;
+		List<Obs> obs = obstacles();
+		if (panel.getVisibility() == View.VISIBLE && panel.getWidth() > 0) obs.add(new Obs(panel.getLeft(), panel.getTop(), panel.getRight(), panel.getBottom(), 5000));
+		int cy = Math.round(ay + aw / 2f), top = layer.top(), bot = layer.bottom() - bh;
+		if (bot < top) return false;
+		int best = Integer.MIN_VALUE;
+		double bestD = Double.MAX_VALUE;
+		for (int y = top; y <= bot; y += px(6)) {
+			boolean ok = true;
+			for (Obs o : obs) {
+				boolean zone = o.w == 5000;
+				// in a tutorial only the card and the ring count (the page under the dark does not); outside one the buttons, fields and Save too
+				if (!(zone || (!tour && o.w >= 300))) continue;
+				if (overlap(x - (zone ? air : 0), y - (zone ? air : 0), x + bw + (zone ? air : 0), y + bh + (zone ? air : 0), o.l, o.t, o.r, o.b) > 0) {
+					ok = false;
+					break;
+				}
+			}
+			if (!ok) continue;
+			double d = Math.abs(y + bh / 2.0 - cy);
+			if (d < bestD) {
+				bestD = d;
+				best = y;
+			}
+		}
+		if (best == Integer.MIN_VALUE) return false;
+		bubL = x;
+		bubT = best;
+		bubbleBg.tail(leftOfRobot, cy - best);
+		bubble.measure(View.MeasureSpec.makeMeasureSpec(bw, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(bh, View.MeasureSpec.EXACTLY));
+		return true;
+	}
+
+	/** Says TEXT for MS milliseconds; WAVE: the robot waves meanwhile. False (nothing shown) when another bubble is showing or there is no place. */
+	boolean say(String text, boolean tour, long ms, boolean waveToo) {
+		if (saying || byeRunning && !waveToo) return false;
+		bubbleTour = tour;
+		if (!placeBubble(text, tour)) return false;
+		saying = true;
+		bubble.setAlpha(0f);
+		bubble.setVisibility(View.VISIBLE);
+		bubble.setContentDescription(text);
+		layer.requestLayout();
+		bubble.animate().alpha(1f).setDuration(150).start();
+		bubble.announceForAccessibility(text);
+		if (waveToo) book.wave(true);
+		layer.removeCallbacks(bubbleOff);
+		layer.postDelayed(bubbleOff, ms);
+		return true;
+	}
+
+	void hideBubble() {
+		layer.removeCallbacks(bubbleOff);
+		if (!saying) return;
+		saying = false;
+		bubble.animate().cancel();
+		bubble.animate().alpha(0f).setDuration(200).withEndAction(new Runnable() {
+			public void run() {
+				if (!saying) bubble.setVisibility(View.GONE);
+			}
+		}).start();
+	}
+
+	/** The goodbye: the bubble and the waving, then AFTER. A second touch meanwhile does nothing. */
+	private void bye(final Runnable after) {
+		if (byeRunning) return;
+		byeRunning = true;
+		layer.removeCallbacks(bubbleOff);
+		saying = false; // a hint on screen gives way
+		bubble.animate().cancel();
+		bubble.setVisibility(View.GONE);
+		boolean animated = System.getProperty("companion.nowave") == null && android.provider.Settings.Global.getFloat(ctx.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f) != 0f;
+		long ms = animated ? 3000 : 1800;
+		byeAfter = after;
+		if (!say(Tr.t("See you later!", "Ne revedem mai târziu!"), tourOn(), ms, true)) {
+			byeEnds(after);
+			return;
+		}
+		layer.postDelayed(byeEnd, ms + 20);
+	}
+
+	private Runnable byeAfter;
+	private final Runnable byeEnd = new Runnable() {
+		public void run() {
+			byeEnds(byeAfter);
+		}
+	};
+
+	private void byeEnds(Runnable after) {
+		layer.removeCallbacks(byeEnd);
+		hideBubble();
+		byeRunning = false;
+		byeAfter = null;
+		if (after != null) after.run();
 	}
 
 	// --- what is under the companion ----------------------------------------------------------------
@@ -910,6 +1212,44 @@ final class Companion {
 			applyBook();
 		}
 		if (panel.getVisibility() == View.VISIBLE) layer.requestLayout();
+		else if (saying) {
+			// the robot moved (a rotation, the next step): the bubble follows or goes
+			if (!placeBubble(bubble.getText().toString(), bubbleTour)) hideBubble();
+			else layer.requestLayout();
+		}
+		greetNow();
+	}
+
+	/** The greeting of a tutorial: at the first step where the robot has room (once for each tutorial). */
+	private void greetNow() {
+		Tour t = Tour.current;
+		if (!tourOn() || tourNoRoom || tourGone || byeRunning || saying || isOpen() || book.getVisibility() != View.VISIBLE || greeted == t) return;
+		if (say(Tr.t("Hi! The tutorial shows you what you can do.", "Bună! Tutorialul îți arată ce poți face."), true, 4500, true)) greeted = t;
+	}
+
+	/**
+	 * The welcome when the farmer mode starts (the guest robot on the weather screen): the robot appears, waves, says the good wish, and
+	 * after a few seconds goes away. Not in a tutorial, not when the guide is off, never two bubbles at once.
+	 */
+	void welcome() {
+		if (!guest || !on(ctx) || tourOn() || welcoming || saying) return;
+		welcoming = true;
+		layer.setVisibility(View.VISIBLE);
+		layer.bringToFront();
+		book.setVisibility(View.VISIBLE);
+		layer.postDelayed(new Runnable() {
+			public void run() {
+				dodge();
+				boolean ok = say(Tr.t("Welcome! Good luck with the harvest!", "Bine ai venit! Mult succes cu recolta!"), false, 4500, true);
+				layer.postDelayed(new Runnable() {
+					public void run() {
+						welcoming = false;
+						hideBubble();
+						if (!tourOn()) layer.setVisibility(View.GONE);
+					}
+				}, ok ? 5600 : 600);
+			}
+		}, 300);
 	}
 
 	/** The pages' bars and the keyboard: the layer follows the root's padding. */
@@ -938,7 +1278,23 @@ final class Companion {
 		} else {
 			if (host.keys() && open) close();
 			dodgeSoon();
+			String sc = host.screen();
+			if ("farm3".equals(sc) && host.tab() == 0)
+				hintOnce("today", Tr.t("Touch \"%1\" to add a work.", "Atinge „%1” ca să adaugi o lucrare.").replace("%1", Tr.t("Note", "Notează")), 1100);
+			else if ("stats".equals(sc) && !host.f3()) hintOnce("stats", Tr.t("Touch a tab to see another part.", "Atinge o filă ca să vezi altă parte."), 1100);
 		}
+	}
+
+	/** A short hint, once for each place, never in a tutorial, never over the panel or another bubble (Viorel 30.12). */
+	private void hintOnce(final String id, final String text, long delay) {
+		if (guest) return;
+		if (Fetcher.prefs(ctx).getBoolean("cmpHint_" + id, false)) return;
+		layer.postDelayed(new Runnable() {
+			public void run() {
+				if (!visible() || tourOn() || isOpen() || saying || byeRunning || book.getVisibility() != View.VISIBLE) return;
+				if (say(text, false, 4500, false)) Fetcher.prefs(ctx).edit().putBoolean("cmpHint_" + id, true).apply();
+			}
+		}, delay);
 	}
 
 	/** For the tests and the first start: the book at the place FX, FY (0..1 of the free space). */
@@ -1081,8 +1437,12 @@ final class Companion {
 				set(ctx, false);
 				waiting = false;
 				close();
-				layer.setVisibility(View.GONE);
 				applyRoom(0);
+				bye(new Runnable() {
+					public void run() {
+						layer.setVisibility(View.GONE);
+					}
+				});
 				Log.i(ctx, "GHID", "oprit de fermier (se repornește din Setări)");
 			}
 		});
@@ -1225,7 +1585,9 @@ final class Companion {
 		into = row;
 		option(Tr.t("Got it", "Am înțeles"), new Runnable() {
 			public void run() {
+				boolean lit = hintMarks.length > 0;
 				close();
+				if (lit) hintOnce("fields", Tr.t("Touch a lit field to fill it in.", "Atinge un câmp luminat ca să-l completezi."), 900);
 			}
 		});
 		stopOption();
