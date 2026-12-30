@@ -201,7 +201,7 @@ final class Farm3Page {
 			return new String[] { Tr.t("History", "Istoric"), p != null ? p.name + " · " + Tr.t("seasons", "sezoane") : Tr.t("seasons", "sezoane") };
 		default:
 			int n = tasks().size();
-			return new String[] { Tr.t("Today", "Azi"), date + " · " + (n == 0 ? Tr.t("nothing to do", "nimic de făcut") : Tr.t("%n to do", "%n de făcut").replace("%n", "" + n)) };
+			return new String[] { Tr.t("Today", "Azi"), date + " · " + (n == 0 ? Tr.t("nothing to do", "nimic de făcut") : Tr.t("%n to do", "%n de făcut").replace("%n", "" + n).replace(' ', '\u00a0')) };
 		}
 	}
 
@@ -218,8 +218,8 @@ final class Farm3Page {
 		TextView h = k.line(title, 22, k.ink, true);
 		if (android.os.Build.VERSION.SDK_INT >= 28) h.setAccessibilityHeading(true);
 		t.addView(h);
+		// v3.030.01: on as many rows as it needs (with large text the count of tasks was cut)
 		TextView s = k.text(sub, 13, k.dim, false);
-		s.setMaxLines(2);
 		t.addView(s);
 		LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, -2, 1);
 		tl.leftMargin = k.px(4);

@@ -1304,7 +1304,7 @@ final class StatsPage {
 		box.addView(pair(Tr.t("Last year", "Anul trecut"), Double.isNaN(l1) ? "–" : Math.round(l1) + " °C·" + Tr.t("days", "zile"), dim), wide(6));
 		if (!Double.isNaN(s1) && !Double.isNaN(s0)) box.addView(pair(Tr.t("Gained that day", "Câștigat în ziua aceea"), "+" + Math.round(s1 - s0), ink), wide(6));
 		if (!Double.isNaN(s1)) {
-			int st = Agro.stage(crop.type, s1, mat());
+			int st = Agro.stage(crop.type, stageSum(date, s1), mat());
 			String[] nm = Agro.stageNames(crop.type);
 			if (st >= 0 && st < nm.length) box.addView(pair(Tr.t("Stage", "Stadiu"), nm[st], ink), wide(6));
 		}
@@ -1874,6 +1874,12 @@ final class StatsPage {
 
 	// --- Season ---------------------------------------------------------------------------------
 
+	/** The degree-days the stage on DATE is read from: every day since the season's start, else KNOWN. */
+	double stageSum(String date, double known) {
+		double f = ro.meteoalarm.android.core.Crops.sumFilled(crop, seasonStart, date, days, p.lat);
+		return Double.isNaN(f) ? known : Double.isNaN(known) ? f : Math.max(f, known);
+	}
+
 	private void season(LinearLayout body) {
 		if (crop != null && crop.noGdd()) {
 			// v3.030: no degree-day thresholds for oats that a source confirms
@@ -1920,7 +1926,9 @@ final class StatsPage {
 			if (at >= 0) adv = xt - at;
 		}
 		final double[] g = Agro.stageGdd(crop.type, mat());
-		final int st = Agro.stage(crop.type, Double.isNaN(sumT) ? 0 : sumT, mat());
+		// v3.030.01: the stage counts the days not kept too, as the parcels' list and the harvest estimate do
+		final double sumS = stageSum(today, sumT);
+		final int st = Agro.stage(crop.type, Double.isNaN(sumS) ? 0 : sumS, mat());
 		final int next = st + 1 < g.length ? st + 1 : -1;
 
 		LinearLayout c = card();
@@ -2142,7 +2150,9 @@ final class StatsPage {
 				}
 				if (!Double.isNaN(b14)) s14 = b14 - (Double.isNaN(a14) ? 0 : a14);
 				double perDay = n14 > 0 ? s14 / n14 : 0, endSum = now.get(now.size() - 1)[1];
-				int left = perDay < 0.3 ? -1 : (int) Math.ceil((g[next] - endSum) / perDay);
+				// what the days not kept add (0 with the whole season known)
+				double gap = Double.isNaN(sumS) || Double.isNaN(sumT) ? 0 : sumS - sumT;
+				int left = perDay < 0.3 ? -1 : (int) Math.max(0, Math.ceil((g[next] - endSum - gap) / perDay));
 				if (left >= 0 && left < 200) when = dayMonth(Agro.plus(seasonStart, (int) now.get(now.size() - 1)[0] + left));
 			}
 			est = names[next] + Tr.t(" starts at ≈ ", " începe la ≈ ") + Math.round(g[next]) + " GDD, "

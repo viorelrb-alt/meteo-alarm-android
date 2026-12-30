@@ -359,7 +359,7 @@ final class CropUi {
 		String until = CropStore.phiUntil(a, p.id, st.split() ? String.valueOf(s.code) : "", today);
 		TextView warn = until.length() > 0 ? phiLine(until) : null;
 		if (c != null && s.sow.length() == 10 && s.sow.compareTo(today) <= 0) {
-			double sum = Crops.sum(c, s.sow, today, days);
+			double sum = Crops.sumFilled(c, s.sow, today, days, p.lat);
 			final int[] stg = Crops.stage(s, sum);
 			String[] names = Agro.stageNames(c.type);
 			String est = Crops.harvestEst(c, s.sow, today, days, p.lat, s.mat);
@@ -1038,7 +1038,7 @@ final class CropUi {
 		sheet = k.new Sheet(root, "eye", Tr.t("Phase · ", "Faza · ") + code + cr.name());
 		LinearLayout c = k.col();
 		Agro.Days days = CropStore.days(a, p.id);
-		double sum = Crops.sum(cr, s.sow, today(), days), total = Crops.total(cr.type, s.mat);
+		double sum = Crops.sumFilled(cr, s.sow, today(), days, p.lat), total = Crops.total(cr.type, s.mat);
 		int est = Double.isNaN(sum) ? -1 : Agro.stage(cr.type, sum, s.mat);
 		final String[] names = Agro.stageNames(cr.type);
 		c.addView(k.text(Tr.t("Estimated: ", "Estimată: ") + (est >= 0 ? names[est].toLowerCase(loc()) : Tr.t("before emergence", "înainte de răsărire"))

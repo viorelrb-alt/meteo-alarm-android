@@ -694,6 +694,38 @@ public final class Crops {
 	}
 
 	/**
+	 * The degree-days from SOW to TODAY with no day left out: a known day's, else the typical one of its month, as
+	 * {@link #harvestEst} counts them. v3.030.01: the stage shown comes from this, so it agrees with the harvest
+	 * estimate also when the season's weather is only partly kept. NaN: nothing to count.
+	 */
+	public static double sumFilled(Agro.Crop c, String sow, String today, Agro.Days days, double lat) {
+		if (c == null || c.noGdd() || sow.length() != 10 || today.compareTo(sow) < 0) return Double.NaN;
+		double[][] own = monthMeans(days, today);
+		double s = 0;
+		String d = sow;
+		for (int k = 0; k < 800 && d.compareTo(today) <= 0; k++) {
+			s += dayDegrees(c, d, today, days, lat, own);
+			d = Agro.plus(d, 1);
+		}
+		return s;
+	}
+
+	/** Day D's degree-days: the known ones up to TODAY, else from the month's means (the parcel's own, else the plain's). */
+	private static double dayDegrees(Agro.Crop c, String d, String today, Agro.Days days, double lat, double[][] own) {
+		if (days != null && d.compareTo(today) <= 0) {
+			int i = days.index(d);
+			if (i >= 0) {
+				double g = Agro.gdd(days.v.get(i)[0], days.v.get(i)[1], c.base, c.cap);
+				if (!Double.isNaN(g)) return g;
+			}
+		}
+		int m = Integer.parseInt(d.substring(5, 7)) - 1;
+		if (own[m] != null) return Agro.gdd(own[m][0], own[m][1], c.base, c.cap);
+		double shift = Double.isNaN(lat) ? 0 : -(lat - 45) * 0.6;
+		return Agro.gdd(NORM_MAX[m] + shift, NORM_MIN[m] + shift, c.base, c.cap);
+	}
+
+	/**
 	 * The date the crop reaches its last stage: the known days' degree-days, then the typical
 	 * months' (the parcel's own means where DAYS has enough of that month, else the plain's, shifted by
 	 * LAT: 0.6 °C less per degree north of 45°); "" when unknown.
@@ -708,18 +740,8 @@ public final class Crops {
 		double need = total(c.type, mat), s = 0;
 		double[][] own = monthMeans(days, today);
 		String d = sow;
-		double shift = Double.isNaN(lat) ? 0 : -(lat - 45) * 0.6;
 		for (int k = 0; k < 800; k++) {
-			double g = Double.NaN;
-			if (days != null && d.compareTo(today) <= 0) {
-				int i = days.index(d);
-				if (i >= 0) g = Agro.gdd(days.v.get(i)[0], days.v.get(i)[1], c.base, c.cap);
-			}
-			if (Double.isNaN(g)) {
-				int m = Integer.parseInt(d.substring(5, 7)) - 1;
-				g = own[m] != null ? Agro.gdd(own[m][0], own[m][1], c.base, c.cap) : Agro.gdd(NORM_MAX[m] + shift, NORM_MIN[m] + shift, c.base, c.cap);
-			}
-			s += g;
+			s += dayDegrees(c, d, today, days, lat, own);
 			if (s >= need) return d;
 			d = Agro.plus(d, 1);
 		}

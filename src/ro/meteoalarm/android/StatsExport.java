@@ -116,7 +116,8 @@ final class StatsExport {
 			double gs = now.isEmpty() ? Double.NaN : now.get(now.size() - 1)[1], gl = last.isEmpty() ? Double.NaN : last.get(last.size() - 1)[1];
 			out.add(new String[] { Tr.t("GDD since ", "GDD de la ") + s.dayMonth(s.seasonStart), Double.isNaN(gs) ? "–" : Math.round(gs) + " °C·" + Tr.t("days", "zile") });
 			out.add(new String[] { Tr.t("Last year on the same date", "Anul trecut la aceeași dată"), Double.isNaN(gl) ? "–" : String.valueOf(Math.round(gl)) });
-			int st = Agro.stage(s.crop.type, Double.isNaN(gs) ? 0 : gs, s.mat());
+			double sg = s.stageSum(s.today, gs);
+			int st = Agro.stage(s.crop.type, Double.isNaN(sg) ? 0 : sg, s.mat());
 			out.add(new String[] { Tr.t("Estimated stage", "Stadiul estimat"), st < 0 ? "–" : Agro.stageNames(s.crop.type)[st] });
 		}
 
