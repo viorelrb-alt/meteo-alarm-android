@@ -84,6 +84,11 @@ final class ParcelList {
 
 	/** True when back was used here (leaving the ticking). */
 	boolean back() {
+		// v3.030.04: "Back" with the finger still on a card gives the card its place back; the ticking stays
+		if (dragRow != null) {
+			dragRow.cancelDrag();
+			return true;
+		}
 		if (!select) return false;
 		select = false;
 		ticked.clear();
@@ -146,6 +151,21 @@ final class ParcelList {
 
 	/** v2.328 (Viorel 24.12): the page stays where it is when a parcel is ticked. */
 	private ScrollView listSv;
+	private Row dragRow;
+
+	/** v3.030.04: the list scrolls by itself when the dragged card's finger is near its top or bottom edge. */
+	private int edgeScroll(float rawY, Row r) {
+		if (listSv == null) return 0;
+		int[] at = new int[2];
+		listSv.getLocationOnScreen(at);
+		int zone = k.px(72), step = k.px(14), d = 0;
+		if (rawY < at[1] + zone) d = -step;
+		else if (rawY > at[1] + listSv.getHeight() - zone) d = step;
+		if (d == 0) return 0;
+		int before = listSv.getScrollY();
+		listSv.scrollBy(0, d);
+		return listSv.getScrollY() - before;
+	}
 
 	void show() {
 		final int keepY = listSv != null && listSv.isAttachedToWindow() ? listSv.getScrollY() : -1;
@@ -482,9 +502,7 @@ final class ParcelList {
 		if (from == to || to < 0 || to >= list.size()) return;
 		Parcels.Parcel p = list.remove(from);
 		list.add(to, p);
-		View v = rows.getChildAt(from + rows.lead);
-		rows.removeViewAt(from + rows.lead);
-		rows.addView(v, to + rows.lead);
+		rows.reorder(from + rows.lead, to + rows.lead);
 		for (int i = rows.lead; i < rows.getChildCount(); i++) {
 			Row r = (Row) rows.getChildAt(i);
 			r.idx = i - rows.lead;
@@ -622,6 +640,20 @@ final class ParcelList {
 		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
 		private float dragY, startTop, dragX, startX;
 		private boolean dragging;
+		private int from0 = -1;
+		private boolean cancelled;
+
+		/** v3.030.04: the drag is called off (Back with the finger down): the card returns, nothing is saved. */
+		void cancelDrag() {
+			if (!dragging) return;
+			dragging = false;
+			dragRow = null;
+			cancelled = true;
+			if (from0 >= 0 && from0 < list.size() && from0 != idx) move(idx, from0);
+			animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
+			if (Build.VERSION.SDK_INT >= 21) setElevation(0);
+			invalidate();
+		}
 		/** The "Have you harvested?" pill's place (for the tap). */
 		private final RectF duePill = new RectF();
 
@@ -887,10 +919,17 @@ final class ParcelList {
 				}
 				return super.onTouchEvent(e);
 			}
+			if (cancelled) { // the rest of a called-off drag is swallowed until the finger is lifted
+				int a = e.getActionMasked();
+				if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) cancelled = false;
+				return true;
+			}
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
 				if (!onHandle(e.getX())) return super.onTouchEvent(e);
 				dragging = true;
+				dragRow = this;
+				from0 = idx;
 				dragY = e.getRawY();
 				dragX = e.getRawX();
 				startTop = 0;
@@ -921,20 +960,34 @@ final class ParcelList {
 				float dy = e.getRawY() - dragY + startTop;
 				setTranslationY(dy);
 				float step = getHeight() + k.px(12);
-				if (dy < -step / 2 && idx > 0) {
+				// v3.030.04 (Viorel 30.12): as long as the finger is down, the card passes over as many places as it goes
+				while (dy < -step / 2 && idx > 0) {
 					move(idx, idx - 1);
 					startTop += step;
-					setTranslationY(e.getRawY() - dragY + startTop);
-				} else if (dy > step / 2 && idx < list.size() - 1) {
+					dy = e.getRawY() - dragY + startTop;
+				}
+				while (dy > step / 2 && idx < list.size() - 1) {
 					move(idx, idx + 1);
 					startTop -= step;
-					setTranslationY(e.getRawY() - dragY + startTop);
+					dy = e.getRawY() - dragY + startTop;
 				}
+				setTranslationY(dy);
+				startTop += edgeScroll(e.getRawY(), this);
+				setTranslationY(e.getRawY() - dragY + startTop);
 				return true;
 			case MotionEvent.ACTION_UP:
 			case MotionEvent.ACTION_CANCEL:
 				if (!dragging) return super.onTouchEvent(e);
 				dragging = false;
+				dragRow = null;
+				if (e.getActionMasked() == MotionEvent.ACTION_CANCEL && from0 >= 0 && from0 < list.size() && from0 != idx) {
+					// v3.030.04: a cancelled touch gives the card back its old place, nothing is saved
+					move(idx, from0);
+					animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
+					if (Build.VERSION.SDK_INT >= 21) setElevation(0);
+					invalidate();
+					return true;
+				}
 				animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(Motion.off(act) ? 0 : 150).start();
 				if (Build.VERSION.SDK_INT >= 21) setElevation(0);
 				saveOrder();

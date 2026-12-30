@@ -510,12 +510,7 @@ final class UiKit {
 			body.setPadding(px(18), px(10), px(18), px(18));
 			body.setClickable(true);
 			scrim.setTag(this);
-			View grip = new View(a);
-			grip.setBackground(round(edge, px(3), 0));
-			LinearLayout.LayoutParams gl = new LinearLayout.LayoutParams(px(40), px(5));
-			gl.gravity = Gravity.CENTER_HORIZONTAL;
-			gl.bottomMargin = px(8);
-			body.addView(grip, gl);
+			// v3.030.04 (Viorel 30.12): no grip line: the window has its \u2715
 			LinearLayout top = row();
 			if (icon != null) {
 				IconView iv = new IconView(icon, accent);
@@ -591,7 +586,6 @@ final class UiKit {
 
 		/** v3.030.02: the title row on top, the content scrolling under it, the (?) floating over its bottom right. */
 		private View whole(ScrollView sv) {
-			body.removeViewAt(0); // the grip line
 			body.removeView(head);
 			if (question != null) head.removeView(question);
 			body.setBackground(null);
@@ -732,7 +726,6 @@ final class UiKit {
 				return new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
 			}
 			body.setPadding(px(18), px(low ? 6 : 10), px(18), px(18));
-			((LinearLayout.LayoutParams) body.getChildAt(0).getLayoutParams()).bottomMargin = px(low ? 2 : 8);
 			((LinearLayout.LayoutParams) head.getLayoutParams()).bottomMargin = px(low ? 4 : 10);
 			arrange();
 			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(dm.widthPixels - px(32), px(1100)) : Math.min(dm.widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);

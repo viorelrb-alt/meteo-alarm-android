@@ -436,6 +436,23 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		startDemo();
 	}
 
+	private boolean leaving;
+
+	/** v3.030.04 (Viorel 30.12): when the farmer's page is the only one left (the app's main page closed itself
+	 *  while the screen was off), "Back" opens the main page instead of dropping out of the app. */
+	@Override
+	public void finish() {
+		if (!leaving && isTaskRoot()) {
+			leaving = true;
+			try {
+				startActivity(new android.content.Intent(this, MainActivity.class).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK));
+			} catch (RuntimeException e) {
+				Log3.i(this, "FERMIER", "pagina principală nu s-a deschis: " + e);
+			}
+		}
+		super.finish();
+	}
+
 	@Override
 	public void onBackPressed() {
 		if (stats != null && stats.touring()) {

@@ -60,10 +60,11 @@ final class DataPorter {
 				if (shareData()) copySent();
 			}
 
-			/** v3.030.02 (Viorel 30.12): the phone's own "Save" window: the folder first (Drive too), then Save. */
+			/** v3.030.04 (Viorel 30.12): straight into the Google Drive app (its window: folder, then Save); without Drive, the Send menu. */
 			public void drive() {
-				Log.i(a, "EXPORT", "export în Google Drive: fereastra de salvare");
-				save();
+				Log.i(a, "EXPORT", "export în Google Drive: aplicația Drive");
+				exportSel = ParcelCopy.chosen();
+				if (shareData("com.google.android.apps.docs")) copySent();
 			}
 
 			public void restore(java.io.File copy) {
@@ -177,6 +178,11 @@ final class DataPorter {
 
 	/** The file through the phone's share menu: WhatsApp, e-mail, Google Drive, Bluetooth… */
 	private boolean shareData() {
+		return shareData(null);
+	}
+
+	/** PKG not null: only that app (Google Drive); when it is not there, the Send menu as for everybody. */
+	private boolean shareData(String pkg) {
 		java.io.File f = Backup.exportFile(a, exportSel);
 		if (f == null) { toast(Tr.t("Could not save", "Nu s-a putut salva")); return false; }
 		Log.i(a, "EXPORT", "trimis " + f.getName() + " " + f.length() + " B");
@@ -188,6 +194,15 @@ final class DataPorter {
 				.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
 		send.setClipData(android.content.ClipData.newRawUri(f.getName(), u));
 		try {
+			if (pkg != null) {
+				try {
+					a.startActivity(new Intent(send).setPackage(pkg));
+					return true;
+				} catch (android.content.ActivityNotFoundException none) {
+					Log.i(a, "EXPORT", "Google Drive nu e pe telefon: meniul Trimite");
+					toast(Tr.t("Google Drive is not on this phone: choose where to send it", "Google Drive nu e pe telefon: alege unde trimiți"));
+				}
+			}
 			a.startActivity(Intent.createChooser(send, Tr.t("Share", "Trimite")));
 			return true;
 		} catch (Exception e) {

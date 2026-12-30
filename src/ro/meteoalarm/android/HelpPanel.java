@@ -111,6 +111,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		LinearLayout.LayoutParams hp = new LinearLayout.LayoutParams((int) (40 * dp), (int) (4 * dp));
 		hp.gravity = Gravity.CENTER_HORIZONTAL;
 		hp.topMargin = (int) (10 * dp);
+		handle.setVisibility(GONE); // v3.030.04 (Viorel 30.12): no grip line, the window has its ✕
 		col.addView(handle, hp);
 		top.setPadding(pad, (int) (6 * dp), pad, (int) (12 * dp));
 		col.addView(top);
@@ -365,7 +366,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		LayoutParams cl = (LayoutParams) panel.getLayoutParams();
 		cl.leftMargin = cl.rightMargin = cl.topMargin = cl.bottomMargin = on ? 0 : (int) (14 * dp);
 		panel.setLayoutParams(cl);
-		handle.setVisibility(on ? GONE : VISIBLE);
+		handle.setVisibility(GONE); // v3.030.04 (Viorel 30.12): no grip line
 		// the back arrow before the title; a window's X after the buttons
 		top.removeView(close);
 		top.addView(close, on ? 0 : top.getChildCount());

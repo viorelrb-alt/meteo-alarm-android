@@ -302,8 +302,8 @@ final class ParcelCopy {
 				host.drive();
 			}
 		}), k.lp(-2, -2, 8));
-		c.addView(k.text(Tr.t("In the window that opens: ☰, Drive, choose or make the folder, then Save.",
-				"În fereastra care se deschide: ☰, Drive, alegi sau creezi folderul, apoi Salvează."), 13, k.dim, false), k.lp(-1, -2, 4));
+		c.addView(k.text(Tr.t("The Google Drive app opens: choose or make the folder, then Save.",
+				"Se deschide aplicația Google Drive: alegi sau creezi folderul, apoi Salvează."), 13, k.dim, false), k.lp(-1, -2, 4));
 		c.addView(button(k, Tr.t("Send a copy", "Trimite o copie"), false, new Runnable() {
 			public void run() {
 				host.share();

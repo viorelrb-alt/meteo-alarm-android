@@ -88,6 +88,7 @@ final class BottomSheet extends FrameLayout implements Glass.Local {
 		hp.gravity = Gravity.CENTER_HORIZONTAL;
 		hp.bottomMargin = (int) (14 * dp);
 		handle.setTag("handle");
+		handle.setVisibility(View.GONE); // v3.030.04 (Viorel 30.12): no grip line, the window has its ✕
 		sheet.addView(handle, hp);
 		title = new TextView(c);
 		title.setTextSize(20);
