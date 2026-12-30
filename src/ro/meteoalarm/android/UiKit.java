@@ -514,7 +514,15 @@ final class UiKit {
 
 	/** Arranges again the windows open over ROOT. */
 	static void turnAll(ViewGroup root) {
-		for (int i = 0; i < root.getChildCount(); i++) if (root.getChildAt(i).getTag() instanceof Turn) ((Turn) root.getChildAt(i).getTag()).turned();
+		turnAll(root, 0);
+	}
+
+	private static void turnAll(ViewGroup root, int depth) {
+		for (int i = 0; i < root.getChildCount(); i++) {
+			View c = root.getChildAt(i);
+			if (c.getTag() instanceof Turn) ((Turn) c.getTag()).turned();
+			else if (c instanceof ViewGroup && depth < 3) turnAll((ViewGroup) c, depth + 1); // an activity's own root under the content
+		}
 	}
 
 	final class Sheet implements Turn {
@@ -636,7 +644,8 @@ final class UiKit {
 						public void prepare(Tour.Step st, Runnable ready) {
 							// v3.030.06: the floating buttons and the (?) do not cover the zone a step lights; only the step
 							// that explains Save shows them
-							floaters("save".equals(st.mark));
+							floaters(st.mark);
+							lift(st.mark);
 							ready.run();
 						}
 
@@ -645,7 +654,8 @@ final class UiKit {
 						}
 
 						public void ended() {
-							floaters(true);
+							floaters(null);
+							unlift();
 							giveRoom();
 						}
 					});
@@ -912,11 +922,69 @@ final class UiKit {
 			});
 		}
 
-		/** Shows or hides (keeping the room) the buttons floating at the bottom and the (?) while a tour runs. */
-		private void floaters(boolean on) {
-			int v = on ? View.VISIBLE : View.INVISIBLE;
-			if (dock != null && bottom != null && bottom.getParent() == dock) bottom.setVisibility(v);
-			if (about != null) about.setVisibility(v);
+		/**
+		 * Upright on a phone the card takes the lower half: a tall zone is brought up so its top is at the top of the
+		 * window's scroll and the card does not hide the part that matters (v3.030.06).
+		 */
+		private void lift(String mark) {
+			if (mark == null || mark.length() == 0 || Tour.besideW() > 0 || a.getResources().getConfiguration().screenWidthDp >= 600) return;
+			View z = Tour.find(scrim, mark);
+			if (z == null || !z.isShown()) return;
+			android.widget.ScrollView sv = null;
+			for (android.view.ViewParent p = z.getParent(); p != null && sv == null; p = p.getParent()) if (p instanceof android.widget.ScrollView) sv = (android.widget.ScrollView) p;
+			if (sv == null) return;
+			// room under the content, so that even the last zone can come up under the title
+			final View child = sv.getChildAt(0);
+			if (child != null) {
+				if (lifted == null) {
+					lifted = child;
+					liftedPad = child.getPaddingBottom();
+				}
+				int want = liftedPad + a.getResources().getDisplayMetrics().heightPixels / 2;
+				if (child.getPaddingBottom() != want) child.setPadding(child.getPaddingLeft(), child.getPaddingTop(), child.getPaddingRight(), want);
+			}
+			final android.widget.ScrollView s2 = sv;
+			final View z2 = z;
+			Runnable go = new Runnable() {
+				public void run() {
+					int[] zl = new int[2], sl = new int[2];
+					z2.getLocationInWindow(zl);
+					s2.getLocationInWindow(sl);
+					s2.scrollTo(0, Math.max(0, s2.getScrollY() + (zl[1] - sl[1]) - px(8)));
+				}
+			};
+			s2.post(go);
+			s2.postDelayed(go, 80);
+		}
+
+		private View lifted;
+		private int liftedPad;
+
+		private void unlift() {
+			if (lifted != null) lifted.setPadding(lifted.getPaddingLeft(), lifted.getPaddingTop(), lifted.getPaddingRight(), liftedPad);
+			lifted = null;
+		}
+
+		/** What floats over the end of the window while a tour runs (a probe reads it): the buttons, the footer, the (?). */
+		final List<View> floating = new java.util.ArrayList<View>();
+
+		private boolean inside(View z, View parent) {
+			for (View v = z; v != null; v = v.getParent() instanceof View ? (View) v.getParent() : null) if (v == parent) return true;
+			return false;
+		}
+
+		/**
+		 * The buttons floating at the bottom, the footer and the (?) are hidden (keeping the room) while a step lights a zone,
+		 * except the one that holds the zone (MARK; null: the tour is over, all show).
+		 */
+		private void floaters(String mark) {
+			View z = mark == null || mark.length() == 0 ? null : Tour.find(scrim, mark);
+			floating.clear();
+			if (dock != null && bottom != null && bottom.getParent() == dock) floating.add(bottom);
+			if (dock != null && footer != null && footer.getParent() == dock) floating.add(footer);
+			if (about != null) floating.add(about);
+			Tour.floatsProbe = floating;
+			for (View f : floating) f.setVisibility(mark == null || (z != null && inside(z, f)) ? View.VISIBLE : View.INVISIBLE);
 		}
 
 		/** The tour is over: the window has its width again (v3.030.06). */

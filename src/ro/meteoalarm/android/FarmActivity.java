@@ -4007,7 +4007,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		final FrameLayout scrim = new FrameLayout(this);
 		scrim.setBackgroundColor(0x33000000);
 		scrim.setClickable(true);
-		LinearLayout win = column();
+		final LinearLayout win = column();
 		win.setBackground(Glass.pill(Glass.alpha(page, 0.97f), Glass.edge(dark), px(22), dp));
 		win.setElevation(px(8));
 		win.setPadding(px(18), px(14), px(18), px(16));
@@ -4065,6 +4065,14 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		win.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, Math.min(maxH, list.getMeasuredHeight() + px(4))));
 		int w = Math.min(px(tab ? 460 : 380), getResources().getDisplayMetrics().widthPixels - px(32));
 		scrim.addView(win, new FrameLayout.LayoutParams(w, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER));
+		// v3.030.06: sideways on a phone, while a tour runs the window keeps to the left column
+		final int wide = w;
+		scrim.setTag(new UiKit.Turn() {
+			public void turned() {
+				boolean b = Tour.besideW() > 0;
+				win.setLayoutParams(new FrameLayout.LayoutParams(b ? Math.min(wide, Tour.besideW() - px(8)) : wide, ViewGroup.LayoutParams.WRAP_CONTENT, b ? Gravity.CENTER_VERTICAL | Gravity.LEFT : Gravity.CENTER));
+			}
+		});
 		View.OnClickListener close = new View.OnClickListener() {
 			public void onClick(View v) {
 				root.removeView(scrim);

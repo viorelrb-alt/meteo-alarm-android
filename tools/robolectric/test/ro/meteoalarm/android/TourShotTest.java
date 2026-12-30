@@ -179,6 +179,65 @@ public class TourShotTest {
 	}
 
 	/** Opens the window's tour and goes through every step: a shot of each, and the card is on the screen. */
+	private int covered, coverFails, tall;
+
+	/** The lit zone is not under the card, a floating button or the (?) (v3.030.06: asked by the coordinator). */
+	private void probeCover(String name, int step) throws Exception {
+		ro.meteoalarm.android.Tour t = ro.meteoalarm.android.Tour.current;
+		if (t == null) return;
+		android.graphics.RectF z = t.zoneTrue;
+		if (z == null) return;
+		covered++;
+		if (name.equals("bin")) System.out.println("DBG bin beside=" + ro.meteoalarm.android.Tour.besideW() + " zone=" + z + " card=" + t.cardRect());
+		android.graphics.RectF c = t.cardRect();
+		float za = Math.max(1, z.width() * z.height());
+		if (c != null) {
+			android.graphics.RectF in = new android.graphics.RectF(z);
+			if (in.intersect(c) && in.width() * in.height() > 0.05f * za) {
+				// the room the card leaves above or under it, or beside it (a phone sideways)
+				float H = root().getHeight(), W = root().getWidth();
+				float room = Math.max(Math.max(c.top, H - c.bottom), Math.max(c.left, W - c.right) > 0.3f * W && c.height() < H * 0.95f ? 0 : 0);
+				boolean beside = c.width() < W * 0.6f && Math.max(c.left, W - c.right) > 0.35f * W;
+				float roomH = beside ? H : room, roomW = beside ? Math.max(c.left, W - c.right) : W;
+				boolean together = beside ? z.width() + c.width() + 12 > W - 40 : z.height() + c.height() + 12 > H - 120;
+				if (together || z.height() > roomH - 8 || z.width() > roomW - 8) {
+					if (t.zoneShown != null && t.zoneShown.top - z.top > 12) {
+						coverFails++;
+						System.out.println("COVER " + name + " step " + step + ": the zone is too big for the room and its top is not the part shown");
+					}
+					tall++;
+					System.out.println("TALL " + name + " step " + step + ": the zone (" + Math.round(z.width()) + "x" + Math.round(z.height()) + ") is bigger than the room left (" + Math.round(roomW) + "x" + Math.round(roomH) + "); the card hides " + Math.round(100 * in.width() * in.height() / za) + "%, the ring shows the part " + (t.zoneShown == null ? "none" : Math.round(t.zoneShown.width()) + "x" + Math.round(t.zoneShown.height())));
+				} else {
+					coverFails++;
+					System.out.println("COVER " + name + " step " + step + ": the card hides " + Math.round(100 * in.width() * in.height() / za) + "% of the zone, room " + Math.round(roomW) + "x" + Math.round(roomH) + ", zone " + Math.round(z.width()) + "x" + Math.round(z.height()));
+				}
+			}
+			if (t.zoneShown != null) {
+				android.graphics.RectF sh = new android.graphics.RectF(t.zoneShown);
+				if (sh.intersect(c) && sh.width() * sh.height() > 1) {
+					coverFails++;
+					System.out.println("COVER " + name + " step " + step + ": the card is over the ring itself");
+				}
+			}
+		}
+		for (View f : ro.meteoalarm.android.Tour.floatsProbe) {
+			if (f == null || !f.isShown() || f.getWidth() == 0) continue;
+			int[] xy = new int[2];
+			f.getLocationInWindow(xy);
+			android.graphics.RectF fr = new android.graphics.RectF(xy[0], xy[1], xy[0] + f.getWidth(), xy[1] + f.getHeight());
+			android.graphics.RectF big = new android.graphics.RectF(fr);
+			big.inset(-12, -12);
+			android.graphics.RectF in = new android.graphics.RectF(z);
+			boolean touch = in.intersect(fr);
+			boolean mine = touch && in.width() * in.height() >= 0.5f * za; // the step explains this very button
+			in = new android.graphics.RectF(z);
+			if (!mine && in.intersect(fr) && in.width() * in.height() > 0) {
+				coverFails++;
+				System.out.println("COVER " + name + " step " + step + ": " + f.getClass().getSimpleName() + " is over the zone");
+			}
+		}
+	}
+
 	private void walk(String name) throws Exception {
 		layout();
 		shot(name + "-0-window");
@@ -201,6 +260,7 @@ public class TourShotTest {
 		for (; n < 14; n++) {
 			ShadowLooper.runUiThreadTasksIncludingDelayedTasks();
 			layout();
+			probeCover(name, n + 1);
 			shot(name + "-" + (n + 1));
 			TextView nx = find((View) a.findViewById(android.R.id.content), ro.meteoalarm.android.core.Tr.t("Next", "Înainte") + " ›");
 			if (nx == null) nx = find((View) a.findViewById(android.R.id.content), "\u0000" + ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
@@ -216,7 +276,7 @@ public class TourShotTest {
 		layout();
 		check(ro.meteoalarm.android.Tour.besideW() == 0, name + ": the column is still taken after the tour (" + ro.meteoalarm.android.Tour.besideW() + ")");
 		check(((View) hb.get(0).getParent()).getWidth() == parentBefore, name + ": the window is " + ((View) hb.get(0).getParent()).getWidth() + " px wide after the tour, was " + parentBefore);
-		System.out.println("TOUR " + name + ": " + (n + 1) + " steps");
+		System.out.println("TOUR " + name + ": " + (n + 1) + " steps; checked so far " + covered + ", covers " + coverFails);
 		check(n + 1 >= 1, name + ": too few steps");
 	}
 

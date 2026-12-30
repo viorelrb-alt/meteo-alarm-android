@@ -106,6 +106,9 @@ final class SheetHelp {
 					return;
 				}
 				final android.view.View ft = Tour.find(root, "st_foot");
+				// a window (a Sheet) that is open keeps to the left column while the tour runs, sideways on a phone
+				final android.widget.FrameLayout fr = root;
+				if (Tour.makeRoom(root)) UiKit.turnAll(root);
 				Tour tr = new Tour(a, root, dark, l, new Tour.Driver() {
 					public void prepare(Tour.Step st, Runnable ready) {
 						ready.run();
@@ -116,6 +119,10 @@ final class SheetHelp {
 					}
 
 					public void ended() {
+						if (Tour.besideW() > 0) {
+							Tour.giveBack();
+							UiKit.turnAll(fr);
+						}
 					}
 				});
 				// the Settings bar floats over the end of the page when it is sideways: the rings stay above it

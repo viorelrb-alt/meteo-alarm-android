@@ -96,6 +96,22 @@ final class Tour {
 	/** The room (px) at the top of the root taken by a band over it (the day and the clock on the Parcels map). */
 	int topRoom;
 	/** The top (window px) of the buttons floating over the end of the page: no ring over them; 0: none. */
+	/** For the probes: the zone of the step as it is (before the card takes room), as it is ringed, and the card, in window pixels. */
+	RectF zoneTrue, zoneShown;
+	/** The tour on show and what floats over its window (probes only). */
+	static Tour current;
+	static List<View> floatsProbe = new java.util.ArrayList<View>();
+
+	RectF cardRect() {
+		return card == null ? null : new RectF(card.getX() + cardOff()[0], card.getY() + cardOff()[1], card.getX() + cardOff()[0] + card.getWidth(), card.getY() + cardOff()[1] + card.getHeight());
+	}
+
+	private int[] cardOff() {
+		int[] o = new int[2];
+		ov.getLocationInWindow(o);
+		return o;
+	}
+
 	float floor;
 	/** The mark of a step for which FLOOR does not hold (the part is the floating bar itself). */
 	String floorSkip;
@@ -137,6 +153,7 @@ final class Tour {
 	/** Starts at step AT. */
 	void start(int at) {
 		end0();
+		current = this;
 		build();
 		root.addView(ov, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		Log.i(a, "TUTORIAL", "pornit la pasul " + at);
@@ -456,6 +473,8 @@ final class Tour {
 		// how far down the part may go: the card waits below it, on a phone upright and on a large screen
 		float limit = two ? B : B - ch - px(12);
 		RectF hole = null;
+		zoneTrue = null;
+		zoneShown = null;
 		boolean moves = false; // the part is on a page that scrolls
 		int[] r0 = new int[2];
 		ov.getLocationInWindow(r0); // the root may have padding (the system bars): the ring is placed in the overlay's own frame
@@ -514,6 +533,7 @@ final class Tour {
 		}
 		if (hole != null && floor > 0 && drawn == null) hole.bottom = Math.min(hole.bottom, floor - r0[1] - px(6));
 		if (hole != null && !hole.intersect(cv[0] + px(2), cv[1] + px(2), w - cv[2] - px(2), h - cv[3] - px(2))) hole = null;
+		zoneTrue = hole == null ? null : new RectF(hole.left + r0[0], hole.top + r0[1], hole.right + r0[0], hole.bottom + r0[1]);
 		// v3.023.03: the text does not fit and the part is small: the card takes the room left, the last line is not cut
 		if (hole != null && !large && !two && bodyScroll.getMeasuredHeight() < body.getMeasuredHeight()) {
 			// only what is free under the part or over it: the part stays whole in its ring
@@ -572,6 +592,7 @@ final class Tour {
 				else hole.bottom = Math.min(hole.bottom, y - px(12));
 			}
 		}
+		zoneShown = hole == null ? null : new RectF(hole.left + r0[0], hole.top + r0[1], hole.right + r0[0], hole.bottom + r0[1]);
 		dimView.set(hole != null && hole.width() > px(16) && hole.height() > px(16) ? hole : null, dark, accent, dp);
 		card.setLayoutParams(new FrameLayout.LayoutParams(cw, ch, Gravity.TOP | Gravity.LEFT));
 		card.setTranslationX(x);
