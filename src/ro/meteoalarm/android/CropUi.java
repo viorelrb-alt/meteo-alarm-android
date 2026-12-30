@@ -1636,7 +1636,7 @@ final class CropUi {
 		sheet.show(c);
 	}
 
-	/** Two of the seasons side by side: the earlier at the left (A), the later at the right (B) with the change from A. */
+	/** v3.030.05 (Viorel 30.12): two seasons compared: a card for each, the yield first and big, then a pair of bars for each other figure. */
 	private void compare(final Parcels.Parcel p, final List<Integer> picked) {
 		closeSheet();
 		List<Crops.Season> list = Crops.seasons(CropStore.events(a, p.id), CropStore.days(a, p.id));
@@ -1645,21 +1645,43 @@ final class CropUi {
 		sheet = k.new Sheet(root, "history", Tr.t("Compare seasons", "Compară sezoanele"));
 		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
-		LinearLayout t = k.cardBox();
-		t.setPadding(k.px(12), k.px(6), k.px(12), k.px(6));
-		t.addView(tableRow("", seasonTitle(p, x), seasonTitle(p, y), "", k.ink, true));
 		boolean wx = x.sow.length() > 0, wy = y.sow.length() > 0;
-		compareRow(t, Tr.t("Yield, t/ha", "Producție, t/ha"), n1(x.tha), n1(y.tha), x.tha, y.tha, true);
-		compareRow(t, Tr.t("Rain, mm", "Ploaie, mm"), weatherNum(x, x.rain), weatherNum(y, y.rain), x.rain, y.rain, false);
-		compareRow(t, "GDD", weatherNum(x, x.gdd), weatherNum(y, y.gdd), x.gdd, y.gdd, false);
-		compareRow(t, Tr.t("Irrigation, mm", "Irigare, mm"), wx ? String.valueOf(Math.round(x.irrig)) : "?", wy ? String.valueOf(Math.round(y.irrig)) : "?",
-				wx ? x.irrig : Double.NaN, wy ? y.irrig : Double.NaN, false);
-		compareRow(t, Tr.t("Treatments", "Tratamente"), wx ? String.valueOf(x.treats) : "?", wy ? String.valueOf(y.treats) : "?",
-				wx ? x.treats : Double.NaN, wy ? y.treats : Double.NaN, false);
-		compareRow(t, Tr.t("Days", "Zile"), wx ? String.valueOf(x.days) : "?", wy ? String.valueOf(y.days) : "?", Double.NaN, Double.NaN, false);
-		t.setTag(Columns.KEEP);
-		c.addView(t, k.lp(-1, -2, 4));
-		// v2.363: the losses under the table, a line each (its columns are too narrow for them)
+		boolean same = x.harvest.substring(0, 4).equals(y.harvest.substring(0, 4));
+		// the name of each bar: the year, or the harvest date when both are of one year
+		String lx = same ? full(x.harvest) : x.harvest.substring(0, 4), ly = same ? full(y.harvest) : y.harvest.substring(0, 4);
+		LinearLayout both = k.col(); // the two seasons: one zone for the tutorial
+		both.addView(seasonCard(p, x, false), k.lp(-1, -2, 0));
+		both.addView(seasonCard(p, y, true), k.lp(-1, -2, 8));
+		c.addView(Tour.mark(both, "cmp-seasons"), k.lp(-1, -2, 4));
+		// the yield, first
+		LinearLayout yc = k.cardBox();
+		LinearLayout head = k.row();
+		head.addView(k.text(Tr.t("Yield", "Producție"), 14, k.dim, false), k.weight(1));
+		if (!Double.isNaN(x.tha) && !Double.isNaN(y.tha) && x.tha != 0) {
+			long pc = Math.round((y.tha - x.tha) / Math.abs(x.tha) * 100);
+			head.addView(k.text(change(pc), 17, pc == 0 ? k.dim : pc > 0 ? k.good : k.dark ? k.warnR : 0xFFB3261E, true));
+		}
+		yc.addView(head);
+		yc.addView(k.text(d1(x.tha) + " → " + d1(y.tha) + " t/ha", 26, k.ink, true), k.lp(-1, -2, 2));
+		if (!Double.isNaN(x.tha) && !Double.isNaN(y.tha)) {
+			double diff = Math.abs(y.tha - x.tha);
+			String more = Tr.t("{1} t/ha more in {2}", "cu {1} t/ha mai mult în {2}"), less = Tr.t("{1} t/ha less in {2}", "cu {1} t/ha mai puțin în {2}");
+			yc.addView(k.text(Math.round(diff * 10) == 0 ? Tr.t("the same yield in both seasons", "aceeași producție în ambele sezoane")
+					: (y.tha > x.tha ? more : less).replace("{1}", d1(diff)).replace("{2}", same ? full(y.harvest) : y.harvest.substring(0, 4)), 14, k.dim, false), k.lp(-1, -2, 2));
+		}
+		c.addView(Tour.mark(yc, "cmp-yield"), k.lp(-1, -2, 8));
+		// the other figures: a pair of bars each; the same figure on both: one line
+		LinearLayout t = k.cardBox();
+		t.addView(k.text(Tr.t("Comparison", "Comparare"), 14, k.dim, false));
+		addFigure(t, Tr.t("Rain, mm", "Ploaie, mm"), weatherNum(x, x.rain), weatherNum(y, y.rain), x.rain, y.rain, lx, ly, "", "cmp-rain");
+		addFigure(t, Tr.t("Growing degrees (GDD)", "Căldură adunată (GDD)"), weatherNum(x, x.gdd), weatherNum(y, y.gdd), x.gdd, y.gdd, lx, ly, "", "cmp-gdd");
+		addFigure(t, Tr.t("Irrigation", "Irigare"), wx ? String.valueOf(Math.round(x.irrig)) : "?", wy ? String.valueOf(Math.round(y.irrig)) : "?",
+				wx ? x.irrig : Double.NaN, wy ? y.irrig : Double.NaN, lx, ly, " mm", "cmp-irrig");
+		addFigure(t, Tr.t("Treatments", "Tratamente"), wx ? String.valueOf(x.treats) : "?", wy ? String.valueOf(y.treats) : "?",
+				wx ? x.treats : Double.NaN, wy ? y.treats : Double.NaN, lx, ly, "", "cmp-treat");
+		addFigure(t, Tr.t("Days", "Zile"), wx ? String.valueOf(x.days) : "?", wy ? String.valueOf(y.days) : "?", wx ? x.days : Double.NaN, wy ? y.days : Double.NaN, lx, ly, "", "cmp-days");
+		c.addView(t, k.lp(-1, -2, 8));
+		// v2.363: the losses under the figures, a line each
 		for (Crops.Season one : new Crops.Season[] { x, y })
 			for (Crops.Ev e : one.losses)
 				c.addView(k.text(seasonTitle(p, one) + ": " + full(e.date) + " · " + lossText(e), 14, amber(), true), k.lp(-1, -2, 8));
@@ -1674,48 +1696,132 @@ final class CropUi {
 		sheet.show(c);
 	}
 
-	/** One indicator: its two values and, where both are numbers, the change in percent (green or red for the yield). */
-	private void compareRow(LinearLayout into, String name, String a1, String b1, double va, double vb, boolean yield) {
-		String d = "";
-		int col = k.dim;
-		if (!Double.isNaN(va) && !Double.isNaN(vb) && va != 0) {
-			long pc = Math.round((vb - va) / Math.abs(va) * 100);
-			d = (pc > 0 ? "+" : "") + pc + "%";
-			if (yield && pc != 0) col = pc > 0 ? k.good : k.dark ? k.warnR : 0xFFB3261E;
-		}
-		into.addView(rule());
-		View r = tableRow(name, a1, b1, d, col, false);
-		r.setContentDescription(name + ": " + a1 + ", " + b1 + (d.length() > 0 ? ", " + d : ""));
-		into.addView(r);
+	/** A season of the comparison: a dot (open for the earlier, filled for the later), its name and its dates. */
+	private View seasonCard(Parcels.Parcel p, Crops.Season s, boolean later) {
+		LinearLayout card = k.cardBox();
+		LinearLayout row = k.row();
+		row.setGravity(Gravity.CENTER_VERTICAL);
+		android.graphics.drawable.GradientDrawable dot = new android.graphics.drawable.GradientDrawable();
+		dot.setShape(android.graphics.drawable.GradientDrawable.OVAL);
+		dot.setColor(later ? k.accent : 0);
+		dot.setStroke(k.px(2), k.accent);
+		View d = new View(a);
+		d.setBackground(dot);
+		LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(k.px(14), k.px(14));
+		dl.rightMargin = k.px(10);
+		row.addView(d, dl);
+		LinearLayout col = k.col();
+		col.addView(k.text(seasonTitle(p, s), 16, k.ink, true));
+		String ended = s.lost ? Tr.t("lost ", "pierdută ") : Tr.t("harvested ", "recoltat ");
+		col.addView(k.text(s.sow.length() == 0 ? ended + full(s.harvest) + " · " + Tr.t("no sowing date", "fără dată de semănat")
+				: full(s.sow) + " – " + full(s.harvest) + " · " + s.days + " " + Tr.t("days", "zile"), 13.5f, k.dim, false), k.lp(-1, -2, 2));
+		row.addView(col, k.weight(1));
+		card.addView(row);
+		card.setContentDescription((later ? Tr.t("later season: ", "sezonul mai nou: ") : Tr.t("earlier season: ", "sezonul mai vechi: ")) + seasonTitle(p, s));
+		return card;
 	}
 
-	private View tableRow(String name, String first, String second, String change, int changeColor, boolean head) {
-		LinearLayout r = k.row();
-		r.setPadding(0, k.px(8), 0, k.px(8));
-		// the names of the rows keep their words whole: a smaller size when one does not fit
-		FitText n = new FitText(a, 2, 0.65f);
-		TextView like = k.text(name, 13.5f, k.dim, false);
-		n.setText(name);
-		n.setTextColor(k.dim);
-		n.setTypeface(like.getTypeface());
-		n.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, like.getTextSize());
-		r.addView(n, new LinearLayout.LayoutParams(0, -2, 1f));
-		TextView l = k.text(first, head ? 13.5f : 16, k.ink, true);
-		l.setGravity(Gravity.CENTER);
-		l.setPadding(k.px(3), 0, k.px(3), 0);
-		r.addView(l, new LinearLayout.LayoutParams(0, -2, 1f));
-		LinearLayout right = k.col();
-		right.setPadding(k.px(3), 0, k.px(3), 0);
-		TextView v = k.text(second, head ? 13.5f : 16, k.ink, true);
-		v.setGravity(Gravity.CENTER);
-		right.addView(v, k.lp(-1, -2, 0));
-		if (change.length() > 0) {
-			TextView ch = k.text(change, 13, changeColor, true);
-			ch.setGravity(Gravity.CENTER);
-			right.addView(ch, k.lp(-1, -2, 0));
+	/** A decimal with one place, the comma outside English. */
+	private static String d1(double v) {
+		if (Double.isNaN(v)) return "–";
+		String t = Math.abs(v - Math.round(v)) < 0.05 ? String.valueOf(Math.round(v)) : String.format(Locale.ROOT, "%.1f", v);
+		return Tr.lang().equals("en") || Tr.lang().equals("us") ? t : t.replace('.', ',');
+	}
+
+	private static String change(long pc) {
+		return (pc > 0 ? "+" : pc < 0 ? "−" : "") + Math.abs(pc) + "%";
+	}
+
+	/** One figure of the comparison: its name and the change at the right, a bar for each season with its value (or, when both are the same, one line). */
+	private void addFigure(LinearLayout into, String name, String sx, String sy, double vx, double vy, String lx, String ly, String unit, String key) {
+		LinearLayout fig = k.col(); // one zone for the tutorial
+		Tour.mark(fig, key);
+		into.addView(fig);
+		into = fig;
+		into.addView(rule(), k.lp(-1, 1, 10));
+		boolean known = !Double.isNaN(vx) && !Double.isNaN(vy);
+		if (known && Math.round(vx) == Math.round(vy)) {
+			String both = Math.round(vx) == 0 && (unit.length() > 0 || name.equals(Tr.t("Treatments", "Tratamente"))) ? Tr.t("none", "fără") : sx + unit;
+			if (name.equals(Tr.t("Irrigation", "Irigare")) && Math.round(vx) == 0) both = Tr.t("none", "fără");
+			TextView one = k.text(name + ": " + both + Tr.t(", in both seasons", ", în ambele sezoane"), 15, k.ink, false);
+			one.setPadding(0, k.px(8), 0, 0);
+			one.setContentDescription(one.getText().toString());
+			into.addView(one);
+			return;
 		}
-		r.addView(right, new LinearLayout.LayoutParams(0, -2, 1f));
+		LinearLayout head = k.row();
+		head.setPadding(0, k.px(8), 0, k.px(2));
+		head.addView(k.text(name, 14, k.dim, false), k.weight(1));
+		if (known && vx != 0) head.addView(k.text(change(Math.round((vy - vx) / Math.abs(vx) * 100)), 15, k.ink, true));
+		into.addView(head);
+		double top = Math.max(known || !Double.isNaN(vx) ? vx : 0, !Double.isNaN(vy) ? vy : 0);
+		int len = Math.max(lx.length(), ly.length());
+		// a figure that is not known for one of the seasons: no bars (a lone full bar would say it is the larger)
+		into.addView(barLine(lx, sx + unit, Double.isNaN(vx) || top <= 0 ? 0 : vx / top, false, len, known));
+		into.addView(barLine(ly, sy + unit, Double.isNaN(vy) || top <= 0 ? 0 : vy / top, true, len, known));
+		head.setContentDescription(name + ": " + lx + " " + sx + unit + ", " + ly + " " + sy + unit);
+	}
+
+	private View barLine(String label, String value, double frac, boolean later, int len, boolean bar) {
+		LinearLayout r = k.row();
+		r.setGravity(Gravity.CENTER_VERTICAL);
+		r.setPadding(0, k.px(3), 0, k.px(3));
+		TextView l = k.text(label, 13.5f, k.dim, false);
+		l.setMinEms(len > 6 ? 7 : 3);
+		l.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+		r.addView(l);
+		LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(0, k.px(14), 1f);
+		bl.leftMargin = k.px(6);
+		bl.rightMargin = k.px(8);
+		if (bar) r.addView(new Bar(a, frac, later, k.accent, k.edge), bl);
+		else r.addView(new View(a), bl);
+		TextView v = k.text(value, 15, k.ink, true);
+		v.setGravity(Gravity.END);
+		v.setMinEms(4);
+		v.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+		r.addView(v);
 		return r;
+	}
+
+	/** A horizontal bar: its length is FRAC of the track; open (outline) for the earlier season, filled for the later one. */
+	private static final class Bar extends View {
+		private final double frac;
+		private final boolean filled;
+		private final int color, track;
+		private final android.graphics.Paint p = new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
+
+		Bar(android.content.Context c, double frac, boolean filled, int color, int track) {
+			super(c);
+			this.frac = Math.max(0, Math.min(1, frac));
+			this.filled = filled;
+			this.color = color;
+			this.track = track;
+			setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+		}
+
+		@Override
+		protected void onDraw(android.graphics.Canvas c) {
+			float w = getWidth(), h = getHeight(), r = h / 2, s = getResources().getDisplayMetrics().density;
+			p.setStyle(android.graphics.Paint.Style.FILL);
+			p.setColor(track);
+			p.setAlpha(110);
+			c.drawRoundRect(new android.graphics.RectF(0, 0, w, h), r, r, p);
+			if (frac <= 0) return;
+			float len = Math.max(h, (float) (w * frac));
+			android.graphics.RectF f = new android.graphics.RectF(s, s, len - s, h - s);
+			p.setColor(color);
+			if (filled) {
+				p.setAlpha(255);
+				c.drawRoundRect(f, r, r, p);
+			} else {
+				p.setAlpha(60);
+				c.drawRoundRect(f, r, r, p);
+				p.setStyle(android.graphics.Paint.Style.STROKE);
+				p.setStrokeWidth(2 * s);
+				p.setAlpha(255);
+				c.drawRoundRect(f, r, r, p);
+			}
+		}
 	}
 
 	// --- v3.020 (Fermier 3.0, faza 2): notes made in a few taps from the "Today" page --------------

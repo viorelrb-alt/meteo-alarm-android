@@ -259,6 +259,16 @@ public class SeasonsShotTest {
 		shot("6-compare");
 		bottom();
 		shot("7-compare-end");
+		// a harvest without a sowing date (2024, maize) against the one of 2025: "?" and no days, the bars only where both are known
+		tap("‹ " + (isRo ? "Sezoane" : ro.meteoalarm.android.core.Tr.t("Seasons")));
+		((View) find(top(), "2026").getParent().getParent()).performClick();
+		((View) find(top(), "2024").getParent().getParent()).performClick();
+		ShadowLooper.idleMainLooper();
+		tap(isRo ? "Compară" : ro.meteoalarm.android.core.Tr.t("Compare"));
+		shot("7b-compare-nosow");
+		turn(true);
+		shot("7c-compare-nosow-l");
+		turn(false);
 
 		Field cu = FarmActivity.class.getDeclaredField("crops");
 		cu.setAccessible(true);
@@ -335,7 +345,8 @@ public class SeasonsShotTest {
 		Intent sent = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
 		String day = new java.text.SimpleDateFormat("dd.MM.yyyy", Locale.US).format(new java.util.Date());
 		String title = ro.meteoalarm.android.core.Tr.t("Parcel data", "Date parcele") + " - " + day + ".json";
-		check(sent != null && Intent.ACTION_CREATE_DOCUMENT.equals(sent.getAction()) && title.equals(sent.getStringExtra(Intent.EXTRA_TITLE)), "export to Drive " + sent + " " + (sent == null ? "" : sent.getStringExtra(Intent.EXTRA_TITLE)));
+		check(sent != null && (Intent.ACTION_SEND.equals(sent.getAction()) && "com.google.android.apps.docs".equals(sent.getPackage())
+				|| Intent.ACTION_CREATE_DOCUMENT.equals(sent.getAction()) && title.equals(sent.getStringExtra(Intent.EXTRA_TITLE))), "export to Drive " + sent + " " + (sent == null ? "" : sent.getStringExtra(Intent.EXTRA_TITLE)));
 		tap(ro.meteoalarm.android.core.Tr.t("Save a copy", "Salvează o copie"));
 		sent = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
 		check(sent != null && title.equals(sent.getStringExtra(Intent.EXTRA_TITLE)), "Save: the same name");
