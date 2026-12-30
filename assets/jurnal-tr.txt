@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.030.02 · 30.12.2026
+Geçerli sürüm: v.3.030.03 · 30.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »+ 3.030 @f3 Daha kapsamlı günlük|Ekim ve hasatta daha çok şey, tarlada gördüklerini de yaz (Fermier 3.0).
 »+ 3.020 @f3 Çiftçi 3.0|İlaçlama, ekim ve hasadı birkaç dokunuşla not edin.
@@ -8,6 +8,7 @@ Geçerli sürüm: v.3.030.02 · 30.12.2026
 »+ 3.012 @mountain Parselin arazi yapısı|Suyun nerede birikebileceğini ve eğimi görün.
 »+ 3.027 @flag Yer simgesi|Evi, işi veya kulübeyi bir bakışta tanıyın.
 »+ 3.029 @info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
+»* 3.030.03 Düzeltmeler ve daha kararlı çalışma
 »* 3.030.02 Arayüz iyileştirmeleri
 »* 3.030.01 Düzeltmeler ve daha kararlı çalışma
 »* 3.029.01 Arayüz iyileştirmeleri
