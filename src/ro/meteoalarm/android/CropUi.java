@@ -1662,12 +1662,13 @@ final class CropUi {
 			head.addView(k.text(change(pc), 17, pc == 0 ? k.dim : pc > 0 ? k.good : k.dark ? k.warnR : 0xFFB3261E, true));
 		}
 		yc.addView(head);
-		yc.addView(k.text(d1(x.tha) + " → " + d1(y.tha) + " t/ha", 26, k.ink, true), k.lp(-1, -2, 2));
+		// v3.030.05 (coordinator 30.12): the figures and their unit on ONE line, smaller if need be, never "t/" and "ha" apart
+		yc.addView(k.line(d1(x.tha) + "\u00A0→\u00A0" + d1(y.tha) + "\u00A0t/\u2060ha", 26, k.ink, true), k.lp(-1, -2, 2));
 		if (!Double.isNaN(x.tha) && !Double.isNaN(y.tha)) {
 			double diff = Math.abs(y.tha - x.tha);
 			String more = Tr.t("{1} t/ha more in {2}", "cu {1} t/ha mai mult în {2}"), less = Tr.t("{1} t/ha less in {2}", "cu {1} t/ha mai puțin în {2}");
 			yc.addView(k.text(Math.round(diff * 10) == 0 ? Tr.t("the same yield in both seasons", "aceeași producție în ambele sezoane")
-					: (y.tha > x.tha ? more : less).replace("{1}", d1(diff)).replace("{2}", same ? full(y.harvest) : y.harvest.substring(0, 4)), 14, k.dim, false), k.lp(-1, -2, 2));
+					: (y.tha > x.tha ? more : less).replace("{1}", d1(diff)).replace("{2}", same ? full(y.harvest) : y.harvest.substring(0, 4)).replace("t/ha", "t/\u2060ha"), 14, k.dim, false), k.lp(-1, -2, 2));
 		}
 		c.addView(Tour.mark(yc, "cmp-yield"), k.lp(-1, -2, 8));
 		// the other figures: a pair of bars each; the same figure on both: one line
@@ -1713,8 +1714,9 @@ final class CropUi {
 		LinearLayout col = k.col();
 		col.addView(k.text(seasonTitle(p, s), 16, k.ink, true));
 		String ended = s.lost ? Tr.t("lost ", "pierdută ") : Tr.t("harvested ", "recoltat ");
-		col.addView(k.text(s.sow.length() == 0 ? ended + full(s.harvest) + " · " + Tr.t("no sowing date", "fără dată de semănat")
-				: full(s.sow) + " – " + full(s.harvest) + " · " + s.days + " " + Tr.t("days", "zile"), 13.5f, k.dim, false), k.lp(-1, -2, 2));
+		// the dot stays with the date before it, and the number with its unit: a row never starts with the dot
+		col.addView(k.text(s.sow.length() == 0 ? ended + full(s.harvest) + "\u00A0· " + Tr.t("no sowing date", "fără dată de semănat")
+				: full(s.sow) + "\u00A0– " + full(s.harvest) + "\u00A0· " + s.days + "\u00A0" + Tr.t("days", "zile"), 13.5f, k.dim, false), k.lp(-1, -2, 2));
 		row.addView(col, k.weight(1));
 		card.addView(row);
 		card.setContentDescription((later ? Tr.t("later season: ", "sezonul mai nou: ") : Tr.t("earlier season: ", "sezonul mai vechi: ")) + seasonTitle(p, s));
