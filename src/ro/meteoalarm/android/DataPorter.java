@@ -51,7 +51,7 @@ final class DataPorter {
 			public void save() {
 				copying = true;
 				exportSel = ParcelCopy.chosen();
-				start(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json")
+				start(new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(ParcelCopy.MIME)
 						.putExtra(Intent.EXTRA_TITLE, ParcelCopy.exportName(System.currentTimeMillis())), reqSave);
 			}
 
@@ -176,8 +176,9 @@ final class DataPorter {
 					shareData();
 					return;
 				}
-				Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("application/json")
-						.putExtra(Intent.EXTRA_TITLE, Backup.fileName());
+				boolean pOnly = Backup.parcelsOnly(sel);
+				Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(pOnly ? ParcelCopy.MIME : "application/json")
+						.putExtra(Intent.EXTRA_TITLE, pOnly ? ParcelCopy.exportName(System.currentTimeMillis()) : Backup.fileName());
 				try {
 					a.startActivityForResult(i, reqSave);
 				} catch (Exception e) {
@@ -198,7 +199,7 @@ final class DataPorter {
 		if (f == null) { toast(Tr.t("Could not save", "Nu s-a putut salva")); return false; }
 		Log.i(a, "EXPORT", "trimis " + f.getName() + " " + f.length() + " B");
 		android.net.Uri u = ApkProvider.dataUri(f.getName());
-		Intent send = new Intent(Intent.ACTION_SEND).setType("application/json")
+		Intent send = new Intent(Intent.ACTION_SEND).setType(f.getName().endsWith(ParcelCopy.EXT) ? ParcelCopy.MIME : "application/json")
 				.putExtra(Intent.EXTRA_STREAM, u)
 				// v3.030.02: Drive names the file after the subject: the file's own name
 				.putExtra(Intent.EXTRA_SUBJECT, f.getName())

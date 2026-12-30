@@ -3420,3 +3420,4 @@ Nothing to import in this file	В этом файле нечего импорт�
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Пока палец прижат, карточка проходит через сколько угодно мест; она сохраняется, когда вы поднимаете палец, а «Назад» возвращает её на место.
 Save opens where you saved last time.	«Сохранить» открывается там, где вы сохраняли в прошлый раз.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробные участки (PROBĂ) не входят в автоматические копии; копия, сделанная вами вручную, их сохраняет.
+A parcels copy ends in .mpj; older .json copies still import.	Копия участков заканчивается на .mpj; старые копии .json по-прежнему импортируются.

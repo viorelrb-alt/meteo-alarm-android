@@ -3486,3 +3486,4 @@ Nothing to import in this file	In dieser Datei gibt es nichts zu importieren
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Solange der Finger unten bleibt, geht die Karte über beliebig viele Plätze; beim Loslassen wird gespeichert, „Zurück“ stellt sie wieder an ihren Platz.
 Save opens where you saved last time.	Speichern öffnet dort, wo Sie zuletzt gespeichert haben.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Die Testparzellen (PROBĂ) sind nicht in den automatischen Kopien; eine Kopie, die Sie selbst machen, behält sie.
+A parcels copy ends in .mpj; older .json copies still import.	Eine Kopie der Parzellen endet auf .mpj; ältere .json-Kopien lassen sich weiter importieren.

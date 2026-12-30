@@ -3486,3 +3486,4 @@ Nothing to import in this file	M’hemm xejn x’timporta f’dan il-fajl
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Sakemm tibqa’ minfud subgħajk, il-kard tgħaddi minn kemm trid postijiet; tiġi ssejvjata meta tgħolli subgħajk, u „Lura“ terġa’ tpoġġiha fil-post.
 Save opens where you saved last time.	Issejvja tinfetaħ fejn issejvjajt l-aħħar darba.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Il-parcelli tat-test (PROBĂ) mhumiex fil-kopji awtomatiċi; kopja li tagħmel int tżommhom.
+A parcels copy ends in .mpj; older .json copies still import.	Kopja tal-parcelli tintemm b'.mpj; il-kopji l-antiki .json għadhom jiġu importati.

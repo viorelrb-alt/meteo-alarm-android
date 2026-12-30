@@ -3486,3 +3486,4 @@ Nothing to import in this file	U ovoj datoteci nema ničega za uvoz
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dok držite prst dolje, kartica prelazi preko koliko god mjesta želite; sprema se kad podignete prst, a „Natrag“ je vraća na mjesto.
 Save opens where you saved last time.	Spremi se otvara tamo gdje ste zadnji put spremili.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Probne parcele (PROBĂ) nisu u automatskim kopijama; kopija koju napravite sami ih zadržava.
+A parcels copy ends in .mpj; older .json copies still import.	Kopija parcela završava na .mpj; starije .json kopije i dalje se uvoze.

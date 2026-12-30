@@ -3486,3 +3486,4 @@ Nothing to import in this file	Δεν υπάρχει τίποτα για εισ�
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Όσο κρατάτε το δάχτυλο κάτω, η κάρτα περνά πάνω από όσες θέσεις θέλετε· αποθηκεύεται όταν σηκώσετε το δάχτυλο και το «Πίσω» την επαναφέρει.
 Save opens where you saved last time.	Η Αποθήκευση ανοίγει εκεί που αποθηκεύσατε την προηγούμενη φορά.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Τα δοκιμαστικά αγροτεμάχια (PROBĂ) δεν περιλαμβάνονται στα αυτόματα αντίγραφα· ένα αντίγραφο που φτιάχνετε εσείς τα κρατά.
+A parcels copy ends in .mpj; older .json copies still import.	Το αντίγραφο των αγροτεμαχίων τελειώνει σε .mpj· τα παλιά αντίγραφα .json εισάγονται ακόμη.

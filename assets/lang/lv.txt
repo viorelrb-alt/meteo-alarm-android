@@ -3486,3 +3486,4 @@ Nothing to import in this file	Šajā failā nav ko importēt
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Kamēr pirksts ir nospiests, kartīte pāriet pāri tik daudz vietām, cik vēlaties; tā tiek saglabāta, kad pacelat pirkstu, un „Atpakaļ“ to atgriež vietā.
 Save opens where you saved last time.	Saglabāt atveras tur, kur pēdējoreiz saglabājāt.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Izmēģinājuma parcelas (PROBĂ) nav automātiskajās kopijās; pašu veidota kopija tās saglabā.
+A parcels copy ends in .mpj; older .json copies still import.	Lauku kopija beidzas ar .mpj; vecākas .json kopijas joprojām var importēt.

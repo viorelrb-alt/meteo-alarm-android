@@ -3486,3 +3486,4 @@ Nothing to import in this file	Det finns inget att importera i den här filen
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Så länge fingret är nere passerar kortet så många platser du vill; det sparas när du lyfter fingret och „Tillbaka” ställer tillbaka det.
 Save opens where you saved last time.	Spara öppnas där du sparade senast.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Provparcellerna (PROBĂ) finns inte i de automatiska kopiorna; en kopia du gör själv behåller dem.
+A parcels copy ends in .mpj; older .json copies still import.	En kopia av skiften slutar på .mpj; äldre .json-kopior kan fortfarande importeras.

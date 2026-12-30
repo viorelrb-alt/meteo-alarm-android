@@ -68,7 +68,7 @@ public final class ApkProvider extends ContentProvider {
 	 * leave the folder is refused.
 	 */
 	private static boolean dataName(String name) {
-		return name.endsWith(".json") && name.indexOf('/') < 0 && name.indexOf('\\') < 0 && name.indexOf('\0') < 0 && !name.startsWith(".");
+		return (name.endsWith(".json") || name.endsWith(ParcelCopy.EXT)) && name.indexOf('/') < 0 && name.indexOf('\\') < 0 && name.indexOf('\0') < 0 && !name.startsWith(".");
 	}
 
 	/** The file behind URI; an address the app does not give out is an error, never another file. */
@@ -124,7 +124,7 @@ public final class ApkProvider extends ContentProvider {
 		} catch (FileNotFoundException e) {
 			return null;
 		}
-		String t = n.endsWith(".txt") ? "text/plain" : n.endsWith(".json") ? "application/json" : n.endsWith(".png") ? "image/png" : n.endsWith(".jpg") ? "image/jpeg" : "application/vnd.android.package-archive";
+		String t = n.endsWith(".txt") ? "text/plain" : n.endsWith(".json") ? "application/json" : n.endsWith(ParcelCopy.EXT) ? ParcelCopy.MIME : n.endsWith(".png") ? "image/png" : n.endsWith(".jpg") ? "image/jpeg" : "application/vnd.android.package-archive";
 		Log.i(getContext(), "PROVIDER", "getType " + n + " de la " + who() + " = " + t);
 		return t;
 	}

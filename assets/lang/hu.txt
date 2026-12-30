@@ -3486,3 +3486,4 @@ Nothing to import in this file	Ebben a fájlban nincs mit importálni
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Amíg az ujjad lent van, a kártya annyi helyen halad át, amennyit akarsz; az ujj felemelésekor mentődik, a „Vissza” pedig a helyére teszi.
 Save opens where you saved last time.	A Mentés ott nyílik meg, ahová utoljára mentettél.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	A próbaparcellák (PROBĂ) nincsenek benne az automatikus másolatokban; a saját kezűleg készített másolat megtartja őket.
+A parcels copy ends in .mpj; older .json copies still import.	A parcellák másolata .mpj végződésű; a régebbi .json másolatok továbbra is importálhatók.

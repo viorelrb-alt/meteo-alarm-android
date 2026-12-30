@@ -3420,3 +3420,4 @@ Nothing to import in this file	У овој датотеци нема ничег�
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Док држите прст доле, картица прелази преко колико год места желите; чува се када подигнете прст, а „Назад“ је враћа на место.
 Save opens where you saved last time.	Сачувај се отвара тамо где сте последњи пут сачували.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Пробне парцеле (PROBĂ) нису у аутоматским копијама; копија коју сами направите их задржава.
+A parcels copy ends in .mpj; older .json copies still import.	Копија парцела се завршава на .mpj; старије .json копије се и даље увозе.

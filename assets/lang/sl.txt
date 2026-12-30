@@ -3486,3 +3486,4 @@ Nothing to import in this file	V tej datoteki ni ničesar za uvoz
 Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.	Dokler držite prst dol, kartica preide čez toliko mest, kot želite; shrani se, ko dvignete prst, »Nazaj« pa jo vrne na mesto.
 Save opens where you saved last time.	Shrani se odpre tam, kjer ste nazadnje shranili.
 The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.	Preskusne parcele (PROBĂ) niso v samodejnih kopijah; kopija, ki jo naredite sami, jih ohrani.
+A parcels copy ends in .mpj; older .json copies still import.	Kopija parcel se konča na .mpj; starejše kopije .json se še vedno uvozijo.
