@@ -68,7 +68,7 @@ public class TourMainShotTest {
 		all(from, HelpButton.class, hb);
 		check(!hb.isEmpty(), name + ": no (?) in the window");
 		hb.get(0).performClick();
-		ShadowLooper.idleMainLooper();
+		layout(root);
 		int n = 0;
 		for (; n < 14; n++) {
 			for (int r = 0; r < 24; r++) {
@@ -76,12 +76,25 @@ public class TourMainShotTest {
 				layout(root);
 			}
 			CropShotTest.shot(root, land ? lw : pw, land ? lh : ph, dark, out + "-" + name + "-" + (n + 1) + ".png");
+			{
+				String[] ks = { "st_towns", "st_alerts", "st_prefs", "st_f3", "st_system" };
+				View t = Tour.find(from, ks[Math.min(n, 4)]);
+				int[] xy = new int[2];
+				if (t != null) t.getLocationInWindow(xy);
+				int[] hy = new int[2];
+				TextView hd = find(from, "SETĂRI");
+				if (hd != null) hd.getLocationInWindow(hy);
+				int[] ry = new int[2];
+				root.getLocationInWindow(ry);
+				System.out.println("DBG root y=" + ry[0] + "," + ry[1] + " step y=" + (t == null ? 0 : xy[1]));
+				System.out.println("DBG step " + (n + 1) + " mark y=" + xy[1] + " h=" + (t == null ? 0 : t.getHeight()) + " headerY=" + hy[1] + " scrollTop=" + (t == null ? -1 : (Tour.find(from, "st_towns") == null ? -1 : 0)));
+			}
 			TextView nx = find(root, ro.meteoalarm.android.core.Tr.t("Next", "Înainte") + " ›");
 			if (nx == null) nx = find(root, ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
 			check(nx != null, name + ": no card at step " + n + " (a dialog with the text?)");
 			boolean last = nx.getText().toString().startsWith(ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
 			nx.performClick();
-			ShadowLooper.idleMainLooper();
+			layout(root);
 			if (last) break;
 		}
 		System.out.println("TOUR " + name + ": " + (n + 1) + " steps");
@@ -103,7 +116,7 @@ public class TourMainShotTest {
 			lw = 1920;
 			lh = 1008;
 		}
-		RuntimeEnvironment.setQualifiers("ro-rRO-port-xxhdpi");
+		RuntimeEnvironment.setQualifiers("ro-rRO-w" + (land ? lw : pw) / 3 + "dp-h" + (land ? lh : ph) / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
 		java.util.Locale.setDefault(new java.util.Locale("ro", "RO"));
 		MainActivity mm = Robolectric.buildActivity(MainActivity.class).setup().get();
 		a = mm;

@@ -397,7 +397,7 @@ final class SettingsPanel extends FrameLayout {
 		closeX.setBackground(Glass.closeIcon(dark, dp));
 		// v3.023.03: the (?) of the window, before the buttons of the title row
 		if (about != null) headRow.removeView(about);
-		about = SheetHelp.button((android.app.Activity) getContext(), dark, Tr.t("Settings", "Setări"), SheetHelp.settings());
+		about = SheetHelp.tourButton((android.app.Activity) getContext(), dark, Tr.t("Settings", "Setări"), SheetHelp.settings(), WinTours.settings());
 		headRow.addView(about, 1);
 		headLine.setBackgroundColor(Glass.edge(dark));
 		GradientDrawable pb = Glass.panelBg(dark, 30 * dp, dp);
