@@ -64,6 +64,9 @@ final class Companion {
 		String updated(Parcels.Parcel p);
 
 		boolean keys();
+
+		/** v3.031 (landscape phone): the open panel is a band at the bottom; the page makes room for it (0 = none). */
+		void room(int bottomPx);
 	}
 
 	static final String PREF = "companion";
@@ -133,7 +136,12 @@ final class Companion {
 				if (snapLine > 0 && inside != null && inside.getMeasuredHeight() > scroll.getMeasuredHeight()) {
 					int lead = px(4), vh = scroll.getMeasuredHeight();
 					int lines = Math.max(1, (vh - lead) / snapLine);
-					scroll.measure(inner, MeasureSpec.makeMeasureSpec(lead + lines * snapLine, MeasureSpec.EXACTLY));
+					int wh = lead + lines * snapLine;
+					// the window ends where a whole line ends (the text's own line bottom, which counts the line spacing)
+					View lastText = body.getChildAt(body.getChildCount() - 1);
+					if (lastText instanceof TextView && ((TextView) lastText).getLayout() != null && lines <= ((TextView) lastText).getLineCount())
+						wh = Math.max(wh, ((LinearLayout.LayoutParams) lastText.getLayoutParams()).topMargin + ((TextView) lastText).getLayout().getLineBottom(lines - 1));
+					scroll.measure(inner, MeasureSpec.makeMeasureSpec(wh, MeasureSpec.EXACTLY));
 				}
 				int total = used + scroll.getMeasuredHeight();
 				setMeasuredDimension(w, hMode == MeasureSpec.EXACTLY ? hSize : hMode == MeasureSpec.AT_MOST ? Math.min(total, hSize) : total);
@@ -345,12 +353,27 @@ final class Companion {
 			boolean land = w > h;
 			// from the size asked, not from the laid out one: the first question comes before the first layout
 			int availW = w - getPaddingLeft() - getPaddingRight() - 2 * px(MARGIN_DP), availH = h - getPaddingTop() - getPaddingBottom() - 2 * px(MARGIN_DP);
+			if (band(w, h)) {
+				// v3.031: a band at the bottom, left of the (?) button; the text beyond the cap scrolls, in whole lines
+				int bw = Math.max(px(160), availW - px(HelpButton.SIZE + 14)), cap = Math.round(h * (scale() >= 1.8f ? 0.38f : 0.42f));
+				panel.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
+				// never lower than the head, the foot and two whole lines of text (the text scrolls between them)
+				int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + panel.getChildAt(0).getMeasuredHeight() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
+				int minH = Math.min(panel.getMeasuredHeight(), fixedH + (snapLine > 0 ? px(4) + (scale() >= 1.4f ? 1 : 2) * snapLine + px(4) : px(60)));
+				panel.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(Math.max(cap, minH), MeasureSpec.AT_MOST));
+				return;
+			}
 			int pw = land ? Math.min(availW, Math.min(px(360), Math.round(availW * 0.5f))) : Math.min(availW, px(420));
 			int ph = Math.round(availH * (land ? 0.92f : (big() ? 0.5f : 0.6f)));
 			panel.measure(MeasureSpec.makeMeasureSpec(pw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(ph, MeasureSpec.AT_MOST));
 		}
 
 		private int lastW, lastH;
+
+		/** A phone held sideways (a low screen): the open panel is a band at the bottom and the book hides while it is open. */
+		boolean band(int w, int h) {
+			return w > h && h < px(500);
+		}
 
 		@Override
 		protected void onLayout(boolean ch, int l, int t, int r, int b) {
@@ -359,15 +382,35 @@ final class Companion {
 			boolean unplaced = book.getX() == 0 && book.getY() == 0;
 			float bx = clampX(unplaced || turned ? left() + fx * Math.max(0, w - left() - px(MARGIN_DP) - bp) : book.getX());
 			float by = clampY(unplaced || turned ? top() + fy * Math.max(0, h - top() - px(MARGIN_DP) - bp) : book.getY());
+			// held sideways and not moved by the farmer: the book starts in the gap of the window's top row
+			if ((unplaced || turned) && band(w, h) && !Fetcher.prefs(ctx).getBoolean("cmpMoved", false)) {
+				float[] hm = home();
+				if (hm != null) {
+					bx = hm[0];
+					by = hm[1];
+				}
+			}
 			lastW = w;
 			lastH = h;
 			book.layout(0, 0, bp, bp);
 			book.setX(bx);
 			book.setY(by);
 			if (turned || unplaced) dodgeSoon();
-			if (panel.getVisibility() != View.VISIBLE) return;
+			boolean bandOpen = band(w, h) && panel.getVisibility() == View.VISIBLE;
+			book.setVisibility(bandOpen ? View.INVISIBLE : View.VISIBLE);
+			if (panel.getVisibility() != View.VISIBLE) {
+				applyRoom(0);
+				return;
+			}
 			int pw = panel.getMeasuredWidth(), ph = panel.getMeasuredHeight();
 			boolean land = w > h;
+			if (band(w, h)) {
+				int bl = left(), bb = bottom(), bt = bb - ph;
+				panel.layout(bl, bt, bl + pw, bb);
+				applyRoom(h - bt + px(4));
+				return;
+			}
+			applyRoom(0);
 			// the place where the panel covers least of what the farmer touches or reads (the Save button, the fields, the part the
 			// hint speaks of, the labels), near the book; always inside the screen. When no place of the full size touches none of the
 			// buttons, fields and named parts, the panel is made narrower and lower (its text scrolls) until one does.
@@ -483,7 +526,9 @@ final class Companion {
 				}
 				c = par;
 			}
-			out.add(new Obs(x, y, x + v.getWidth(), y + v.getHeight(), 600));
+			// only the part that is on the screen above the band (the page scrolls under it)
+			int vb = Math.min(y + v.getHeight(), H - roomNow), vt = Math.max(y, 0);
+			if (vb > vt) out.add(new Obs(x, vt, x + v.getWidth(), vb, 600));
 		}
 		return out;
 	}
@@ -537,6 +582,82 @@ final class Companion {
 	};
 
 	/** Soon, once the page under has been laid out. */
+	private int roomNow;
+
+	/** The page above the band: the host shrinks its pages by the height of the band (0 when there is no band). */
+	private void applyRoom(final int bottom) {
+		if (bottom == roomNow) return;
+		roomNow = bottom;
+		layer.post(new Runnable() {
+			public void run() {
+				host.room(roomNow);
+				// after the page has been laid out smaller, so that the scrolling counts the new height
+				if (roomNow > 0) {
+					final android.view.ViewTreeObserver vo = layer.getViewTreeObserver();
+					vo.addOnGlobalLayoutListener(new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
+						public void onGlobalLayout() {
+							if (layer.getViewTreeObserver().isAlive()) layer.getViewTreeObserver().removeOnGlobalLayoutListener(this);
+							reveal();
+						}
+					});
+				}
+			}
+		});
+	}
+
+	/** The page above the band scrolls so that the part the hint names last (the sowing date) is whole above the band; the first stays in view when both fit. */
+	private void reveal() {
+		if (!(layer.getParent() instanceof ViewGroup) || hintMarks.length == 0) return;
+		ViewGroup p = (ViewGroup) layer.getParent();
+		View last = Tour.find(p, hintMarks[hintMarks.length - 1]), first = Tour.find(p, hintMarks[0]);
+		if (last == null || !last.isShown() || last.getWidth() <= 0) return;
+		View q = (View) last.getParent();
+		while (q != null && !(q instanceof android.widget.ScrollView)) q = q.getParent() instanceof View ? (View) q.getParent() : null;
+		if (q == null) return;
+		int[] sl = new int[2], ll = new int[2], fl = new int[2];
+		q.getLocationOnScreen(sl);
+		last.getLocationOnScreen(ll);
+		int svTop = sl[1], svBottom = sl[1] + q.getHeight(), over = ll[1] + last.getHeight() + px(6) - svBottom;
+		if (over > 0) {
+			int dy = over;
+			// when the first part and the last both fit, keep the first in view too (scroll no further than its top)
+			if (first != null && first != last && first.isShown()) {
+				first.getLocationOnScreen(fl);
+				int room = fl[1] - px(4) - svTop;
+				if (ll[1] + last.getHeight() + px(6) - fl[1] + px(4) <= q.getHeight()) dy = Math.min(dy, Math.max(0, room));
+			}
+			q.scrollBy(0, dy);
+		}
+	}
+
+	/**
+	 * The book's own place on a phone held sideways, until the farmer moves it: in the empty part of the window's top row, between the title
+	 * and the first button (Save is the mark of that row). Null when the row has no gap that wide.
+	 */
+	private float[] home() {
+		// Fermier 3.0: its window is a sheet whose top row has no gap that fits the book at the larger text sizes (and the row's buttons are wider than their text): not used
+		if (host.f3()) return null;
+		int bp = layer.bookPx();
+		List<Obs> obs = obstacles();
+		Obs save = null;
+		for (Obs o : obs) if (o.w == 4000 && (save == null || o.t < save.t)) save = o;
+		if (save == null) return null;
+		int t0 = save.t - px(4), b0 = save.b + px(4), textR = layer.left(), heavyL = save.l;
+		for (Obs o : obs) {
+			if (o.b < t0 || o.t > b0) continue;
+			if (o.w == 12 && o.r <= save.l) textR = Math.max(textR, o.r);
+		}
+		for (Obs o : obs) {
+			if (o.b < t0 || o.t > b0 || o.w < 300) continue;
+			if (o.l >= textR && o.l < heavyL) heavyL = o.l;
+		}
+		heavyL -= px(26); // the button is wider than its text, and the book needs a little air next to it
+		int gap = heavyL - textR;
+		if (gap < bp + px(8)) return null;
+		float x = textR + (gap - bp) / 2f, y = (save.t + save.b) / 2f - bp / 2f;
+		return new float[] { layer.clampX(x), layer.clampY(y) };
+	}
+
 	void dodgeSoon() {
 		layer.removeCallbacks(dodgeRun);
 		layer.postDelayed(dodgeRun, 160);
@@ -553,7 +674,24 @@ final class Companion {
 		// with the panel open, the book keeps out of the panel too
 		if (panel.getVisibility() == View.VISIBLE && panel.getWidth() > 0) obs.add(new Obs(panel.getLeft(), panel.getTop(), panel.getRight(), panel.getBottom(), 5000));
 		float sx = layer.clampX(layer.left() + fx * Math.max(0, w - layer.left() - px(MARGIN_DP) - bp)), sy = layer.clampY(layer.top() + fy * Math.max(0, h - layer.top() - px(MARGIN_DP) - bp));
+		boolean homed = false;
+		// v3.031: held sideways and not moved by the farmer yet: the book starts in the gap of the top row
+		if (layer.band(w, h) && !Fetcher.prefs(ctx).getBoolean("cmpMoved", false)) {
+			float[] hm = home();
+			if (hm != null) {
+				sx = hm[0];
+				sy = hm[1];
+				homed = true;
+			}
+		}
 		double now = bookScore(obs, Math.round(sx), Math.round(sy), Math.round(sx) + bp, Math.round(sy) + bp);
+		// the place in the top row stays unless it touches a button or a field (a little plain text under the book does not move it)
+		if (homed) {
+			boolean heavy = false;
+			int air = px(12);
+			for (Obs o : obs) if (o.w >= 300 && overlap(Math.round(sx) - air, Math.round(sy) - air, Math.round(sx) + bp + air, Math.round(sy) + bp + air, o.l, o.t, o.r, o.b) > 0) heavy = true;
+			if (!heavy) now = 0;
+		}
 		float bx = sx, by = sy;
 		if (now > 0) {
 			double best = now;
@@ -583,7 +721,7 @@ final class Companion {
 		float w = layer.getWidth() - layer.left() - px(MARGIN_DP) - px(BOOK_DP), h = layer.getHeight() - layer.top() - px(MARGIN_DP) - px(BOOK_DP);
 		if (w > 0) fx = Math.max(0f, Math.min(1f, (book.getX() - layer.left()) / w));
 		if (h > 0) fy = Math.max(0f, Math.min(1f, (book.getY() - layer.top()) / h));
-		Fetcher.prefs(ctx).edit().putFloat("cmpX", fx).putFloat("cmpY", fy).apply();
+		Fetcher.prefs(ctx).edit().putFloat("cmpX", fx).putFloat("cmpY", fy).putBoolean("cmpMoved", true).apply();
 	}
 
 	// --- life ------------------------------------------------------------------------------------
@@ -592,6 +730,7 @@ final class Companion {
 	void sync(boolean pageOk) {
 		boolean show = pageOk && on(ctx);
 		layer.setVisibility(show ? View.VISIBLE : View.GONE);
+		if (!show) applyRoom(0);
 		if (!show) {
 			open = false;
 			panel.setVisibility(View.GONE);
@@ -688,6 +827,7 @@ final class Companion {
 				waiting = false;
 				close();
 				layer.setVisibility(View.GONE);
+				applyRoom(0);
 				Log.i(ctx, "GHID", "oprit de fermier (se repornește din Setări)");
 			}
 		});
