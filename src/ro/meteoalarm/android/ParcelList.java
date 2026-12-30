@@ -430,12 +430,12 @@ final class ParcelList {
 			c.drawBitmap(small, null, r, p);
 			c.restore();
 			p.setStyle(android.graphics.Paint.Style.FILL);
-			p.setColor(Glass.alpha(k.card, 0.62f));
+			p.setColor(Glass.alpha(k.card, 0.96f)); // v3.030.04 (Viorel 30.12): matte, the cards under it no longer show through
 			c.drawRoundRect(r, rad, rad, p);
 			p.setStyle(android.graphics.Paint.Style.STROKE);
-			p.setStrokeWidth(k.px(1));
-			p.setColor(k.edge);
-			r.inset(k.px(1) / 2f, k.px(1) / 2f);
+			p.setStrokeWidth(k.px(2));
+			p.setColor(Glass.alpha(k.ink, 0.45f));
+			r.inset(k.px(1), k.px(1));
 			c.drawRoundRect(r, rad, rad, p);
 			p.setStyle(android.graphics.Paint.Style.FILL);
 			p.setColor(0xFF000000);
@@ -483,10 +483,10 @@ final class ParcelList {
 		UiKit.IconView iv = k.new IconView(icon, on ? col : k.dim);
 		iv.disc = true;
 		c.addView(iv, new LinearLayout.LayoutParams(k.px(36), k.px(36)));
-		TextView t = k.text(name, 12, on ? k.ink : k.dim, false);
+		TextView t = k.text(name, 13, on ? col : k.dim, true); // v3.030.04: bolder, the colour of its icon
 		t.setGravity(Gravity.CENTER);
 		c.addView(t, k.lp(-2, -2, 2));
-		c.setAlpha(on ? 1f : 0.55f);
+		c.setAlpha(on ? 1f : 0.72f);
 		c.setContentDescription(name);
 		c.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {

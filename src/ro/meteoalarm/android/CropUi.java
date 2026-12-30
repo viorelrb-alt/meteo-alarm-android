@@ -69,6 +69,7 @@ final class CropUi {
 		if (sheet != null && sheet.open()) {
 			sheet.close();
 			sheet = null;
+			thenSpray = null;
 			return true;
 		}
 		return false;
@@ -825,6 +826,9 @@ final class CropUi {
 	}
 
 	/** Treatment (mockup 03, 9): date and time, the product (from the "used" list), type, dose, where, and whether the weather was right. */
+	/** v3.030.04: run after the next treatment is saved (the quick "Sprayed" sheet comes back with the new product); cleared when the window is closed. */
+	Runnable thenSpray;
+
 	void treatment(final Parcels.Parcel p, final Crops.Ev old) {
 		closeSheet();
 		final Crops.State st = CropStore.state(a, p);
@@ -940,7 +944,10 @@ final class CropUi {
 				if (hi >= 0) sprayValues(Parcels.data(a, p.id), hi, e);
 				else if (sameHour) for (String key : new String[] { "wx", "wT", "wW", "wH", "wD", "wR" }) if (was.containsKey(key)) e.f.put(key, was.get(key));
 				CropStore.used(a, pr);
+				Runnable back = thenSpray;
+				thenSpray = null;
 				keep(p, e, old == null, "tratament " + pr);
+				if (back != null) back.run();
 			}
 		});
 		sheet.show(c);
@@ -1727,10 +1734,19 @@ final class CropUi {
 
 	/** Writes a treatment of PRODUCT now on the whole parcel P: the dose, type, substance and pause as last time; the weather of that hour. */
 	Runnable quickTreat(final Parcels.Parcel p, String product) {
+		return quickTreat(p, product, Double.NaN, null);
+	}
+
+	/** v3.030.04 (Viorel 30.12): the same, with the dose written now when the product has none from before. */
+	Runnable quickTreat(final Parcels.Parcel p, String product, double dose, String unit) {
 		Crops.Ev last = lastTreat(p, product);
 		Crops.Ev e = CropStore.ev(Crops.TREAT, "");
 		e.put("product", product);
 		if (last != null) for (String key : new String[] { "subst", "type", "dose", "unit", "phi" }) if (last.get(key).length() > 0) e.put(key, last.get(key));
+		if (!Double.isNaN(dose) && unit != null) {
+			e.put("dose", dose);
+			e.put("unit", unit);
+		}
 		int hi = sprayHour(p, e.date, e.time);
 		if (hi >= 0) sprayValues(Parcels.data(a, p.id), hi, e);
 		CropStore.used(a, product);

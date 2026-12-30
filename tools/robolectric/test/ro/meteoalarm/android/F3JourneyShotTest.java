@@ -267,6 +267,30 @@ public class F3JourneyShotTest {
 				check(e != null && e.date.equals(dates[2]) && e.get("product").equals("Fungicid de probă"), "treatment " + (e == null ? null : e.date + " " + e.f));
 				System.out.println("DBG step treatment OK " + e.date);
 				close();
+			} else if (step == 3) {
+				// v3.030.04: a product with no dose asks for it; a new product brings the quick sheet back
+				int before3 = 0;
+				for (Crops.Ev x : CropStore.events(app, id)) if (x.kind.equals(Crops.TREAT)) before3++;
+				note(Tr.t("Sprayed", "Stropit"));
+				end(n + "-stropit-rapid");
+				check(find(top(), Tr.t("Write the dose and its unit, to be able to save.", "Scrie doza și unitatea, ca să poți salva.")) != null, "the dose is asked");
+				button(Tr.t("Save", "Salvează"));
+				int mid = 0;
+				for (Crops.Ev x : CropStore.events(app, id)) if (x.kind.equals(Crops.TREAT)) mid++;
+				check(mid == before3, "no dose: nothing is written");
+				field(Tr.t("Dose (required)", "Doză (cerută)")).setText("1,2");
+				button(Tr.t("Save", "Salvează"));
+				Crops.Ev t3 = last(id, Crops.TREAT);
+				check(t3 != null && t3.get("unit").equals("l/ha") && t3.get("dose").startsWith("1"), "dose written: " + (t3 == null ? null : t3.f));
+				System.out.println("DBG spray dose OK " + t3.f);
+				note(Tr.t("Sprayed", "Stropit"));
+				tap(Tr.t("Another product, more details", "Alt produs, mai multe detalii"));
+				field(Tr.t("Product", "Produs")).setText("Erbicid nou");
+				button(Tr.t("Save", "Salvează"));
+				check(find(top(), Tr.t("Sprayed", "Stropit") + " · " + Parcels.get(app, id).name) != null, "back to Sprayed after a new product");
+				check(find(top(), "Erbicid nou") != null, "the new product is chosen");
+				end(n + "-dupa-produs-nou");
+				close();
 			}
 			// the same stage in the list and on the parcel's page
 			list();
