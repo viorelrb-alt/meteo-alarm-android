@@ -253,6 +253,21 @@ final class ParcelList {
 		LinearLayout inner = k.col();
 		inner.setPadding(k.px(16), k.px(4), k.px(16), k.px(16));
 		sv.addView(inner);
+		if (keepY > 0) sv.getViewTreeObserver().addOnGlobalLayoutListener(new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
+			private int passes;
+
+			public void onGlobalLayout() { // Viorel 30.12: again after each layout until it holds (sideways the list jumped to the top)
+				if (sv.getChildCount() == 0 || sv.getChildAt(0).getHeight() <= 0) return;
+				sv.scrollTo(0, keepY);
+				int room = sv.getChildAt(0).getHeight() - sv.getHeight();
+				if (++passes >= 6 || sv.getScrollY() == keepY || (room > 0 && sv.getScrollY() == room)) sv.getViewTreeObserver().removeOnGlobalLayoutListener(this);
+			}
+		});
+		if (keepY > 0) sv.post(new Runnable() {
+			public void run() {
+				sv.scrollTo(0, keepY);
+			}
+		});
 		if (keepY > 0) sv.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
 			public boolean onPreDraw() {
 				sv.getViewTreeObserver().removeOnPreDrawListener(this);
@@ -376,7 +391,7 @@ final class ParcelList {
 				}
 			}, Tr.t("Tick one parcel to edit it.", "Bifează o singură parcelă ca s-o editezi.")), new LinearLayout.LayoutParams(-2, -2));
 			final boolean ok = ticked.size() > 0;
-			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ok ? " (" + ticked.size() + ")" : ""), ok, k.warnR, new Runnable() {
+			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ok ? " (" + ticked.size() + ")" : ""), ok, k.dark ? k.warnR : 0xFFB3261E, new Runnable() {
 				public void run() {
 					List<Long> l = new ArrayList<Long>(ticked);
 					ticked.clear();

@@ -744,7 +744,7 @@ final class Farm3Page {
 		String x = "";
 		if (e.kind.equals(Crops.TREAT)) {
 			x = e.get("product");
-			if (e.get("dose").length() > 0) x += " · " + e.get("dose") + " " + e.get("unit");
+			if (e.get("dose").length() > 0) x += " · " + dec(e.get("dose")) + " " + e.get("unit");
 		} else if (e.kind.equals(Crops.SOW) || e.kind.equals(Crops.CROP) || e.kind.equals(Crops.HARVEST)) {
 			Agro.Crop c = Agro.crop(e.get("crop"));
 			x = c != null ? c.name() : e.get("crop");
@@ -997,6 +997,12 @@ final class Farm3Page {
 	}
 
 	/** Sprayed: the product used last time is ticked, with its dose; one tap on Save. A product with no dose asks for it (v3.030.04, Viorel 30.12). */
+	/** A number written with a point shows with the language's decimal sign (a comma, but in English). */
+	private static String dec(String s) {
+		String l = Tr.lang();
+		return "en".equals(l) || "us".equals(l) ? s : s.replace('.', ',');
+	}
+
 	private void spraySheet(final Parcels.Parcel p) {
 		closeSheet();
 		crops.attach(root);
@@ -1030,7 +1036,7 @@ final class Farm3Page {
 				doseRow.setVisibility(asks.v ? View.VISIBLE : View.GONE);
 				need.setVisibility(asks.v ? View.VISIBLE : View.GONE);
 				if (doseLab[0] != null) doseLab[0].setVisibility(asks.v ? View.GONE : View.VISIBLE);
-				dose.setText(pick[0].length() == 0 ? "–" : has ? last.get("dose") + " " + last.get("unit") + " · " + Tr.t("as last time", "ca data trecută") : "");
+				dose.setText(pick[0].length() == 0 ? "–" : has ? dec(last.get("dose")) + " " + last.get("unit") + " · " + Tr.t("as last time", "ca data trecută") : "");
 			}
 		};
 		if (used.isEmpty()) {

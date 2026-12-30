@@ -286,7 +286,7 @@ final class BackupPanel {
 			b.setTextSize(17);
 			b.setText(i == 0 ? b1 : b2);
 			b.setGravity(Gravity.CENTER);
-			b.setPadding(px(side ? 26 : 8), 0, px(side ? 26 : 8), 0);
+			b.setPadding(px(26), 0, px(26), 0);
 			b.setBackground(Glass.pill(i == 0 ? Theme.pastel(dark) : Glass.disc(dark), i == 0 ? 0 : Glass.edge(dark), 24 * dp, dp));
 			b.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
@@ -294,7 +294,7 @@ final class BackupPanel {
 					done.run(sel, k);
 				}
 			});
-			if (full && !side) b.setPadding(px(22), 0, px(22), 0);
+			if (full && !side) b.setPadding(px(26), 0, px(26), 0);
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, px(48)); // Viorel 30.12: only as wide as the words
 			if (i > 0) {
 				if (side) bl.topMargin = px(12);

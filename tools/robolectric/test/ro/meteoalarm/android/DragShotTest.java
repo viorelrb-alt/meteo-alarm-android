@@ -374,6 +374,15 @@ public class DragShotTest {
 		int n = in.read(b);
 		in.close();
 		check(n > 20 && new String(b, 0, n, "UTF-8").contains("meteo-alarm-android"), "the address gives the data, not the app");
+		check(u.toString().indexOf(' ') < 0 && u.toString().indexOf("%20") < 0, "no spaces in the address: " + u);
+		android.database.Cursor dc = a.getContentResolver().query(u, null, null, null, null);
+		check(dc != null && dc.moveToFirst() && dc.getString(dc.getColumnIndex("_display_name")).equals(i.getStringExtra(Intent.EXTRA_SUBJECT)), "the name asked for is the real one");
+		dc.close();
+		// the Log starts in Downloads, never in the folder of a saved copy
+		Intent lg = SavePlace.at(a, "log", new Intent(Intent.ACTION_CREATE_DOCUMENT));
+		Uri lu = (Uri) lg.getParcelableExtra(android.provider.DocumentsContract.EXTRA_INITIAL_URI);
+		System.out.println("DRAG log starts at " + lu);
+		check(lu != null && lu.toString().contains("Download"), "the first save of the log opens in Downloads");
 	}
 
 	/** v3.030.04: the log window (buttons as wide as their words), the import window without empty rows, the provider's columns. */
@@ -939,11 +948,20 @@ public class DragShotTest {
 				{ // one parcel ticked: Edit and Delete are on
 					Object pl2 = plist();
 					java.util.Set<Long> tk = (java.util.Set<Long>) get(pl2, "ticked");
+					ScrollView lsv = (ScrollView) get(pl2, "listSv");
+					lsv.scrollTo(0, 150);
+					int y0 = lsv.getScrollY();
+					int range0 = lsv.getChildAt(0).getHeight() - lsv.getHeight();
 					tk.add(Parcels.sorted(a).get(0).id);
 					Method sh2 = pl2.getClass().getDeclaredMethod("show");
 					sh2.setAccessible(true);
 					sh2.invoke(pl2);
 					layout();
+					ScrollView lsv2 = (ScrollView) get(pl2, "listSv");
+					lsv2.getViewTreeObserver().dispatchOnGlobalLayout(); // what the phone does after each layout pass
+					ShadowLooper.idleMainLooper();
+					System.out.println("DRAG tick scroll " + (l ? "land " : "port ") + y0 + " -> " + lsv2.getScrollY() + " range " + (lsv2.getChildAt(0).getHeight() - lsv2.getHeight()) + " old range " + range0 + " same view " + (lsv == lsv2));
+					check(y0 == 0 || lsv2.getScrollY() == y0, "ticking a parcel keeps the scroll position: " + y0 + " -> " + lsv2.getScrollY());
 					shot("select-ticked-" + n + o);
 					tk.clear();
 					sh2.invoke(pl2);
