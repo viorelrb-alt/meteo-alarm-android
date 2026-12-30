@@ -272,6 +272,74 @@ public class DragShotTest {
 		e.recycle();
 	}
 
+	private Object plist() throws Exception {
+		return get(a, "plist");
+	}
+
+	/** Back with the finger down: the card returns, the ticking stays, the rest of the touch changes nothing. */
+	private void backWhileDragging() throws Exception {
+		String before = order(a);
+		View r = rowAt(2);
+		float x = r.getWidth() - 20, y = 100, step = r.getHeight() + 36;
+		touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+		for (int i = 1; i <= 10; i++) touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + step * 2.2f * i / 10, i * 10);
+		check(!order(a).equals(before), "the card moved before Back");
+		a.onBackPressed();
+		touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + step * 3.5f, 200);
+		touch(r, android.view.MotionEvent.ACTION_UP, x, y + step * 3.5f, 300);
+		System.out.println("DRAG back: " + before + " -> " + order(a) + " select=" + get(plist(), "select"));
+		check(order(a).equals(before), "Back with the finger down gives the card back: " + order(a));
+		check(Boolean.TRUE.equals(get(plist(), "select")), "the ticking stays after Back");
+	}
+
+	/** The finger near the bottom edge: the list scrolls by itself and the card follows. */
+	private void edgeScroll() throws Exception {
+		ScrollView sv = (ScrollView) get(plist(), "listSv");
+		sv.scrollTo(0, 0);
+		int[] at = new int[2];
+		sv.getLocationOnScreen(at);
+		View r = rowAt(0);
+		float x = r.getWidth() - 20, y = 100;
+		float low = at[1] + sv.getHeight() - 10; // inside the 72 dp zone
+		touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);
+		for (int i = 1; i <= 30; i++) touch(r, android.view.MotionEvent.ACTION_MOVE, x, y + (low - y) * Math.min(1f, i / 5f), i * 10);
+		int scrolled = sv.getScrollY();
+		touch(r, android.view.MotionEvent.ACTION_UP, x, low, 400);
+		System.out.println("DRAG edge: scrollY " + scrolled + " of " + (sv.getChildAt(0).getHeight() - sv.getHeight()) + ", " + order(a));
+		check(scrolled > 0, "the list scrolled near the bottom edge");
+	}
+
+	/** "Export to Google Drive": the Drive app gets the file, with its own name. */
+	private void driveIntent() throws Exception {
+		DataPorter dp = new DataPorter(a, false, 1, 2, null);
+		Method m = DataPorter.class.getDeclaredMethod("shareData", String.class);
+		m.setAccessible(true);
+		org.robolectric.Shadows.shadowOf(a).clearNextStartedActivities();
+		boolean ok = (Boolean) m.invoke(dp, "com.google.android.apps.docs");
+		Intent i = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
+		System.out.println("DRAG drive: ok=" + ok + " " + i + " subject=" + (i == null ? null : i.getStringExtra(Intent.EXTRA_SUBJECT)));
+		check(ok && i != null && Intent.ACTION_SEND.equals(i.getAction()) && "com.google.android.apps.docs".equals(i.getPackage()), "Drive gets the ACTION_SEND");
+		check(i.getStringExtra(Intent.EXTRA_SUBJECT) != null && i.getStringExtra(Intent.EXTRA_SUBJECT).endsWith(".json"), "the file has its name");
+		android.net.Uri u = (android.net.Uri) i.getParcelableExtra(Intent.EXTRA_STREAM);
+		Robolectric.buildContentProvider(ApkProvider.class).create(u.getAuthority());
+		java.io.InputStream in = a.getContentResolver().openInputStream(u);
+		byte[] b = new byte[4096];
+		int n = in.read(b);
+		in.close();
+		check(n > 20 && new String(b, 0, n, "UTF-8").contains("meteo-alarm-android"), "the address gives the data, not the app");
+	}
+
+	/** Back from the farmer's page when it is the only activity: the main page opens. */
+	private void taskRoot() throws Exception {
+		org.robolectric.Shadows.shadowOf(a).clearNextStartedActivities();
+		org.robolectric.Shadows.shadowOf(a).setIsTaskRoot(true);
+		a.finish();
+		Intent i = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
+		System.out.println("DRAG taskroot: " + i);
+		check(i != null && i.getComponent() != null && i.getComponent().getClassName().endsWith("MainActivity"), "the main page opens");
+		org.robolectric.Shadows.shadowOf(a).setIsTaskRoot(false);
+	}
+
 	/** v3.030.04: sideways two columns: the card goes where the finger is, with the finger down. */
 	private void dragCols() throws Exception {
 		String before = order(a);
@@ -669,7 +737,7 @@ public class DragShotTest {
 				layout();
 				String o = "-" + n + (l ? "-l" : "");
 				shot("select" + o);
-				if (n == 7 && !l) dragCheck();
+				if (n == 7 && !l) { dragCheck(); backWhileDragging(); edgeScroll(); driveIntent(); taskRoot(); }
 				if (n == 7 && l) dragCols();
 				ScrollView s = scroll();
 				s.scrollTo(0, 100000);
