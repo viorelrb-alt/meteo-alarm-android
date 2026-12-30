@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	De regels,
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	De recente aardbevingen: eerst de laatste 7 dagen in het land van de getoonde plaats, dan de laatste 48 uur in Europa en Turkije.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Maximaal drie eerder gebruikte middelen: tik er een aan. De eerste keer schrijf je het middel in het volledige formulier.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Alleen zichtbaar zolang de testmodus (VS) aan staat. Uit: de app gaat terug naar Europa en de kaart verdwijnt.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	De oppervlakte van de lage plek, de helling en waarheen ze afloopt, en de opmerking dat er water kan blijven staan, geschat uit het reliëf.
+The name, if you know it, and a level: little, medium or a lot.	De naam, als je hem weet, en een niveau: weinig, middel of veel.

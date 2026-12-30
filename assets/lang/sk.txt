@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Riadky, na
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Nedávne zemetrasenia: najprv posledných 7 dní v krajine zobrazenej obce, potom posledných 48 hodín v Európe a Turecku.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Najviac tri predtým použité prípravky: ťukneš na jeden. Prvýkrát prípravok napíšeš v úplnom formulári.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Zobrazí sa len pri zapnutom testovacom režime (USA). Vypnutý: aplikácia sa vráti do Európy a karta zmizne.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Plocha nízkeho miesta, jeho sklon a kam klesá, a poznámka, že tam môže stáť voda, odhadnuté z reliéfu.
+The name, if you know it, and a level: little, medium or a lot.	Názov, ak ho poznáš, a stupeň: málo, stredne alebo veľa.

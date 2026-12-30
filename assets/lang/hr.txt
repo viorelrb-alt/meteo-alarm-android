@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Retci, naj
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Nedavni potresi: prvo zadnjih 7 dana u zemlji prikazanog mjesta, zatim zadnjih 48 sati u Europi i Turskoj.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Do tri ranije korištena proizvoda: dodirneš jedan. Prvi put proizvod upišeš u punom obrascu.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Prikazuje se samo dok je testni način (SAD) uključen. Isključen: aplikacija se vraća u Europu i kartica nestaje.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Površina niskog mjesta, njegov nagib i kamo pada, te napomena da ondje može stajati voda, procijenjeno iz reljefa.
+The name, if you know it, and a level: little, medium or a lot.	Naziv, ako ga znaš, i razina: malo, srednje ili puno.

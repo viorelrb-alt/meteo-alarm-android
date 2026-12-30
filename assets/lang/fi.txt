@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Rivit, uus
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Viimeaikaiset maanjäristykset: ensin viimeiset 7 päivää näytetyn paikan maassa, sitten viimeiset 48 tuntia Euroopassa ja Turkissa.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Enintään kolme aiemmin käytettyä valmistetta: napautat yhtä. Ensimmäisellä kerralla kirjoitat valmisteen täyteen lomakkeeseen.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Näkyy vain kun testitila (USA) on päällä. Pois: sovellus palaa Eurooppaan ja kortti poistuu.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Alavan paikan ala, sen kaltevuus ja minne se laskee, sekä merkintä, että siinä voi seistä vettä, arvioitu maastosta.
+The name, if you know it, and a level: little, medium or a lot.	Nimi, jos tiedät, ja taso: vähän, kohtalaisesti tai paljon.

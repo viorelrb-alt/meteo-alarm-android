@@ -3564,3 +3564,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Редов
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Недавни земљотреси: прво последњих 7 дана у земљи приказаног места, затим последњих 48 сати у Европи и Турској.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	До три раније коришћена производа: додирнеш један. Први пут производ уписујеш у пуном обрасцу.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Приказује се само док је тестни режим (САД) укључен. Искључен: апликација се враћа у Европу и картица нестаје.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Површина ниског места, његов нагиб и куда пада, и напомена да ту може стајати вода, процењено из рељефа.
+The name, if you know it, and a level: little, medium or a lot.	Назив, ако га знаш, и ниво: мало, средње или много.

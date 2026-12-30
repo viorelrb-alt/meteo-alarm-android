@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Rindas, ja
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Nesenās zemestrīces: vispirms pēdējās 7 dienas parādītās vietas valstī, tad pēdējās 48 stundas Eiropā un Turcijā.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Līdz trim agrāk lietotiem produktiem: pieskaries vienam. Pirmo reizi produktu ieraksti pilnajā veidlapā.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Redzams tikai, kamēr ieslēgts testa režīms (ASV). Izslēgts: lietotne atgriežas Eiropā un kartīte pazūd.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Zemās vietas platība, tās slīpums un kurp tā krītas, un piezīme, ka tur var stāvēt ūdens, novērtēts pēc reljefa.
+The name, if you know it, and a level: little, medium or a lot.	Nosaukums, ja zini, un līmenis: maz, vidēji vai daudz.

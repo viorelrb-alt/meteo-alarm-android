@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	A sorok, a
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	A friss földrengések: először az elmúlt 7 nap a megjelenített település országában, aztán az elmúlt 48 óra Európában és Törökországban.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Legfeljebb három korábban használt szer: egyet megérintesz. Először a szert a teljes űrlapon írod be.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Csak akkor látszik, amíg a tesztmód (USA) be van kapcsolva. Kikapcsolva: az app visszatér Európába, és a kártya eltűnik.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Az alacsony hely területe, lejtése és merre lejt, és a megjegyzés, hogy ott megállhat a víz, a domborzatból becsülve.
+The name, if you know it, and a level: little, medium or a lot.	A neve, ha tudod, és egy fokozat: kevés, közepes vagy sok.

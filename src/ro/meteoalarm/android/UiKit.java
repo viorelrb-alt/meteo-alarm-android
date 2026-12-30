@@ -634,6 +634,9 @@ final class UiKit {
 					if (holder != null && Tour.besideW() > 0) holder.setLayoutParams(place());
 					tour = new Tour((android.app.Activity) a, scrim, dark, l, new Tour.Driver() {
 						public void prepare(Tour.Step st, Runnable ready) {
+							// v3.030.06: the floating buttons and the (?) do not cover the zone a step lights; only the step
+							// that explains Save shows them
+							floaters("save".equals(st.mark));
 							ready.run();
 						}
 
@@ -642,6 +645,7 @@ final class UiKit {
 						}
 
 						public void ended() {
+							floaters(true);
 							giveRoom();
 						}
 					});
@@ -906,6 +910,13 @@ final class UiKit {
 					return true;
 				}
 			});
+		}
+
+		/** Shows or hides (keeping the room) the buttons floating at the bottom and the (?) while a tour runs. */
+		private void floaters(boolean on) {
+			int v = on ? View.VISIBLE : View.INVISIBLE;
+			if (dock != null && bottom != null && bottom.getParent() == dock) bottom.setVisibility(v);
+			if (about != null) about.setVisibility(v);
 		}
 
 		/** The tour is over: the window has its width again (v3.030.06). */

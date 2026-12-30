@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Le righe, 
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	I terremoti recenti: prima gli ultimi 7 giorni nel paese della località mostrata, poi le ultime 48 ore in Europa e Turchia.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Fino a tre prodotti usati prima: tocchi uno. La prima volta scrivi il prodotto nel modulo completo.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Compare solo finché la modalità di prova (USA) è attiva. Spenta: l’app torna all’Europa e questa scheda scompare.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	La superficie del punto basso, la sua pendenza e verso dove scende, e la nota che lì può ristagnare l’acqua, stimate dal rilievo.
+The name, if you know it, and a level: little, medium or a lot.	Il nome, se lo sai, e un livello: poco, medio o molto.

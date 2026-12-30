@@ -176,7 +176,7 @@ final class WinTours {
 	static List<Tour.Step> observe() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("What you saw", "Ce ai văzut"), Tr.t("Weeds, diseases, pests or plants per m².", "Buruieni, boli, dăunători sau plante pe m²."), "ob_what");
-		add(l, Tr.t("Which one and how much", "Care și cât de mult"), Tr.t("The name, if you know it, and a level: little, some or much.", "Numele, dacă îl știi, și o treaptă: puțin, mediu sau mult."), "ob_how");
+		add(l, Tr.t("Which one and how much", "Care și cât de mult"), Tr.t("The name, if you know it, and a level: little, medium or a lot.", "Numele, dacă îl știi, și o treaptă: puțin, mediu sau mult."), "ob_how");
 		add(l, Tr.t("Counting plants", "Numărarea plantelor"), Tr.t("When you counted, and the number of plants per m² (required).", "Când ai numărat și câte plante pe m² (obligatoriu)."), "ob_count");
 		add(l, Tr.t("Date", "Data"), Tr.t("The day you saw it.", "Ziua în care ai văzut."), "date");
 		add(l, Tr.t("Note (optional)", "Nota (poți sări)"), Tr.t("A few words, if you want.", "Câteva cuvinte, dacă vrei."), "note");
@@ -227,7 +227,7 @@ final class WinTours {
 
 	static List<Tour.Step> lowPlace() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
-		add(l, Tr.t("What it shows", "Ce arată"), Tr.t("The area of the lower place and the note that water may stand there, estimated from the relief.", "Suprafața locului jos și nota că acolo poate bălti apa, estimată din relief."), "lj_info");
+		add(l, Tr.t("What it shows", "Ce arată"), Tr.t("The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.", "Suprafața locului jos, panta și spre unde coboară, și nota că acolo poate bălti apa, estimate din relief."), "lj_info");
 		add(l, Tr.t("Stands here / does not", "Băltește / nu băltește"), Tr.t("You say it. It is saved in the parcel data.", "Spui tu. Se salvează în datele parcelei."), "lj_choice");
 		return l;
 	}

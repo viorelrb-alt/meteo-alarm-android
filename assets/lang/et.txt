@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Read, uuem
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Hiljutised maavärinad: kõigepealt viimased 7 päeva näidatud asula riigis, siis viimased 48 tundi Euroopas ja Türgis.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Kuni kolm varem kasutatud toodet: puudutad ühte. Esimesel korral kirjutad toote täisvormis.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Näidatakse ainult siis, kui testrežiim (USA) on sees. Väljas: rakendus naaseb Euroopasse ja kaart kaob.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Madala koha pindala, kalle ja kuhu see langeb, ning märge, et seal võib vesi seista, hinnatud reljeefi järgi.
+The name, if you know it, and a level: little, medium or a lot.	Nimi, kui tead, ja tase: vähe, keskmiselt või palju.

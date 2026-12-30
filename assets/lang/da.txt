@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Linjerne, 
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	De seneste jordskælv: først de sidste 7 dage i den viste bys land, så de sidste 48 timer i Europa og Tyrkiet.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Op til tre midler brugt før: tryk på ét. Første gang skriver du midlet i den fulde formular.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Vises kun mens testtilstanden (USA) er slået til. Fra: appen vender tilbage til Europa, og kortet forsvinder.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Det lave steds areal, dets hældning og hvor det falder, og noten om at der kan stå vand, anslået ud fra terrænet.
+The name, if you know it, and a level: little, medium or a lot.	Navnet, hvis du kender det, og et niveau: lidt, middel eller meget.

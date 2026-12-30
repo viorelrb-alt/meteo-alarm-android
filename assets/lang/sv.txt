@@ -3630,3 +3630,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Raderna, d
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	De senaste jordbävningarna: först de senaste 7 dagarna i landet för den visade orten, sedan de senaste 48 timmarna i Europa och Turkiet.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Upp till tre medel du använt förut: tryck på ett. Första gången skriver du medlet i det fullständiga formuläret.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Visas bara medan testläget (USA) är på. Av: appen går tillbaka till Europa och kortet försvinner.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Ytan på den låga platsen, dess lutning och vart den sluttar, och noteringen att vatten kan stå där, uppskattat från terrängen.
+The name, if you know it, and a level: little, medium or a lot.	Namnet, om du vet det, och en nivå: lite, medel eller mycket.

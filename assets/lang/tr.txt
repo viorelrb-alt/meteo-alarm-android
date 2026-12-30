@@ -3564,3 +3564,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Satırlar,
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Son depremler: önce gösterilen yerleşimin ülkesindeki son 7 gün, sonra Avrupa ve Türkiye'deki son 48 saat.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	Daha önce kullanılan en çok üç ürün: birine dokunursun. İlk seferde ürünü tam formda yazarsın.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Yalnızca test modu (ABD) açıkken görünür. Kapalıyken: uygulama Avrupa'ya döner ve kart kaybolur.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Alçak yerin alanı, eğimi ve nereye indiği ve orada suyun birikebileceği notu, kabartıdan tahmin edilir.
+The name, if you know it, and a level: little, medium or a lot.	Adı, biliyorsan, ve bir düzey: az, orta veya çok.

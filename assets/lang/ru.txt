@@ -3564,3 +3564,5 @@ The lines, newest first. A long tap selects text, which you can copy.	Строк
 The recent earthquakes: first the last 7 days in the country of the town shown, then the last 48 hours in Europe and Turkey.	Недавние землетрясения: сначала последние 7 дней в стране показанного пункта, потом последние 48 часов в Европе и Турции.
 Up to three products you used before: tap one. The first time, you write the product in the full form.	До трёх препаратов, применявшихся ранее: касаешься одного. В первый раз препарат пишешь в полной форме.
 Shown only while the test mode (USA) is on. Off: the app goes back to Europe and this card goes away.	Показывается только пока включён тестовый режим (США). Выключен: приложение возвращается в Европу, карточка исчезает.
+The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Площадь низкого места, его уклон и куда оно спускается, и пометка, что там может стоять вода, оценено по рельефу.
+The name, if you know it, and a level: little, medium or a lot.	Название, если знаешь, и степень: мало, средне или много.
