@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.3.030.03 · 30.12.2026
+Jelenlegi verzió: v.3.030.04 · 30.12.2026
 » Röviden, mit hoz ez a verzió:
 »+ 3.030 @f3 Teljesebb napló|Vetéskor és aratáskor többet írhatsz be, és azt is, amit a földön látsz (Fermier 3.0).
 »+ 3.020 @f3 Gazda 3.0|A permetezést, vetést és aratást néhány érintéssel jegyezheti fel.
@@ -8,6 +8,7 @@ Jelenlegi verzió: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain A parcella domborzata|Látja, hol gyűlhet össze a víz, és milyen a lejtés.
 »+ 3.027 @flag Ikon a településhez|Egy pillantással felismeri az otthont, a munkahelyet vagy a nyaralót.
 »+ 3.029 @info Újdonságok röviden|Először ami segít; a teljes lista a „Részletek” alatt van.
+»* 3.030.04 Javítások és stabilabb működés
 »* 3.030.03 Javítások és stabilabb működés
 »* 3.030.02 A felület fejlesztései
 »* 3.030.01 Javítások és stabilabb működés

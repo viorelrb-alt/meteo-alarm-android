@@ -2208,7 +2208,7 @@ Parcels page	Página Parcelas
 The map shows all the parcels (see Parcels below).	El mapa muestra todas las parcelas (ver Parcelas abajo).
 The bin keeps deleted parcels 15 days; its red dot counts them.	La papelera guarda las parcelas borradas 15 días; su punto rojo las cuenta.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	El signo de mover, o una pulsación larga en una tarjeta, abre la edición: marca parcelas, arrastra una tarjeta arriba o abajo, Editar y Borrar abajo.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Exportar / Importar: pasa localidades, parcelas con su historial de cultivos y ajustes a otro teléfono mediante un archivo.
+📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Exportar / Importar: pasa localidades, parcelas con su historial de cultivos y ajustes a otro teléfono mediante un archivo.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Un toque en una tarjeta abre la página de la parcela; «¿Cosechado? ›» pregunta por la cosecha.
 Parcel page: crops	Página de la parcela: cultivos
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	CULTIVO ACTUAL: una tarjeta por subparcela con su fase, la barra de la temporada y la cosecha estimada.
@@ -2229,8 +2229,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	El botón de mapa de la página Parcelas: el mapa con las tarjetas de las parcelas (vertical una fila abajo, horizontal una columna a la derecha). Guardadas solo en este teléfono.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	La barra de abajo de la ventana: Widgets, Permisos, Registro, Actualizar, Compartir, Ayuda, Acerca de. Deslizada hacia arriba, muestra los nombres bajo los iconos.
 Location, Notifications and Run in the background on one page, each with Allow.	Ubicación, Notificaciones y Ejecución en segundo plano en una página, cada una con Permitir.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	En la página Parcelas, el botón ⇄ de arriba: pasa tus localidades, favoritos, parcelas (con su historial de cultivos) y ajustes a otro dispositivo mediante un archivo.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Puedes exportar los ajustes de la app (localidades, favoritos, parcelas y preferencias, todo lo que configuraste en un dispositivo) e importarlos fácilmente en un segundo dispositivo Android o al cambiar de teléfono: ⚙︎ › Parcelas › ⇄ Exportar / Importar.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	En la página Parcelas, el botón 📲 de arriba: pasa tus localidades, favoritos, parcelas (con su historial de cultivos) y ajustes a otro dispositivo mediante un archivo.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Puedes exportar los ajustes de la app (localidades, favoritos, parcelas y preferencias, todo lo que configuraste en un dispositivo) e importarlos fácilmente en un segundo dispositivo Android o al cambiar de teléfono: ⚙︎ › Parcelas › 📲 Exportar / Importar.
 Area from the corners	Superf. de las esquinas
 Declared area	Superf. declarada
 ha, optional	ha, opcional
@@ -2841,17 +2841,17 @@ Days	Días
 Google Drive is not on this phone	Google Drive no está en este teléfono
 The copy is saved	La copia está guardada
 Backup copy	Copia de seguridad
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: copia de seguridad de las parcelas, a mano o automática, y Exportar / Importar.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: copia de seguridad de las parcelas, a mano o automática, y Exportar / Importar.
 Backup late	Copia atrasada
 Back up your parcels	Haz copia de tus parcelas
 Data not saved. Tap to export	Datos sin guardar. Toca
 Tap to export	Toca para exportar
 Update available: 	Actualización disponible: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Copia de seguridad: de las parcelas y su historial, a mano o automática (cada 14 días, mensual, cada 2 meses), e importación. En la misma ventana, Exportar / Importar mueve también localidades y ajustes.
+📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Copia de seguridad: de las parcelas y su historial, a mano o automática (cada 14 días, mensual, cada 2 meses), e importación. En la misma ventana, Exportar / Importar mueve también localidades y ajustes.
 Active substance (optional) goes into the treatment register of the PDF.	La sustancia activa (opcional) va al registro de tratamientos del PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	En el historial, Temporadas muestra cada cosecha con su lluvia, grados-día, riego y tratamientos, y compara dos.
 Backup copy, Export / Import	Copia de seguridad, Exportar / Importar
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	En la página Parcelas, ⇄ arriba. Copia de seguridad: Guardar, Exportar a Google Drive o Enviar; automática cada 14 días, mensual o cada 2 meses guardada por la aplicación (las 4 últimas; se pierden si la desinstalas). «Importar de una copia» las muestra. Si los datos cambiaron y no se exportaron, una notificación y un recuadro arriba en ⚙︎ lo recuerdan (naranja, luego rojo). Exportar / Importar mueve también localidades y ajustes.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	En la página Parcelas, 📲 arriba. Copia de seguridad: Guardar, Exportar a Google Drive o Enviar; automática cada 14 días, mensual o cada 2 meses guardada por la aplicación (las 4 últimas; se pierden si la desinstalas). «Importar de una copia» las muestra. Si los datos cambiaron y no se exportaron, una notificación y un recuadro arriba en ⚙︎ lo recuerdan (naranja, luego rojo). Exportar / Importar mueve también localidades y ajustes.
 The automatic backup copy failed ›	La copia automática ha fallado ›
 Spray at any hour of the next 24 h	Pulverizar a cualquier hora de las próximas 24 h
 Spray with care at any hour of the next 24 h	Pulverizar con cuidado a cualquier hora de las próximas 24 h
@@ -2881,7 +2881,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Una copia de Google Drive: en la ventana que se abre, toca ☰ y elige Drive.
 Restore from a copy	Restaurar desde una copia
 Towns and settings too: Export / Import ›	También localidades y ajustes: Exportar / Importar ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Puedes exportar los ajustes de la app (localidades, favoritos, parcelas y preferencias, todo lo que configuraste en un dispositivo) e importarlos fácilmente en un segundo dispositivo Android o al cambiar de teléfono: ⚙︎ › Parcelas › ⇄ › Exportar / Importar.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Puedes exportar los ajustes de la app (localidades, favoritos, parcelas y preferencias, todo lo que configuraste en un dispositivo) e importarlos fácilmente en un segundo dispositivo Android o al cambiar de teléfono: ⚙︎ › Parcelas › 📲 › Exportar / Importar.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	La aplicación guarda sola las 4 últimas copias automáticas. Se pierden si la desinstalas: exporta una de vez en cuando.
 Automatic copies	Copias automáticas
 From elsewhere	De otro sitio
@@ -3518,3 +3518,17 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	La leyenda explica los colores y signos de la imagen.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Desnivel, pendiente y el lado hacia el que cae el terreno. Todo son estimaciones a partir del relieve.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Dónde puede acumularse agua. Si se encharca allí, lo indicas en «Datos de la parcela».
+Dose (required)	Dosis (obligatoria)
+Write the dose and its unit, to be able to save.	Escribe la dosis y su unidad para poder guardar.
+Write the dose	Escribe la dosis
+Your copies	Tus copias
+saved 	guardada 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Otro archivo: la ventana se abre donde guardaste la última copia. Una copia de Google Drive: en la ventana que se abre, toca el menú y elige Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Se abre la app Google Drive: elige o crea la carpeta y luego Guardar.
+Trial parcels	Parcelas de prueba
+On · 3 parcels named PROBĂ, 3 seasons of history	Activado · 3 parcelas llamadas PROBĂ, 3 campañas de historial
+Off · adds 3 parcels with a history of several years	Desactivado · añade 3 parcelas con historial de varios años
+Google Drive is not on this phone: choose where to send it	Google Drive no está en este teléfono: elige adónde enviar
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	«Exportar a Google Drive» abre directamente la app Drive. «Importar desde una copia» también muestra tus copias guardadas, y «Elegir un archivo» se abre donde guardaste la última copia.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Debajo, «Parcelas de prueba» añade 3 parcelas llamadas PROBĂ con varios años de historial, para probar Comparar campañas; solo borra esas.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Debajo, «Parcelas de prueba» añade 3 parcelas con varios años de historial.

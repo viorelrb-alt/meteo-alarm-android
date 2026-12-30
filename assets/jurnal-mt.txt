@@ -1,4 +1,4 @@
-Verżjoni attwali: v.3.030.03 · 30.12.2026
+Verżjoni attwali: v.3.030.04 · 30.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 »+ 3.030 @f3 Djarju aktar sħiħ|Ikteb aktar fiż-żrigħ u l-ħsad, u dak li tara fl-għalqa (Fermier 3.0).
 »+ 3.020 @f3 Bidwi 3.0|Niżżel bexx, żrigħ u ħsad bi ftit taptipiet.
@@ -8,6 +8,7 @@ Verżjoni attwali: v.3.030.03 · 30.12.2026
 »+ 3.012 @mountain Ir-riljev tar-raba’|Ara fejn jista’ jinġabar l-ilma u kemm hu wieqaf.
 »+ 3.027 @flag Ikona għal post|Agħraf id-dar, ix-xogħol jew il-kabina f’daqqa t’għajn.
 »+ 3.029 @info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
+»* 3.030.04 Tiswijiet u tħaddim aktar stabbli
 »* 3.030.03 Tiswijiet u tħaddim aktar stabbli
 »* 3.030.02 Titjib fl-interfaċċja
 »* 3.030.01 Tiswijiet u tħaddim aktar stabbli

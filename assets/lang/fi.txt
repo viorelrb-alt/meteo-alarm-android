@@ -2090,7 +2090,7 @@ Parcels page	Lohkot-sivu
 The map shows all the parcels (see Parcels below).	Kartta näyttää kaikki lohkot (katso Lohkot alla).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Roskakori säilyttää poistettuja lohkoja 15 päivää; punainen piste laskee ne.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Siirtomerkki tai pitkä painallus kortilla avaa muokkauksen: valitse lohkoja, vedä korttia ylös tai alas, Muokkaa ja Poista alhaalla.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Vienti / Tuonti: siirtää paikkakunnat, lohkot viljelyhistorioineen ja asetukset toiseen puhelimeen tiedoston avulla.
+📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Vienti / Tuonti: siirtää paikkakunnat, lohkot viljelyhistorioineen ja asetukset toiseen puhelimeen tiedoston avulla.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Kortin napautus avaa lohkon sivun; ”Korjattu? ›” kysyy sadonkorjuusta.
 Parcel page: crops	Lohkon sivu: viljelykasvit
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NYKYINEN VILJELYKASVI: kortti jokaiselle osalohkolle, jossa vaihe, kauden palkki ja arvioitu sadonkorjuu.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Karttapainike Lohkot-sivulla: kartta lohkojen korteilla (pystyssä rivi alhaalla, vaakatasossa sarake oikealla). Tallessa vain tässä puhelimessa.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Ikkunan alareunan palkki: Widgetit, Luvat, Loki, Päivitys, Jaa, Ohje, Tietoja. Ylös vedettynä se näyttää nimet kuvakkeiden alla.
 Location, Notifications and Run in the background on one page, each with Allow.	Sijainti, Ilmoitukset ja Taustalla toiminta yhdellä sivulla, kukin Salli-painikkeella.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lohkot-sivulla ylhäällä oleva ⇄-painike: siirtää paikkakuntasi, suosikkisi, lohkosi (viljelyhistorioineen) ja asetuksesi toiseen laitteeseen tiedoston avulla.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Voit viedä sovelluksen asetukset (paikkakunnat, suosikit, lohkot ja valinnat, kaiken mitä olet asettanut yhdellä laitteella) ja tuoda ne helposti toiseen Android-laitteeseen tai uuteen puhelimeen: ⚙︎ › Lohkot › ⇄ Vienti / Tuonti.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Lohkot-sivulla ylhäällä oleva 📲-painike: siirtää paikkakuntasi, suosikkisi, lohkosi (viljelyhistorioineen) ja asetuksesi toiseen laitteeseen tiedoston avulla.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Voit viedä sovelluksen asetukset (paikkakunnat, suosikit, lohkot ja valinnat, kaiken mitä olet asettanut yhdellä laitteella) ja tuoda ne helposti toiseen Android-laitteeseen tai uuteen puhelimeen: ⚙︎ › Lohkot › 📲 Vienti / Tuonti.
 Area from the corners	Pinta-ala kulmista
 Declared area	Ilmoitettu pinta-ala
 ha, optional	ha, valinnainen
@@ -2724,17 +2724,17 @@ Days	Päivät
 Google Drive is not on this phone	Google Drivea ei ole tässä puhelimessa
 The copy is saved	Kopio on tallennettu
 Backup copy	Varmuuskopio
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: lohkojen varmuuskopio, käsin tai automaattisesti, sekä Vienti / Tuonti.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: lohkojen varmuuskopio, käsin tai automaattisesti, sekä Vienti / Tuonti.
 Backup late	Kopio myöhässä
 Back up your parcels	Varmuuskopioi lohkot
 Data not saved. Tap to export	Tietoja ei tallennettu. Napauta
 Tap to export	Vie napauttamalla
 Update available: 	Päivitys saatavilla: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Varmuuskopio: lohkoista ja niiden historiasta, käsin tai automaattisesti (14 päivän, kuukauden tai 2 kuukauden välein), ja tuonti takaisin. Samassa ikkunassa Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
+📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Varmuuskopio: lohkoista ja niiden historiasta, käsin tai automaattisesti (14 päivän, kuukauden tai 2 kuukauden välein), ja tuonti takaisin. Samassa ikkunassa Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
 Active substance (optional) goes into the treatment register of the PDF.	Tehoaine (valinnainen) tulee PDF:n käsittelykirjanpitoon.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Historiassa Kaudet näyttää jokaisen sadon sateineen, lämpösummineen, kasteluineen ja käsittelyineen ja vertaa kahta.
 Backup copy, Export / Import	Varmuuskopio, Vienti / Tuonti
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lohkot-sivulla ⇄ ylhäällä. Varmuuskopio: Tallenna, Vie Google Driveen tai Lähetä; automaattisesti 14 päivän, kuukauden tai 2 kuukauden välein ja sovellus säilyttää ne (4 uusinta; häviävät, jos sovellus poistetaan). ”Tuo kopiosta” näyttää ne. Jos tiedot ovat muuttuneet eikä niitä ole viety, ilmoitus ja laatikko ⚙︎-valikon yläosassa muistuttavat (oranssi, myöhemmin punainen). Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Lohkot-sivulla 📲 ylhäällä. Varmuuskopio: Tallenna, Vie Google Driveen tai Lähetä; automaattisesti 14 päivän, kuukauden tai 2 kuukauden välein ja sovellus säilyttää ne (4 uusinta; häviävät, jos sovellus poistetaan). ”Tuo kopiosta” näyttää ne. Jos tiedot ovat muuttuneet eikä niitä ole viety, ilmoitus ja laatikko ⚙︎-valikon yläosassa muistuttavat (oranssi, myöhemmin punainen). Vienti / Tuonti siirtää myös paikkakunnat ja asetukset.
 The automatic backup copy failed ›	Automaattinen varmuuskopio epäonnistui ›
 Spray at any hour of the next 24 h	Ruiskuta milloin tahansa seuraavan 24 h aikana
 Spray with care at any hour of the next 24 h	Ruiskuta varoen milloin tahansa seuraavan 24 h aikana
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopio Google Drivesta: napauta avautuvassa ikkunassa ☰ ja valitse Drive.
 Restore from a copy	Palauta kopiosta
 Towns and settings too: Export / Import ›	Myös paikkakunnat ja asetukset: Vienti / Tuonti ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Voit viedä sovelluksen asetukset (paikkakunnat, suosikit, lohkot ja valinnat, kaiken mitä olet asettanut yhdellä laitteella) ja tuoda ne helposti toiseen Android-laitteeseen tai uuteen puhelimeen: ⚙︎ › Lohkot › ⇄ › Vienti / Tuonti.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Voit viedä sovelluksen asetukset (paikkakunnat, suosikit, lohkot ja valinnat, kaiken mitä olet asettanut yhdellä laitteella) ja tuoda ne helposti toiseen Android-laitteeseen tai uuteen puhelimeen: ⚙︎ › Lohkot › 📲 › Vienti / Tuonti.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Sovellus säilyttää itse 4 uusinta automaattista kopiota. Ne häviävät, jos sovellus poistetaan: vie kopio silloin tällöin.
 Automatic copies	Automaattiset kopiot
 From elsewhere	Muualta
@@ -3401,3 +3401,17 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Selite kertoo kuvan värit ja merkit.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Korkeusero, kaltevuus ja suunta, johon maa laskee. Kaikki ovat arvioita maaston muodosta.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Minne vettä voi kertyä. Seisooko se siellä, kerrot kohdassa ”Lohkon tiedot”.
+Dose (required)	Annos (pakollinen)
+Write the dose and its unit, to be able to save.	Kirjoita annos ja sen yksikkö, jotta voit tallentaa.
+Write the dose	Kirjoita annos
+Your copies	Kopiosi
+saved 	tallennettu 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Toinen tiedosto: ikkuna avautuu sinne, minne tallensit viimeisimmän kopion. Kopio Google Drivesta: napauta avautuvassa ikkunassa valikkoa ja valitse Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Google Drive -sovellus avautuu: valitse tai luo kansio ja paina Tallenna.
+Trial parcels	Koelohkot
+On · 3 parcels named PROBĂ, 3 seasons of history	Päällä · 3 lohkoa nimeltä PROBĂ, 3 kauden historia
+Off · adds 3 parcels with a history of several years	Pois · lisää 3 lohkoa usean vuoden historialla
+Google Drive is not on this phone: choose where to send it	Google Drive ei ole tässä puhelimessa: valitse, minne lähetetään
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	”Vie Google Driveen” avaa Drive-sovelluksen heti. ”Tuo kopiosta” näyttää myös tallentamasi kopiot, ja ”Valitse tiedosto” avautuu sinne, minne tallensit viimeisimmän kopion.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Sen alla ”Koelohkot” lisää 3 lohkoa nimeltä PROBĂ usean vuoden historialla, jotta voit kokeilla Vertaa kausia; vain ne poistetaan.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Sen alla ”Koelohkot” lisää 3 lohkoa usean vuoden historialla.

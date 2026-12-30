@@ -318,8 +318,8 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				l.add(step(Tr.t("Bin", "Coș de gunoi"), Tr.t("The bin keeps deleted parcels 15 days; its red dot counts them.", "Coșul păstrează parcelele șterse 15 zile; bulina roșie le numără."), "bin"));
 				l.add(step(Tr.t("Edit", "Editează"), Tr.t("The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.",
 						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos."), "move"));
-				l.add(step(Tr.t("Backup copy", "Copie de rezervă"), Tr.t("⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.",
-						"⇄: copie de rezervă a parcelelor, cu mâna sau singură, și Export / Import."), "transfer"));
+				l.add(step(Tr.t("Backup copy", "Copie de rezervă"), Tr.t("📲: a backup copy of the parcels, by hand or by itself, and Export / Import.",
+						"📲: copie de rezervă a parcelelor, cu mâna sau singură, și Export / Import."), "transfer"));
 			}
 		} else if (screen.equals("pedit")) {
 			l.add(step(Tr.t("Name", "Nume"), Tr.t("Give the parcel a name you will recognise. The weather comes from the parcel's centre.", "Dă parcelei un nume pe care îl recunoști. Vremea vine din centrul parcelei."), "name"));

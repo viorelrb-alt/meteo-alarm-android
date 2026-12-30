@@ -2090,7 +2090,7 @@ Parcels page	Siden Marker
 The map shows all the parcels (see Parcels below).	Kortet viser alle marker (se Marker nedenfor).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Papirkurven gemmer slettede marker i 15 dage; den røde prik tæller dem.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Flyttetegnet eller et langt tryk på et kort åbner redigering: sæt flueben ved marker, træk et kort op eller ned, Rediger og Slet nederst.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Eksport / Import: flytter byer, marker med deres afgrødehistorik og indstillinger til en anden telefon via en fil.
+📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Eksport / Import: flytter byer, marker med deres afgrødehistorik og indstillinger til en anden telefon via en fil.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Et tryk på et kort åbner markens side; "Høstet? ›" spørger til høsten.
 Parcel page: crops	Markside: afgrøder
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	NUVÆRENDE AFGRØDE: et kort for hver delmark med stadie, sæsonbjælke og anslået høst.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Kortknappen på siden Marker: kortet med markernes kort (stående en række nederst, liggende en kolonne til højre). Gemmes kun på denne telefon.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Bjælken nederst i vinduet: Widgets, Tilladelser, Log, Opdatering, Del, Hjælp, Om. Trukket op viser den navnene under ikonerne.
 Location, Notifications and Run in the background on one page, each with Allow.	Placering, Notifikationer og Kør i baggrunden på én side, hver med Tillad.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	På siden Marker, knappen ⇄ øverst: flytter dine byer, favoritter, marker (med deres afgrødehistorik) og indstillinger til en anden enhed via en fil.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Du kan eksportere appens indstillinger (byer, favoritter, marker og præferencer, alt hvad du har sat op på én enhed) og nemt importere dem på en anden Android-enhed eller når du skifter telefon: ⚙︎ › Marker › ⇄ Eksport / Import.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	På siden Marker, knappen 📲 øverst: flytter dine byer, favoritter, marker (med deres afgrødehistorik) og indstillinger til en anden enhed via en fil.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Du kan eksportere appens indstillinger (byer, favoritter, marker og præferencer, alt hvad du har sat op på én enhed) og nemt importere dem på en anden Android-enhed eller når du skifter telefon: ⚙︎ › Marker › 📲 Eksport / Import.
 Area from the corners	Areal ud fra hjørnerne
 Declared area	Oplyst areal
 ha, optional	ha, valgfrit
@@ -2724,17 +2724,17 @@ Days	Dage
 Google Drive is not on this phone	Google Drev findes ikke på denne telefon
 The copy is saved	Kopien er gemt
 Backup copy	Sikkerhedskopi
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: sikkerhedskopi af markerne, manuelt eller automatisk, og Eksport / Import.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: sikkerhedskopi af markerne, manuelt eller automatisk, og Eksport / Import.
 Backup late	Kopi forsinket
 Back up your parcels	Gem dine marker
 Data not saved. Tap to export	Data ikke gemt. Tryk
 Tap to export	Tryk for at eksportere
 Update available: 	Opdatering klar: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Sikkerhedskopi: af markerne og deres historik, manuelt eller automatisk (hver 14. dag, månedligt, hver 2. måned), og import tilbage. I samme vindue flytter Eksport / Import også byer og indstillinger.
+📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Sikkerhedskopi: af markerne og deres historik, manuelt eller automatisk (hver 14. dag, månedligt, hver 2. måned), og import tilbage. I samme vindue flytter Eksport / Import også byer og indstillinger.
 Active substance (optional) goes into the treatment register of the PDF.	Aktivstoffet (valgfrit) kommer med i behandlingsjournalen i PDF'en.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	I historikken viser Sæsoner hver høst med regn, graddage, vanding og behandlinger og sammenligner to.
 Backup copy, Export / Import	Sikkerhedskopi, Eksport / Import
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På siden Marker, ⇄ øverst. Sikkerhedskopi: Gem, Eksportér til Google Drev eller Send; automatisk hver 14. dag, månedligt eller hver 2. måned gemt af appen (de 4 seneste; mistes, hvis appen fjernes). „Importér fra en kopi“ viser dem. Er data ændret og ikke eksporteret, minder en notifikation og en boks øverst i ⚙︎ dig om det (orange, senere rød). Eksport / Import flytter også byer og indstillinger.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	På siden Marker, 📲 øverst. Sikkerhedskopi: Gem, Eksportér til Google Drev eller Send; automatisk hver 14. dag, månedligt eller hver 2. måned gemt af appen (de 4 seneste; mistes, hvis appen fjernes). „Importér fra en kopi“ viser dem. Er data ændret og ikke eksporteret, minder en notifikation og en boks øverst i ⚙︎ dig om det (orange, senere rød). Eksport / Import flytter også byer og indstillinger.
 The automatic backup copy failed ›	Den automatiske kopi mislykkedes ›
 Spray at any hour of the next 24 h	Sprøjt når som helst de næste 24 t
 Spray with care at any hour of the next 24 h	Sprøjt forsigtigt når som helst de næste 24 t
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	En kopi fra Google Drev: tryk på ☰ i vinduet, og vælg Drev.
 Restore from a copy	Gendan fra en kopi
 Towns and settings too: Export / Import ›	Også byer og indstillinger: Eksport / Import ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Du kan eksportere appens indstillinger (byer, favoritter, marker og præferencer, alt hvad du har sat op på én enhed) og nemt importere dem på en anden Android-enhed eller når du skifter telefon: ⚙︎ › Marker › ⇄ › Eksport / Import.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Du kan eksportere appens indstillinger (byer, favoritter, marker og præferencer, alt hvad du har sat op på én enhed) og nemt importere dem på en anden Android-enhed eller når du skifter telefon: ⚙︎ › Marker › 📲 › Eksport / Import.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	Appen gemmer selv de 4 seneste automatiske kopier. De mistes, hvis appen fjernes: eksportér en kopi en gang imellem.
 Automatic copies	Automatiske kopier
 From elsewhere	Fra et andet sted
@@ -3401,3 +3401,17 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Signaturforklaringen forklarer farver og tegn på billedet.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Højdeforskel, hældning og den side, terrænet falder mod. Alt er skøn ud fra reliefet.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Hvor vand kan samle sig. Om det bliver stående, angiver du i „Markens data“.
+Dose (required)	Dosis (påkrævet)
+Write the dose and its unit, to be able to save.	Skriv dosis og enhed for at kunne gemme.
+Write the dose	Skriv dosis
+Your copies	Dine kopier
+saved 	gemt 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Anden fil: vinduet åbner, hvor du gemte den seneste kopi. En kopi fra Google Drive: tryk på menuen i vinduet, der åbner, og vælg Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Google Drive-appen åbner: vælg eller opret mappen, og tryk på Gem.
+Trial parcels	Prøvemarker
+On · 3 parcels named PROBĂ, 3 seasons of history	Til · 3 marker med navnet PROBĂ, 3 sæsoners historik
+Off · adds 3 parcels with a history of several years	Fra · tilføjer 3 marker med flere års historik
+Google Drive is not on this phone: choose where to send it	Google Drive er ikke på denne telefon: vælg, hvor den skal sendes hen
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	»Eksportér til Google Drive« åbner Drive-appen med det samme. »Importér fra en kopi« viser også de kopier, du har gemt, og »Vælg en fil« åbner, hvor du gemte den seneste kopi.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Under den tilføjer »Prøvemarker« 3 marker med navnet PROBĂ med flere års historik, så du kan prøve Sammenlign sæsoner; kun de fjernes.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Under den tilføjer »Prøvemarker« 3 marker med flere års historik.

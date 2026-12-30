@@ -2090,7 +2090,7 @@ Parcels page	Paġna Għelieqi
 The map shows all the parcels (see Parcels below).	Il-mappa turi l-għelieqi kollha (ara Għelieqi hawn taħt).
 The bin keeps deleted parcels 15 days; its red dot counts them.	Il-barmil iżomm l-għelieqi mħassra għal 15-il jum; it-tikka ħamra tgħoddhom.
 The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.	Is-sinjal taċ-ċaqliq jew tagħfisa twila fuq karta tiftaħ l-editjar: immarka għelieqi, kaxkar karta 'l fuq jew 'l isfel, Editja u Ħassar isfel.
-⇄ Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	⇄ Esporta / Importa: tgħaddi l-lokalitajiet, l-għelieqi bl-istorja tal-għelejjel tagħhom u s-settings għal telefon ieħor permezz ta' fajl.
+📲 Export / Import: moves towns, parcels with their crop history, and settings to another phone through a file.	📲 Esporta / Importa: tgħaddi l-lokalitajiet, l-għelieqi bl-istorja tal-għelejjel tagħhom u s-settings għal telefon ieħor permezz ta' fajl.
 A tap on a card opens the parcel's page; “Did you harvest? ›” asks about the harvest.	Tagħfisa fuq karta tiftaħ il-paġna tal-għalqa; "Ħsadt? ›" tistaqsi dwar il-ħsad.
 Parcel page: crops	Paġna tal-għalqa: għelejjel
 CURRENT CROP: a card for each subparcel with its phase, the bar of the season and the estimated harvest.	GĦALLA ATTWALI: karta għal kull sub-għalqa bil-fażi, il-linja tal-istaġun u l-ħsad stmat.
@@ -2111,8 +2111,8 @@ When the crop should be ripe (growing degrees from sowing, or the date you set),
 The map button on the Parcels page: the map with the parcels' cards (portrait a row at the bottom, landscape a column at the right). Kept only on this phone.	Il-buttuna tal-mappa fil-paġna Għelieqi: il-mappa bil-karti tal-għelieqi (wieqfa ringiela isfel, mimduda kolonna fuq il-lemin). Miżmuma biss f'dan it-telefon.
 The bar at the bottom of the window: Widgets, Permissions, Log, Update, Share, Help, About. Pulled up, it shows the names under the icons.	Il-bar fil-qiegħ tat-tieqa: Widgets, Permessi, Ġurnal, Aġġornament, Aqsam, Għajnuna, Dwar. Miġbud 'il fuq juri l-ismijiet taħt l-ikoni.
 Location, Notifications and Run in the background on one page, each with Allow.	Post, Notifiki u Ħdim fl-isfond f'paġna waħda, kull wieħed b'Ippermetti.
-On the Parcels page, the ⇄ button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Fil-paġna Għelieqi, il-buttuna ⇄ fuq: tgħaddi l-lokalitajiet, il-favoriti, l-għelieqi (bl-istorja tal-għelejjel tagħhom) u s-settings tiegħek għal apparat ieħor permezz ta' fajl.
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ Export / Import.	Tista' tesporta s-settings tal-app (lokalitajiet, favoriti, għelieqi u preferenzi, dak kollu li rranġajt fuq apparat wieħed) u timportahom faċilment fuq apparat Android ieħor jew meta tibdel it-telefon: ⚙︎ › Għelieqi › ⇄ Esporta / Importa.
+On the Parcels page, the 📲 button at the top: moves your towns, favourites, parcels (with their crop history) and settings to another device through a file.	Fil-paġna Għelieqi, il-buttuna 📲 fuq: tgħaddi l-lokalitajiet, il-favoriti, l-għelieqi (bl-istorja tal-għelejjel tagħhom) u s-settings tiegħek għal apparat ieħor permezz ta' fajl.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 Export / Import.	Tista' tesporta s-settings tal-app (lokalitajiet, favoriti, għelieqi u preferenzi, dak kollu li rranġajt fuq apparat wieħed) u timportahom faċilment fuq apparat Android ieħor jew meta tibdel it-telefon: ⚙︎ › Għelieqi › 📲 Esporta / Importa.
 Area from the corners	Erja mill-kantunieri
 Declared area	Erja ddikjarata
 ha, optional	ha, mhux obbligatorja
@@ -2724,17 +2724,17 @@ Days	Jiem
 Google Drive is not on this phone	Google Drive mhux fuq dan it-telefown
 The copy is saved	Il-kopja ġiet salvata
 Backup copy	Kopja ta' riżerva
-⇄: a backup copy of the parcels, by hand or by itself, and Export / Import.	⇄: kopja ta' riżerva tal-għelieqi, bl-idejn jew awtomatika, u Esporta / Importa.
+📲: a backup copy of the parcels, by hand or by itself, and Export / Import.	📲: kopja ta' riżerva tal-għelieqi, bl-idejn jew awtomatika, u Esporta / Importa.
 Backup late	Kopja tard
 Back up your parcels	Ssejvja l-għelieqi
 Data not saved. Tap to export	Dejta mhux salvata. Tektek
 Tap to export	Tektek biex tesporta
 Update available: 	Aġġornament disponibbli: 
-⇄ Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	⇄ Kopja ta' riżerva: tal-għelieqi u l-istorja tagħhom, bl-idejn jew awtomatika (kull 14-il jum, kull xahar, kull xahrejn), u importazzjoni lura. Mill-istess tieqa, Esporta / Importa jmexxi wkoll lokalitajiet u settings.
+📲 Backup copy: of the parcels and their history, by hand or by itself (every 14 days, monthly, every 2 months), and importing them back. From the same window, Export / Import moves towns and settings too.	📲 Kopja ta' riżerva: tal-għelieqi u l-istorja tagħhom, bl-idejn jew awtomatika (kull 14-il jum, kull xahar, kull xahrejn), u importazzjoni lura. Mill-istess tieqa, Esporta / Importa jmexxi wkoll lokalitajiet u settings.
 Active substance (optional) goes into the treatment register of the PDF.	Is-sustanza attiva (mhux obbligatorja) tidħol fir-reġistru tat-trattamenti tal-PDF.
 In the history, Seasons shows each harvest with its rain, degree-days, irrigation and treatments, and compares two of them.	Fl-istorja, Staġuni juri kull ħsad bix-xita, gradi-jiem, tisqija u trattamenti, u jqabbel tnejn.
 Backup copy, Export / Import	Kopja ta' riżerva, Esporta / Importa
-On the Parcels page, ⇄ at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Fil-paġna Għelieqi, ⇄ fil-quċċata. Kopja ta' riżerva: Salva, Esporta għal Google Drive jew Ibgħat; awtomatika kull 14-il jum, kull xahar jew kull xahrejn miżmuma mill-app (l-aħħar 4; jintilfu jekk tneħħi l-app). „Importa minn kopja“ juriehom. Jekk id-dejta nbidlet u ma ġietx esportata, notifika u kaxxa fil-quċċata ta' ⚙︎ ifakkruk (oranġjo, imbagħad aħmar). Esporta / Importa jmexxi wkoll lokalitajiet u settings.
+On the Parcels page, 📲 at the top. Backup copy: Save, Export to Google Drive or Send; automatic every 14 days, monthly or every 2 months, kept by the app (the last 4; lost if the app is removed). “Import from a copy” shows them. If the data changed and was not exported, a notification and a box at the top of ⚙︎ remind you (orange, later red). Export / Import also moves towns and settings.	Fil-paġna Għelieqi, 📲 fil-quċċata. Kopja ta' riżerva: Salva, Esporta għal Google Drive jew Ibgħat; awtomatika kull 14-il jum, kull xahar jew kull xahrejn miżmuma mill-app (l-aħħar 4; jintilfu jekk tneħħi l-app). „Importa minn kopja“ juriehom. Jekk id-dejta nbidlet u ma ġietx esportata, notifika u kaxxa fil-quċċata ta' ⚙︎ ifakkruk (oranġjo, imbagħad aħmar). Esporta / Importa jmexxi wkoll lokalitajiet u settings.
 The automatic backup copy failed ›	Il-kopja awtomatika falliet ›
 Spray at any hour of the next 24 h	Roxx fi kwalunkwe siegħa fl-24 siegħa li ġejjin
 Spray with care at any hour of the next 24 h	Roxx b'attenzjoni fi kwalunkwe siegħa fl-24 siegħa li ġejjin
@@ -2764,7 +2764,7 @@ Made when the app brings new weather or is opened, only if the data changed. The
 A copy from Google Drive: in the window that opens, tap ☰ and choose Drive.	Kopja minn Google Drive: fit-tieqa li tinfetaħ, tektek ☰ u agħżel Drive.
 Restore from a copy	Irrestawra minn kopja
 Towns and settings too: Export / Import ›	Lokalitajiet u settings ukoll: Esporta / Importa ›
-You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › ⇄ › Export / Import.	Tista' tesporta s-settings tal-app (lokalitajiet, favoriti, għelieqi u preferenzi, dak kollu li rranġajt fuq apparat wieħed) u timportahom faċilment fuq apparat Android ieħor jew meta tibdel it-telefon: ⚙︎ › Għelieqi › ⇄ › Esporta / Importa.
+You can export your app settings (towns, favourites, land plots and preferences, everything you have configured on one device) and easily import them onto a secondary Android device or when you switch to a new phone: ⚙︎ › Parcels › 📲 › Export / Import.	Tista' tesporta s-settings tal-app (lokalitajiet, favoriti, għelieqi u preferenzi, dak kollu li rranġajt fuq apparat wieħed) u timportahom faċilment fuq apparat Android ieħor jew meta tibdel it-telefon: ⚙︎ › Għelieqi › 📲 › Esporta / Importa.
 The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.	L-app iżżomm waħidha l-aħħar 4 kopji awtomatiċi. Jintilfu jekk tneħħi l-app: esporta kopja kultant.
 Automatic copies	Kopji awtomatiċi
 From elsewhere	Minn band'oħra
@@ -3401,3 +3401,17 @@ The parcel seen from above: green is lower, orange is higher. The white lines jo
 The legend explains the colours and the signs on the picture.	Il-leġġenda tispjega l-kuluri u s-sinjali fl-istampa.
 Height difference, slope and the side the ground falls towards. All are estimates made from the relief.	Differenza fl-għoli, inklinazzjoni u n-naħa lejn fejn tinżel l-art. Kollha stimi mir-riljiev.
 Where water may gather. Whether it stands there, you say in “Parcel data”.	Fejn jista’ jinġabar l-ilma. Jekk joqgħod hemm, tgħidu int f’„Dejta tal-għalqa“.
+Dose (required)	Doża (meħtieġa)
+Write the dose and its unit, to be able to save.	Ikteb id-doża u l-unità tagħha biex tkun tista’ tissejvja.
+Write the dose	Ikteb id-doża
+Your copies	Il-kopji tiegħek
+saved 	issejvjat 
+Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.	Fajl ieħor: it-tieqa tinfetaħ fejn issejvjajt l-aħħar kopja. Kopja minn Google Drive: fit-tieqa li tinfetaħ, ċappas il-menu u agħżel Drive.
+The Google Drive app opens: choose or make the folder, then Save.	Tinfetaħ l-app Google Drive: agħżel jew oħloq il-folder, imbagħad Issejvja.
+Trial parcels	Biċċiet ta’ prova
+On · 3 parcels named PROBĂ, 3 seasons of history	Mixgħul · 3 biċċiet jismu PROBĂ, storja ta’ 3 staġuni
+Off · adds 3 parcels with a history of several years	Mitfi · iżid 3 biċċiet b’storja ta’ diversi snin
+Google Drive is not on this phone: choose where to send it	Google Drive mhuwiex fuq dan it-telefon: agħżel fejn tibgħat
+Export to Google Drive opens the Drive app straight away. “Import from a copy” also lists the copies you saved, and “Choose a file” opens where you saved the last copy.	“Esporta lil Google Drive” jiftaħ direttament l-app Drive. “Importa minn kopja” jelenka wkoll il-kopji li ssejvjajt, u “Agħżel fajl” jinfetaħ fejn issejvjajt l-aħħar kopja.
+Below it, “Trial parcels” adds 3 parcels named PROBĂ with several years of history, to try Compare seasons; it removes only them.	Taħtu, “Biċċiet ta’ prova” iżid 3 biċċiet jismu PROBĂ b’storja ta’ diversi snin, biex tipprova Qabbel l-istaġuni; ineħħi lil dawn biss.
+Below it, “Trial parcels” adds 3 parcels with several years of history.	Taħtu, “Biċċiet ta’ prova” iżid 3 biċċiet b’storja ta’ diversi snin.

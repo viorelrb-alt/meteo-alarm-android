@@ -150,9 +150,11 @@ final class LineIcon extends Drawable {
 			h.moveTo(12, 15); h.lineTo(12, 3); h.moveTo(7, 8); h.lineTo(12, 3); h.lineTo(17, 8);
 			h.moveTo(4, 17); h.lineTo(4, 20); h.lineTo(20, 20); h.lineTo(20, 17);
 			break;
-		case "transfer": // v5.03: export / import in one icon, down and up
-			h.moveTo(8, 4); h.lineTo(8, 18); h.moveTo(4.5f, 14.5f); h.lineTo(8, 18); h.lineTo(11.5f, 14.5f);
-			h.moveTo(16, 20); h.lineTo(16, 6); h.moveTo(12.5f, 9.5f); h.lineTo(16, 6); h.lineTo(19.5f, 9.5f);
+		case "transfer": // Viorel 30.12: export / import = a phone with two arrows
+			h.addRoundRect(new RectF(2, 2, 13, 22), 2.5f, 2.5f, Path.Direction.CW);
+			h.moveTo(6.5f, 18.5f); h.lineTo(8.5f, 18.5f);
+			h.moveTo(16, 9); h.lineTo(22, 9); h.moveTo(20, 7); h.lineTo(22, 9); h.lineTo(20, 11);
+			h.moveTo(22, 15); h.lineTo(16, 15); h.moveTo(18, 13); h.lineTo(16, 15); h.lineTo(18, 17);
 			break;
 		case "shield": // v2.280 (Viorel 01.12): Permissions, a shield with a tick
 			h.moveTo(12, 2.8f); h.lineTo(19.5f, 5.8f); h.lineTo(19.5f, 11); h.cubicTo(19.5f, 15.8f, 16.4f, 19.4f, 12, 21.2f); h.cubicTo(7.6f, 19.4f, 4.5f, 15.8f, 4.5f, 11); h.lineTo(4.5f, 5.8f); h.close();

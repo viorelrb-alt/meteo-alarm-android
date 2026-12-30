@@ -112,7 +112,7 @@ final class DemoPage {
 		st.add(new Tour.Step(Tr.t("Farmer", "Fermier"), Tr.t("Tutorial", "Tutorial"), Tr.t("Start here: ⚙︎ › System & support (the bar at the bottom), the first icon is Farmer. A tap turns Farmer mode on; the same icon turns it off. Nothing else of the app changes when it is off.",
 				"Începe de aici: ⚙︎ › Sistem & Suport (bara de jos), prima pictogramă e Fermier. O atingere pornește modul Fermier; aceeași pictogramă îl oprește. Cât e oprit, restul aplicației nu se schimbă."), "farmer", 7));
 		st.add(new Tour.Step(Tr.t("Parcels", "Parcele"), Tr.t("Tutorial", "Tutorial"), Tr.t("You have no parcel yet. On the Parcels screen the round + (New parcel) starts one. This is a demonstration with drawings of the screens.", "Nu ai încă nicio parcelă. Pe ecranul Parcele, butonul rotund + (Parcelă nouă) începe una. Aceasta e o demonstrație cu desene ale ecranelor.") + no, "plus", 0));
-		st.add(new Tour.Step(Tr.t("Export / Import", "Export / Import"), Tr.t("Tutorial", "Tutorial"), "⇄ " + Tr.t("Export / Import", "Export / Import") + ": " + Tr.t("Moves your towns, favourites, parcels and settings to another device through a file.",
+		st.add(new Tour.Step(Tr.t("Export / Import", "Export / Import"), Tr.t("Tutorial", "Tutorial"), "📲 " + Tr.t("Export / Import", "Export / Import") + ": " + Tr.t("Moves your towns, favourites, parcels and settings to another device through a file.",
 				"Mută localitățile, favoritele, parcelele și setările pe alt dispozitiv, printr-un fișier."), "transfer", 0));
 		st.add(new Tour.Step(Tr.t("Parcel coordinates", "Coordonatele parcelei"), Tr.t("Tutorial", "Tutorial"), Tr.t("The map opens at your position (the blue dot). Put the corners of the field with a finger; the area and the perimeter are worked out. Then Save.",
 				"Harta se deschide la poziția ta (punctul albastru). Pune colțurile câmpului cu degetul; suprafața și perimetrul se calculează. Apoi Salvează."), "map", 1));
@@ -141,7 +141,7 @@ final class DemoPage {
 		// v3.011 (Viorel 26.12 22:51): Fermier 3.0, Phase 1, in the same tutorial
 		String t3 = Tr.t("Fermier 3.0 · in progress", "Fermier 3.0 · în lucru");
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("New functions are being worked on. In Settings, under Icon theme, the Fermier 3.0 section has a switch, off at the start. It shows only with Farmer mode on.",
-				"Se lucrează la funcții noi. În Setări, sub Temă icon, secțiunea Fermier 3.0 are un comutator, oprit la început. Apare doar cu Modul Fermier pornit.") + no, "f3switch", DemoFarm.SWITCH));
+				"Se lucrează la funcții noi. În Setări, sub Temă icon, secțiunea Fermier 3.0 are un comutator, oprit la început. Apare doar cu Modul Fermier pornit.") + " " + Tr.t("Below it, “Trial parcels” adds 3 parcels with several years of history.", "Dedesubt, „Parcele de probă” adaugă 3 parcele cu istoric pe mai mulți ani.") + no, "f3switch", DemoFarm.SWITCH));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("With the switch on, Parcels shows 5 example parcels near Călărași. Your own parcels are hidden, not touched. The examples send no notifications and are not in the backup.",
 				"Cu comutatorul pornit, Parcele arată 5 parcele de exemplu lângă Călărași. Parcelele tale sunt ascunse, neatinse. Exemplele nu trimit notificări și nu intră în copia de rezervă.") + no, "examples", DemoFarm.EXAMPLES));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("On an example parcel, Parcel data holds the soil, the sowing and the irrigation: what you type comes first, the rest is marked as an estimate. Terrain shows the slope and the lower places, downloaded only for the parcel's area.",
@@ -441,7 +441,12 @@ final class DemoPage {
 			return;
 		}
 		if (k == 0 || k >= 3) {
-			TextView pl = t(k == 0 ? "⇄" : "PDF · CSV", 15, true, ink);
+			TextView pl = t(k == 0 ? "" : "PDF · CSV", 15, true, ink);
+			if (k == 0) {
+				android.graphics.drawable.Drawable tr = new LineIcon("transfer", ink);
+				tr.setBounds(0, 0, px(22), px(22));
+				pl.setCompoundDrawables(tr, null, null, null);
+			}
 			pl.setGravity(Gravity.CENTER);
 			pl.setPadding(px(14), px(8), px(14), px(8));
 			pl.setBackground(Glass.pill(Glass.disc(dark), edge, px(22), dp));

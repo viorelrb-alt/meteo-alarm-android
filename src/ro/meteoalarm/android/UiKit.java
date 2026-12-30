@@ -385,8 +385,10 @@ final class UiKit {
 			for (int dy = 0; dy < 3; dy++) for (int dx = 0; dx < 2; dx++) h.addCircle(14 + dx * 6, 6 + dy * 6, 0.9f, Path.Direction.CW);
 			break;
 		case "transfer":
-			h.moveTo(8, 4); h.lineTo(8, 18); h.moveTo(4.5f, 14.5f); h.lineTo(8, 18); h.lineTo(11.5f, 14.5f);
-			h.moveTo(16, 20); h.lineTo(16, 6); h.moveTo(12.5f, 9.5f); h.lineTo(16, 6); h.lineTo(19.5f, 9.5f);
+			h.addRoundRect(new RectF(2, 2, 13, 22), 2.5f, 2.5f, Path.Direction.CW);
+			h.moveTo(6.5f, 18.5f); h.lineTo(8.5f, 18.5f);
+			h.moveTo(16, 9); h.lineTo(22, 9); h.moveTo(20, 7); h.lineTo(22, 9); h.lineTo(20, 11);
+			h.moveTo(22, 15); h.lineTo(16, 15); h.moveTo(18, 13); h.lineTo(16, 15); h.lineTo(18, 17);
 			break;
 		case "pencil":
 			h.moveTo(4, 20); h.lineTo(5, 15.5f); h.lineTo(16, 4.5f); h.lineTo(19.5f, 8); h.lineTo(8.5f, 19); h.close();
