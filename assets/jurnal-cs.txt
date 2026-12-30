@@ -1,4 +1,4 @@
-Současná verze: v.3.030 · 30.12.2026
+Současná verze: v.3.030.01 · 30.12.2026
 » Stručně, co přináší tato verze:
 »+ 3.030 @f3 Úplnější deník|Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
 »+ 3.020 @f3 Farmář 3.0|Postřik, setí a sklizeň zapíšete několika klepnutími.
@@ -8,6 +8,7 @@ Současná verze: v.3.030 · 30.12.2026
 »+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde se může držet voda a jaký je sklon.
 »+ 3.027 @flag Ikona místa|Domov, práci nebo chatu poznáte na první pohled.
 »+ 3.029 @info Novinky stručně|Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
+»* 3.030.01 Opravy a stabilnější chod
 »* 3.029.01 Vylepšení rozhraní
 »* 3.029 Vylepšení rozhraní
 »* 3.028.02 Opravy a stabilnější chod

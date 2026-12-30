@@ -31,6 +31,13 @@ public class NewsCheck {
 			News.Notes v = News.fromNotes(now3, lang, "3.029.01");
 			ok(v != null && v.features.size() == 1 && v.all.size() == 2 && v.improvements.isEmpty(), "3.030 from 3.029.01 in " + lang);
 		}
+		String fix = new String(Files.readAllBytes(Paths.get("dist/notes-v3.030.01.md")), "UTF-8");
+		for (String lang : new String[] { "Română", "English", "Deutsch", "Ελληνικά", "Українська" }) {
+			News.Notes v = News.fromNotes(fix, lang, "3.030");
+			ok(v != null && v.features.isEmpty() && v.improvements.size() == 1, "3.030.01 from 3.030 only the fixes line in " + lang);
+			News.Notes w = News.fromNotes(fix, lang, "3.029.01");
+			ok(w != null && w.features.size() == 1 && w.improvements.size() == 1, "3.030.01 from 3.029.01 in " + lang);
+		}
 		for (boolean ro : new boolean[] { true, false }) System.out.println("--- 3.030, old app:\n" + Release.summary(now3, ro));
 		String two = notes.replace("#### v3.029.01\n", "#### v3.030\n+ A\n* ui\n* fix\n- a\n#### v3.029.01\n");
 		News.Notes n = News.fromNotes(two, "Română", "3.028.02");
@@ -55,7 +62,7 @@ public class NewsCheck {
 		}
 		ok(News.shortText(log, "3.028.02").features.size() == 2, "from 3.028.02 two functions");
 		News.Short last = News.shortText(log, "3.029");
-		ok(last.features.size() == 1 && last.improvements.size() == 1, "from 3.029 the new journal and the interface line");
+		ok(last.features.size() == 1 && last.improvements.size() == 2, "from 3.029 the new journal, the interface and the fixes lines");
 		System.out.println(bad == 0 ? "OK NewsCheck" : bad + " FAIL");
 		System.exit(bad == 0 ? 0 : 1);
 	}

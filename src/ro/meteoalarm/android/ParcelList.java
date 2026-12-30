@@ -464,7 +464,7 @@ final class ParcelList {
 				String name = c != null ? c.name() : Tr.t("no crop", "fără cultură");
 				if (st.split()) name = Crops.code(p.name, s.code, true) + " " + name;
 				else if (c != null && s.sow.length() == 10) {
-					int[] stg = Crops.stage(s, Crops.sum(c, s.sow, today, days));
+					int[] stg = Crops.stage(s, Crops.sumFilled(c, s.sow, today, days, p.lat));
 					if (stg[0] >= 0) name += " · " + Agro.stageNames(c.type)[stg[0]].toLowerCase(new java.util.Locale(Tr.lang().equals("us") ? "en" : Tr.lang()));
 				}
 				o.crops.add(name);

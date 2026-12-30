@@ -1,4 +1,4 @@
-Versiunea curentă: v.3.030 · 30.12.2026
+Versiunea curentă: v.3.030.01 · 30.12.2026
 » Pe scurt, ce aduce această versiune:
 »+ 3.030 @f3 Jurnal mai complet|Scrii mai mult la semănat și recoltare și notezi ce vezi în câmp (Fermier 3.0).
 »+ 3.020 @f3 Fermier 3.0|Notezi stropitul, semănatul și recolta în câteva atingeri.
@@ -8,6 +8,7 @@ Versiunea curentă: v.3.030 · 30.12.2026
 »+ 3.012 @mountain Relieful parcelei|Vezi unde se poate aduna apa și cum e panta.
 »+ 3.027 @flag Icon pentru localitate|Recunoști dintr-o privire casa, serviciul sau cabana.
 »+ 3.029 @info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.
+»* 3.030.01 Corecturi și funcționare mai stabilă
 »* 3.029.01 Îmbunătățiri ale interfeței
 »* 3.029 Îmbunătățiri ale interfeței
 »* 3.028.02 Corecturi și funcționare mai stabilă
