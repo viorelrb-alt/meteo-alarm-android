@@ -56,8 +56,12 @@ public class TourMainShotTest {
 	private TextView find(View in, String text) {
 		List<TextView> l = new ArrayList<TextView>();
 		all(in, TextView.class, l);
-		for (TextView t : l) if (t.getText().toString().startsWith(text)) return t;
-		return null;
+		TextView last = null;
+		for (TextView t : l) if (text.startsWith("\u0000") ? t.getText().toString().equals(text.substring(1)) : t.getText().toString().startsWith(text)) {
+			if (!text.startsWith("\u0000")) return t;
+			last = t;
+		}
+		return last;
 	}
 
 	private void walk(String name, View from) throws Exception {
@@ -90,7 +94,7 @@ public class TourMainShotTest {
 				System.out.println("DBG step " + (n + 1) + " mark y=" + xy[1] + " h=" + (t == null ? 0 : t.getHeight()) + " headerY=" + hy[1] + " scrollTop=" + (t == null ? -1 : (Tour.find(from, "st_towns") == null ? -1 : 0)));
 			}
 			TextView nx = find(root, ro.meteoalarm.android.core.Tr.t("Next", "Înainte") + " ›");
-			if (nx == null) nx = find(root, ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
+			if (nx == null) nx = find(root, "\u0000" + ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
 			check(nx != null, name + ": no card at step " + n + " (a dialog with the text?)");
 			boolean last = nx.getText().toString().startsWith(ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
 			nx.performClick();

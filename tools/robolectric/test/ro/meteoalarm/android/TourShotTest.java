@@ -88,8 +88,12 @@ public class TourShotTest {
 	private TextView find(View in, String text) {
 		List<TextView> l = new ArrayList<TextView>();
 		all(in, TextView.class, l);
-		for (TextView t : l) if (t.getText().toString().startsWith(text)) return t;
-		return null;
+		TextView last = null;
+		for (TextView t : l) if (text.startsWith("\u0000") ? t.getText().toString().equals(text.substring(1)) : t.getText().toString().startsWith(text)) {
+			if (!text.startsWith("\u0000")) return t;
+			last = t;
+		}
+		return last;
 	}
 
 	private void tap(String text) throws Exception {
@@ -183,7 +187,7 @@ public class TourShotTest {
 			layout();
 			shot(name + "-" + (n + 1));
 			TextView nx = find(root(), ro.meteoalarm.android.core.Tr.t("Next", "Înainte") + " ›");
-			if (nx == null) nx = find(root(), ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
+			if (nx == null) nx = find(root(), "\u0000" + ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
 			check(nx != null, name + ": no card at step " + n);
 			boolean last = nx.getText().toString().startsWith(ro.meteoalarm.android.core.Tr.t("Done", "Gata"));
 			// the two buttons are only as wide as their words

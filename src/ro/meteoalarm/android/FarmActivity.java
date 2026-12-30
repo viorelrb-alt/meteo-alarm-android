@@ -4021,10 +4021,11 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		TextView x = text("✕", 18, true, ink);
 		x.setGravity(Gravity.CENTER);
 		x.setBackground(Glass.pill(Glass.disc(dark), 0, px(18), dp));
-		head.addView(SheetHelp.button(this, dark, Tr.t("Bin", "Coș de gunoi"), SheetHelp.bin()), 1);
+		head.addView(SheetHelp.tourButton(this, dark, Tr.t("Bin", "Coș de gunoi"), SheetHelp.bin(), WinTours.bin()), 1);
 		head.addView(x, new LinearLayout.LayoutParams(px(36), px(36)));
 		win.addView(head);
 		LinearLayout list = column();
+		Tour.mark(list, "bin_list");
 		int line = ro.meteoalarm.android.core.Theme.grid(dark);
 		java.text.SimpleDateFormat df = new java.text.SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.US);
 		for (int k = 0; k < bin.size(); k++) {

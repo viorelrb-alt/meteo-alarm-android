@@ -320,4 +320,10 @@ final class WinTours {
 		add(l, Tr.t("The sources", "Sursele"), Tr.t("The data, maps, icons, font and methods the app uses, with their licences.", "Datele, hărțile, iconurile, fontul și metodele folosite de aplicație, cu licențele lor."), "bs_text");
 		return l;
 	}
+
+	static List<Tour.Step> bin() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The deleted parcels", "Parcelele șterse"), Tr.t("They stay here 15 days, with the date they were deleted. After that they are gone for good.", "Rămân aici 15 zile, cu data ștergerii. După aceea dispar definitiv."), "bin_list");
+		return l;
+	}
 }

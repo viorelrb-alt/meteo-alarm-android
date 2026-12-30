@@ -393,7 +393,7 @@ final class Tour {
 	private int fit(int cw, int max) {
 		float sp = a.getResources().getDisplayMetrics().scaledDensity * fs, min = Math.min(1, Math.max(0.6f, 12 / (14.5f * fs)));
 		int wide = View.MeasureSpec.makeMeasureSpec(cw, View.MeasureSpec.EXACTLY), free = View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED);
-		int room = (cw - card.getPaddingLeft() - card.getPaddingRight() - px(14)) / 2 - px(20), ch;
+		int room = (cw - card.getPaddingLeft() - card.getPaddingRight() - px(14)) / 2 - px(46), ch; // v3.030.06: the buttons have 22 dp of padding on each side
 		ViewGroup.LayoutParams bl = bodyScroll.getLayoutParams();
 		bl.height = ViewGroup.LayoutParams.WRAP_CONTENT;
 		for (float k = 1;; k = Math.max(min, k - 0.05f)) {
