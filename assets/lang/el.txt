@@ -3709,3 +3709,54 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Το όνομα, αν το ξέρεις, και ένα επίπεδο: λίγο, μέτριο ή πολύ.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Το παράθυρό του μοιάζει με μικρό τηλέφωνο. Όταν αλλάζει θέση, το ρομπότ πετά εκεί και το τηλέφωνο ανοίγει ξανά. Σύρετε το ρομπότ στην άλλη πλευρά για να μετακινήσετε και το τηλέφωνο.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Με το τηλέφωνό σας σε οριζόντια θέση, το «Αλλαγή αγρ.» έχει δύο στήλες· όσο είναι ανοιχτό το τηλέφωνο του ρομπότ, η σελίδα μένει στο άλλο μισό της οθόνης.
+Choose what goes into the file.	Επιλέξτε τι θα μπει στο αρχείο.
+Add keeps yours; Replace makes it as in the copy.	Η «Προσθήκη» κρατά τα δικά σας· η «Αντικατάσταση» τα κάνει όπως στο αντίγραφο.
+Last 30 days; errors longer, trips 60 days.	Τελευταίες 30 ημέρες· σφάλματα περισσότερο, ταξίδια 60 ημέρες.
+GPS error of this phone: ±%s m.	Σφάλμα GPS αυτού του τηλεφώνου: ±%s μ.
+Your values replace the estimate.	Οι τιμές σας αντικαθιστούν την εκτίμηση.
+The next estimates start from this phase.	Οι επόμενες εκτιμήσεις ξεκινούν από αυτό το στάδιο.
+The field rests until the next crop.	Το χωράφι ξεκουράζεται ως την επόμενη καλλιέργεια.
+Goes into the parcel's history.	Μπαίνει στο ιστορικό του αγροτεμαχίου.
+Weather: from the parcel's centre.	Καιρός: από το κέντρο του αγροτεμαχίου.
+Date set by you.	Ημερομηνία που ορίσατε.
+From degree-days and the variety (%m).	Από τις ημεροβαθμίδες και την ποικιλία (%m).
+Yield forecast: in a later phase.	Πρόγνωση απόδοσης: σε επόμενη φάση.
+No harvested crop yet.	Καμία συγκομισμένη καλλιέργεια ακόμη.
+No product written yet.	Κανένα σκεύασμα ακόμη.
+The pause and the weather are saved too.	Αποθηκεύονται και η αναμονή και ο καιρός.
+Water may stand here (relief estimate).	Εδώ μπορεί να λιμνάζει νερό (εκτίμηση από το ανάγλυφο).
+The parcel's corners.	Οι γωνίες του αγροτεμαχίου.
+Corners: in the satellite view.	Γωνίες: στη δορυφορική προβολή.
+The edges are not clear.	Τα όρια δεν φαίνονται καθαρά.
+The examples behave as on that day.	Τα παραδείγματα συμπεριφέρονται όπως εκείνη την ημέρα.
+Last year's weather. Your parcels are not touched.	Περσινός καιρός. Τα αγροτεμάχιά σας δεν αλλάζουν.
+Only Fermier 3.0 data.	Μόνο δεδομένα Fermier 3.0.
+The lists on the phone still work.	Οι λίστες στο τηλέφωνο λειτουργούν ακόμη.
+Internet only; unused lists are deleted after 60 days.	Μόνο με ίντερνετ· οι αχρησιμοποίητες λίστες σβήνονται σε 60 ημέρες.
+"Felt" is an estimate.	Το «αισθητό» είναι εκτίμηση.
+Reports are preliminary.	Οι αναφορές είναι προκαταρκτικές.
+Reminds you if the data changed.	Θυμίζει αν άλλαξαν τα δεδομένα.
+Last 4 automatic copies; lost if the app is removed.	Τα 4 τελευταία αυτόματα αντίγραφα· χάνονται αν διαγραφεί η εφαρμογή.
+Trial parcels are not included.	Τα δοκιμαστικά αγροτεμάχια δεν περιλαμβάνονται.
+No soil map yet.	Δεν υπάρχει ακόμη εδαφολογικός χάρτης.
+Nothing is required.	Τίποτα δεν είναι υποχρεωτικό.
+Relief points are about 27 m apart: small hollows do not show.	Σημεία αναγλύφου ανά περίπου 27 μ: μικρές λακκούβες δεν φαίνονται.
+Downloaded: %s	Λήφθηκε: %s
+Downloads in the background.	Η λήψη γίνεται στο παρασκήνιο.
+List order = screen order.	Σειρά λίστας = σειρά οθονών.
+The colours follow the crop type.	Τα χρώματα ακολουθούν τον τύπο καλλιέργειας.
+Empty: worked out from the lines.	Κενό: υπολογίζεται από τις γραμμές.
+Goes to the nearest place on the edge.	Μπαίνει στο πλησιέστερο σημείο του ορίου.
+No points yet.	Κανένα σημείο ακόμη.
+estimates	εκτιμήσεις
+Degree days: warmth above the base temperature.	Ημεροβαθμίδες: η ζέστη πάνω από τη θερμοκρασία βάσης.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: πόσο γρήγορα στεγνώνει μια σταγόνα· ιδανικό 2–8 °C.
+Location not allowed: the app's town is used.	Η τοποθεσία δεν επιτρέπεται: χρησιμοποιείται η πόλη της εφαρμογής.
+The town of the phone's last position.	Η πόλη της τελευταίας θέσης του τηλεφώνου.
+App closed: needs "Allow all the time".	Με κλειστή εφαρμογή χρειάζεται «Να επιτρέπεται πάντα».
+Soil values are estimates, not measurements.	Οι τιμές εδάφους είναι εκτιμήσεις, όχι μετρήσεις.
+Model estimate, not a rain gauge.	Εκτίμηση μοντέλου, όχι βροχόμετρο.
+Estimate, not an official warning.	Εκτίμηση, όχι επίσημη προειδοποίηση.
+Values: Open-Meteo forecast.	Τιμές: πρόγνωση Open-Meteo.
+Texts in English.	Κείμενα στα αγγλικά.
+For Google Drive, tap the menu in that window.	Για το Google Drive, πατήστε το μενού σε εκείνο το παράθυρο.

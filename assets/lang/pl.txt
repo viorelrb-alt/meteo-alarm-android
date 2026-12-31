@@ -3709,3 +3709,54 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Nazwa, jeśli ją znasz, i poziom: mało, średnio lub dużo.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Jego okno wygląda jak mały telefon. Gdy zmienia miejsce, robot tam leci i telefon otwiera się ponownie. Przeciągnij robota na drugą stronę, aby przenieść też telefon.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Gdy trzymasz swój telefon poziomo, „Edytuj działkę” ma dwie kolumny; dopóki telefon robota jest otwarty, strona zajmuje drugą połowę ekranu.
+Choose what goes into the file.	Wybierz, co trafi do pliku.
+Add keeps yours; Replace makes it as in the copy.	„Dodaj” zostawia twoje; „Zastąp” robi wszystko jak w kopii.
+Last 30 days; errors longer, trips 60 days.	Ostatnie 30 dni; błędy dłużej, podróże 60 dni.
+GPS error of this phone: ±%s m.	Błąd GPS tego telefonu: ±%s m.
+Your values replace the estimate.	Twoje wartości zastępują szacunek.
+The next estimates start from this phase.	Kolejne szacunki liczone są od tej fazy.
+The field rests until the next crop.	Pole odpoczywa do następnej uprawy.
+Goes into the parcel's history.	Trafia do historii działki.
+Weather: from the parcel's centre.	Pogoda: ze środka działki.
+Date set by you.	Data ustawiona przez ciebie.
+From degree-days and the variety (%m).	Ze stopniodni i odmiany (%m).
+Yield forecast: in a later phase.	Prognoza plonu: w późniejszym etapie.
+No harvested crop yet.	Brak jeszcze zebranej uprawy.
+No product written yet.	Nie wpisano jeszcze środka.
+The pause and the weather are saved too.	Zapisują się też karencja i pogoda.
+Water may stand here (relief estimate).	Może tu stać woda (szacunek z rzeźby terenu).
+The parcel's corners.	Narożniki działki.
+Corners: in the satellite view.	Narożniki: w widoku satelitarnym.
+The edges are not clear.	Granice nie są wyraźne.
+The examples behave as on that day.	Przykłady zachowują się jak w tym dniu.
+Last year's weather. Your parcels are not touched.	Pogoda z zeszłego roku. Twoje działki bez zmian.
+Only Fermier 3.0 data.	Tylko dane Fermier 3.0.
+The lists on the phone still work.	Listy w telefonie nadal działają.
+Internet only; unused lists are deleted after 60 days.	Tylko z internetem; nieużywane listy są usuwane po 60 dniach.
+"Felt" is an estimate.	„Odczuwalne” to szacunek.
+Reports are preliminary.	Zgłoszenia są wstępne.
+Reminds you if the data changed.	Przypomina, gdy dane się zmieniły.
+Last 4 automatic copies; lost if the app is removed.	Ostatnie 4 kopie automatyczne; znikają po usunięciu aplikacji.
+Trial parcels are not included.	Działki próbne nie są dołączone.
+No soil map yet.	Brak jeszcze mapy gleb.
+Nothing is required.	Nic nie jest wymagane.
+Relief points are about 27 m apart: small hollows do not show.	Punkty rzeźby co ok. 27 m: małych zagłębień nie widać.
+Downloaded: %s	Pobrano: %s
+Downloads in the background.	Pobiera się w tle.
+List order = screen order.	Kolejność listy = kolejność ekranów.
+The colours follow the crop type.	Kolory oznaczają typ uprawy.
+Empty: worked out from the lines.	Puste: liczone z linii.
+Goes to the nearest place on the edge.	Trafia w najbliższe miejsce na granicy.
+No points yet.	Brak jeszcze punktów.
+estimates	szacunki
+Degree days: warmth above the base temperature.	Stopniodni: ciepło powyżej temperatury bazowej.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: jak szybko schnie kropla; najlepiej 2–8 °C.
+Location not allowed: the app's town is used.	Brak zgody na lokalizację: używana jest miejscowość z aplikacji.
+The town of the phone's last position.	Miejscowość ostatniej pozycji telefonu.
+App closed: needs "Allow all the time".	Przy zamkniętej aplikacji trzeba „Zezwalaj zawsze”.
+Soil values are estimates, not measurements.	Wartości glebowe to szacunki, nie pomiary.
+Model estimate, not a rain gauge.	Szacunek modelu, nie deszczomierz.
+Estimate, not an official warning.	Szacunek, nie oficjalne ostrzeżenie.
+Values: Open-Meteo forecast.	Wartości: prognoza Open-Meteo.
+Texts in English.	Teksty po angielsku.
+For Google Drive, tap the menu in that window.	Dla Dysku Google dotknij menu w tym oknie.

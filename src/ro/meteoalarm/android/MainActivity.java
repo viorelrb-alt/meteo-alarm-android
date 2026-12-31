@@ -2831,10 +2831,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			if (r[0].equals("h") && r[1].equals(Tr.t("All in the last 24 h", "Toate în ultimele 24 h"))) rest = true;
 			if (rest || r[0].equals("s")) more.add(r);
 		}
-		if (off != null && off.code.equals("ro")) more.add(new String[] { "s", Tr.t("Romania: the official values come from INFP (National Institute for Earth Physics, infp.ro); EMSC when INFP does not answer.",
-				"România: valorile oficiale vin de la INFP (Institutul Național de Fizica Pământului, infp.ro); EMSC când INFP nu răspunde.") });
-		else if (off != null) more.add(new String[] { "s", Tr.t("The official values come from ", "Valorile oficiale vin de la ") + off.name + " (" + off.full + ", " + off.site + ")"
-				+ Tr.t("; EMSC when it does not answer.", "; EMSC când nu răspunde.") });
+		if (off != null && off.code.equals("ro")) more.add(new String[] { "s", Tr.t("Source: ", "Sursă: ") + "INFP (infp.ro), EMSC." });
+		else if (off != null) more.add(new String[] { "s", Tr.t("Source: ", "Sursă: ") + off.name + " (" + off.site + "), EMSC." });
 		return more;
 	}
 
@@ -5559,11 +5557,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			Log.i(this, "CUTREMUR", "UE + UA + MD, 48 h: " + l.size() + (offs.length() > 0 ? " · valori oficiale: " + offs : ""));
 		}
 		ro.meteoalarm.android.core.Quakes.Official off = Fetcher.officialOf(c);
-		if (off != null && off.code.equals("ro")) help.source(Tr.t("Romania: next to EMSC's value, INFP's official one (infp.ro), when INFP has it.", "România: lângă valoarea EMSC, cea oficială a INFP (infp.ro), când INFP o are."));
-		else if (off != null) help.source(Tr.t("Next to EMSC's value, the official one of ", "Lângă valoarea EMSC, cea oficială a ") + off.name + " (" + off.full + ", " + off.site + ")"
-				+ Tr.t(", when it has it.", ", când o are."));
-		help.source(Tr.t("Source: EMSC (European-Mediterranean Seismological Centre, seismicportal.eu), magnitude 3 and over. \"Felt\" is an estimate on the EMS-98 scale from the magnitude and the distance to the focus.",
-				"Sursa: EMSC (Centrul Seismologic European-Mediteranean, seismicportal.eu), magnitudine 3 și peste. „Resimțit” e o estimare pe scara EMS-98, după magnitudine și distanța până la focar."));
+		if (off != null && off.code.equals("ro")) help.source(Tr.t("Source: ", "Sursă: ") + "INFP (infp.ro).");
+		else if (off != null) help.source(Tr.t("Source: ", "Sursă: ") + off.name + " (" + off.site + ").");
+		help.source(Tr.t("Source: ", "Sursă: ") + "EMSC, M ≥ 3. " + Tr.t("\"Felt\" is an estimate.", "„Resimțit” e o estimare."));
 		help.show();
 	}
 
@@ -5613,8 +5609,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 			}
 			Log.i(this, "CUTREMUR", "USGS SUA, 48 h: " + l.size());
 		}
-		help.source(Tr.t("Source: USGS (U.S. Geological Survey, earthquake.usgs.gov): magnitude 2.5 and over around your town, 3 and over in the whole country. \"Felt\" is an estimate from the magnitude and the distance to the focus, on a scale like the Modified Mercalli one.",
-				"Sursa: USGS (Serviciul Geologic al SUA, earthquake.usgs.gov): magnitudine 2,5 și peste în jurul localității, 3 și peste în toată țara. „Resimțit” e o estimare după magnitudine și distanța până la focar, pe o scară ca Mercalli modificată."));
+		help.source(Tr.t("Source: ", "Sursă: ") + "USGS, M ≥ 2.5. " + Tr.t("\"Felt\" is an estimate.", "„Resimțit” e o estimare."));
 		help.show();
 	}
 
@@ -5767,8 +5762,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.section(Tr.t("What to do", "Ce faci"));
 		help.entry(mini("tornado"), Tr.t("Tornado Watch (orange)", "Tornado Watch · atenționare (portocaliu)"), Tr.t("The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.", "Vremea poate produce tornade în zonă și în apropiere. Ține telefonul la tine, află unde te-ai adăposti și urmărește cerul."));
 		help.entry(mini("tornado"), Tr.t("Tornado Warning (red)", "Tornado Warning · avertizare (roșu)"), Tr.t("A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.", "O tornadă a fost văzută sau arătată de radar. Adăpostește-te acum: cel mai de jos etaj, o cameră interioară fără ferestre, departe de uși și de pereții exteriori; acoperă-ți capul. Părăsește mașina sau casa mobilă pentru o clădire solidă."));
-		help.source(Tr.t("Source: National Weather Service (weather.gov) for the watches and warnings; NOAA Storm Prediction Center (spc.noaa.gov) for the reports, which are preliminary: a tornado can be reported more than once, and EF is the strength when known.",
-				"Sursa: National Weather Service (weather.gov) pentru atenționări și avertizări; NOAA Storm Prediction Center (spc.noaa.gov) pentru rapoarte, care sunt preliminare: o tornadă poate fi raportată de mai multe ori, iar EF e puterea, când se cunoaște."));
+		help.source(Tr.t("Source: ", "Sursă: ") + "NWS, NOAA SPC. " + Tr.t("Reports are preliminary.", "Rapoartele sunt preliminare."));
 		help.show();
 	}
 

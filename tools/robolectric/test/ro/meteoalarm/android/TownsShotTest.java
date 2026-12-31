@@ -46,8 +46,8 @@ public class TownsShotTest {
 			v.getLocationInWindow(sv);
 			int left = at[0] + t.getPaddingLeft(), right = w - (at[0] + t.getWidth() - t.getPaddingRight()), under = sv[1] + v.getHeight() - at[1] - t.getHeight();
 			System.out.println("CARDNOTE " + what + " left " + left + " right " + right + " under " + under + " lines " + t.getLineCount() + " list " + v.getHeight());
-			// v3.032.02: always at 12, whatever the app's text size
-			if (Math.abs(t.getTextSize() - 12 * t.getResources().getDisplayMetrics().scaledDensity) > 0.5f) throw new AssertionError(what + ": the note is not at 12: " + t.getTextSize());
+			// v3.032.03: always the one small size, whatever the app's or the phone's text size
+			if (Math.abs(t.getTextSize() - TextSize.NOTE * t.getResources().getDisplayMetrics().density) > 0.5f) throw new AssertionError(what + ": the note is not at the one size: " + t.getTextSize());
 			if (left != right || left > 66) throw new AssertionError(what + ": the note is not on the whole width: " + left + " / " + right);
 			return;
 		}
@@ -85,7 +85,7 @@ public class TownsShotTest {
 		all(root, sv, ScrollView.class);
 		for (ScrollView s : sv) s.scrollTo(0, 100000);
 		CropShotTest.shot(root, w, h, dark, name.replace(".png", "-end.png"));
-		if (!land) bottomNote(root, "Ordinea din listă", w, name);
+		if (!land) bottomNote(root, "Ordinea listei", w, name);
 		ctl.pause().stop().destroy();
 	}
 
@@ -128,7 +128,7 @@ public class TownsShotTest {
 		View root = a.findViewById(android.R.id.content);
 		CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel.png"));
 		if (!land) {
-			bottomNote(root, "Atinge o localitate", w, name + " select");
+			bottomNote(root, "Ordinea listei", w, name + " select");
 			CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel-end.png"));
 			List<ScrollView> back = new ArrayList<ScrollView>();
 			all(root, back, ScrollView.class);

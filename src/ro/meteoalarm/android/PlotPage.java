@@ -717,8 +717,6 @@ final class PlotPage {
 			}
 		}));
 		gpsBox.addView(w, k.lp(-1, -2, 8));
-		gpsBox.addView(TextSize.fixed(k.text(pick >= 0 ? Tr.t("Walk to the field's corner, then press. \u21B6 takes it back.", "Mergi în colțul câmpului, apoi apeși. ↶ anulează.")
-				: Tr.t("At each corner press \u201CPoint here\u201D. To correct a corner, tap it first.", "La fiecare colț apeși „Punct aici”. Ca să corectezi un colț, atinge-l întâi."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
 		View avg = CoordsPage.average(k, corners, st.gps);
 		if (avg != null) gpsBox.addView(avg, k.lp(-1, -2, 8));
 	}

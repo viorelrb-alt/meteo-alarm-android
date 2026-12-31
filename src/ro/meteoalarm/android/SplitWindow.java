@@ -825,7 +825,7 @@ final class SplitWindow {
 			}
 			page.body.addView(r, k.lp(-1, -2, 6));
 		}
-		if (points(p) == 0) page.body.addView(TextSize.fixed(k.text(Tr.t("Press + Point for each point of the part, or take the shared points.", "Apasă + Punct pentru fiecare punct al părții sau ia punctele comune."), 14, k.dim, false), 13), k.lp(-1, -2, 6));
+		if (points(p) == 0) page.body.addView(TextSize.fixed(k.text(Tr.t("No points yet.", "Niciun punct încă."), 14, k.dim, false), 13), k.lp(-1, -2, 6));
 		View avg = CoordsPage.average(k, p.poly == null ? new double[0] : p.poly, st0.gps);
 		if (avg != null) page.body.addView(avg, k.lp(-1, -2, 8));
 	}

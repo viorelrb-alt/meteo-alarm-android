@@ -18,6 +18,16 @@ class FitText extends TextView {
 	static final float FLOOR = 0.5f;
 	private float min;
 	private float base;
+	/** A small note (TextSize.fixed): it never shrinks; it takes up to ROWS rows and then ends with "…". */
+	private boolean kept;
+
+	void keepSize(int rows) {
+		kept = true;
+		lines = rows;
+		setSingleLine(false);
+		setMaxLines(rows);
+	}
+
 	/** v2.047: at most this size in pixels (0: none), so titles of one page come out the same size. */
 	float cap;
 
@@ -42,6 +52,7 @@ class FitText extends TextView {
 
 	/** From now on one row (shrunk down to MIN). */
 	FitText one(float min) {
+		if (kept) return this;
 		lines = 1;
 		this.min = min;
 		setSingleLine(true);
@@ -108,7 +119,7 @@ class FitText extends TextView {
 	@Override
 	protected void onMeasure(int wSpec, int hSpec) {
 		int avail = MeasureSpec.getSize(wSpec) - getCompoundPaddingLeft() - getCompoundPaddingRight();
-		if (base > 0 && avail > 0 && MeasureSpec.getMode(wSpec) != MeasureSpec.UNSPECIFIED) {
+		if (!kept && base > 0 && avail > 0 && MeasureSpec.getMode(wSpec) != MeasureSpec.UNSPECIFIED) {
 			float sz = sizeFor(avail);
 			if (lines == 1) {
 				if (rows == 2 && getMaxLines() != 2) {

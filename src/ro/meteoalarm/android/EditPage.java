@@ -301,8 +301,7 @@ final class EditPage {
 		// v2.280: the crop of each subparcel: the crop, the variety, the sowing date, the harvest estimated from the degree-days.
 		varieties.clear();
 		for (int k = 0; k < st.subs.size(); k++) cropSection(crops, k);
-		crops.addView(TextSize.fixed(tv(Tr.t("Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.",
-				"Schimbarea culturii sau a datei semănatului se scrie în istoricul parcelei; faptele de dinainte rămân acolo."), 12.5f, false, dim), 12.5f), wide(8));
+		crops.addView(TextSize.fixed(tv(Tr.t("Goes into the parcel's history.", "Intră în istoricul parcelei."), 12.5f, false, dim), 12.5f), wide(8));
 
 		// v2.020 (Viorel): the parcel's coordinates: the outline, each point's GPS, the satellite view.
 		body.addView(section(Tr.t("Parcel coordinates", "Coordonatele parcelei"), null));
@@ -310,8 +309,7 @@ final class EditPage {
 		int n = p.corners == null ? 0 : p.corners.length / 2;
 		outlineT = tv(outline(), 15, true, ink);
 		oc.addView(outlineT);
-		oc.addView(TextSize.fixed(tv(Tr.t("On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.",
-				"Pe hartă colțurile se mută cu degetul; + Punct, Cerc și apăsarea lungă merg tot acolo. Vremea vine din centrul parcelei."), 13, false, dim), 13), wide(4));
+		oc.addView(TextSize.fixed(tv(Tr.t("Weather: from the parcel's centre.", "Vremea: din centrul parcelei."), 13, false, dim), 13), wide(4));
 		// v2.022 (Viorel): no "Change on the map" button: a tap on the satellite view does it.
 		body.addView(Tour.mark(oc, "coords"));
 		if (n > 0) body.addView(points(), wide(12));
@@ -380,7 +378,6 @@ final class EditPage {
 	/** v2.020 (Viorel): the GPS of each point, typed in; the area, the outline and the map follow. */
 	private View points() {
 		LinearLayout box = card();
-		box.addView(TextSize.fixed(tv(Tr.t("Tap a value and type another; the map follows.", "Atinge o valoare și scrie alta; harta se actualizează."), 13, false, dim), 13));
 		LinearLayout head = row();
 		head.addView(new View(a), new LinearLayout.LayoutParams(px(58), 1));
 		TextView la = caps(Tr.t("Latitude", "Latitudine"), dim);
@@ -1151,8 +1148,6 @@ final class EditPage {
 			}
 		}), kl);
 		box.addView(btns, wide(14));
-		box.addView(TextSize.fixed(tv(Tr.t("\"Keep\" is useful for greenhouse crops or a wrong date you will correct later.",
-				"„Păstrează” e util pentru culturi în seră sau o dată greșită pe care o corectezi apoi."), 12, false, dim), 12), wide(8));
 		int w = a.getResources().getDisplayMetrics().widthPixels;
 		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(Math.min(w - px(32), px(520)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
 		ScrollView sv = new ScrollView(a);

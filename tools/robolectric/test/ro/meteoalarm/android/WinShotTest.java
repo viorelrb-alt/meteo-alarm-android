@@ -598,8 +598,7 @@ public class WinShotTest {
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);
 				s.scrollTo(0, 100000); // the picture lays the page out again at another size, which drops a short scroll
-				TextView note = find(root(), Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
-						"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor."));
+				TextView note = find(root(), Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."));
 				View bar = (View) find(root(), Tr.t("Edit", "Editează")).getParent().getParent();
 				int[] at = new int[2], bt = new int[2];
 				note.getLocationInWindow(at);

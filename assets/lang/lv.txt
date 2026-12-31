@@ -3709,3 +3709,54 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Nosaukums, ja zini, un līmenis: maz, vidēji vai daudz.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Tā logs izskatās kā mazs tālrunis. Kad vieta mainās, robots aizlido turp un tālrunis atkal atveras. Velciet robotu uz otru pusi, lai pārvietotu arī tālruni.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Turot savu tālruni horizontāli, “Rediģēt lauku” ir divas kolonnas; kamēr robota tālrunis ir atvērts, lapa paliek otrā ekrāna pusē.
+Choose what goes into the file.	Izvēlieties, ko iekļaut failā.
+Add keeps yours; Replace makes it as in the copy.	„Pievienot” saglabā jūsējos; „Aizstāt” padara visu kā kopijā.
+Last 30 days; errors longer, trips 60 days.	Pēdējās 30 dienas; kļūdas ilgāk, ceļojumi 60 dienas.
+GPS error of this phone: ±%s m.	Šī tālruņa GPS kļūda: ±%s m.
+Your values replace the estimate.	Jūsu vērtības aizstāj aplēsi.
+The next estimates start from this phase.	Nākamās aplēses sākas no šīs fāzes.
+The field rests until the next crop.	Lauks atpūšas līdz nākamajam kultūraugam.
+Goes into the parcel's history.	Tiek ierakstīts lauka vēsturē.
+Weather: from the parcel's centre.	Laiks: no lauka centra.
+Date set by you.	Jūsu iestatīts datums.
+From degree-days and the variety (%m).	Pēc siltuma summas un šķirnes (%m).
+Yield forecast: in a later phase.	Ražas prognoze: vēlākā posmā.
+No harvested crop yet.	Novāktas ražas vēl nav.
+No product written yet.	Neviens līdzeklis vēl nav ierakstīts.
+The pause and the weather are saved too.	Tiek saglabāts arī nogaidīšanas laiks un laikapstākļi.
+Water may stand here (relief estimate).	Šeit var krāties ūdens (aplēse pēc reljefa).
+The parcel's corners.	Lauka stūri.
+Corners: in the satellite view.	Stūri: satelīta skatā.
+The edges are not clear.	Malas nav skaidri redzamas.
+The examples behave as on that day.	Piemēri uzvedas kā tajā dienā.
+Last year's weather. Your parcels are not touched.	Pērnā gada laiks. Jūsu lauki netiek mainīti.
+Only Fermier 3.0 data.	Tikai Fermier 3.0 dati.
+The lists on the phone still work.	Tālrunī esošie saraksti joprojām darbojas.
+Internet only; unused lists are deleted after 60 days.	Tikai ar internetu; nelietotus sarakstus dzēš pēc 60 dienām.
+"Felt" is an estimate.	„Jūtams” ir aplēse.
+Reports are preliminary.	Ziņojumi ir provizoriski.
+Reminds you if the data changed.	Atgādina, ja dati mainījušies.
+Last 4 automatic copies; lost if the app is removed.	4 jaunākās automātiskās kopijas; zūd, dzēšot lietotni.
+Trial parcels are not included.	Izmēģinājuma lauki nav iekļauti.
+No soil map yet.	Augsnes kartes vēl nav.
+Nothing is required.	Nekas nav obligāts.
+Relief points are about 27 m apart: small hollows do not show.	Reljefa punkti ik pēc apm. 27 m: mazas ieplakas neredz.
+Downloaded: %s	Lejupielādēts: %s
+Downloads in the background.	Lejupielādē fonā.
+List order = screen order.	Saraksta secība = ekrānu secība.
+The colours follow the crop type.	Krāsas rāda kultūrauga veidu.
+Empty: worked out from the lines.	Tukšs: aprēķina no līnijām.
+Goes to the nearest place on the edge.	Novieto tuvākajā vietā uz malas.
+No points yet.	Punktu vēl nav.
+estimates	aplēses
+Degree days: warmth above the base temperature.	Siltuma summa: siltums virs bāzes temperatūras.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: cik ātri žūst piliens; vislabāk 2–8 °C.
+Location not allowed: the app's town is used.	Atrašanās vieta nav atļauta: izmanto lietotnes apdzīvoto vietu.
+The town of the phone's last position.	Tālruņa pēdējās atrašanās vietas apdzīvotā vieta.
+App closed: needs "Allow all the time".	Aizvērtai lietotnei vajag „Atļaut vienmēr”.
+Soil values are estimates, not measurements.	Augsnes vērtības ir aplēses, nevis mērījumi.
+Model estimate, not a rain gauge.	Modeļa aplēse, nevis lietus mērītājs.
+Estimate, not an official warning.	Aplēse, nevis oficiāls brīdinājums.
+Values: Open-Meteo forecast.	Vērtības: Open-Meteo prognoze.
+Texts in English.	Teksti angļu valodā.
+For Google Drive, tap the menu in that window.	Google Drive gadījumā pieskarieties izvēlnei tajā logā.

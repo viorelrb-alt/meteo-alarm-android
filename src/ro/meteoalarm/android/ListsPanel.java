@@ -462,7 +462,7 @@ final class ListsPanel {
 			sub = Places.stepDone + " " + Tr.t("of", "din") + " " + Places.stepTotal + " " + Tr.t("checked", "verificate") + (ar != null ? " · " + Places.name(ctx, ar) : "");
 		} else if (r != null && r.state.equals("net")) {
 			head = Tr.t("No internet", "Fără internet");
-			sub = Tr.t("The lists on the phone work now too. The check runs by itself when the internet is back.", "Listele din telefon merg și acum. Verificarea se face singură când revine internetul.");
+			sub = Tr.t("The lists on the phone still work.", "Listele din telefon merg și acum.");
 			again = Tr.t("Try again", "Încearcă din nou");
 		} else if (r != null && r.state.equals("busy")) {
 			head = Tr.t("A download is going on", "O descărcare e în curs");
@@ -674,8 +674,8 @@ final class ListsPanel {
 		TextView t = text(17, true, ink());
 		t.setText(Tr.t("Download automatically when I arrive in another country", "Descarcă automat când ajung în altă țară"));
 		tx.addView(t);
-		TextView s = text(14, false, dim());
-		s.setText(Tr.t("Only with internet. A list is deleted after 60 days without use.", "Doar cu internet. Lista se șterge după 60 de zile fără folosire."));
+		TextView s = TextSize.fixed(text(14, false, dim()), 12);
+		s.setText(Tr.t("Internet only; unused lists are deleted after 60 days.", "Doar cu internet; lista nefolosită se șterge după 60 de zile."));
 		s.setPadding(0, px(4), 0, 0);
 		tx.addView(s);
 		c.addView(tx, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));

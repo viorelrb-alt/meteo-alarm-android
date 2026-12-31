@@ -554,8 +554,6 @@ final class ParcelCopy {
 			}
 		}), k.lp(-2, -2, 8));
 		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_drive");
-		c.addView(TextSize.fixed(k.text(Tr.t("The Google Drive app opens: choose or make the folder, then Save.",
-				"Se deschide aplicația Google Drive: alegi sau creezi folderul, apoi Salvează."), 13, k.dim, false), 13), k.lp(-1, -2, 4));
 		c.addView(button(k, Tr.t("Send a copy", "Trimite o copie"), false, new Runnable() {
 			public void run() {
 				host.share();
@@ -578,10 +576,8 @@ final class ParcelCopy {
 		}), k.lp(-1, -2, 0));
 		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_auto");
 		if (freq > 0) {
-			c.addView(TextSize.fixed(k.text(Tr.t("At this interval the app reminds you to export a copy, if the data changed.",
-					"La acest interval aplicația îți amintește să exporți o copie, dacă datele s-au schimbat."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
-			c.addView(TextSize.fixed(k.text(Tr.t("The app keeps the last 4 automatic copies by itself. They are lost if the app is removed: export one now and then.",
-					"Aplicația păstrează singură ultimele 4 copii automate. Se pierd dacă ștergi aplicația: exportă din când în când.") + " " + Tr.t("The trial parcels (PROBĂ) are not in the automatic copies; a copy you make yourself keeps them.", "Parcelele de probă (PROBĂ) nu intră în copiile automate; o copie făcută de tine le păstrează."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+			c.addView(TextSize.fixed(k.text(Tr.t("Reminds you if the data changed.", "Îți amintește dacă datele s-au schimbat."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+			c.addView(TextSize.fixed(k.text(Tr.t("Last 4 automatic copies; lost if the app is removed.", "Ultimele 4 copii automate; se pierd dacă ștergi aplicația.") + " " + Tr.t("Trial parcels are not included.", "Parcelele PROBĂ nu sunt incluse."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		}
 
 		c.addView(k.caps(Tr.t("Import", "Import")));
@@ -591,8 +587,7 @@ final class ParcelCopy {
 			}
 		}), k.lp(-2, -2, 0));
 		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_import");
-		c.addView(TextSize.fixed(k.text(Tr.t("At import you choose: Add keeps what you have, Replace makes it as in the copy.",
-				"La import alegi: „Adaugă” păstrează ce ai, „Înlocuiește” face ca în copie."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("Add keeps yours; Replace makes it as in the copy.", "„Adaugă” păstrează ce ai; „Înlocuiește” face ca în copie."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		TextView all = k.text(Tr.t("Export / Import: towns and settings too ›", "Export / Import: și localități, setări ›"), 15, k.accent, true);
 		all.setGravity(android.view.Gravity.CENTER_VERTICAL | android.view.Gravity.START);
 		all.setMinHeight(k.px(48));
@@ -763,8 +758,6 @@ final class ParcelCopy {
 			}).start();
 		}
 		g3.addView(k.caps(Tr.t("From elsewhere", "Din altă parte")));
-		g3.addView(TextSize.fixed(k.text(Tr.t("Another file: the window opens where you saved the last copy. A copy from Google Drive: in the window that opens, tap the menu and choose Drive.",
-				"Alt fișier: fereastra se deschide unde ai salvat ultima copie. O copie din Google Drive: în fereastra care se deschide, atinge meniul și alege Drive."), 13, k.dim, false), 13), k.lp(-1, -2, 0));
 		g3.addView(button(k, Tr.t("Choose a file", "Alege un fișier"), false, new Runnable() {
 			public void run() {
 				host.restore(null);

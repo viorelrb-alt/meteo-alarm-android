@@ -1,4 +1,4 @@
-Verżjoni attwali: v.3.032.02 · 31.12.2026
+Verżjoni attwali: v.3.032.03 · 31.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
 »+ 3.032 @book It-telefon tar-robot|It-tieqa tar-robot tidher bħal telefon żgħir, b’buttuni wesgħin li jintmessu faċilment.
 »+ 3.031 @book Gwida għall-bidwi|Ir-robot jistaqsi x’tixtieq tagħmel.
@@ -11,6 +11,7 @@ Verżjoni attwali: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Ir-riljev tar-raba’|Ara fejn jista’ jinġabar l-ilma u kemm hu wieqaf.
 »+ 3.027 @flag Ikona għal post|Agħraf id-dar, ix-xogħol jew il-kabina f’daqqa t’għajn.
 »+ 3.029 @info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
+»* 3.032.03 Tiswijiet u tħaddim aktar stabbli
 »* 3.032.02 Tiswijiet u tħaddim aktar stabbli
 »* 3.032.01 Tiswijiet u tħaddim aktar stabbli
 »* 3.032 Titjib fl-interfaċċja

@@ -3709,3 +3709,54 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Ime, če ga poznaš, in stopnja: malo, srednje ali veliko.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Njegovo okno je videti kot majhen telefon. Ko se mesto spremeni, robot poleti tja in telefon se znova odpre. Povlecite robota na drugo stran, da premaknete tudi telefon.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Ko svoj telefon držite ležeče, ima »Uredi parcelo« dva stolpca; dokler je robotov telefon odprt, stran ostane na drugi polovici zaslona.
+Choose what goes into the file.	Izberite, kaj gre v datoteko.
+Add keeps yours; Replace makes it as in the copy.	„Dodaj“ ohrani vaše; „Zamenjaj“ naredi vse kot v kopiji.
+Last 30 days; errors longer, trips 60 days.	Zadnjih 30 dni; napake dlje, potovanja 60 dni.
+GPS error of this phone: ±%s m.	Napaka GPS tega telefona: ±%s m.
+Your values replace the estimate.	Vaše vrednosti nadomestijo oceno.
+The next estimates start from this phase.	Naslednje ocene izhajajo iz te faze.
+The field rests until the next crop.	Njiva počiva do naslednje kulture.
+Goes into the parcel's history.	Zapiše se v zgodovino parcele.
+Weather: from the parcel's centre.	Vreme: iz središča parcele.
+Date set by you.	Datum, ki ste ga določili.
+From degree-days and the variety (%m).	Iz toplotnih vsot in sorte (%m).
+Yield forecast: in a later phase.	Napoved pridelka: v poznejši fazi.
+No harvested crop yet.	Pobrane kulture še ni.
+No product written yet.	Sredstvo še ni vpisano.
+The pause and the weather are saved too.	Shranita se tudi karenca in vreme.
+Water may stand here (relief estimate).	Tu lahko zastaja voda (ocena iz reliefa).
+The parcel's corners.	Vogali parcele.
+Corners: in the satellite view.	Vogali: v satelitskem pogledu.
+The edges are not clear.	Robovi niso jasni.
+The examples behave as on that day.	Primeri se vedejo kot na ta dan.
+Last year's weather. Your parcels are not touched.	Lansko vreme. Vaše parcele ostanejo nedotaknjene.
+Only Fermier 3.0 data.	Samo podatki Fermier 3.0.
+The lists on the phone still work.	Seznami v telefonu še delujejo.
+Internet only; unused lists are deleted after 60 days.	Samo z internetom; neuporabljeni seznami se izbrišejo po 60 dneh.
+"Felt" is an estimate.	„Čutiti“ je ocena.
+Reports are preliminary.	Poročila so začasna.
+Reminds you if the data changed.	Opomni, če so se podatki spremenili.
+Last 4 automatic copies; lost if the app is removed.	Zadnje 4 samodejne kopije; z izbrisom aplikacije se izgubijo.
+Trial parcels are not included.	Poskusne parcele niso vključene.
+No soil map yet.	Karte tal še ni.
+Nothing is required.	Nič ni obvezno.
+Relief points are about 27 m apart: small hollows do not show.	Točke reliefa na približno 27 m: majhnih kotanj ni videti.
+Downloaded: %s	Preneseno: %s
+Downloads in the background.	Prenaša se v ozadju.
+List order = screen order.	Vrstni red seznama = vrstni red zaslonov.
+The colours follow the crop type.	Barve sledijo vrsti kulture.
+Empty: worked out from the lines.	Prazno: izračuna se iz črt.
+Goes to the nearest place on the edge.	Postavi se na najbližje mesto na robu.
+No points yet.	Točk še ni.
+estimates	ocene
+Degree days: warmth above the base temperature.	Toplotne vsote: toplota nad bazno temperaturo.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: kako hitro se suši kaplja; najbolje 2–8 °C.
+Location not allowed: the app's town is used.	Lokacija ni dovoljena: uporabi se kraj iz aplikacije.
+The town of the phone's last position.	Kraj zadnjega položaja telefona.
+App closed: needs "Allow all the time".	Pri zaprti aplikaciji je potrebno „Dovoli ves čas“.
+Soil values are estimates, not measurements.	Vrednosti tal so ocene, ne meritve.
+Model estimate, not a rain gauge.	Ocena modela, ne dežemer.
+Estimate, not an official warning.	Ocena, ne uradno opozorilo.
+Values: Open-Meteo forecast.	Vrednosti: napoved Open-Meteo.
+Texts in English.	Besedila so v angleščini.
+For Google Drive, tap the menu in that window.	Za Google Drive se v tem oknu dotaknite menija.

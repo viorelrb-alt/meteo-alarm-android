@@ -473,11 +473,9 @@ public final class PlacesActivity extends Activity {
 			inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), 0); // the note ends at the edge
 		}
 		if (mode.equals("list")) {
-			under.addView(note(Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
-					"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta.")), new LinearLayout.LayoutParams(-1, -2));
+			under.addView(note(Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
 		} else if (sel) {
-			under.addView(note(Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
-					"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
+			under.addView(note(Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
 		}
 		if (sel) {
 			// v2.270 (Viorel 30.11): Label and Delete in a frosted-glass bar in the app's theme, round icons as the main screen's bar.
@@ -1454,18 +1452,15 @@ public final class PlacesActivity extends Activity {
 			l.add(step(Tr.t("Map views", "Vederile hărții"), Tr.t("The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.",
 					"Hărțile Parcele, căutare și cutremur arată și ele punctul tău albastru; ⌖ centrează harta pe tine, ≡ alege Hartă sau Satelit și un strat meteo. Cu un strat pornit, legenda și ▶ merg ca pe harta meteo."), "layers"));
 		} else if (mode.equals("select")) {
-			l.add(step(Tr.t("Select towns", "Selectează localități"), Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
-					"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor."), "rows"));
+			l.add(step(Tr.t("Select towns", "Selectează localități"), Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "rows"));
 			l.add(step(Tr.t("Label", "Etichetă"), Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă."), "label"));
 			l.add(step(Tr.t("Delete", "Șterge"), Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.") + " " + Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge."), "delete"));
 		} else {
 			l.add(step(Tr.t("Towns", "Localități"), Tr.t("A tap on a town shows its weather on the main screen.", "Atingerea unei localități îi arată vremea pe ecranul principal.") + " "
-					+ Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
-							"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta."), "rows"));
+					+ Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "rows"));
 			if (mode.equals("list")) {
 				l.add(step(Tr.t("Search a town on the map", "Caută o localitate pe hartă"), Tr.t("The magnifier opens the map: there you find a town and add it to the list.", "Lupa deschide harta: acolo găsești o localitate și o adaugi în listă."), "search"));
-				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
-						"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor."), "move"));
+				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "move"));
 			}
 		}
 		return l;
@@ -3314,7 +3309,6 @@ public final class PlacesActivity extends Activity {
 		if (getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) {
 			v.setMaxLines(2);
 			v.setEllipsize(android.text.TextUtils.TruncateAt.END);
-			v.setAutoSizeTextTypeUniformWithConfiguration(8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
 		}
 		// v3.032.01 (Viorel 31.12): upright it takes the whole width at the very bottom, the (?) button and the robot's float over it; sideways they stand at its right
 		boolean side = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;

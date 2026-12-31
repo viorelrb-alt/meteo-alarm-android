@@ -3709,3 +3709,54 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	An t-ainm, má tá sé ar eolas agat, agus leibhéal: beagán, measartha nó go leor.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Tá cuma fóin bhig ar a fhuinneog. Nuair a athraíonn a háit, eitlíonn an róbat ansin agus osclaíonn an fón arís. Tarraing an róbat go dtí an taobh eile chun an fón a bhogadh freisin.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Agus d'fhón féin ar a thaobh, tá dhá cholún ag “Cuir páirc in eagar”; fad is atá fón an róbait oscailte, fanann an leathanach ar an leath eile den scáileán.
+Choose what goes into the file.	Roghnaigh a rachaidh sa chomhad.
+Add keeps yours; Replace makes it as in the copy.	Coinníonn „Cuir leis” do chuidse; déanann „Ionadaigh” é mar atá sa chóip.
+Last 30 days; errors longer, trips 60 days.	30 lá deireanach; earráidí níos faide, turais 60 lá.
+GPS error of this phone: ±%s m.	Earráid GPS an ghutháin seo: ±%s m.
+Your values replace the estimate.	Cuirtear do luachanna in áit an mheastacháin.
+The next estimates start from this phase.	Tosaíonn na chéad mheastacháin eile ón gcéim seo.
+The field rests until the next crop.	Bíonn an pháirc díomhaoin go dtí an chéad bharr eile.
+Goes into the parcel's history.	Téann sé i stair an dáileachta.
+Weather: from the parcel's centre.	Aimsir: ó lár an dáileachta.
+Date set by you.	Dáta a shocraigh tú.
+From degree-days and the variety (%m).	Ó na céimlaethanta agus ón gcineál (%m).
+Yield forecast: in a later phase.	Réamhaisnéis toraidh: i gcéim níos déanaí.
+No harvested crop yet.	Níl aon bharr bainte fós.
+No product written yet.	Níl aon táirge scríofa fós.
+The pause and the weather are saved too.	Sábháiltear an tréimhse feithimh agus an aimsir freisin.
+Water may stand here (relief estimate).	D’fhéadfadh uisce seasamh anseo (meastachán ón tírdhreach).
+The parcel's corners.	Coirnéil an dáileachta.
+Corners: in the satellite view.	Coirnéil: san amharc satailíte.
+The edges are not clear.	Níl na himill soiléir.
+The examples behave as on that day.	Iompraíonn na samplaí mar a bheadh an lá sin ann.
+Last year's weather. Your parcels are not touched.	Aimsir na bliana seo caite. Ní bhaintear le do dháileachtaí.
+Only Fermier 3.0 data.	Sonraí Fermier 3.0 amháin.
+The lists on the phone still work.	Oibríonn na liostaí ar an nguthán fós.
+Internet only; unused lists are deleted after 60 days.	Le hidirlíon amháin; scriostar liostaí gan úsáid tar éis 60 lá.
+"Felt" is an estimate.	Is meastachán é „mothaithe”.
+Reports are preliminary.	Is réamhthuairiscí iad.
+Reminds you if the data changed.	Meabhraíonn sé duit má athraíodh na sonraí.
+Last 4 automatic copies; lost if the app is removed.	4 chóip uathoibríocha is déanaí; cailltear iad má bhaintear an aip.
+Trial parcels are not included.	Níl na dáileachtaí trialacha san áireamh.
+No soil map yet.	Níl léarscáil ithreach ann fós.
+Nothing is required.	Níl aon rud riachtanach.
+Relief points are about 27 m apart: small hollows do not show.	Pointí faoisimh gach 27 m: ní fheictear loig bheaga.
+Downloaded: %s	Íoslódáilte: %s
+Downloads in the background.	Íoslódáiltear sa chúlra.
+List order = screen order.	Ord an liosta = ord na scáileán.
+The colours follow the crop type.	Leanann na dathanna cineál an bhairr.
+Empty: worked out from the lines.	Folamh: ríomhtar ó na línte.
+Goes to the nearest place on the edge.	Cuirtear ag an áit is gaire ar an imeall é.
+No points yet.	Níl aon phointí fós.
+estimates	meastacháin
+Degree days: warmth above the base temperature.	Céimlaethanta: teas os cionn na bunteochta.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: cé chomh tapa a thriomaíonn braon; 2–8 °C is fearr.
+Location not allowed: the app's town is used.	Níl cead suímh: úsáidtear baile na haipe.
+The town of the phone's last position.	Baile shuíomh deireanach an ghutháin.
+App closed: needs "Allow all the time".	Aip dúnta: teastaíonn „Ceadaigh an t-am ar fad”.
+Soil values are estimates, not measurements.	Is meastacháin iad luachanna na hithreach, ní tomhais.
+Model estimate, not a rain gauge.	Meastachán samhla, ní tomhsaire báistí.
+Estimate, not an official warning.	Meastachán, ní rabhadh oifigiúil.
+Values: Open-Meteo forecast.	Luachanna: réamhaisnéis Open-Meteo.
+Texts in English.	Téacsanna i mBéarla.
+For Google Drive, tap the menu in that window.	Le haghaidh Google Drive, tapáil an roghchlár san fhuinneog sin.

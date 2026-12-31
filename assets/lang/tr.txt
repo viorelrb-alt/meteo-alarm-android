@@ -3643,3 +3643,54 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Adı, biliyorsan, ve bir düzey: az, orta veya çok.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Penceresi küçük bir telefona benzer. Yeri değişince robot oraya uçar ve telefon yeniden açılır. Telefonu da taşımak için robotu diğer tarafa sürükleyin.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Telefonunuzu yatay tuttuğunuzda “Parseli düzenle” iki sütunludur; robotun telefonu açıkken sayfa ekranın diğer yarısında kalır.
+Choose what goes into the file.	Dosyaya neyin gireceğini seçin.
+Add keeps yours; Replace makes it as in the copy.	“Ekle” sizinkileri korur; “Değiştir” her şeyi kopyadaki gibi yapar.
+Last 30 days; errors longer, trips 60 days.	Son 30 gün; hatalar daha uzun, yolculuklar 60 gün.
+GPS error of this phone: ±%s m.	Bu telefonun GPS hatası: ±%s m.
+Your values replace the estimate.	Değerleriniz tahminin yerini alır.
+The next estimates start from this phase.	Sonraki tahminler bu evreden başlar.
+The field rests until the next crop.	Tarla sonraki ürüne kadar dinlenir.
+Goes into the parcel's history.	Parselin geçmişine yazılır.
+Weather: from the parcel's centre.	Hava: parselin merkezinden.
+Date set by you.	Sizin belirlediğiniz tarih.
+From degree-days and the variety (%m).	Gün-derece ve çeşide göre (%m).
+Yield forecast: in a later phase.	Verim tahmini: sonraki bir aşamada.
+No harvested crop yet.	Henüz hasat edilmiş ürün yok.
+No product written yet.	Henüz yazılmış ilaç yok.
+The pause and the weather are saved too.	Bekleme süresi ve hava da kaydedilir.
+Water may stand here (relief estimate).	Burada su göllenebilir (arazi şekline göre tahmin).
+The parcel's corners.	Parselin köşeleri.
+Corners: in the satellite view.	Köşeler: uydu görünümünde.
+The edges are not clear.	Kenarlar net görünmüyor.
+The examples behave as on that day.	Örnekler o gündeki gibi davranır.
+Last year's weather. Your parcels are not touched.	Geçen yılın havası. Parselleriniz değişmez.
+Only Fermier 3.0 data.	Yalnızca Fermier 3.0 verileri.
+The lists on the phone still work.	Telefondaki listeler yine çalışır.
+Internet only; unused lists are deleted after 60 days.	Yalnızca internetle; kullanılmayan liste 60 gün sonra silinir.
+"Felt" is an estimate.	“Hissedildi” bir tahmindir.
+Reports are preliminary.	Bildirimler ön bilgidir.
+Reminds you if the data changed.	Veriler değiştiyse hatırlatır.
+Last 4 automatic copies; lost if the app is removed.	Son 4 otomatik kopya; uygulama silinirse kaybolur.
+Trial parcels are not included.	Deneme parselleri dahil değil.
+No soil map yet.	Henüz toprak haritası yok.
+Nothing is required.	Hiçbiri zorunlu değil.
+Relief points are about 27 m apart: small hollows do not show.	Arazi noktaları yaklaşık 27 m arayla: küçük çukurlar görünmez.
+Downloaded: %s	İndirildi: %s
+Downloads in the background.	Arka planda iniyor.
+List order = screen order.	Liste sırası = ekran sırası.
+The colours follow the crop type.	Renkler ürün türünü gösterir.
+Empty: worked out from the lines.	Boş: çizgilerden hesaplanır.
+Goes to the nearest place on the edge.	Kenarda en yakın yere konur.
+No points yet.	Henüz nokta yok.
+estimates	tahminler
+Degree days: warmth above the base temperature.	Gün-derece: taban sıcaklığın üstündeki ısı.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: damlanın ne kadar hızlı kuruduğu; en iyisi 2–8 °C.
+Location not allowed: the app's town is used.	Konum izni yok: uygulamadaki yer kullanılır.
+The town of the phone's last position.	Telefonun son konumundaki yer.
+App closed: needs "Allow all the time".	Uygulama kapalıyken “Her zaman izin ver” gerekir.
+Soil values are estimates, not measurements.	Toprak değerleri tahmindir, ölçüm değil.
+Model estimate, not a rain gauge.	Model tahmini, yağmur ölçer değil.
+Estimate, not an official warning.	Tahmin, resmi uyarı değil.
+Values: Open-Meteo forecast.	Değerler: Open-Meteo tahmini.
+Texts in English.	Metinler İngilizce.
+For Google Drive, tap the menu in that window.	Google Drive için o pencerede menüye dokunun.

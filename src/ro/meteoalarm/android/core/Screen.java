@@ -2544,13 +2544,12 @@ public final class Screen {
 
 	/** The Open-Meteo source line (v3.20: in a bubble or on a page only once, at the bottom). */
 	public static String srcOM() {
-		return Tr.t("Source: Open-Meteo (open-meteo.com), weather models.", "Sursa: Open-Meteo (open-meteo.com), modele meteo.");
+		return Tr.t("Source: ", "Sursă: ") + "Open-Meteo.com";
 	}
 
 	/** The soil values are estimates (v3.20: without the source, which comes at the bottom). */
 	public static String soilEst() {
-		return Tr.t("Soil moisture and soil temperature are estimates of the weather model, not measurements.",
-				"Umiditatea și temperatura solului sunt estimări ale modelului meteo, nu măsurători.");
+		return Tr.t("Soil values are estimates, not measurements.", "Sol: estimări, nu măsurători.");
 	}
 
 	private static String join(String[] a) {
@@ -2570,8 +2569,7 @@ public final class Screen {
 
 	/** "Estimated data" note for the soil values (Viorel: say they are estimated and from where). */
 	public static String soilNote() {
-		return Tr.t("Soil moisture and soil temperature are estimates of the weather model, not measurements · source: Open-Meteo (open-meteo.com).",
-				"Umiditatea și temperatura solului sunt estimări ale modelului meteo, nu măsurători · sursa: Open-Meteo (open-meteo.com).");
+		return Tr.t("Soil values are estimates, not measurements.", "Sol: estimări, nu măsurători.");
 	}
 
 	/** Soil moisture as percent of volume and in words. */
@@ -2881,8 +2879,7 @@ public final class Screen {
 				out.add(table(new String[] { Tr.t("Hour", "Ora"), Tr.t("Rain", "Ploaie"), Tr.t("Wind 20 ft", "Vânt 6 m"), Tr.t("Thunder", "Oraje") }, tb));
 				double q = us.sum("quantitativePrecipitation", ms - 3600000L, ms + 24 * 3600000L);
 				out.add(new String[] { "v", Tr.t("Rain in 24 h: ", "Ploaie în 24 h: ") + (Double.isNaN(q) ? "–" : mm(q)) });
-				out.add(new String[] { "s", Tr.t("The official forecast of the National Weather Service for a 2.5 km square (weather.gov).",
-						"Prognoza oficială a National Weather Service pentru un pătrat de 2,5 km (weather.gov).") });
+				out.add(new String[] { "s", Tr.t("Source: ", "Sursă: ") + "National Weather Service (weather.gov)." });
 			} else if (id.equals("uDrought")) {
 				out.add(new String[] { "t", Tr.t("D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.",
 						"D0 anormal de uscat, D1 secetă moderată, D2 severă, D3 extremă, D4 excepțională.") });
@@ -2914,8 +2911,7 @@ public final class Screen {
 				}
 				if (all.isEmpty()) out.add(new String[] { "t", Tr.t("No hail or damaging wind reported.", "Nicio grindină sau vânt puternic raportate.") });
 				else out.add(table(new String[] { Tr.t("Hour", "Ora"), Tr.t("What", "Ce"), Tr.t("Dist.", "Dist."), Tr.t("Place", "Loc") }, tb));
-				out.add(new String[] { "s", Tr.t("Source: NOAA Storm Prediction Center (spc.noaa.gov); the reports are preliminary.",
-						"Sursa: NOAA Storm Prediction Center (spc.noaa.gov); rapoartele sunt preliminare.") });
+				out.add(new String[] { "s", Tr.t("Source: ", "Sursă: ") + "NOAA SPC. " + Tr.t("Reports are preliminary.", "Rapoartele sunt preliminare.") });
 			}
 			return out;
 		}
@@ -3211,8 +3207,7 @@ public final class Screen {
 		}
 		if (soil) out.add(new String[] { "t", Tr.t("“Kept by the soil”: how much the water in the soil's 3–9 cm layer grew (or fell, with −); the rest ran off, evaporated or went deeper.",
 				"„Reținută de sol”: cât a crescut (sau a scăzut, cu −) apa din stratul de sol de 3–9 cm; restul s-a scurs, s-a evaporat sau a ajuns mai adânc.") });
-		out.add(new String[] { "s", Tr.t("An estimate from the weather models, not a rain-gauge measurement at the place.",
-				"Estimare din modelele meteo, nu o măsurătoare de pluviometru în acel loc.") });
+		out.add(new String[] { "s", Tr.t("Model estimate, not a rain gauge.", "Estimare de model, nu pluviometru.") });
 		out.add(new String[] { "s", srcOM() });
 		return out;
 	}
@@ -3768,7 +3763,7 @@ public final class Screen {
 		out.add(new String[] { "t", what });
 		if (k.equals("freeze") || k.equals("frost"))
 			out.add(new String[] { "t", Tr.t("Shown only in spring (March–May) and autumn (September–November).", "Apare doar primăvara (martie–mai) și toamna (septembrie–noiembrie).") });
-		out.add(new String[] { "s", Tr.t("Worked out by the app from the Open-Meteo forecast, like the NWS advisories in the US; not an official warning.", "Calculată de aplicație din prognoza Open-Meteo, ca informările NWS din SUA; nu e o avertizare oficială.") });
+		out.add(new String[] { "s", Tr.t("Estimate, not an official warning.", "Estimare, nu avertizare oficială.") });
 		return out;
 	}
 
@@ -4208,8 +4203,8 @@ public final class Screen {
 				for (Quakes.Quake o : quakes)
 					out.add(new String[] { "t", "M" + dec(o.mag) + " · " + T.weekdayTime(o.time, clk12) + " · " + (Tr.t("depth ", "adânc. ")) + dist(o.depth) });
 			}
-			if (us) out.add(new String[] { "s", Tr.t("Source: USGS (earthquake.usgs.gov), magnitude 2.5 and over within 300 miles, last 24 h.", "Sursa: USGS (earthquake.usgs.gov), magnitudine 2,5 și peste, pe o rază de 300 de mile, ultimele 24 h.") });
-			else out.add(new String[] { "s", Tr.t("Source: EMSC (seismicportal.eu), magnitude 3 and over, last 24 h.", "Sursa: EMSC (seismicportal.eu), magnitudine 3 și peste, ultimele 24 h.") });
+			if (us) out.add(new String[] { "s", Tr.t("Source: ", "Sursă: ") + "USGS, M ≥ 2.5, 300 mi, 24 h." });
+			else out.add(new String[] { "s", Tr.t("Source: ", "Sursă: ") + "EMSC, M ≥ 3, 24 h." });
 			return out;
 		}
 		List<WarnGroup> gs = warnGroups();
@@ -4246,9 +4241,8 @@ public final class Screen {
 		}
 		out.add(new String[] { "h", Tr.t("What the code means", "Ce înseamnă codul") });
 		out.add(new String[] { "t", what[gr.level - 1] });
-		out.add(new String[] { "s", en ? Tr.t("Source: MeteoAlarm (the national weather service), for ") + (city != null ? city.label() : "")
-				: "Sursa: MeteoAlarm (ANM), pentru " + (city != null ? city.label() : "") });
-		if (vals) out.add(new String[] { "s", Tr.t("Values: the Open-Meteo forecast for the warning's interval.", "Valori: prognoza Open-Meteo pentru intervalul avertizării.") });
+		out.add(new String[] { "s", Tr.t("Source: ", "Sursă: ") + (en ? "MeteoAlarm · " : "MeteoAlarm (ANM) · ") + (city != null ? city.label() : "") });
+		if (vals) out.add(new String[] { "s", Tr.t("Values: Open-Meteo forecast.", "Valori: prognoza Open-Meteo.") });
 		return out;
 	}
 
@@ -4277,8 +4271,7 @@ public final class Screen {
 			}
 			if (wr.area.length() > 0) out.add(new String[] { "t", Tr.t("Area: ", "Zona: ") + wr.area });
 		}
-		out.add(new String[] { "s", Tr.t("Source: National Weather Service (weather.gov), for ", "Sursa: National Weather Service (weather.gov), pentru ") + (city != null ? city.label() : "")
-				+ ". " + Tr.t("The alert texts are in English, as NWS publishes them.", "Textele avertizărilor sunt în engleză, așa cum le publică NWS.") });
+		out.add(new String[] { "s", Tr.t("Source: ", "Sursă: ") + "NWS · " + (city != null ? city.label() : "") + ". " + Tr.t("Texts in English.", "Texte în engleză.") });
 		return out;
 	}
 

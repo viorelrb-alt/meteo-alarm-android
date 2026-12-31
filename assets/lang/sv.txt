@@ -3709,3 +3709,54 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Namnet, om du vet det, och en nivå: lite, medel eller mycket.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Dess fönster ser ut som en liten telefon. När platsen ändras flyger roboten dit och telefonen öppnas igen. Dra roboten till andra sidan för att flytta telefonen också.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	När du håller din telefon på tvären har ”Redigera skifte” två kolumner; medan robotens telefon är öppen håller sig sidan till andra halvan av skärmen.
+Choose what goes into the file.	Välj vad som ska med i filen.
+Add keeps yours; Replace makes it as in the copy.	”Lägg till” behåller dina; ”Ersätt” gör allt som i kopian.
+Last 30 days; errors longer, trips 60 days.	Senaste 30 dagarna; fel längre, resor 60 dagar.
+GPS error of this phone: ±%s m.	GPS-fel på den här telefonen: ±%s m.
+Your values replace the estimate.	Dina värden ersätter uppskattningen.
+The next estimates start from this phase.	Nästa uppskattningar utgår från detta stadium.
+The field rests until the next crop.	Fältet vilar till nästa gröda.
+Goes into the parcel's history.	Sparas i skiftets historik.
+Weather: from the parcel's centre.	Väder: från skiftets mitt.
+Date set by you.	Datum som du satt.
+From degree-days and the variety (%m).	Från graddagar och sort (%m).
+Yield forecast: in a later phase.	Skördeprognos: i ett senare skede.
+No harvested crop yet.	Ingen skördad gröda än.
+No product written yet.	Inget preparat antecknat än.
+The pause and the weather are saved too.	Karenstiden och vädret sparas också.
+Water may stand here (relief estimate).	Här kan vatten bli stående (uppskattat från terrängen).
+The parcel's corners.	Skiftets hörn.
+Corners: in the satellite view.	Hörn: i satellitvyn.
+The edges are not clear.	Kanterna syns inte tydligt.
+The examples behave as on that day.	Exemplen beter sig som den dagen.
+Last year's weather. Your parcels are not touched.	Förra årets väder. Dina skiften rörs inte.
+Only Fermier 3.0 data.	Endast data från Fermier 3.0.
+The lists on the phone still work.	Listorna i telefonen fungerar ändå.
+Internet only; unused lists are deleted after 60 days.	Bara med internet; oanvända listor tas bort efter 60 dagar.
+"Felt" is an estimate.	”Kändes” är en uppskattning.
+Reports are preliminary.	Rapporterna är preliminära.
+Reminds you if the data changed.	Påminner dig om uppgifter har ändrats.
+Last 4 automatic copies; lost if the app is removed.	De 4 senaste automatiska kopiorna; försvinner om appen tas bort.
+Trial parcels are not included.	Provskiften ingår inte.
+No soil map yet.	Ingen jordartskarta än.
+Nothing is required.	Inget är obligatoriskt.
+Relief points are about 27 m apart: small hollows do not show.	Terrängpunkter med ca 27 m: små sänkor syns inte.
+Downloaded: %s	Hämtad: %s
+Downloads in the background.	Hämtas i bakgrunden.
+List order = screen order.	Listans ordning = skärmarnas ordning.
+The colours follow the crop type.	Färgerna följer grödans typ.
+Empty: worked out from the lines.	Tomt: beräknas från linjerna.
+Goes to the nearest place on the edge.	Läggs på närmaste plats på kanten.
+No points yet.	Inga punkter än.
+estimates	uppskattningar
+Degree days: warmth above the base temperature.	Graddagar: värmen över bastemperaturen.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: hur fort en droppe torkar; bäst 2–8 °C.
+Location not allowed: the app's town is used.	Plats inte tillåten: appens ort används.
+The town of the phone's last position.	Orten för telefonens senaste position.
+App closed: needs "Allow all the time".	Med stängd app krävs ”Tillåt alltid”.
+Soil values are estimates, not measurements.	Markvärdena är uppskattningar, inte mätningar.
+Model estimate, not a rain gauge.	Modelluppskattning, inte en regnmätare.
+Estimate, not an official warning.	Uppskattning, inte en officiell varning.
+Values: Open-Meteo forecast.	Värden: Open-Meteos prognos.
+Texts in English.	Texterna är på engelska.
+For Google Drive, tap the menu in that window.	För Google Drive: tryck på menyn i det fönstret.

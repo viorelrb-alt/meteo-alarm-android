@@ -94,3 +94,5 @@ Only with Fermier 3.0 on. At sowing, the two “+” buttons add the density, th
 fertiliser	fertilizer
 Fertiliser, kg/ha	Fertilizer, kg/ha
 The legend explains the colours and the signs on the picture.	The legend explains the colors and the signs on the picture.
+The colours follow the crop type.	The colors follow the crop type.
+Weather: from the parcel's centre.	Weather: from the parcel's center.

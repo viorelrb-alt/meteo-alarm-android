@@ -1,4 +1,4 @@
-Jelenlegi verzió: v.3.032.02 · 31.12.2026
+Jelenlegi verzió: v.3.032.03 · 31.12.2026
 » Röviden, mit hoz ez a verzió:
 »+ 3.032 @book A robot telefonja|A robot ablaka kis telefonra hasonlít, széles, könnyen megérinthető gombokkal.
 »+ 3.031 @book Útmutató gazdáknak|A robot megkérdezi, mit szeretne tenni.
@@ -11,6 +11,7 @@ Jelenlegi verzió: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain A parcella domborzata|Látja, hol gyűlhet össze a víz, és milyen a lejtés.
 »+ 3.027 @flag Ikon a településhez|Egy pillantással felismeri az otthont, a munkahelyet vagy a nyaralót.
 »+ 3.029 @info Újdonságok röviden|Először ami segít; a teljes lista a „Részletek” alatt van.
+»* 3.032.03 Javítások és stabilabb működés
 »* 3.032.02 Javítások és stabilabb működés
 »* 3.032.01 Javítások és stabilabb működés
 »* 3.032 A felület fejlesztései

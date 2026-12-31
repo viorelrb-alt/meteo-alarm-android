@@ -799,8 +799,7 @@ final class CropUi {
 			int t = d.dayIndex(today());
 			if (t >= 0) c.addView(Tour.mark(TextSize.fixed(k.text(Tr.t("The estimate for today: rain ", "Estimarea pentru azi: ploaie ") + n1(d.dRain[t]) + " mm, " + Tr.t("low ", "minima ") + n1(d.dMin[t]) + " °C.", 13, k.dim, false), 13), "m_est"), k.lp(-1, -2, 8));
 		}
-		c.addView(TextSize.fixed(k.text(Tr.t("Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as \"measured\".",
-				"Completezi doar ce ai măsurat. Valorile tale înlocuiesc estimarea zilei în statistici și apar marcate „măsurat”."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
+		c.addView(TextSize.fixed(k.text(Tr.t("Your values replace the estimate.", "Valorile tale înlocuiesc estimarea."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
 		deleteButton(c, p, old);
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
@@ -1076,8 +1075,7 @@ final class CropUi {
 		}), "ph_seen"));
 		final String[] date = { s.seenOn.length() == 10 ? s.seenOn : today() };
 		c.addView(Tour.mark(dateBox(date, Tr.t("Date seen", "Data observării")), "date"), k.lp(-1, -2, 10));
-		c.addView(TextSize.fixed(k.text(Tr.t("The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.",
-				"Faza observată apare cu punct albastru și intră în istoric; estimările următoare pornesc de la ea."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("The next estimates start from this phase.", "Estimările pornesc de la această fază."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				if (pick[0] < 0) {
@@ -1140,8 +1138,7 @@ final class CropUi {
 		final EditText note = mk(k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", full ? Tr.t("crop lodged at the edge", "lan culcat pe margine") : Tr.t("moisture 14%", "umiditate 14%"), false), "note");
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		String others = st.split() && st.subs.size() > 1 ? Tr.t(" The other subparcels keep their crops.", " Celelalte subparcele își continuă cultura.") : "";
-		c.addView(TextSize.fixed(k.text(Tr.t("After saving, the crop goes into the parcel's history and the field rests until the next crop.",
-				"După salvare, cultura intră în istoricul parcelei, iar terenul rămâne în pauză până la cultura următoare.") + others, 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("The field rests until the next crop.", "Terenul stă în pauză până la cultura următoare.") + others, 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		LinearLayout into = c;
 		android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
 		if (full && dm.widthPixels < k.px(600) && (dm.heightPixels < k.px(700) || TextSize.get(a) * a.getResources().getConfiguration().fontScale > 1))
@@ -1249,9 +1246,7 @@ final class CropUi {
 		});
 		final EditText note = mk(k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", "", false), "note");
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
-		c.addView(TextSize.fixed(k.text(stays ? Tr.t("The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.", "Pierderea intră în istoricul parcelei. Livada sau via rămâne pe parcelă.")
-				: Tr.t("The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.",
-						"Pierderea intră în istoricul parcelei. Dacă s-a pierdut tot, poți reînsămânța sau lași terenul liber; dacă doar o parte, cultura continuă."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("Goes into the parcel's history.", "Intră în istoricul parcelei."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				if (cause[0] < 0) {
@@ -1484,7 +1479,6 @@ final class CropUi {
 			}
 			c.addView(Tour.mark(bb, "hi_deleted"));
 		}
-		c.addView(TextSize.fixed(k.text(Tr.t("A tap on a record changes its date or values, or deletes it.", "O atingere pe o înregistrare îi schimbă data sau valorile, sau o șterge."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 10));
 		Log.i(a, "FERMIER", "istoricul parcelei " + p.name + " (" + evs.size() + " fapte)");
 		sheet.tour(WinTours.history());
 		sheet.show(c);

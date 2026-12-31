@@ -782,14 +782,10 @@ final class Farm3Page {
 				ViewGroup tags = new UiKit.Wrap(act, k.px(6));
 				tags.addView(chip(set.length() > 0 ? Tr.t("set by you", "stabilită de tine") : Tr.t("estimated", "estimat"), k.dark ? k.warnY : 0xFF9A5B00));
 				c.addView(tags, k.lp(-2, -2, 4));
-				int known = days == null ? 0 : days.date.size();
-				String made = set.length() > 0 ? Tr.t("The date you set; the app does not change it.", "Data pusă de tine; aplicația nu o schimbă.")
-						: (known > 0 ? Tr.t("Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.",
-								"Din căldura adunată (grade-zile) de la semănat, maturitatea soiului (%m) și %n zile păstrate pentru parcelă.")
-								: Tr.t("Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.",
-										"Din căldura adunată (grade-zile) de la semănat, maturitatea soiului (%m) și mediile lunare ale zonei."))
-										.replace("%m", s.mat == 0 ? Tr.t("early", "timpurie") : s.mat == 2 ? Tr.t("late", "târzie") : Tr.t("medium", "medie")).replace("%n", "" + known);
-				c.addView(k.text(made, 13, k.dim, false), k.lp(-1, -2, 4));
+				String made = set.length() > 0 ? Tr.t("Date set by you.", "Data pusă de tine.")
+						: Tr.t("From degree-days and the variety (%m).", "Din grade-zile și soi (%m).")
+								.replace("%m", s.mat == 0 ? Tr.t("early", "timpurie") : s.mat == 2 ? Tr.t("late", "târzie") : Tr.t("medium", "medie"));
+				c.addView(TextSize.fixed(k.text(made, 13, k.dim, false), 13), k.lp(-1, -2, 4));
 				break;
 			}
 			if (!any) c.addView(k.text(Tr.t("No sowing date yet: the harvest cannot be estimated.", "Încă nu are dată de semănat: recolta nu se poate estima."), 14, k.dim, false), k.lp(-1, -2, 10));
@@ -811,8 +807,7 @@ final class Farm3Page {
 				String t = Double.isNaN(s.tha) ? Tr.t("no yield written", "fără producție scrisă") : Crops.num(s.tha) + " t/ha";
 				c.addView(k.text(Tr.t("Last harvest: %s", "Ultima recoltă: %s").replace("%s", (s.agro() != null ? s.agro().name() : s.crop) + " · " + dm(s.harvest) + " · " + t), 13.5f, k.ink, false), k.lp(-1, -2, 8));
 			}
-			c.addView(TextSize.fixed(k.text(Tr.t("A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.",
-					"Prognoza producției, ca interval, vine într-o fază următoare. Până atunci aplicația arată doar ce poate calcula."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
+			c.addView(TextSize.fixed(k.text(Tr.t("Yield forecast: in a later phase.", "Prognoza producției: într-o fază următoare."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
 			c.addView(buttons(word(null, Tr.t("Parcel data", "Datele parcelei"), false, new Runnable() {
 				public void run() {
 					host.data(p);
@@ -851,7 +846,7 @@ final class Farm3Page {
 		if (ss.isEmpty()) {
 			LinearLayout c = k.cardBox();
 			c.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
-			c.addView(k.text(Tr.t("No harvested crop yet. Each harvest becomes a season here.", "Încă nu e nicio cultură recoltată. Fiecare recoltă devine aici un sezon."), 15, k.ink, false));
+			c.addView(k.text(Tr.t("No harvested crop yet.", "Nicio cultură recoltată încă."), 15, k.ink, false));
 			out.add(c);
 		}
 		for (Crops.Season s : ss) {
@@ -1055,7 +1050,7 @@ final class Farm3Page {
 			}
 		};
 		if (used.isEmpty()) {
-			c.addView(k.text(Tr.t("No product written yet. Write the first one in the full form.", "Încă nu ai scris niciun produs. Scrie-l pe primul în formularul complet."), 14.5f, k.ink, false));
+			c.addView(k.text(Tr.t("No product written yet.", "Niciun produs scris încă."), 14.5f, k.ink, false));
 		} else {
 			c.addView(k.text(Tr.t("Product", "Produs"), 13, k.dim, false));
 			final String[] names = new String[Math.min(3, used.size())];
@@ -1076,7 +1071,7 @@ final class Farm3Page {
 			box.addView(need, k.lp(-1, -2, 4));
 			box.addView(k.text(Tr.t("When: now · all the parcel", "Când: acum · toată parcela"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
 			c.addView(Tour.mark(box, "sp_dose"), k.lp(-1, -2, 10));
-			c.addView(TextSize.fixed(k.text(Tr.t("The pre-harvest pause and the weather of the hour are written with it.", "Timpul de pauză și vremea orei se scriu odată cu ea."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
+			c.addView(TextSize.fixed(k.text(Tr.t("The pause and the weather are saved too.", "Se scriu și pauza și vremea."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
 			fill.run();
 		}
 		ViewGroup more = new UiKit.Wrap(act, k.px(8));

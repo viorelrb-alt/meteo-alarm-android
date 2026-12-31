@@ -1,4 +1,4 @@
-Nykyinen versio: v.3.032.02 · 31.12.2026
+Nykyinen versio: v.3.032.03 · 31.12.2026
 » Lyhyesti, mitä tämä versio tuo:
 »+ 3.032 @book Robotin puhelin|Robotin ikkuna näyttää pieneltä puhelimelta, jossa on leveät, helposti napautettavat painikkeet.
 »+ 3.031 @book Viljelijän opas|Robotti kysyy, mitä haluat tehdä.
@@ -11,6 +11,7 @@ Nykyinen versio: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Lohkon maasto|Näet, minne vesi voi kertyä ja kuinka jyrkkä rinne on.
 »+ 3.027 @flag Paikkakunnan kuvake|Tunnistat kodin, työn tai mökin yhdellä silmäyksellä.
 »+ 3.029 @info Uutuudet lyhyesti|Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
+»* 3.032.03 Korjauksia ja vakaampi toiminta
 »* 3.032.02 Korjauksia ja vakaampi toiminta
 »* 3.032.01 Korjauksia ja vakaampi toiminta
 »* 3.032 Käyttöliittymän parannuksia
