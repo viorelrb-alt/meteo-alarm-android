@@ -263,8 +263,7 @@ public final class PlacesActivity extends Activity {
 						}
 						ui.post(new Runnable() {
 							public void run() {
-								// not under a running tutorial: the page built again would end it
-								if (found == null && mode != null && !"map".equals(mode) && !isFinishing() && !(tour != null && tour.active())) showList();
+								fresh();
 							}
 						});
 					}
@@ -273,6 +272,25 @@ public final class PlacesActivity extends Activity {
 				}
 			}
 		}, "places-weather").start();
+	}
+
+	private boolean stale;
+
+	/** The weather of a town has come: the list is built again, but not under a running tutorial (it would end it). */
+	private void fresh() {
+		// v3.032.03: nor under a finger that moves a town: the card would fall back. The list is built again when it is let go.
+		stale = dragRow != null;
+		if (stale) return;
+		if (found == null && mode != null && !"map".equals(mode) && !isFinishing() && !(tour != null && tour.active())) showList();
+	}
+
+	/** The card has been let go: what came meanwhile is shown, once the card has slid into its place. */
+	private void dropped() {
+		if (stale) ui.postDelayed(new Runnable() {
+			public void run() {
+				if (stale) fresh();
+			}
+		}, 200);
 	}
 
 	/** v2.313: the download lines of the Localities window, drawn again while the maps come. */
@@ -666,6 +684,7 @@ public final class PlacesActivity extends Activity {
 			if (!dragging) return;
 			dragging = false;
 			dragRow = null;
+			dropped();
 			cancelled = true;
 			if (from0 >= 0 && from0 < list.size() && from0 != idx) move(idx, from0);
 			animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
@@ -833,6 +852,7 @@ public final class PlacesActivity extends Activity {
 				if (!dragging) return super.onTouchEvent(e);
 				dragging = false;
 				dragRow = null;
+				dropped();
 				if (e.getActionMasked() == MotionEvent.ACTION_CANCEL && from0 >= 0 && from0 < list.size() && from0 != idx) {
 					move(idx, from0); // a called-off touch: the old place, nothing is saved
 					animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();

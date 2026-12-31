@@ -144,7 +144,23 @@ public class TownsShotTest {
 		rf.setAccessible(true);
 		ViewGroup rows = (ViewGroup) rf.get(a);
 		int n = rows.getChildCount();
+		{ // v3.032.03: the weather of a town that comes while a card is dragged does not take the card from under the finger
+			Method fr = PlacesActivity.class.getDeclaredMethod("fresh");
+			fr.setAccessible(true);
+			View r = rows.getChildAt(0);
+			java.lang.reflect.Field dr = r.getClass().getDeclaredField("dragging");
+			dr.setAccessible(true);
+			touch(r, android.view.MotionEvent.ACTION_DOWN, r.getWidth() - 20, 100, 0);
+			touch(r, android.view.MotionEvent.ACTION_MOVE, r.getWidth() - 20, 110, 10);
+			fr.invoke(a);
+			if (rf.get(a) != rows || !dr.getBoolean(r)) throw new AssertionError(name + ": the list was built again under the finger");
+			touch(r, android.view.MotionEvent.ACTION_UP, r.getWidth() - 20, 110, 20);
+			ShadowLooper.idleMainLooper(400, java.util.concurrent.TimeUnit.MILLISECONDS);
+			if (rf.get(a) == rows) throw new AssertionError(name + ": what came during the drag is not shown after it");
+			CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel-fresh.png"));
+		}
 		for (int pass = 0; pass < 2; pass++) {
+			rows = (ViewGroup) rf.get(a); // the list may have been built again between two drags
 			View r = rows.getChildAt(pass == 0 ? 0 : n - 1);
 			float x = r.getWidth() - 20, y = 100, far = pass == 0 ? 4000 : -4000;
 			touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);

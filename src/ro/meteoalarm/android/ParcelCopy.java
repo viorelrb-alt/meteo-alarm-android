@@ -548,18 +548,19 @@ final class ParcelCopy {
 			}
 		}), k.lp(-2, -2, 0));
 		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_save");
-		c.addView(button(k, Tr.t("Export to Google Drive", "Exportă în Google Drive"), false, new Runnable() {
+		// v3.032.03: the secondary buttons are smaller; these two share a row
+		UiKit.Strip two = new UiKit.Strip(a, k.px(8));
+		two.add(Tour.mark(k.small(button(k, Tr.t("Export to Google Drive", "Exportă în Google Drive"), false, new Runnable() {
 			public void run() {
 				host.drive();
 			}
-		}), k.lp(-2, -2, 8));
-		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_drive");
-		c.addView(button(k, Tr.t("Send a copy", "Trimite o copie"), false, new Runnable() {
+		}), 14), "bk_drive"));
+		two.add(Tour.mark(k.small(button(k, Tr.t("Send a copy", "Trimite o copie"), false, new Runnable() {
 			public void run() {
 				host.share();
 			}
-		}), k.lp(-2, -2, 8));
-		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_send");
+		}), 14), "bk_send"));
+		c.addView(two, k.lp(-1, -2, 4));
 
 		c.addView(k.caps(Tr.t("Automatic copy and reminder", "Copie automată și amintire")));
 		final int freq = freq(a);
@@ -581,11 +582,11 @@ final class ParcelCopy {
 		}
 
 		c.addView(k.caps(Tr.t("Import", "Import")));
-		c.addView(button(k, Tr.t("Import from a copy", "Importă dintr-o copie"), false, new Runnable() {
+		c.addView(k.small(button(k, Tr.t("Import from a copy", "Importă dintr-o copie"), false, new Runnable() {
 			public void run() {
 				showRestore(a, k, root, host);
 			}
-		}), k.lp(-2, -2, 0));
+		}), 14), k.lp(-2, -2, 0));
 		Tour.mark(c.getChildAt(c.getChildCount() - 1), "bk_import");
 		c.addView(TextSize.fixed(k.text(Tr.t("Add keeps yours; Replace makes it as in the copy.", "„Adaugă” păstrează ce ai; „Înlocuiește” face ca în copie."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		TextView all = k.text(Tr.t("Export / Import: towns and settings too ›", "Export / Import: și localități, setări ›"), 15, k.accent, true);

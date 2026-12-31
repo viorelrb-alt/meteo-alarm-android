@@ -593,9 +593,7 @@ final class UiKit {
 			scrim.setBackgroundColor(Glass.scrim(dark));
 			scrim.setClickable(true);
 			body = col();
-			android.graphics.drawable.GradientDrawable pane = Glass.paneBg(dark, px(26), dp);
-			pane.setColor(page); // v2.347 (Viorel's rule): opaque, the parcel's page no longer shows through the form
-			body.setBackground(pane);
+			body.setBackground(pane());
 			body.setPadding(px(18), px(10), px(18), px(18));
 			body.setClickable(true);
 			scrim.setTag(this);
@@ -681,6 +679,7 @@ final class UiKit {
 							floaters(null);
 							unlift();
 							giveRoom();
+							refill(); // turned while the tour ran
 						}
 					});
 					tour.start(0);
@@ -698,21 +697,12 @@ final class UiKit {
 			ScrollView sv = new ScrollView(a);
 			scroll = sv;
 			sv.setFillViewport(false);
+			inside = content;
 			body.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			sv.addView(body);
-			holder = sv;
-			if (full && fits()) full = false;
-			if (full) holder = whole(sv);
-			else if (footer != null) {
-				LinearLayout box = col(), foot = col();
-				foot.setBackgroundColor(page);
-				foot.setPadding(px(18), px(8), px(18), px(14));
-				foot.setClickable(true);
-				foot.addView(footer, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-				box.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-				box.addView(foot, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-				holder = box;
-			}
+			mayFill = full;
+			full = mayFill && !fits();
+			hold();
 			scrim.addView(holder, place());
 			if (pinned()) bottom.bringToFront();
 			root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
@@ -720,6 +710,27 @@ final class UiKit {
 				holder.setTranslationY(px(300));
 				holder.setAlpha(0);
 				holder.animate().translationY(0).alpha(1).setDuration(220).start();
+			}
+		}
+
+		/** The form, as given to show(). */
+		private View inside;
+		/** The window may take the whole screen when its form needs it (what "full" was before show). */
+		private boolean mayFill;
+
+		/** Puts the form in its frame: the whole screen, or a sheet (with its footer under it). */
+		private void hold() {
+			holder = scroll;
+			if (full) holder = whole(scroll);
+			else if (footer != null) {
+				LinearLayout box = col(), foot = col();
+				foot.setBackgroundColor(page);
+				foot.setPadding(px(18), px(8), px(18), px(14));
+				foot.setClickable(true);
+				foot.addView(footer, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+				box.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+				box.addView(foot, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+				holder = box;
 			}
 		}
 
@@ -731,15 +742,77 @@ final class UiKit {
 			android.util.DisplayMetrics d = a.getResources().getDisplayMetrics();
 			boolean wide = d.widthPixels >= px(600);
 			int any = View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED);
-			int width = View.MeasureSpec.makeMeasureSpec(wide ? Math.min(d.widthPixels - px(32), px(1100)) : d.widthPixels, View.MeasureSpec.EXACTLY);
-			body.measure(width, any);
-			// upright, Cancel and Save are added under the form
-			int need = body.getMeasuredHeight() + (save != null && !wide ? px(66) : 0);
+			int width = (wide ? Math.min(d.widthPixels - px(32), px(1100)) : d.widthPixels) - px(36);
+			int fixed = View.MeasureSpec.makeMeasureSpec(width, View.MeasureSpec.EXACTLY);
+			// Cancel and Save are counted once, wherever they stand now (under the form, in a column of it, or in the title row)
+			int shown = 0;
+			if (save != null && save.getParent() == head) {
+				shown = 1;
+				cancel.setVisibility(View.GONE);
+				save.setVisibility(View.GONE);
+			}
+			inside.measure(fixed, any);
+			head.measure(fixed, any);
+			if (shown > 0) {
+				cancel.setVisibility(View.VISIBLE);
+				save.setVisibility(View.VISIBLE);
+			}
+			int need = px(10 + 10 + 18) + head.getMeasuredHeight() + inside.getMeasuredHeight();
+			for (android.view.ViewParent up = bottom == null || bottomIn == footer ? null : bottom.getParent(); up instanceof View; up = up.getParent())
+				if (up == inside) {
+					need -= bottom.getMeasuredHeight() + px(16);
+					break;
+				}
+			if (save != null && !wide) need += px(66);
 			if (footer != null) {
-				footer.measure(width, any);
+				footer.measure(fixed, any);
 				need += footer.getMeasuredHeight() + px(22);
 			}
 			return need <= d.heightPixels * 0.85f;
+		}
+
+		private void out(View v) {
+			if (v != null && v.getParent() instanceof ViewGroup) ((ViewGroup) v.getParent()).removeView(v);
+		}
+
+		/** The screen has turned: a window that no longer fills it becomes a sheet, and the other way round; what was written stays. */
+		private void refill() {
+			if (!mayFill || holder == null || scrim.getParent() == null || (tour != null && tour.active()) || full == !fits()) return;
+			View typed = scrim.findFocus();
+			final int y = scroll.getScrollY();
+			holder.animate().cancel();
+			scrim.removeView(holder);
+			for (View v : new View[] { cancel, save, bottom, footer, scroll, head }) out(v);
+			if (full) {
+				if (fit != null && scrim.getViewTreeObserver().isAlive()) scrim.getViewTreeObserver().removeOnGlobalLayoutListener(fit);
+				fit = null;
+				about = null;
+				dock = null;
+				area = null;
+				scrim.setPadding(0, 0, 0, 0);
+				scrim.setBackgroundColor(Glass.scrim(dark));
+				body.setBackground(pane());
+				if (question != null && (help != null || aboutText != null)) head.addView(question, head.getChildCount() - 1, new LinearLayout.LayoutParams(px(48), px(44)));
+			}
+			body.addView(head, 0, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			scroll.setTranslationY(0);
+			scroll.setAlpha(1);
+			full = !full;
+			hold();
+			scrim.addView(holder, place());
+			if (pinned()) bottom.bringToFront();
+			if (typed != null) typed.requestFocus();
+			if (y > 0) scroll.post(new Runnable() {
+				public void run() {
+					scroll.scrollTo(0, y);
+				}
+			});
+		}
+
+		private android.graphics.drawable.Drawable pane() {
+			android.graphics.drawable.GradientDrawable g = Glass.paneBg(dark, px(26), dp);
+			g.setColor(page); // v2.347 (Viorel's rule): opaque, the parcel's page no longer shows through the form
+			return g;
 		}
 
 		/** v3.030.02: the title row on top, the content scrolling under it, the (?) floating over its bottom right. */
@@ -909,6 +982,7 @@ final class UiKit {
 
 		@Override
 		public void turned() {
+			refill();
 			if (holder != null) holder.setLayoutParams(place());
 		}
 

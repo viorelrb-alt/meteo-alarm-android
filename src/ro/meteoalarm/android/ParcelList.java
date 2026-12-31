@@ -383,12 +383,16 @@ final class ParcelList {
 					host.trash(l);
 				}
 			}, Tr.t("Tick the parcels to delete.", "Bifează parcelele de șters.")), new LinearLayout.LayoutParams(-2, -2));
-			FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
-			bl.bottomMargin = k.px(6);
+			// v3.032.03 (Viorel 31.12): sideways the bar stands at the right of the list, as on the Towns page
+			if (sideways) bar.setOrientation(LinearLayout.VERTICAL);
+			FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(-2, -2, sideways ? Gravity.RIGHT | Gravity.CENTER_VERTICAL : Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+			bl.bottomMargin = k.px(sideways ? HelpButton.SIZE : 6);
+			if (sideways) bl.rightMargin = k.px(16);
 			area.addView(bar, bl);
 			// the end of the list comes up just over the buttons, however tall they are
 			bar.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
-			inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), bar.getMeasuredHeight() + k.px(8));
+			if (sideways) ((FrameLayout.LayoutParams) sv.getLayoutParams()).rightMargin = bar.getMeasuredWidth() + k.px(20);
+			else inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), bar.getMeasuredHeight() + k.px(8));
 		}
 		Tour.put(root, col);
 	}

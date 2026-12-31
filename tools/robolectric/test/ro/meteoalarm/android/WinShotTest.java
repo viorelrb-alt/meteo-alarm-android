@@ -402,6 +402,7 @@ public class WinShotTest {
 		}
 
 		// every window with buttons: they float, the (?) above them
+		java.util.Map<String, Boolean> fresh = new java.util.HashMap<String, Boolean>();
 		for (boolean l : new boolean[] { false, true }) {
 			ctl = start(ctl, l);
 			ui = (CropUi) get(a, "crops");
@@ -422,12 +423,49 @@ public class WinShotTest {
 				layout();
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("which") ? staticOf(ParcelCopy.class, "sheet") : get(ui, "sheet"));
 				check(w != null && w.open(), n + " is open"); // v3.032.03: whole only when the content needs it
+				fresh.put(n + o, w.full);
 				narrow(n + o, w.scrim);
 				shot("btn-" + n + o);
 				over(n + o, w);
 				shot("btn-" + n + "-end" + o);
 				if (n.equals("which")) ((FrameLayout) root()).removeView(w.scrim);
 				else ui.closeSheet();
+			}
+		}
+		// v3.032.03: turned while open, a window has the size it would have if opened there; what was written stays
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			for (String n : new String[] { "irrigation", "measure", "treatment", "note", "phase", "harvest", "lost" }) {
+				turn(l);
+				Parcels.Parcel x = Parcels.get(a, 7);
+				if (n.equals("irrigation")) ui.irrigation(x, null);
+				else if (n.equals("measure")) ui.measurement(x, null);
+				else if (n.equals("treatment")) ui.treatment(x, null);
+				else if (n.equals("note")) ui.note(x, null);
+				else if (n.equals("phase")) ui.phase(x, 0);
+				else if (n.equals("harvest")) ui.harvest(x, 0);
+				else ui.lost(x, 0);
+				layout();
+				UiKit.Sheet w = (UiKit.Sheet) get(ui, "sheet");
+				List<android.widget.EditText> in = new ArrayList<android.widget.EditText>();
+				all(w.scrim, android.widget.EditText.class, in);
+				if (!in.isEmpty()) in.get(in.size() - 1).setText("12");
+				for (int k = 0; k < 3; k++) {
+					boolean now = (k % 2 == 0) != l;
+					turn(now);
+					layout();
+					String o = n + (now ? "-l" : "");
+					check(w.open(), o + " stays open when turned");
+					System.out.println("ROT " + (l ? "from land " : "from port ") + o + " full=" + w.full);
+					check(w.full == fresh.get(o), o + " turned: whole=" + w.full + ", opened there: " + fresh.get(o));
+					check(in.isEmpty() || (in.get(in.size() - 1).isShown() && in.get(in.size() - 1).getText().toString().equals("12")), o + " turned: what was written stays");
+					TextView sv = w.saveButton();
+					check(sv.isShown() && sv.getHeight() > 0, o + " turned: Save is there");
+					narrow(o, w.scrim);
+					if (k < 2) shot("rot-" + (l ? "from-l-" : "from-p-") + o);
+				}
+				ui.closeSheet();
 			}
 		}
 		ctl = start(ctl, false);

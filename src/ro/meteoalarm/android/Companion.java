@@ -929,10 +929,15 @@ final class Companion {
 			s.rx = (right ? s.x + ww - dr - px(4) : s.x + px(4)) - pd;
 			s.ry = s.y - ov - pd;
 			int top = layer.getPaddingTop() + px(8), room = wt - px(8) - top;
-			if (wt - px(8) - min < heightFor(ww, 4) && room >= heightFor(ww, 4)) {
-				// no room for the robot on top of the phone, but the phone alone fits: the robot stands beside it
+			if (wt - px(8) - min < heightFor(ww, 4)) {
+				// no room for the robot on top of the phone: it stands beside it, at the top of the screen
 				s.y = top;
-				s.h = Math.min(room, heightFor(ww, 9));
+				s.h = Math.max(heightFor(ww, 4), Math.min(room, heightFor(ww, 9)));
+				if (s.y + s.h > wt) {
+					// a tall window: the phone comes a little over it, at the left, where only the title is; the ✕ and the (?) stay free
+					right = false;
+					s.x = layer.getPaddingLeft() + px(8);
+				}
 				s.rx = (right ? s.x - dr - px(4) : s.x + ww + px(4)) - pd;
 				s.ry = s.y - pd;
 			}
