@@ -238,10 +238,22 @@ public class CompanionShotTest {
 		if (over) said.add(where + ": the panel covers the book (clamped)");
 	}
 
+	/** Robolectric's window keeps its first size: the page gets the size of the turned screen. */
+	private void whole() throws Exception {
+		int w = land ? lw : pw, h = land ? lh : ph;
+		android.view.ViewGroup.LayoutParams l = outer().getLayoutParams();
+		if (l.width == w && l.height == h) return;
+		l.width = w;
+		l.height = h;
+		outer().setLayoutParams(l);
+	}
+
 	private void turn(boolean l) throws Exception {
 		land = l;
 		size();
 		a.onConfigurationChanged(a.getResources().getConfiguration());
+		// Robolectric does not lay the window out again for the turned screen: done here, as the phone would
+		whole();
 		idle();
 		idle();
 	}
@@ -439,6 +451,134 @@ public class CompanionShotTest {
 		return (String) get("screen");
 	}
 
+	/** Runs MS milliseconds, a frame at a time: the phone is never on the screen while its robot moves; the frames in which it moved. */
+	private int watch(String where, int ms) throws Exception {
+		float lx = book().getX(), ly = book().getY();
+		int moved = 0;
+		boolean seen = false;
+		for (int t = 0; t < ms; t += 16) {
+			ShadowLooper.idleMainLooper(16, TimeUnit.MILLISECONDS);
+			float x = book().getX(), y = book().getY();
+			boolean on = panel().getVisibility() == View.VISIBLE;
+			if (Math.abs(x - lx) > 1 || Math.abs(y - ly) > 1) {
+				moved++;
+				if (on && seen) bad.add(where + ": the phone is on the screen while the robot flies, at " + t + " ms");
+				if (moved == 12 || moved == 24) shot("fly-" + where.replace(' ', '-') + "-" + moved);
+			}
+			seen = on;
+			lx = x;
+			ly = y;
+		}
+		said.add(where + ": " + moved + " frames of flight, phone " + (panel().getVisibility() == View.VISIBLE ? "shown" : "away"));
+		return moved;
+	}
+
+	private void touch(View v, int action, float x, float y, long t0) {
+		android.view.MotionEvent e = android.view.MotionEvent.obtain(t0, android.os.SystemClock.uptimeMillis(), action, x, y, 0);
+		int[] at = new int[2];
+		v.getLocationOnScreen(at);
+		e.offsetLocation(-at[0], -at[1]);
+		v.dispatchTouchEvent(e);
+		e.recycle();
+	}
+
+	/** v3.032: with the animations on. */
+	private void flights() throws Exception {
+		org.robolectric.shadows.ShadowChoreographer.setPaused(true);
+		org.robolectric.shadows.ShadowChoreographer.setFrameDelay(java.time.Duration.ofMillis(16));
+		watch("start", 1600);
+		check(comp().isOpen() && panel().getVisibility() == View.VISIBLE, "start: no phone");
+		// the robot and its phone are dragged to the other side
+		for (int i = 0; i < 2; i++) {
+			int[] at = new int[2];
+			book().getLocationOnScreen(at);
+			float x = at[0] + book().getWidth() / 2f, y = at[1] + book().getHeight() / 2f, W = layer().getWidth();
+			boolean toLeft = comp().bookRect().centerX() > W / 2f || (land && panel().getLeft() > W / 4f);
+			float tx = toLeft ? W * 0.1f : W * 0.9f;
+			long t0 = android.os.SystemClock.uptimeMillis();
+			touch(book(), android.view.MotionEvent.ACTION_DOWN, x, y, t0);
+			for (int k = 1; k <= 8; k++) {
+				touch(book(), android.view.MotionEvent.ACTION_MOVE, x + (tx - x) * k / 8, y - k, t0);
+				ShadowLooper.idleMainLooper(16, TimeUnit.MILLISECONDS);
+				check(panel().getVisibility() != View.VISIBLE, "drag: the phone stays while the robot is dragged");
+			}
+			touch(book(), android.view.MotionEvent.ACTION_UP, tx, y - 8, t0);
+			watch("drag " + i, 1800);
+			check(comp().isOpen() && panel().getVisibility() == View.VISIBLE, "drag " + i + ": the phone does not come back");
+			int[] pr = rect(panel(), layer());
+			check(toLeft ? pr[0] < W * 0.1f : pr[2] > W * 0.9f, "drag " + i + ": the phone is not on the side the robot was put " + java.util.Arrays.toString(pr));
+			inside("drag " + i);
+			shot("fly-drag-" + i);
+		}
+		// to another window: the hint
+		tapPanel(Tr.t("Note a work", "Notez o lucrare"));
+		watch("works", 1200);
+		tapPanel(CompanionText.workName(CompanionText.SOW));
+		watch("which", 1200);
+		if (find(panel(), Tr.t("Which parcel?", "Pe ce parcelă?")) != null) tapPanel(Parcels.sorted(a).get(0).name);
+		watch("hint", 1800);
+		check(comp().isOpen() && panel().getVisibility() == View.VISIBLE, "hint: no phone");
+		inside("fly hint");
+		shot("fly-hint");
+		// a field is touched: the phone folds, the page gets its width back under the keyboard and is not built again
+		List<EditText> ed = new ArrayList<EditText>();
+		all(root(), EditText.class, ed);
+		EditText f = null;
+		for (EditText e : ed) if (e.isShown() && (f == null || f.getForeground() == null && e.getForeground() != null)) f = e;
+		if (f != null) {
+			f.setFocusableInTouchMode(true);
+			f.requestFocus();
+			if (f.getForeground() == null) { // not one of the hint's fields: the keyboard folds the phone
+				Method cl = Companion.class.getDeclaredMethod("close", boolean.class);
+				cl.setAccessible(true);
+				cl.invoke(comp(), true);
+			}
+			// the keyboard is up (no real one here)
+			Field kf = FarmActivity.class.getDeclaredField("keys");
+			kf.setAccessible(true);
+			kf.setBoolean(a, true);
+			watch("typing", 1600);
+			float ex = book().getX() + book().getWidth() / 2f, ew = layer().getWidth();
+			check(ex < ew * 0.12f || ex > ew * 0.88f, "typing: the robot is not at a side " + ex + " of " + ew);
+			check(!comp().isOpen(), "typing: the phone stays open");
+			check(f.isAttachedToWindow() && f.hasFocus(), "typing: the field was built again under the finger");
+			check(!Tour.robotSide(), "typing: the page stays narrow");
+			said.add("typing: the field is " + Math.round(f.getWidth() / a.getResources().getDisplayMetrics().density) + " dp wide");
+			shot("fly-typing");
+			// and down again: the page takes its columns back, what was written stays
+			f.setText("Scris");
+			kf.setBoolean(a, false);
+			f.clearFocus();
+			Method fs = FarmActivity.class.getDeclaredMethod("fabSync");
+			fs.setAccessible(true);
+			fs.invoke(a);
+			ShadowLooper.idleMainLooper(2500, TimeUnit.MILLISECONDS);
+			ed.clear();
+			all(root(), EditText.class, ed);
+			boolean kept = false;
+			for (EditText e : ed) kept |= e.getText().toString().equals("Scris");
+			said.add("typing: after the keyboard the text " + (kept ? "stays" : "is lost"));
+			check(kept || f3, "typing: the text is lost when the page takes its columns back");
+			shot("fly-typed");
+		} else said.add("typing: no field in this window");
+		// and turned with the phone open
+		home();
+		ask();
+		watch("ask", 1600);
+		for (int i = 0; i < 2; i++) {
+			turn(!land);
+			watch("turned " + i, 1500);
+			check(comp().isOpen() && panel().getVisibility() == View.VISIBLE, "turned " + i + ": no phone, open=" + comp().isOpen());
+			inside("fly turned " + i);
+			shot("fly-turned-" + i);
+		}
+		comp().close();
+		watch("closed", 1200);
+		check(panel().getVisibility() != View.VISIBLE, "closed: the phone stays");
+		check(!Tour.robotSide(), "closed: the page stays narrow");
+		inside("fly closed");
+	}
+
 	@Test
 	public void run() throws Exception {
 		AssetManager am = RuntimeEnvironment.getApplication().getAssets();
@@ -499,6 +639,13 @@ public class CompanionShotTest {
 		ctl.setup();
 		idle();
 
+		if (Boolean.getBoolean("fly")) {
+			flights();
+			for (String l : said) System.out.println("COMPANION " + l);
+			for (String l : bad) System.out.println("COMPANION-BAD " + l);
+			if (!bad.isEmpty()) throw new AssertionError(bad.size() + " problems: " + bad);
+			return;
+		}
 		// 1. entering the Parcels page: the question, the choices from what exists
 		check("plist".equals(screen()), "not on the Parcels page: " + screen());
 		check(comp().isOpen(), "the companion does not ask on entering the Parcels");

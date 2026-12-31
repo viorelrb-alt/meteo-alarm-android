@@ -928,7 +928,7 @@ final class Companion {
 						c.heavy += a;
 					}
 				}
-				c.cost += (y1 - cy) / dp * 300 + (right == (fx >= 0.5f) ? 0 : 60000) + under * 20000 + (hs[0] - h) / dp * 1500;
+				c.cost += (y1 - cy) / dp * 300 + (right == (fx >= 0.5f) ? 0 : dragged ? 1e12 : 60000) + under * 20000 + (hs[0] - h) / dp * 1500;
 				if (panel.getVisibility() == View.VISIBLE && Math.abs(c.x - phX) < 2 && Math.abs(c.y - phY) < 2) c.cost -= 80000; // it stays where it is unless another place is clearly better
 				if (best == null || c.cost < best.cost) best = c;
 				if (cy <= y0) break;
@@ -1036,8 +1036,12 @@ final class Companion {
 		if (flight != null) flight.cancel();
 	}
 
+	/** The farmer has just put the phone on this side: it stays there until its next page. */
+	private boolean dragged;
+
 	/** Let go with the phone open: the phone goes to the side where the robot was put. */
 	private void dropped() {
+		dragged = true;
 		float mid = book.getX() + layer.bookPx() / 2f, w = layer.getWidth();
 		if (layer.band(layer.getWidth(), layer.getHeight())) {
 			if (mid < w * 0.3f) fx = 0f;
@@ -1737,7 +1741,7 @@ final class Companion {
 						if (!open && !host.keys()) host.side(false);
 						else widened = !open;
 					}
-				}, 700); // the keyboard may still be on its way up
+				}, 1200); // the keyboard may still be on its way up
 			}
 			dodgeSoon();
 			String sc = host.screen();
@@ -1839,6 +1843,7 @@ final class Companion {
 			f.setPadding(main.getPaddingLeft(), main.getPaddingTop(), main.getPaddingRight(), main.getPaddingBottom());
 			f.setTextColor(pFillInk);
 		}
+		dragged = false;
 		if (panel.getVisibility() == View.GONE) panel.setVisibility(View.INVISIBLE); // it shows when the robot has come to its place
 		scroll.scrollTo(0, 0);
 		makeSide();
