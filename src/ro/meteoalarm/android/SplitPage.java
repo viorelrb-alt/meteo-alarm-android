@@ -210,8 +210,8 @@ final class SplitPage {
 		body.addView(k.caps(Tr.t("Split points", "Punctele de împărțire")));
 		pointsBox = k.col();
 		body.addView(pointsBox);
-		info = k.text(Tr.t("Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.",
-				"Tragi punctul pe margine sau îi scrii coordonatele (✎). Culorile urmează tipul culturii fiecărei subparcele."), 13, k.dim, false);
+		info = TextSize.fixed(k.text(Tr.t("Drag a point along the edge, or type its coordinates (✎). The colours follow each subparcel's crop type.",
+				"Tragi punctul pe margine sau îi scrii coordonatele (✎). Culorile urmează tipul culturii fiecărei subparcele."), 13, k.dim, false), 13);
 		body.addView(info, k.lp(-1, -2, 8));
 		body.addView(k.caps(Tr.t("Shares", "Procente")));
 		sharesBox = k.col();
@@ -327,7 +327,7 @@ final class SplitPage {
 		sheet = k.new Sheet(root, "split", Tr.t("Share of ", "Procentul pentru ") + Crops.code(p.name, s.code, true));
 		LinearLayout c = k.col();
 		final EditText e = k.field(c, Tr.t("Share of the parcel (%)", "Procent din parcelă (%)"), Double.isNaN(s.pct) ? "" : Crops.num(s.pct), Tr.t("empty: from the lines", "gol: din linii"), true);
-		c.addView(k.text(Tr.t("Leave it empty to work it out from the lines.", "Lasă gol ca să se calculeze din linii."), 13, k.dim, false), k.lp(-1, -2, 6));
+		c.addView(TextSize.fixed(k.text(Tr.t("Leave it empty to work it out from the lines.", "Lasă gol ca să se calculeze din linii."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				double v = UiKit.num(e);
@@ -347,7 +347,7 @@ final class SplitPage {
 		LinearLayout box = k.col();
 		final EditText la = k.field(box, Tr.t("Latitude", "Latitudine"), String.format(Locale.ROOT, "%.6f", c[(i % 2) * 2]), "44.21437", true);
 		final EditText lo = k.field(box, Tr.t("Longitude", "Longitudine"), String.format(Locale.ROOT, "%.6f", c[(i % 2) * 2 + 1]), "27.30562", true);
-		box.addView(k.text(Tr.t("The point is put on the parcel's edge, at the place nearest to these coordinates.", "Punctul se pune pe marginea parcelei, în locul cel mai apropiat de aceste coordonate."), 13, k.dim, false), k.lp(-1, -2, 6));
+		box.addView(TextSize.fixed(k.text(Tr.t("The point is put on the parcel's edge, at the place nearest to these coordinates.", "Punctul se pune pe marginea parcelei, în locul cel mai apropiat de aceste coordonate."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
 		sheet.buttons(box, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				double a = UiKit.num(la), b = UiKit.num(lo);

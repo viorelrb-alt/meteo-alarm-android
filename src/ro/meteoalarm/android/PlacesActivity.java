@@ -3309,6 +3309,7 @@ public final class PlacesActivity extends Activity {
 	/** The small explanation at the bottom of the screen. */
 	private TextView note(String t) {
 		TextView v = small(t, 12);
+		TextSize.fixed(v, 12);
 		// v3.027: sideways the note is fixed at the bottom edge: at most two lines, the text shrinks to fit
 		if (getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) {
 			v.setMaxLines(2);

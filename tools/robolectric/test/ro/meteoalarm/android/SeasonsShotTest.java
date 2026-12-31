@@ -344,7 +344,7 @@ public class SeasonsShotTest {
 		tap(isRo ? "Exportă în Google Drive" : ro.meteoalarm.android.core.Tr.t("Export to Google Drive"));
 		Intent sent = org.robolectric.Shadows.shadowOf(a).getNextStartedActivity();
 		String day = new java.text.SimpleDateFormat("dd.MM.yyyy", Locale.US).format(new java.util.Date());
-		String title = ro.meteoalarm.android.core.Tr.t("Parcel data", "Date parcele") + " - " + day + ".json";
+		String title = ro.meteoalarm.android.core.Tr.t("Parcel data", "Date parcele") + " - " + day + ".mpj";
 		check(sent != null && (Intent.ACTION_SEND.equals(sent.getAction()) && "com.google.android.apps.docs".equals(sent.getPackage())
 				|| Intent.ACTION_CREATE_DOCUMENT.equals(sent.getAction()) && title.equals(sent.getStringExtra(Intent.EXTRA_TITLE))), "export to Drive " + sent + " " + (sent == null ? "" : sent.getStringExtra(Intent.EXTRA_TITLE)));
 		tap(ro.meteoalarm.android.core.Tr.t("Save a copy", "Salvează o copie"));

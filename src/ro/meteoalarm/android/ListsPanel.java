@@ -501,7 +501,7 @@ final class ListsPanel {
 		t.setText((tick ? "✓ " : "") + head);
 		c.addView(t);
 		if (sub != null) {
-			TextView s = text(14, false, dim());
+			TextView s = TextSize.fixed(text(12, false, dim()), 12); // v3.032.02: the source, always small
 			s.setText(sub);
 			s.setPadding(0, px(5), 0, 0);
 			c.addView(s);

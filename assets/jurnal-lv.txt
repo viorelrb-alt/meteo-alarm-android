@@ -1,4 +1,4 @@
-Pašreizējā versija: v.3.032.01 · 31.12.2026
+Pašreizējā versija: v.3.032.02 · 31.12.2026
 » Īsumā, ko sniedz šī versija:
 »+ 3.032 @book Robota tālrunis|Robota logs izskatās kā mazs tālrunis ar platām, viegli pieskaramām pogām.
 »+ 3.031 @book Lauksaimnieka pavadonis|Robots jautā, ko vēlaties darīt.
@@ -11,6 +11,7 @@ Pašreizējā versija: v.3.032.01 · 31.12.2026
 »+ 3.012 @mountain Lauka reljefs|Redziet, kur var krāties ūdens un cik stāvs ir slīpums.
 »+ 3.027 @flag Vietas ikona|Mājas, darbu vai vasarnīcu pazīsiet uzreiz.
 »+ 3.029 @info Jaunumi īsumā|Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
+»* 3.032.02 Labojumi un stabilāka darbība
 »* 3.032.01 Labojumi un stabilāka darbība
 »* 3.032 Saskarnes uzlabojumi
 »* 3.030.06 Saskarnes uzlabojumi

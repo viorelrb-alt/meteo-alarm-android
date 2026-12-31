@@ -1048,10 +1048,10 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 
 	/** v5.24 (Viorel): where the data come from, in the one size of every source text (Bubble.SRC). */
 	void source(String what) {
-		text(what, Bubble.SRC);
+		TextSize.fixed(text(what, Bubble.SRC), Bubble.SRC); // v3.032.02: always small
 	}
 
-	private void text(String what, float sp) {
+	private TextView text(String what, float sp) {
 		TextView w = new TextView(getContext());
 		w.setTypeface(reg);
 		TextSize.size(w, sp, ts);
@@ -1061,6 +1061,7 @@ final class HelpPanel extends FrameLayout implements Glass.Local {
 		w.setPadding(0, (int) (12 * dp), 0, (int) (12 * dp));
 		pair = null;
 		into().addView(w);
+		return w;
 	}
 
 	/**

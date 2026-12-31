@@ -1767,7 +1767,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		double area = it.zones.isEmpty() ? 0 : it.zones.get(0)[2];
 		c.addView(k.text(Tr.t("about %s ha", "circa %s ha").replace("%s", String.format(java.util.Locale.ROOT, "%.1f", area).replace('.', ',')) + " · "
 				+ Tr.t("slope %s", "pantă %s").replace("%s", it.t.slopeText().split(" · ")[0]) + " · " + Tr.t("falls towards: %s", "coboară spre: %s").replace("%s", it.t.aspectText()), 16, k.ink, true), k.lp(-1, -2, 8));
-		c.addView(k.text(Tr.t("Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.", "Aici poate bălti apa. Estimat din relief (circa %s m pe punct), deci denivelările mici nu se văd.").replace("%s", "" + Math.round(it.t.cellM)), 14, k.dim, false), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.", "Aici poate bălti apa. Estimat din relief (circa %s m pe punct), deci denivelările mici nu se văd.").replace("%s", "" + Math.round(it.t.cellM)), 14, k.dim, false), 13), k.lp(-1, -2, 8));
 		if (Demo3.on(this)) {
 			UiKit.Wrap w = new UiKit.Wrap(this, k.px(8));
 			String[] say = { Tr.t("Water stands here", "Băltește aici"), Tr.t("No water stands", "Nu băltește") };
@@ -3678,10 +3678,10 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		body.addView(tools, wide(6));
 		final TextView where = text(Tr.t("Looking for the position (GPS)…", "Caut poziția (GPS)…"), 15, true, ink);
 		body.addView(where, wide(10));
-		body.addView(text(Tr.t("Tap the map to move the pin.", "Atinge harta ca să muți acul."), 13, false, dim), wide(2));
-		final TextView cornInfo = text("", 13, false, dim);
+		body.addView(TextSize.fixed(text(Tr.t("Tap the map to move the pin.", "Atinge harta ca să muți acul."), 13, false, dim), 13), wide(2));
+		final TextView cornInfo = TextSize.fixed(text("", 13, false, dim), 13);
 		body.addView(cornInfo, wide(4));
-		final TextView toolHint = text(Tr.t("A long press on a point deletes it (4 to 7 points).", "Apăsarea lungă pe un punct îl șterge (între 4 și 7 puncte)."), 12, false, dim);
+		final TextView toolHint = TextSize.fixed(text(Tr.t("A long press on a point deletes it (4 to 7 points).", "Apăsarea lungă pe un punct îl șterge (între 4 și 7 puncte)."), 12, false, dim), 12);
 		body.addView(toolHint, wide(4));
 		newTools = new View[] { tools, toolHint };
 		sc.addView(body);
@@ -4134,7 +4134,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		head.setGravity(Gravity.CENTER_VERTICAL);
 		LinearLayout ht = column();
 		ht.addView(text(Tr.t("Bin", "Coș de gunoi"), tab ? 20 : 18, true, ink));
-		ht.addView(text(Tr.t("Deleted parcels are kept 15 days.", "Parcelele șterse se păstrează 15 zile."), 13, false, dim));
+		ht.addView(TextSize.fixed(text(Tr.t("Deleted parcels are kept 15 days.", "Parcelele șterse se păstrează 15 zile."), 13, false, dim), 13));
 		head.addView(ht, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 		TextView x = text("✕", 18, true, ink);
 		x.setGravity(Gravity.CENTER);
@@ -4706,7 +4706,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				}
 			});
 			col.addView(pt, wide(8));
-			col.addView(text(Tr.t("drag a corner to move it; a long press deletes it", "trage un colț ca să-l muți; apăsarea lungă îl șterge"), 14, false, dim), wide(4));
+			col.addView(TextSize.fixed(text(Tr.t("drag a corner to move it; a long press deletes it", "trage un colț ca să-l muți; apăsarea lungă îl șterge"), 14, false, dim), 13), wide(4));
 		}
 		mapFloats(mapBox, map, id < 0 ? Tr.t("New parcel", "Parcelă nouă") : Tr.t("Edit", "Editare"), tab, null);
 		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.RIGHT);
@@ -5362,8 +5362,8 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				UiKit.setValue(box, Farm3Page.longDay(iso));
 			}
 		}), "dp_presets"), k.lp(-1, -2, 10));
-		c.addView(k.text(Tr.t("The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.",
-				"Vremea se ia din aceeași zi a anului trecut. Ce notezi rămâne în exemple. Parcelele tale nu se ating."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.",
+				"Vremea se ia din aceeași zi a anului trecut. Ce notezi rămâne în exemple. Parcelele tale nu se ating."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
 		Runnable go = new Runnable() {
 			public void run() {
 				sh.close();
@@ -5423,7 +5423,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		tv.setTextIsSelectable(true);
 		card.addView(tv);
 		c.addView(Tour.mark(card, "jp_text"), k.lp(-1, -2, 4));
-		c.addView(k.text(Tr.t("Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.", "Aici se scrie doar ce folosește Fermier 3.0. Îl salvezi în telefon și îl atașezi în chat ca să fie citit."), 13, k.dim, false), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.", "Aici se scrie doar ce folosește Fermier 3.0. Îl salvezi în telefon și îl atașezi în chat ca să fie citit."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		android.widget.TextView save = k.button(Tr.t("Save on the phone", "Salvează în telefon"), true);
 		save.setMinHeight(k.px(44));
 		save.setPadding(k.px(22), 0, k.px(22), 0);

@@ -46,6 +46,8 @@ public class TownsShotTest {
 			v.getLocationInWindow(sv);
 			int left = at[0] + t.getPaddingLeft(), right = w - (at[0] + t.getWidth() - t.getPaddingRight()), under = sv[1] + v.getHeight() - at[1] - t.getHeight();
 			System.out.println("CARDNOTE " + what + " left " + left + " right " + right + " under " + under + " lines " + t.getLineCount() + " list " + v.getHeight());
+			// v3.032.02: always at 12, whatever the app's text size
+			if (Math.abs(t.getTextSize() - 12 * t.getResources().getDisplayMetrics().scaledDensity) > 0.5f) throw new AssertionError(what + ": the note is not at 12: " + t.getTextSize());
 			if (left != right || left > 66) throw new AssertionError(what + ": the note is not on the whole width: " + left + " / " + right);
 			return;
 		}

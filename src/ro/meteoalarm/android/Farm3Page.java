@@ -603,7 +603,7 @@ final class Farm3Page {
 		LinearLayout b = k.cardBox();
 		b.setBackground(k.round(Glass.alpha(k.accent, 0.12f), k.px(18), k.accent));
 		b.addView(k.text(Tr.t("Trial date: %s", "Dată de probă: %s").replace("%s", longDay(day)), 16, k.ink, true));
-		b.addView(k.text(Tr.t("The weather is that of %s.", "Vremea este cea din %s.").replace("%s", longDay(Demo3.lastYear(day))), 13, k.dim, false), k.lp(-1, -2, 2));
+		b.addView(TextSize.fixed(k.text(Tr.t("The weather is that of %s.", "Vremea este cea din %s.").replace("%s", longDay(Demo3.lastYear(day))), 13, k.dim, false), 13), k.lp(-1, -2, 2));
 		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
 		w.addView(word(null, Tr.t("Another day", "Altă dată"), false, new Runnable() {
 			public void run() {
@@ -811,8 +811,8 @@ final class Farm3Page {
 				String t = Double.isNaN(s.tha) ? Tr.t("no yield written", "fără producție scrisă") : Crops.num(s.tha) + " t/ha";
 				c.addView(k.text(Tr.t("Last harvest: %s", "Ultima recoltă: %s").replace("%s", (s.agro() != null ? s.agro().name() : s.crop) + " · " + dm(s.harvest) + " · " + t), 13.5f, k.ink, false), k.lp(-1, -2, 8));
 			}
-			c.addView(k.text(Tr.t("A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.",
-					"Prognoza producției, ca interval, vine într-o fază următoare. Până atunci aplicația arată doar ce poate calcula."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
+			c.addView(TextSize.fixed(k.text(Tr.t("A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.",
+					"Prognoza producției, ca interval, vine într-o fază următoare. Până atunci aplicația arată doar ce poate calcula."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
 			c.addView(buttons(word(null, Tr.t("Parcel data", "Datele parcelei"), false, new Runnable() {
 				public void run() {
 					host.data(p);
@@ -894,7 +894,7 @@ final class Farm3Page {
 		sheet = k.new Sheet(root, "upload", Tr.t("Export", "Exportă") + " · " + p.name);
 		sheet.compact = true;
 		LinearLayout c = k.col();
-		c.addView(k.text(Tr.t("Saved in Downloads.", "Se salvează în Descărcări."), 13, k.dim, false));
+		c.addView(TextSize.fixed(k.text(Tr.t("Saved in Downloads.", "Se salvează în Descărcări."), 13, k.dim, false), 13));
 		ViewGroup w = new UiKit.Wrap(act, k.px(8));
 		w.addView(word(null, "PDF", false, new Runnable() {
 			public void run() {
@@ -1076,7 +1076,7 @@ final class Farm3Page {
 			box.addView(need, k.lp(-1, -2, 4));
 			box.addView(k.text(Tr.t("When: now · all the parcel", "Când: acum · toată parcela"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
 			c.addView(Tour.mark(box, "sp_dose"), k.lp(-1, -2, 10));
-			c.addView(k.text(Tr.t("The pre-harvest pause and the weather of the hour are written with it.", "Timpul de pauză și vremea orei se scriu odată cu ea."), 12.5f, k.dim, false), k.lp(-1, -2, 8));
+			c.addView(TextSize.fixed(k.text(Tr.t("The pre-harvest pause and the weather of the hour are written with it.", "Timpul de pauză și vremea orei se scriu odată cu ea."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
 			fill.run();
 		}
 		ViewGroup more = new UiKit.Wrap(act, k.px(8));

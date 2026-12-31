@@ -397,7 +397,7 @@ final class CoordsPage {
 		if (s != null && !s.country.equals("")) {
 			String note = s.gridAt(p[0], p[1]) ? Tr.t("Stereo 70 converted with the official RomGEO data.", "Conversie Stereo 70 cu datele oficiale RomGEO.")
 					: Tr.t("Precision of the conversion from %1: about %2 m.", "Precizia conversiei din %1: circa %2 m.").replace("%1", s.name).replace("%2", metres(s.accuracy));
-			page.body.addView(k.text(note, 13, k.dim, false), k.lp(-1, -2, 8));
+			page.body.addView(TextSize.fixed(k.text(note, 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		}
 		View avg = average(k, p, w.gps);
 		if (avg != null) page.body.addView(avg, k.lp(-1, -2, 10));

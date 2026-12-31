@@ -31,7 +31,28 @@ import java.util.Locale;
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = 33, manifest = Config.NONE)
 public class CropShotTest {
+	/** v3.032.02 (Viorel 31.12): the small notes and the sources keep one size, whatever the app's text size. */
+	static final String[] NOTES = { "Sursa: ", "Valori: prognoza Open-Meteo", "Ordinea din listă", "Atinge o parcelă ca s", "Atinge o localitate ca s", "Completezi doar ce", "Faza observată apare", "După salvare, cultura",
+			"Pierderea intră în istoricul parcelei. ", "O atingere pe o înreg", "Prognoza producției, ca", "Se salvează în Desc", "Timpul de pauză și vremea", "Aici poate bălti", "Parcelele șterse se", "Vremea se ia din aceeași",
+			"Aici se scrie doar", "Se deschide aplicația Google", "La acest interval", "Aplicația păstrează singură", "La import alegi", "Alt fișier: fereastra", "Harta de sol nu e", "Scrii doar ce spune", "Un punct de relief are",
+			"Descărcat ultima oară", "Poți continua să lucrezi", "Tragi punctul pe margine", "Lasă gol ca să se", "Punctul se pune pe marg", "Statisticile folosesc", "Schimbarea culturii sau", "Pe hartă colțurile se",
+			"Cea timpurie se coace", "Atinge o oră pentru", "Estimare a modelului", "ΔT = temperatura", "Calcul: ", "La fiecare reîmprospătare" };
+
+	static void smallNotes(View v) {
+		if (v instanceof android.widget.TextView && v.isShown()) {
+			android.widget.TextView t = (android.widget.TextView) v;
+			String s = t.getText().toString();
+			for (String n : NOTES) if (s.startsWith(n)) {
+				float sp = t.getTextSize() / v.getResources().getDisplayMetrics().scaledDensity;
+				System.out.println("NOTE " + sp + " " + n);
+				if (sp > 13.05f) throw new AssertionError("a small note grew with the text: " + sp + " sp: " + s);
+			}
+		}
+		if (v instanceof android.view.ViewGroup) for (int i = 0; i < ((android.view.ViewGroup) v).getChildCount(); i++) smallNotes(((android.view.ViewGroup) v).getChildAt(i));
+	}
+
 	static void shot(View v, int w, int h, boolean dark, String out) throws Exception {
+		smallNotes(v);
 		for (int k = 0; k < 2; k++) {
 			v.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
 			v.layout(0, 0, w, h);
