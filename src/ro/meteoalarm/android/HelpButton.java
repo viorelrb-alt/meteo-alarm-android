@@ -33,6 +33,27 @@ final class HelpButton extends View {
 		setContentDescription(Tr.t("Help for this screen", "Ajutor pentru acest ecran"));
 	}
 
+	/** v3.032: the robot's phone stands over the corner of this activity's page: the (?) and the robot's button floating there are away meanwhile. */
+	private static java.lang.ref.WeakReference<android.content.Context> under;
+
+	static void covered(android.content.Context c, boolean on) {
+		if (on) under = new java.lang.ref.WeakReference<android.content.Context>(c);
+		else if (under != null && under.get() == c) under = null;
+	}
+
+	/** Away or back, before each drawing. */
+	void showCovered() {
+		boolean off = under != null && under.get() == getContext() && getParent() instanceof android.widget.FrameLayout;
+		if (off != away) {
+			away = off;
+			setAlpha(off ? 0f : 1f);
+			setClickable(!off);
+			setImportantForAccessibility(off ? IMPORTANT_FOR_ACCESSIBILITY_NO : IMPORTANT_FOR_ACCESSIBILITY_AUTO);
+		}
+	}
+
+	private boolean away;
+
 	/** v2.354 (Viorel 26.12): the button at the bottom right of ROOT; CLICK shows what the screen can do. */
 	static HelpButton add(Activity a, android.widget.FrameLayout root, boolean dark, OnClickListener click) {
 		HelpButton b = new HelpButton(a, dark);

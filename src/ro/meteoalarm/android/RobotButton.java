@@ -78,6 +78,7 @@ final class RobotButton extends View {
 				r.help = h;
 				h.followRobot = new android.view.ViewTreeObserver.OnPreDrawListener() {
 					public boolean onPreDraw() {
+						h.showCovered();
 						r.follow(h);
 						return true;
 					}

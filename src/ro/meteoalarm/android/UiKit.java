@@ -560,6 +560,8 @@ final class UiKit {
 		private ScrollView scroll;
 		private TextView cancel, save;
 		private LinearLayout bottom, bottomIn;
+		/** What is under the title row of a whole window (v3.032: it keeps to its half beside the robot's phone). */
+		private FrameLayout area;
 		private int buttonPad;
 
 		Sheet(FrameLayout root, String icon, String title) {
@@ -687,6 +689,7 @@ final class UiKit {
 				holder = box;
 			}
 			scrim.addView(holder, place());
+			if (pinned()) bottom.bringToFront();
 			root.addView(scrim, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 			if (!Motion.off(a)) {
 				holder.setTranslationY(px(300));
@@ -707,7 +710,7 @@ final class UiKit {
 			top.setPadding(px(18), px(8), px(18), 0);
 			top.addView(head, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			box.addView(top, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-			FrameLayout area = new FrameLayout(a);
+			area = new FrameLayout(a);
 			area.addView(sv, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 			box.addView(area, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 			// v3.030.02 (Viorel 30.12): no white strip under the buttons: they float, the content passes under them
@@ -793,6 +796,7 @@ final class UiKit {
 		private int lift() {
 			if (dock == null) return 0;
 			int w = scrim.getWidth() > 0 ? scrim.getWidth() - scrim.getPaddingLeft() - scrim.getPaddingRight() : a.getResources().getDisplayMetrics().widthPixels;
+			if (Tour.robotSide()) w = Tour.besideW();
 			dock.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
 			int h = dock.getMeasuredHeight() > dock.getPaddingTop() + dock.getPaddingBottom() ? dock.getMeasuredHeight() : 0;
 			if (about != null) {
@@ -836,17 +840,25 @@ final class UiKit {
 				arrange();
 				lift();
 				// v3.030.06: a phone sideways, a tour runs: the window keeps to the left column, the card has the right one
-				if (Tour.besideW() > 0) return new FrameLayout.LayoutParams(Tour.besideW(), ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.LEFT);
+				if (area != null) Tour.half(area);
+				if (Tour.robotSide()) Tour.head(head);
+				else if (Tour.besideW() > 0) return new FrameLayout.LayoutParams(Tour.besideW(), ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.LEFT);
 				return new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT);
 			}
 			body.setPadding(px(18), px(low ? 6 : 10), px(18), px(18));
 			((LinearLayout.LayoutParams) head.getLayoutParams()).bottomMargin = px(low ? 4 : 10);
 			arrange();
+			if (pinned()) {
+				bottom.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+				body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), bottom.getMeasuredHeight() + px(4));
+				bottom.bringToFront();
+			}
 			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(dm.widthPixels - px(32), px(1100)) : Math.min(dm.widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
 			sl.topMargin = low ? px(4) : two ? px(8) : px(40);
 			if (Tour.besideW() > 0) {
 				sl.width = Math.min(sl.width, Tour.besideW());
 				sl.gravity = Gravity.BOTTOM | Gravity.LEFT;
+				sl.leftMargin = Tour.insetLeft();
 			}
 			return sl;
 		}
@@ -860,6 +872,7 @@ final class UiKit {
 		private void arrange() {
 			if (save == null) return;
 			for (View v : new View[] { cancel, save, bottom }) if (v.getParent() != null) ((ViewGroup) v.getParent()).removeView(v);
+			bottom.setPadding(0, 0, 0, 0);
 			int pad = px(22); // v3.031: always each as wide as its text, in every window
 			cancel.setPadding(pad, cancel.getPaddingTop(), pad, cancel.getPaddingBottom());
 			save.setPadding(pad, save.getPaddingTop(), pad, save.getPaddingBottom());
@@ -878,15 +891,30 @@ final class UiKit {
 				bottom.addView(cancel, cl);
 				bottom.addView(save, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 				stack(bottom);
-				if (dock != null && bottomIn != footer) dock.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 0));
+				if (pinned()) {
+					// v3.032: a low screen shared with the robot's phone: Cancel and Save stay in sight, the form passes under them
+					if (!backed) solid(cancel);
+					backed = true;
+					bottom.setPadding(px(18), px(6), px(18), px(10));
+					FrameLayout.LayoutParams fl = new FrameLayout.LayoutParams(Tour.besideW(), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.LEFT);
+					fl.leftMargin = Tour.insetLeft();
+					scrim.addView(bottom, fl);
+				} else if (dock != null && bottomIn != footer) dock.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 0));
 				else bottomIn.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
 			}
+		}
+
+		private boolean backed;
+
+		/** The buttons float over a window that is not a whole page, beside the robot's phone. */
+		private boolean pinned() {
+			return save != null && !full && footer == null && Tour.robotSide() && scrim != null;
 		}
 
 		/** v3.030.02: buttons that do not fit side by side at a very large text stand one under the other, no word broken. */
 		private void stack(LinearLayout row) {
 			row.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
-			if (row.getMeasuredWidth() <= a.getResources().getDisplayMetrics().widthPixels - px(36)) return;
+			if (row.getMeasuredWidth() <= (Tour.besideW() > 0 ? Tour.besideW() : a.getResources().getDisplayMetrics().widthPixels) - px(36)) return;
 			row.setOrientation(LinearLayout.VERTICAL);
 			row.setGravity(Gravity.END);
 			for (int i = 1; i < row.getChildCount(); i++) ((LinearLayout.LayoutParams) row.getChildAt(i).getLayoutParams()).topMargin = px(8);

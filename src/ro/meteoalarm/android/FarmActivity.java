@@ -162,12 +162,16 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				return t != null && t.activity() == FarmActivity.this ? t.zones() : null;
 			}
 
-			public void room(int bottomPx) {
-				FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) root.getLayoutParams();
-				if (lp.bottomMargin != bottomPx) {
-					lp.bottomMargin = bottomPx;
-					root.setLayoutParams(lp);
-				}
+			public void side(boolean typing) {
+				if (isFinishing()) return;
+				if (typing) {
+					// a field has just been touched: the page only gets wider, it is not built again under the keyboard
+					Tour.widen(root);
+				} else if (screen.equals("plist") && plist != null) plist.show();
+				else if (screen.equals("stats")) showStats(curId);
+				else if (screen.equals("farm3") && farm3 != null) farm3.refresh();
+				else if (screen.equals("pedit") && editor != null) editor.show(root, editor.p);
+				UiKit.turnAll(root);
 			}
 
 			public long curParcel() {
@@ -1544,6 +1548,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			tour.drop();
 			helpBack();
 		} else if (stats != null) k = stats.dropTour();
+		if (companion != null) companion.turning(); // v3.032: the page beside the robot's phone takes the new screen's half
 		// The list and the edit list change their layout with the phone's position (v2.80).
 		if (screen.equals("list")) {
 			showList();
@@ -4177,7 +4182,9 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		scrim.setTag(new UiKit.Turn() {
 			public void turned() {
 				boolean b = Tour.besideW() > 0;
-				win.setLayoutParams(new FrameLayout.LayoutParams(b ? Math.min(wide, Tour.besideW() - px(8)) : wide, ViewGroup.LayoutParams.WRAP_CONTENT, b ? Gravity.CENTER_VERTICAL | Gravity.LEFT : Gravity.CENTER));
+				FrameLayout.LayoutParams wl = new FrameLayout.LayoutParams(b ? Math.min(wide, Tour.besideW() - px(8)) : wide, ViewGroup.LayoutParams.WRAP_CONTENT, b ? Gravity.CENTER_VERTICAL | Gravity.LEFT : Gravity.CENTER);
+				wl.leftMargin = Tour.insetLeft();
+				win.setLayoutParams(wl);
 			}
 		});
 		View.OnClickListener close = new View.OnClickListener() {
@@ -4774,9 +4781,8 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			ScrollView sv = new ScrollView(this);
 			sv.setFillViewport(true);
 			sv.addView(col);
-			col.setPadding(px(14), px(12), px(14), px(4));
+			col.setPadding(px(14), px(12), px(14), px(4 + HelpButton.ROOM)); // v3.032: long texts end above the (?) button, the column runs to the edge
 			LinearLayout.LayoutParams svl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 1);
-			svl.bottomMargin = px(HelpButton.ROOM); // long texts end above the (?) button
 			body.addView(sv, svl);
 		} else {
 			body.addView(mapBox, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));

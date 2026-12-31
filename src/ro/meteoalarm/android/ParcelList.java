@@ -175,7 +175,6 @@ final class ParcelList {
 		// v2.360: a window open over the page stays (the phone turned); the page goes under it
 		UiKit.clearPage(root);
 		LinearLayout col = k.col();
-		root.addView(col, 0, Tour.pageLp());
 		LinearLayout hdr = k.row();
 		hdr.setPadding(k.px(6), k.px(4), k.px(6), k.px(4));
 		col.addView(hdr, new LinearLayout.LayoutParams(-1, k.px(60)));
@@ -376,7 +375,8 @@ final class ParcelList {
 			}
 		}
 		// no strip is kept at the bottom sideways, so the cards keep clear of the (?) button at the right (equal sides)
-		if (sideways && !select) inner.setPadding(k.px(HelpButton.SIZE + 4), k.px(4), k.px(HelpButton.SIZE + 4), k.px(16));
+		if (Tour.robotSide()) inner.setPadding(k.px(10), k.px(4), k.px(10), k.px(16)); // half a screen beside the robot's phone
+		else if (sideways && !select) inner.setPadding(k.px(HelpButton.SIZE + 4), k.px(4), k.px(HelpButton.SIZE + 4), k.px(16));
 		if (select) {
 			// v3.030.02 (Viorel 30.12): smaller buttons on a frosted glass floating over the list, like the (?); no strip under
 			LinearLayout bar = k.row();
@@ -407,6 +407,7 @@ final class ParcelList {
 			note.setPadding(note.getPaddingLeft(), note.getPaddingTop(), note.getPaddingRight(), k.px(2));
 			inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), bar.getMeasuredHeight() + k.px(8));
 		}
+		Tour.put(root, col);
 	}
 
 	/** v3.030.02: frosted glass that follows the list under it: a small copy of what is behind, drawn large and veiled. */

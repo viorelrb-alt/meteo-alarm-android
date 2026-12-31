@@ -204,7 +204,7 @@ final class EditPage {
 		// v3.032 (Viorel 31.12): the phone sideways: two columns, the parcel on the left, its crops on the right; one column on the
 		// half screen left beside a tutorial or the robot's phone.
 		int w = Tour.pageW(a);
-		boolean cols = w >= px(560) && a.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		boolean cols = w >= px(a.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE ? 560 : 700); // a tablet upright too
 		LinearLayout body = col();
 		LinearLayout crops = cols ? col() : body;
 		// The name: v2.020 (Viorel) only the name, on 2 rows when long.
@@ -336,7 +336,7 @@ final class EditPage {
 		f.addView(all, new FrameLayout.LayoutParams(Math.min(w, most), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL));
 		sv.addView(f);
 		page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
-		root.addView(page, 0, Tour.pageLp());
+		Tour.put(root, page);
 		UiKit.turnAll(root);
 		UiKit.restoreY(sv, y0);
 	}
@@ -650,7 +650,13 @@ final class EditPage {
 			TextView b = tv(ok ? Tr.t("IN SEASON", "POTRIVITĂ ACUM") : Tr.t("OUT OF SEASON", "NU E SEZONUL"), 11.5f, true, ok ? G : Y);
 			b.setPadding(px(8), px(3), px(8), px(3));
 			b.setBackground(Glass.pill(Glass.alpha(ok ? G : Y, 0.16f), 0, px(10), dp));
-			cr.addView(b);
+			b.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+			// v3.032: a wide tag (large text) or a narrow page: under the name, which keeps its room
+			if (b.getMeasuredWidth() > px(120) || Tour.robotSide()) {
+				LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+				bl.topMargin = px(4);
+				ct.addView(b, bl);
+			} else cr.addView(b);
 		}
 		cr.addView(tv("  ▾", 15, true, dim));
 		cc.addView(cr);

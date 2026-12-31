@@ -1,6 +1,7 @@
 package ro.meteoalarm.android;
 
 import android.app.Activity;
+import android.content.Context;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.PorterDuff;
@@ -15,6 +16,7 @@ import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
+import java.util.ArrayList;
 import java.util.List;
 import ro.meteoalarm.android.core.Theme;
 import ro.meteoalarm.android.core.Tr;
@@ -327,6 +329,8 @@ final class Tour {
 
 	/** The page of ROOT is laid out in the left column from now on (a phone sideways); false: nothing changes. */
 	static boolean makeRoom(FrameLayout root) {
+		robot = false; // the tour's own column takes the place of the one beside the robot's phone
+		inL = inR = 0;
 		float dp = root.getResources().getDisplayMetrics().density;
 		int w = root.getWidth() - root.getPaddingLeft() - root.getPaddingRight(), h = root.getHeight();
 		if (w <= 0) {
@@ -343,7 +347,83 @@ final class Tour {
 	}
 
 	static void giveBack() {
-		beside = 0;
+		if (!robot) beside = 0;
+	}
+
+	/** v3.032 (Viorel 31.12): the page keeps to one half of a phone sideways while the robot's phone is open on the other; what is left and right of it. */
+	private static boolean robot;
+	private static int inL, inR;
+	/** The title rows that keep the whole width meanwhile: the robot's phone stands under them. */
+	private static final List<java.lang.ref.WeakReference<View>> heads = new ArrayList<java.lang.ref.WeakReference<View>>();
+
+	static void robotRoom(int width, int left, int right) {
+		robot = true;
+		beside = width;
+		inL = left;
+		inR = right;
+	}
+
+	static void robotBack() {
+		if (!robot) return;
+		robot = false;
+		beside = inL = inR = 0;
+	}
+
+	static boolean robotSide() {
+		return robot;
+	}
+
+	static int insetLeft() {
+		return robot ? inL : 0;
+	}
+
+	/** V (in a column) keeps to the page's half; its own side margins are put aside. */
+	static void half(View v) {
+		if (!(v.getLayoutParams() instanceof ViewGroup.MarginLayoutParams)) return;
+		ViewGroup.MarginLayoutParams lp = (ViewGroup.MarginLayoutParams) v.getLayoutParams();
+		if (lp.leftMargin == inL && lp.rightMargin == inR) return;
+		lp.leftMargin = inL;
+		lp.rightMargin = inR;
+		v.setLayoutParams(lp);
+	}
+
+	/** Puts PAGE (a column: its title row first) under everything in ROOT; beside the robot's phone only the title row is as wide as the screen. */
+	static void put(FrameLayout root, android.widget.LinearLayout page) {
+		if (!robot) {
+			root.addView(page, 0, pageLp());
+			return;
+		}
+		for (int i = 1; i < page.getChildCount(); i++) half(page.getChildAt(i));
+		root.addView(page, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+		head(page.getChildAt(0));
+	}
+
+	/** The page under everything in ROOT gets the whole width again, without being built again. */
+	static void widen(FrameLayout root) {
+		if (robot || root.getChildCount() == 0) return;
+		View page = root.getChildAt(0);
+		boolean titled = false;
+		for (java.lang.ref.WeakReference<View> r : heads) titled |= r.get() != null && r.get().getParent() == page;
+		if (titled) for (int i = 1; i < ((ViewGroup) page).getChildCount(); i++) half(((ViewGroup) page).getChildAt(i));
+		else page.setLayoutParams(pageLp());
+	}
+
+	static void head(View v) {
+		for (int i = heads.size() - 1; i >= 0; i--) if (heads.get(i).get() == null || !heads.get(i).get().isAttachedToWindow()) heads.remove(i);
+		heads.add(new java.lang.ref.WeakReference<View>(v));
+	}
+
+	/** Where the whole-width title row of the page on top ends, in the window (px); 0: there is none. */
+	static int headBottom(Context c) {
+		int b = 0;
+		int[] at = new int[2];
+		for (java.lang.ref.WeakReference<View> r : heads) {
+			View v = r.get();
+			if (v == null || v.getContext() != c || !v.isShown() || v.getHeight() == 0) continue;
+			v.getLocationInWindow(at);
+			b = Math.max(b, at[1] + v.getHeight());
+		}
+		return b;
 	}
 
 	/** The width a page has: the screen's, or its column's beside a tour. */
@@ -353,7 +433,9 @@ final class Tour {
 
 	/** The layout of a page that fills its root, or its column beside a tour. */
 	static FrameLayout.LayoutParams pageLp() {
-		return new FrameLayout.LayoutParams(beside > 0 ? beside : ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.LEFT);
+		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(beside > 0 ? beside : ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT, Gravity.TOP | Gravity.LEFT);
+		lp.leftMargin = insetLeft();
+		return lp;
 	}
 
 	private void build() {
