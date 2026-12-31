@@ -62,3 +62,6 @@ Crop lost (v2.364): `tools/robolectric/run-lost.sh OUT TEXTSCALE DARK [tablet|sm
 
 ## The robot's phone in the six themes (v3.032.05)
 `THEMES=1 tools/robolectric/run-companion.sh <prefix> <text scale> <dark> phone f2` opens the robot's phone in every theme, light and dark: texts at 4.5:1 or more, lines at 3:1 or more, and a short text gives a lower phone than a list.
+
+## The trip corrections (v3.032.06)
+`run-travel.sh` checks the location button, the region of a town found offline, the streets of the right region, the notices that follow the position, the daily test of the new warnings service and the times of the earthquake sources. The servers are answered from the test (no internet).

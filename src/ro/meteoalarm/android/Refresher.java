@@ -153,10 +153,10 @@ public final class Refresher extends BroadcastReceiver {
 	/** A tornado watch or warning (NWS) is in force for the town shown. */
 	static boolean storm(Context ctx) {
 		try {
-			Cities.City c = Cities.City.fromKey(Fetcher.prefs(ctx).getString("city", ""));
+			Cities.City at = Follow.place(ctx), c = at != null ? at : Cities.City.fromKey(Fetcher.prefs(ctx).getString("city", ""));
 			if (c == null || !c.us()) return false;
 			long now = System.currentTimeMillis();
-			for (ro.meteoalarm.android.core.Warnings.Warn w : Fetcher.warnings(ctx, c))
+			for (ro.meteoalarm.android.core.Warnings.Warn w : at != null ? Fetcher.parcelWarnings(ctx, Fetcher.placeId(c), c) : Fetcher.warnings(ctx, c))
 				if (ro.meteoalarm.android.core.Nws.tornado(w.type) && w.level >= 2 && w.from <= now + 3600000L && w.until > now) return true;
 		} catch (Exception e) {
 			// no storm known
@@ -192,6 +192,19 @@ public final class Refresher extends BroadcastReceiver {
 			Widget.show(ctx);
 			return;
 		}
+		// v3.032.06: the region of a town found without internet; its warnings are looked for by it.
+		try {
+			Kept.regions(ctx);
+		} catch (Exception e) {
+			Log.e(ctx, "LOC", "regiunea localităților găsite fără internet", e);
+		}
+		// v2.300: the widgets that follow the position: the town of the last known position.
+		// v3.032.06: before the downloads, so the notices are for that town.
+		try {
+			Follow.refresh(ctx, why);
+		} catch (Exception e) {
+			Log.e(ctx, "WIDGET", "urmează poziția", e);
+		}
 		Cities.City c = Cities.City.fromKey(p.getString("city", ""));
 		if (c == null) c = Cities.City.fromKey(p.getString("cacheCity", ""));
 		if (c != null) {
@@ -215,17 +228,22 @@ public final class Refresher extends BroadcastReceiver {
 				if (r.error != null && Fetcher.reason(r.error, false).startsWith("fără internet")) NetJob.waitForNet(ctx);
 			}
 		}
+		Cities.City at = Follow.place(ctx);
+		if (at != null) {
+			long age = System.currentTimeMillis() - p.getLong("pmf_" + Fetcher.placeId(at), 0);
+			if (age >= every - 60000L) {
+				Log.i(ctx, "FUNDAL", why + " · notificările urmează poziția · descarc pentru " + at.name + (c == null ? "" : " (aplicația arată " + c.name + ")"));
+				if (Fetcher.followed(ctx, at)) {
+					p.edit().putInt("warnTries", 0).apply();
+					scheduleWarn(ctx);
+				}
+			}
+		}
 		// Farmer mode (v2.50): the parcels' alerts and the data promised when Open-Meteo did not answer.
 		if (Parcels.anything(ctx)) Parcels.background(ctx);
 		FarmAlerts.run(ctx);
 		ParcelCopy.run(ctx);
 		ParcelCopy.ask(ctx, java.util.Calendar.getInstance());
-		// v2.300: the widgets that follow the position: the town of the last known position.
-		try {
-			Follow.refresh(ctx, why);
-		} catch (Exception e) {
-			Log.e(ctx, "WIDGET", "urmează poziția", e);
-		}
 		// The widgets' own towns.
 		for (Cities.City o : Widget.ownTowns(ctx)) if (c == null || !o.same(c)) fetchTown(ctx, o, false);
 		Widget.show(ctx);
@@ -255,25 +273,27 @@ public final class Refresher extends BroadcastReceiver {
 		if (!Notifier.on(ctx) || !Notifier.quakes(ctx)) return;
 		if (MainActivity.onScreen) return;
 		SharedPreferences p = Fetcher.prefs(ctx);
-		if (System.currentTimeMillis() - p.getLong("quakeAt", 0) < QUAKE_MS - 60000L) return;
+		Cities.City at = Follow.place(ctx);
+		if (System.currentTimeMillis() - p.getLong(at != null ? "quakeAtFollow" : "quakeAt", 0) < QUAKE_MS - 60000L) return;
 		if (!NetJob.online(ctx)) return;
-		Cities.City c = Cities.City.fromKey(p.getString("city", ""));
+		Cities.City c = at != null ? at : Cities.City.fromKey(p.getString("city", ""));
 		if (c == null) c = Cities.City.fromKey(p.getString("cacheCity", ""));
 		if (c == null) return;
 		boolean[] st = state(ctx);
 		Log.i(ctx, "FUNDAL", "cutremure · verificare ușoară · " + (st[0] ? "ecran aprins" : "ecran stins") + (st[2] ? ", noapte" : ", zi"));
-		Fetcher.quakesOnly(ctx, c);
+		if (at != null) Fetcher.followedQuakes(ctx, at);
+		else Fetcher.quakesOnly(ctx, c);
 	}
 
 	private static void warnAgain(Context ctx) {
 		SharedPreferences p = Fetcher.prefs(ctx);
 		if (MainActivity.onScreen || !NetJob.online(ctx)) return;
-		Cities.City c = Cities.City.fromKey(p.getString("city", ""));
+		Cities.City at = Follow.place(ctx), c = at != null ? at : Cities.City.fromKey(p.getString("city", ""));
 		if (c == null) c = Cities.City.fromKey(p.getString("cacheCity", ""));
 		if (c == null || c.us()) return;
 		int tries = p.getInt("warnTries", 0) + 1;
 		Log.i(ctx, "FUNDAL", "avertizări MeteoAlarm · reîncercare " + tries + " (la 3 minute)");
-		if (Fetcher.warnsOnly(ctx, c, 0)) {
+		if (at != null ? Fetcher.followedWarns(ctx, at) : Fetcher.warnsOnly(ctx, c, 0)) {
 			p.edit().putInt("warnTries", 0).apply();
 			Widget.show(ctx);
 		} else if (tries < 10) {

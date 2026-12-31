@@ -118,9 +118,10 @@ final class Notifier {
 			// Only for the town chosen now (v2.50, Viorel 2026-11-07: a US earthquake came while the
 			// app showed Călărași): a download for a town left meanwhile notifies nothing, and US
 			// events only where the US part is shown (a phone in the US, or the test mode).
-			Cities.City sel = Cities.City.fromKey(p.getString("city", ""));
+			// v3.032.06: with automatic location on, the town of the position, also before the app is opened there.
+			Cities.City at = Follow.place(ctx), sel = at != null ? at : Cities.City.fromKey(p.getString("city", ""));
 			if (sel != null && !sel.same(c)) {
-				Log.i(ctx, "NOTIF", "descărcare pentru " + c.name + ", dar localitatea aleasă e " + sel.name + ": fără notificări");
+				Log.i(ctx, "NOTIF", "descărcare pentru " + c.name + ", dar " + (at != null ? "poziția" : "localitatea aleasă") + " e " + sel.name + ": fără notificări");
 				return;
 			}
 			if (c.us() ? !Region.showUS(ctx) : !Region.showEU(ctx)) {
@@ -133,7 +134,8 @@ final class Notifier {
 			Texts T = new Texts(Tr.lang());
 			boolean clk12 = Region.clk12(ctx, c), imp = Region.imperial(ctx, c);
 			// Rain or snow: falling now, or starting within the hour.
-			String f = Fetcher.read(ctx, "forecast.json");
+			long pid = Fetcher.placeId(c); // the files of the town of the position
+			String f = Fetcher.read(ctx, at != null ? Fetcher.parcelFile(pid, "forecast.json") : "forecast.json");
 			if (f != null) {
 				Weather w = Weather.parse(f);
 				boolean wet = w.wetNow() || (w.wet.length > 1 && w.wet[1]);
@@ -157,7 +159,7 @@ final class Notifier {
 			}
 			// New warnings for the town.
 			{
-				List<Warnings.Warn> ws = Fetcher.warnings(ctx, c);
+				List<Warnings.Warn> ws = at != null ? Fetcher.parcelWarnings(ctx, pid, c) : Fetcher.warnings(ctx, c);
 				for (Warnings.Warn wr : ws) {
 					// v5.00 (Viorel): ⚙︎ › Tornade off: no tornado notices (the other NWS warnings stay).
 					if (wr.nws && !tornadoes(ctx) && wr.type.toLowerCase(java.util.Locale.US).contains("tornado")) continue;
@@ -183,7 +185,7 @@ final class Notifier {
 			}
 			// v3.30 (Viorel): the app's own information (frost, freeze, fog, freezing rain, strong
 			// gusts) for the town, in a notice of its own; Europe only (the US has the NWS advisories).
-			if (!c.us() && f != null) info(ctx, c, Weather.parse(f), Fetcher.warnings(ctx, c), clk12, imp);
+			if (!c.us() && f != null) info(ctx, c, Weather.parse(f), at != null ? Fetcher.parcelWarnings(ctx, pid, c) : Fetcher.warnings(ctx, c), clk12, imp);
 			quakeNotices(ctx, c, p, T, clk12, imp, quakesSince, now);
 			clean(p, now);
 		} catch (Exception e) {
@@ -207,7 +209,7 @@ final class Notifier {
 			ro.meteoalarm.android.core.Zone.set(Fetcher.tz(c));
 			SharedPreferences p = prefs(ctx);
 			long now = System.currentTimeMillis();
-			Cities.City sel = Cities.City.fromKey(p.getString("city", ""));
+			Cities.City at = Follow.place(ctx), sel = at != null ? at : Cities.City.fromKey(p.getString("city", ""));
 			if (sel != null && !sel.same(c)) return;
 			if (c.us() ? !Region.showUS(ctx) : !Region.showEU(ctx)) return;
 			if (!c.key().equals(p.getString("nCity", ""))) p.edit().putString("nCity", c.key()).putLong("nCityAt", now).apply();

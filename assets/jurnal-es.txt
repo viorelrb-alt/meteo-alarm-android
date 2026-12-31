@@ -1,4 +1,4 @@
-Versión actual: v.3.032.05 · 31.12.2026
+Versión actual: v.3.032.06 · 31.12.2026
 » En resumen, lo que trae esta versión:
 »+ 3.032 @book El teléfono del robot|La ventana del robot parece un teléfono pequeño, con botones anchos, fáciles de tocar.
 »+ 3.031 @book Guía para el agricultor|El robot pregunta qué quieres hacer.
@@ -11,6 +11,7 @@ Versión actual: v.3.032.05 · 31.12.2026
 »+ 3.012 @mountain Relieve de la parcela|Ves dónde puede acumularse el agua y cuánta pendiente hay.
 »+ 3.027 @flag Icono para una localidad|Distingues de un vistazo tu casa, trabajo o cabaña.
 »+ 3.029 @info Novedades en breve|Primero lo que te ayuda; la lista completa está en «Detalles».
+»* 3.032.06 Correcciones y funcionamiento más estable
 »* 3.032.05 Mejoras de la interfaz
 »* 3.032.04 Correcciones y funcionamiento más estable
 »* 3.032.03 Mejoras de la interfaz

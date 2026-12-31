@@ -111,8 +111,8 @@ final class DemoScenes {
 		l.add(new Tour.Step(Tr.t("Weather map", "Hartă meteo"), m, Tr.t("At the end of the page. The column at the left chooses Map or Satellite and one layer: clouds, temperatures or rain. ▶ plays the hours one after another.",
 				"La sfârșitul paginii. Coloana din stânga alege Hartă sau Satelit și un strat: nori, temperaturi sau ploi. ▶ redă orele una după alta."), "map", MAIN));
 		l.add(new Tour.Step(Tr.t("Pull down", "Trage în jos"), m, Tr.t("Refreshes the weather; a tap on “updated” does the same.", "Reîmprospătează vremea; la fel și atingerea capsulei „actualizat”."), "updated", MAIN));
-		l.add(new Tour.Step(Tr.t("Bottom buttons", "Butoanele de jos"), m, Tr.t("From left to right: Towns, Location (your place by GPS, on or off), Brightness and Theme (light or dark). The button that is on has a ring.",
-				"De la stânga la dreapta: Localități, Localizare (locul tău prin GPS, pornit sau oprit), Luminozitate și Temă (luminoasă sau întunecată). Butonul pornit are un inel."), "foot", MAIN));
+		l.add(new Tour.Step(Tr.t("Bottom buttons", "Butoanele de jos"), m, Tr.t("From left to right: Towns, Location (looks for your place by GPS), Brightness and Theme (light or dark). The button that is on has a ring.",
+				"De la stânga la dreapta: Localități, Localizare (caută locul tău prin GPS), Luminozitate și Temă (luminoasă sau întunecată). Butonul pornit are un inel."), "foot", MAIN));
 		l.add(new Tour.Step(Tr.t("Settings", "Setări"), m, Tr.t("⚙︎ opens the settings. A switch turns a function on or off at once; X or a tap outside the window closes them.",
 				"⚙︎ deschide setările. Un comutator pornește sau oprește o funcție pe loc; X sau o atingere în afara ferestrei le închide.") + " " + Tr.t("Under About › What's new you see the short list first; Details adds the full one.", "La Despre › Ce e nou vezi întâi lista scurtă; „Detalii” o arată pe cea completă."), "menu", MAIN));
 		l.add(new Tour.Step(Tr.t("Help for this screen", "Ajutor pentru acest ecran"), m, Tr.t("The (?) at the bottom right explains, part by part, the screen you are on. It is also on Towns, the compass, the map and the widget settings.",
