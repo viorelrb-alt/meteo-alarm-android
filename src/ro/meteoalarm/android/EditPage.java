@@ -201,8 +201,12 @@ final class EditPage {
 		}));
 		page.addView(top);
 
+		// v3.032 (Viorel 31.12): the phone sideways: two columns, the parcel on the left, its crops on the right; one column on the
+		// half screen left beside a tutorial or the robot's phone.
+		int w = Tour.pageW(a);
+		boolean cols = w >= px(560) && a.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
 		LinearLayout body = col();
-		body.setPadding(px(14), px(12), px(14), px(24));
+		LinearLayout crops = cols ? col() : body;
 		// The name: v2.020 (Viorel) only the name, on 2 rows when long.
 		LinearLayout nc = card();
 		name = new EditText(a);
@@ -296,8 +300,8 @@ final class EditPage {
 
 		// v2.280: the crop of each subparcel: the crop, the variety, the sowing date, the harvest estimated from the degree-days.
 		varieties.clear();
-		for (int k = 0; k < st.subs.size(); k++) cropSection(body, k);
-		body.addView(tv(Tr.t("Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.",
+		for (int k = 0; k < st.subs.size(); k++) cropSection(crops, k);
+		crops.addView(tv(Tr.t("Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.",
 				"Schimbarea culturii sau a datei semănatului se scrie în istoricul parcelei; faptele de dinainte rămân acolo."), 12.5f, false, dim), wide(8));
 
 		// v2.020 (Viorel): the parcel's coordinates: the outline, each point's GPS, the satellite view.
@@ -311,14 +315,27 @@ final class EditPage {
 		// v2.022 (Viorel): no "Change on the map" button: a tap on the satellite view does it.
 		body.addView(Tour.mark(oc, "coords"));
 		if (n > 0) body.addView(points(), wide(12));
-		body.addView(miniMap(), wide(12));
+		// sideways the map stands under the only crop, so both columns end about level; under the points when the parcel is split
+		(cols && st.subs.size() == 1 ? crops : body).addView(miniMap(), wide(12));
 		ScrollView sv = new ScrollView(a);
-		int w = Tour.pageW(a);
 		FrameLayout f = new FrameLayout(a);
-		f.addView(body, new FrameLayout.LayoutParams(Math.min(w, px(TextSize.tablet(a) ? 720 : 600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL));
+		LinearLayout all = body;
+		if (cols) {
+			// the right column starts with its title: level with the name card, not lower
+			crops.getChildAt(0).setPadding(0, 0, 0, px(8));
+			all = new LinearLayout(a);
+			all.setBaselineAligned(false);
+			all.addView(body, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+			LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
+			rl.leftMargin = px(14);
+			all.addView(crops, rl);
+		}
+		// v3.032: the page runs to the screen's edge; the room of the (?) button is at the end of what scrolls, not under the page
+		all.setPadding(px(14), px(12), px(14), px(24 + HelpButton.ROOM));
+		int most = px(cols ? 1200 : TextSize.tablet(a) ? 720 : 600);
+		f.addView(all, new FrameLayout.LayoutParams(Math.min(w, most), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL));
 		sv.addView(f);
 		page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
-		page.setPadding(0, 0, 0, px(HelpButton.ROOM)); // v2.353: the (?) button stands under the page's end
 		root.addView(page, 0, Tour.pageLp());
 		UiKit.turnAll(root);
 		UiKit.restoreY(sv, y0);

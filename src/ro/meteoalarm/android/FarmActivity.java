@@ -163,8 +163,6 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			}
 
 			public void room(int bottomPx) {
-				// the page of a parcel keeps a place for the (?) at its end; the (?) stands beside the band, so that place is not taken twice
-				if (bottomPx > 0 && "pedit".equals(screen)) bottomPx = Math.max(0, bottomPx - px(HelpButton.ROOM));
 				FrameLayout.LayoutParams lp = (FrameLayout.LayoutParams) root.getLayoutParams();
 				if (lp.bottomMargin != bottomPx) {
 					lp.bottomMargin = bottomPx;
