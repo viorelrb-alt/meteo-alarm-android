@@ -1037,7 +1037,8 @@ final class Companion {
 			s.x = right ? W - layer.getPaddingRight() - px(8) - s.w : layer.getPaddingLeft() + px(8);
 			s.rx = right ? s.x - bp : s.x + s.w;
 			s.ry = s.y + (s.h - bp) / 2;
-			s.heavy = heightFor(s.w, rows ? 3 : 4) > s.h ? 1 : 0;
+			int need = heightFor(s.w, rows ? 3 : 4); // a shorter text needs only its own height
+			s.heavy = Math.min(need, panel.getMeasuredHeight()) > s.h ? 1 : 0;
 			return s;
 		}
 		flatFoot(false);
