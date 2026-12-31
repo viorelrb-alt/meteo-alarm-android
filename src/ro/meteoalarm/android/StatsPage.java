@@ -433,8 +433,8 @@ final class StatsPage {
 			else risks(body);
 		}
 		if (d == null) cropBlock(body, root);
-		TextView src = tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
-				+ (status != null ? status : ""), 11.5f, false, dim);
+		TextView src = TextSize.fixed(tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
+				+ (status != null ? status : ""), 11.5f, false, dim), 11.5f);
 		body.addView(src, wide(16));
 		if (wide) columns(body);
 		// v3.030.02 (Viorel 30.12): no white strip under the page; the room for the (?) is at the end of what scrolls
@@ -507,8 +507,8 @@ final class StatsPage {
 			else risks(body);
 		}
 		if (d == null) cropBlock(body, root);
-		body.addView(tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
-				+ (status != null ? status : ""), 11.5f, false, dim), wide(16));
+		body.addView(TextSize.fixed(tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
+				+ (status != null ? status : ""), 11.5f, false, dim), 11.5f), wide(16));
 		if (embedW >= px(600)) columns(body);
 		all.addView(body);
 		final ScrollView sv = new ScrollView(a);
@@ -1158,12 +1158,12 @@ final class StatsPage {
 		legend.addView(dot(R, Tr.t("No", "Interzis")));
 		View sp = new View(a);
 		legend.addView(sp, new LinearLayout.LayoutParams(0, 1, 1));
-		FitText num = tv(Tr.t("number = ΔT", "cifra = ΔT"), 12, false, dim);
+		FitText num = TextSize.fixed(tv(Tr.t("number = ΔT", "cifra = ΔT"), 12, false, dim), 12);
 		num.one(0.6f);
 		legend.addView(num);
 		c.addView(legend);
 		// v2.010 (Viorel): a tap on an hour opens its bubble.
-		FitText hint = tv(Tr.t("Tap an hour for its explanation.", "Atinge o oră pentru explicație."), 12, false, dim);
+		FitText hint = TextSize.fixed(tv(Tr.t("Tap an hour for its explanation.", "Atinge o oră pentru explicație."), 12, false, dim), 12);
 		hint.one(0.6f);
 		c.addView(hint, wide(6));
 		return Tour.mark(c, "spray");
@@ -1335,8 +1335,8 @@ final class StatsPage {
 			String[] nm = Agro.stageNames(crop.type);
 			if (st >= 0 && st < nm.length) box.addView(pair(Tr.t("Stage", "Stadiu"), nm[st], ink), wide(6));
 		}
-		box.addView(tv((q > xt ? Tr.t("Forecast. ", "Prognoză. ") : "") + Tr.t("Degree days add up the warmth above the crop's base temperature; the stages follow them.",
-				"Gradele-zile adună căldura de peste temperatura de bază a culturii; stadiile le urmează."), 12.5f, false, dim), wide(10));
+		box.addView(TextSize.fixed(tv((q > xt ? Tr.t("Forecast. ", "Prognoză. ") : "") + Tr.t("Degree days add up the warmth above the crop's base temperature; the stages follow them.",
+				"Gradele-zile adună căldura de peste temperatura de bază a culturii; stadiile le urmează."), 12.5f, false, dim), 12.5f), wide(10));
 		bubble(dayMonth(date), box, null);
 	}
 
@@ -1349,7 +1349,7 @@ final class StatsPage {
 				: v <= lo + 2 ? Tr.t("At the threshold: sowing can start if the next days stay warm.", "La prag: se poate semăna dacă zilele următoare rămân calde.")
 				: Tr.t("Warm enough for sowing.", "Destul de cald pentru semănat.");
 		if (verdict.length() > 0) box.addView(tv(verdict, 13.5f, false, ink), wide(10));
-		box.addView(tv(Tr.t("Open-Meteo model estimate, not a measurement.", "Estimare a modelului Open-Meteo, nu măsurătoare."), 12, false, dim), wide(8));
+		box.addView(TextSize.fixed(tv(Tr.t("Open-Meteo model estimate, not a measurement.", "Estimare a modelului Open-Meteo, nu măsurătoare."), 12, false, dim), 12), wide(8));
 		bubble(Tr.t("Soil at ", "Solul la ") + depth, box, null);
 	}
 
@@ -1465,8 +1465,8 @@ final class StatsPage {
 			}
 		};
 		c.addView(g, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(48)));
-		c.addView(tv(Tr.t("ΔT = air temperature minus wet-bulb temperature: how fast a drop dries. 2–8 °C optimal. Under 2 °C the drops stay and drift, over 10 °C they dry in the air.",
-				"ΔT = temperatura aerului minus temperatura umedă: cât de repede se usucă o picătură. 2–8 °C optim. Sub 2 °C picăturile rămân și derivă, peste 10 °C se usucă în aer."), 13, false, dim), wide(4));
+		c.addView(TextSize.fixed(tv(Tr.t("ΔT = air temperature minus wet-bulb temperature: how fast a drop dries. 2–8 °C optimal. Under 2 °C the drops stay and drift, over 10 °C they dry in the air.",
+				"ΔT = temperatura aerului minus temperatura umedă: cât de repede se usucă o picătură. 2–8 °C optim. Sub 2 °C picăturile rămân și derivă, peste 10 °C se usucă în aer."), 13, false, dim), 13), wide(4));
 		return c;
 	}
 
@@ -2108,9 +2108,9 @@ final class StatsPage {
 		lg.addView(dot(G, Tr.t("this season", "sezonul acesta")));
 		lg.addView(dot(dim, Tr.t("last year", "anul trecut")));
 		c.addView(lg);
-		c.addView(tv(crop.name() + Tr.t(": base temperature ", ": temperatura de bază ") + Math.round(crop.base) + " °C" + Tr.t(", ceiling ", ", plafon ")
+		c.addView(TextSize.fixed(tv(crop.name() + Tr.t(": base temperature ", ": temperatura de bază ") + Math.round(crop.base) + " °C" + Tr.t(", ceiling ", ", plafon ")
 				+ Math.round(crop.cap) + " °C" + Tr.t(", from ", ", de la ") + (seasonStart.equals(p.sow) ? Tr.t("the sowing date", "data semănatului") : dayMonth(seasonStart)) + ".", 12.5f,
-				false, dim), wide(6));
+				false, dim), 12.5f), wide(6));
 		if (seasonMissing && xt > 26) c.addView(hint(Tr.t("The season's first days come from Open-Meteo's archive; they are downloaded with internet.",
 				"Primele zile ale sezonului vin din arhiva Open-Meteo; se descarcă când este internet.")), wide(6));
 		body.addView(Tour.mark(c, "gdd"), wide(12));
@@ -2493,7 +2493,7 @@ final class StatsPage {
 		td.addView(caps(Tr.t("What you can do", "Ce poți face"), G));
 		td.addView(tv(todo, 14.5f, false, ink), wide(4));
 		sh.addView(td, wide(12));
-		sh.addView(tv(calc, 11.5f, false, dim), wide(10));
+		sh.addView(TextSize.fixed(tv(calc, 11.5f, false, dim), 11.5f), wide(10));
 		ScrollView sv = new ScrollView(a);
 		sv.addView(sh);
 		int w = a.getResources().getDisplayMetrics().widthPixels;

@@ -122,7 +122,7 @@ final class ParcelData3 {
 		final boolean corners = p.corners != null && p.corners.length >= 6;
 		final TextView head = k.text(t != null ? Tr.t("Terrain downloaded %s", "Teren descărcat %s").replace("%s", t.when()) : corners ? Tr.t("Downloading the relief…", "Se descarcă relieful…") : Tr.t("Terrain not downloaded yet", "Terenul nu e descărcat încă"), 15, k.ink, true);
 		src.addView(head);
-		final TextView note = k.text(t != null ? s(t) + " · " + Tr.t("works without internet", "merge fără internet") : corners ? Tr.t("Slope and lower places, from the relief of the area", "Panta și locurile mai joase, din relieful zonei") : Tr.t("Put the parcel's corners on the map first", "Pune întâi colțurile parcelei pe hartă"), 13, k.dim, false);
+		final TextView note = TextSize.fixed(k.text(t != null ? s(t) + " · " + Tr.t("works without internet", "merge fără internet") : corners ? Tr.t("Slope and lower places, from the relief of the area", "Panta și locurile mai joase, din relieful zonei") : Tr.t("Put the parcel's corners on the map first", "Pune întâi colțurile parcelei pe hartă"), 13, k.dim, false), 13);
 		src.addView(note, k.lp(-1, -2, 2));
 		final TextView tb = k.button(Tr.t("Terrain ›", "Terenul ›"), true);
 		tb.setMinHeight(k.px(44));
@@ -168,7 +168,7 @@ final class ParcelData3 {
 			}
 		}), k.lp(-1, -2, 4));
 		final EditText depth = k.field(soil, Tr.t("Soil depth, cm", "Adâncimea solului, cm"), d.optString("depth", ""), Tr.t("e.g. 90", "ex. 90"), true);
-		soil.addView(k.text(Tr.t("The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.", "Harta de sol nu e în această versiune: tipul, textura și adâncimea le scrii tu. Ce scrii apare ca „de la tine”; restul rămâne „de completat”."), 13, k.dim, false), k.lp(-1, -2, 6));
+		soil.addView(TextSize.fixed(k.text(Tr.t("The soil map is not in this version: you write the type, the texture and the depth. What you write is marked “from you”; the rest stays “to fill in”.", "Harta de sol nu e în această versiune: tipul, textura și adâncimea le scrii tu. Ce scrii apare ca „de la tine”; restul rămâne „de completat”."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
 		c.addView(Tour.mark(soil, "pd_soil"));
 		// water
 		LinearLayout water = k.col();
@@ -193,7 +193,7 @@ final class ParcelData3 {
 		final EditText hum = k.field(an, Tr.t("Humus, %", "Humus, %"), d.optString("hum", ""), Tr.t("e.g. 3,2", "ex. 3,2"), true);
 		final EditText ph2 = k.field(an, Tr.t("Phosphorus (P), mg/kg", "Fosfor (P), mg/kg"), d.optString("p", ""), "", true);
 		final EditText kk = k.field(an, Tr.t("Potassium (K), mg/kg", "Potasiu (K), mg/kg"), d.optString("k", ""), "", true);
-		an.addView(k.text(Tr.t("Write only what your analysis says. Nothing is required.", "Scrii doar ce spune analiza ta. Nimic nu e obligatoriu."), 13, k.dim, false), k.lp(-1, -2, 6));
+		an.addView(TextSize.fixed(k.text(Tr.t("Write only what your analysis says. Nothing is required.", "Scrii doar ce spune analiza ta. Nimic nu e obligatoriu."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
 		c.addView(Tour.mark(an, "pd_lab"));
 		// yield
 		LinearLayout yl = k.col();
@@ -408,9 +408,9 @@ final class ParcelData3 {
 		three.addView(fact(Tr.t("Falls towards", "Coboară spre"), t.aspectText(), true), k.lp(-1, -2, 8));
 		if (three != st) st.addView(Tour.mark(three, "tfacts"));
 		st.addView(Tour.mark(fact(Tr.t("Where water may gather", "Unde se poate aduna apa"), t.lowText(), true), "tlow"), k.lp(-1, -2, 8));
-		st.addView(k.text(Tr.t("A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.",
-				"Un punct de relief are circa 27 m, iar denivelările mici dintr-un câmp plat nu se văd în aceste date. Dacă apa băltește acolo, spui tu, în „Datele parcelei”."), 13, k.dim, false), k.lp(-1, -2, 8));
-		st.addView(k.text(Tr.t("Downloaded last: %s. It downloads again by itself when the corners change.", "Descărcat ultima oară: %s. Se descarcă din nou singur când muți colțurile.").replace("%s", t.when()), 13, k.dim, false), k.lp(-1, -2, 8));
+		st.addView(TextSize.fixed(k.text(Tr.t("A relief point is about 27 m; small hollows in a flat field do not show in this data. Whether water stands there is for you to say, in “Parcel data”.",
+				"Un punct de relief are circa 27 m, iar denivelările mici dintr-un câmp plat nu se văd în aceste date. Dacă apa băltește acolo, spui tu, în „Datele parcelei”."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		st.addView(TextSize.fixed(k.text(Tr.t("Downloaded last: %s. It downloads again by itself when the corners change.", "Descărcat ultima oară: %s. Se descarcă din nou singur când muți colțurile.").replace("%s", t.when()), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		c.addView(st);
 		final UiKit.Sheet win = sheet;
 		// v3.030.02 (Viorel 30.12): the (?) walks through the window, step by step
@@ -475,7 +475,7 @@ final class ParcelData3 {
 		c.addView(k.text(p.name, 15, k.dim, true));
 		final TextView msg = k.text(Tr.t("Downloading the relief…", "Se descarcă relieful…"), 16, k.ink, true);
 		c.addView(msg, k.lp(-1, -2, 8));
-		final TextView sub = k.text(Tr.t("You can go on working; the download runs in the background.", "Poți continua să lucrezi; descărcarea merge în fundal."), 13, k.dim, false);
+		final TextView sub = TextSize.fixed(k.text(Tr.t("You can go on working; the download runs in the background.", "Poți continua să lucrezi; descărcarea merge în fundal."), 13, k.dim, false), 13);
 		c.addView(sub, k.lp(-1, -2, 6));
 		sheet.show(c);
 		final UiKit.Sheet mine = sheet;

@@ -46,6 +46,13 @@ final class TextSize {
 		t.setTextSize(base * s);
 	}
 
+	/** T stays at SP, whatever the app's text size (v3.032.02, Viorel 31.12: the small notes and the sources give information without taking room). */
+	static <T extends TextView> T fixed(T t, float sp) {
+		t.setTag(R.id.widget_root, null);
+		t.setTextSize(sp);
+		return t;
+	}
+
 	/** Every text under V sized with size(): BASE times S. */
 	static void apply(View v, float s) {
 		if (v instanceof TextView) {

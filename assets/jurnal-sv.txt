@@ -1,4 +1,4 @@
-Nuvarande version: v.3.032.01 · 31.12.2026
+Nuvarande version: v.3.032.02 · 31.12.2026
 » Kort sagt, vad den här versionen ger:
 »+ 3.032 @book Robotens telefon|Robotens fönster ser ut som en liten telefon, med breda knappar som är lätta att trycka på.
 »+ 3.031 @book Guide för lantbrukaren|Roboten frågar vad du vill göra.
@@ -11,6 +11,7 @@ Nuvarande version: v.3.032.01 · 31.12.2026
 »+ 3.012 @mountain Skiftets terräng|Se var vatten kan samlas och hur brant det är.
 »+ 3.027 @flag Ikon för en ort|Känn igen hemmet, jobbet eller stugan direkt.
 »+ 3.029 @info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
+»* 3.032.02 Rättningar och stabilare drift
 »* 3.032.01 Rättningar och stabilare drift
 »* 3.032 Förbättringar av gränssnittet
 »* 3.030.06 Förbättringar av gränssnittet

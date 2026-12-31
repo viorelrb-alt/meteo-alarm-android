@@ -597,7 +597,7 @@ final class PlotPage {
 		countText = k.text(Tr.t("%n corners", "%n colțuri").replace("%n", "" + n()), 14, k.dim, false);
 		r.addView(countText);
 		panelBody.addView(r, k.lp(-1, -2, 6));
-		hint = k.text(Tr.t("Drag a corner. Tap + on a side to add one; hold a corner to delete it.", "Trage de un colț. Atinge + pe latură ca să adaugi unul; ține apăsat pe un colț ca să-l ștergi."), 14, k.dim, false);
+		hint = TextSize.fixed(k.text(Tr.t("Drag a corner. Tap + on a side to add one; hold a corner to delete it.", "Trage de un colț. Atinge + pe latură ca să adaugi unul; ține apăsat pe un colț ca să-l ștergi."), 14, k.dim, false), 13);
 		chips.addView(chip(Tr.t("Find the edges", "Găsește marginile"), new Runnable() {
 			public void run() {
 				findEdges();
@@ -717,8 +717,8 @@ final class PlotPage {
 			}
 		}));
 		gpsBox.addView(w, k.lp(-1, -2, 8));
-		gpsBox.addView(k.text(pick >= 0 ? Tr.t("Walk to the field's corner, then press. \u21B6 takes it back.", "Mergi în colțul câmpului, apoi apeși. ↶ anulează.")
-				: Tr.t("At each corner press \u201CPoint here\u201D. To correct a corner, tap it first.", "La fiecare colț apeși „Punct aici”. Ca să corectezi un colț, atinge-l întâi."), 13, k.dim, false), k.lp(-1, -2, 6));
+		gpsBox.addView(TextSize.fixed(k.text(pick >= 0 ? Tr.t("Walk to the field's corner, then press. \u21B6 takes it back.", "Mergi în colțul câmpului, apoi apeși. ↶ anulează.")
+				: Tr.t("At each corner press \u201CPoint here\u201D. To correct a corner, tap it first.", "La fiecare colț apeși „Punct aici”. Ca să corectezi un colț, atinge-l întâi."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
 		View avg = CoordsPage.average(k, corners, st.gps);
 		if (avg != null) gpsBox.addView(avg, k.lp(-1, -2, 8));
 	}

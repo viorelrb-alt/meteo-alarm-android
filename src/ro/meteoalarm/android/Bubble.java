@@ -366,7 +366,7 @@ final class Bubble extends FrameLayout implements Glass.Local {
 			if (r.kind == Row.TEXT || r.kind == Row.VALUE || r.kind == Row.SOURCE) {
 				// Information in larger letters, on as many lines as it needs (the warning details).
 				boolean src = r.kind == Row.SOURCE;
-				TextView t = text(c, (src ? SRC : 18) * zk, false); // v5.24: sources in the one size SRC
+				TextView t = text(c, src ? SRC : 18 * zk, false); // v5.24: sources in the one size SRC (v3.032.02: always)
 				t.setTag("text");
 				t.setText(nb(r.text));
 				if (r.kind == Row.VALUE) values.add(t);
@@ -637,13 +637,11 @@ final class Bubble extends FrameLayout implements Glass.Local {
 	}
 
 	/**
-	 * v3.52 (Viorel), v5.24: the source / estimate texts at the bottom, in the one size SRC (times the
-	 * bubble's text factor), whatever the bubble's other texts.
+	 * v3.52 (Viorel), v5.24: the source / estimate texts at the bottom, in the one size SRC, whatever the bubble's other texts.
 	 */
 	private void small(List<TextView> srcs, List<TextView> values, List<Grid> grids, float text) {
 		// v5.24 (Viorel): the same size in every bubble (it followed the bubble's smallest text).
-		float zk = text / 18f;
-		for (TextView t : srcs) t.setTextSize(SRC * zk);
+		for (TextView t : srcs) t.setTextSize(SRC); // v3.032.02 (Viorel 31.12): always small, whatever the app's text size
 	}
 
 	/** The height of the title's line and the place under it, at WIDTH. */

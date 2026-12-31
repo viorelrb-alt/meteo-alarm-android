@@ -1001,7 +1001,7 @@ final class QuakeCard {
 				v = text(ctx, b.toString(), 12.5f * zk, reg, ink);
 				l.topMargin = (int) (4 * dp);
 			} else if (r[0].equals("s")) {
-				v = text(ctx, r[1], 11.5f * zk, reg, dim);
+				v = text(ctx, r[1], 11.5f, reg, dim);
 				l.topMargin = (int) (8 * dp);
 			} else {
 				v = text(ctx, r[1], 13 * zk, r[0].equals("V") ? bold : reg, ink);
