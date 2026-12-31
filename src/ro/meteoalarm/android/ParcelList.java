@@ -357,7 +357,9 @@ final class ParcelList {
 		TextView note = k.text(select ? Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
 				"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor.")
 				: Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), 12, k.dim, false);
-		note.setPadding(k.px(20), k.px(6), k.px(HelpButton.SIZE + 4 + 37), k.px(14)); // the (?) button and the robot's stand at its right
+		// v3.032.01 (Viorel 31.12): upright it takes the whole width at the very bottom, the (?) button and the robot's float over it; sideways they stand at its right
+		boolean upright = act.getResources().getConfiguration().orientation != android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		note.setPadding(k.px(upright ? 4 : 20), k.px(6), k.px(upright ? 4 : HelpButton.SIZE + 4 + 37), k.px(upright ? 4 : 14));
 		if (!select && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) { // fixed at the bottom edge: two lines at most, the text shrinks to fit
 			note.setMaxLines(2);
 			note.setEllipsize(android.text.TextUtils.TruncateAt.END);
@@ -372,6 +374,7 @@ final class ParcelList {
 			else {
 				inner.addView(new View(act), new LinearLayout.LayoutParams(-1, 0, 1));
 				inner.addView(note);
+				if (upright) inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), 0); // it ends at the edge
 			}
 		}
 		// no strip is kept at the bottom sideways, so the cards keep clear of the (?) button at the right (equal sides)

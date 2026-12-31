@@ -33,6 +33,25 @@ public class TownsShotTest {
 		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) all(((ViewGroup) v).getChildAt(i), to, c);
 	}
 
+	/** v3.032.01 (Viorel 31.12): upright, the small text at the bottom takes the whole width and ends at the bottom edge of the list; the round buttons float over it. */
+	static void bottomNote(View root, String start, int w, String what) {
+		List<android.widget.TextView> l = new ArrayList<android.widget.TextView>();
+		all(root, l, android.widget.TextView.class);
+		for (android.widget.TextView t : l) if (t.getText().toString().startsWith(start)) {
+			View v = t;
+			while (v.getParent() instanceof View && !(v instanceof ScrollView)) v = (View) v.getParent();
+			((ScrollView) v).scrollTo(0, 100000);
+			int[] at = new int[2], sv = new int[2];
+			t.getLocationInWindow(at);
+			v.getLocationInWindow(sv);
+			int left = at[0] + t.getPaddingLeft(), right = w - (at[0] + t.getWidth() - t.getPaddingRight()), under = sv[1] + v.getHeight() - at[1] - t.getHeight();
+			System.out.println("CARDNOTE " + what + " left " + left + " right " + right + " under " + under + " lines " + t.getLineCount() + " list " + v.getHeight());
+			if (left != right || left > 66) throw new AssertionError(what + ": the note is not on the whole width: " + left + " / " + right);
+			return;
+		}
+		throw new AssertionError(what + ": no note " + start);
+	}
+
 	private void page(boolean land, int w, int h, String name) throws Exception {
 		RuntimeEnvironment.setQualifiers("ro-rRO-w" + w / 3 + "dp-h" + h / 3 + "dp-" + (land ? "land" : "port") + "-xxhdpi");
 		boolean dark = Boolean.getBoolean("dark");
@@ -64,6 +83,7 @@ public class TownsShotTest {
 		all(root, sv, ScrollView.class);
 		for (ScrollView s : sv) s.scrollTo(0, 100000);
 		CropShotTest.shot(root, w, h, dark, name.replace(".png", "-end.png"));
+		if (!land) bottomNote(root, "Ordinea din listă", w, name);
 		ctl.pause().stop().destroy();
 	}
 
@@ -105,6 +125,13 @@ public class TownsShotTest {
 		ShadowLooper.idleMainLooper();
 		View root = a.findViewById(android.R.id.content);
 		CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel.png"));
+		if (!land) {
+			bottomNote(root, "Atinge o localitate", w, name + " select");
+			CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel-end.png"));
+			List<ScrollView> back = new ArrayList<ScrollView>();
+			all(root, back, ScrollView.class);
+			for (ScrollView v : back) v.scrollTo(0, 0);
+		}
 		java.lang.reflect.Field rf = PlacesActivity.class.getDeclaredField("rows");
 		rf.setAccessible(true);
 		ViewGroup rows = (ViewGroup) rf.get(a);
@@ -179,6 +206,7 @@ public class TownsShotTest {
 		lift(true, h, w, out + "-land.png");
 		// two towns only
 		Fetcher.prefs(app).edit().putString("screens", par.key()).commit();
+		page(false, w, h, out + "-two-port.png");
 		lift(false, w, h, out + "-two-port.png");
 		lift(true, h, w, out + "-two-land.png");
 	}

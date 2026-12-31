@@ -1,4 +1,4 @@
-Leagan reatha: v.3.032 · 31.12.2026
+Leagan reatha: v.3.032.01 · 31.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »+ 3.032 @book Fón an róbait|Tá cuma fóin bhig ar fhuinneog an róbait, le cnaipí leathana atá éasca le tadhall.
 »+ 3.031 @book Treoir don fheirmeoir|Fiafraíonn an róbat cad ba mhaith leat a dhéanamh.
@@ -11,6 +11,7 @@ Leagan reatha: v.3.032 · 31.12.2026
 »+ 3.012 @mountain Rilíf na páirce|Feic cá bhféadfadh uisce bailiú agus cé chomh géar is atá an fhána.
 »+ 3.027 @flag Deilbhín do bhaile|Aithin an teach, an obair nó an cábán le súil amháin.
 »+ 3.029 @info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
+»* 3.032.01 Ceartúcháin agus oibriú níos cobhsaí
 »* 3.032 Feabhsuithe ar an gcomhéadan
 »* 3.030.06 Feabhsuithe ar an gcomhéadan
 »* 3.030.05 Ceartúcháin agus oibriú níos cobhsaí

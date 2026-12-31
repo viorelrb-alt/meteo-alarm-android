@@ -329,6 +329,8 @@ public class HelpShotTest {
 				else hit = true;
 				if (!hit) continue;
 			}
+			// v3.032.01 (Viorel 31.12): the small text at the bottom of the lists runs under the floating round buttons
+			if (!btn && v instanceof TextView && (((TextView) v).getText().toString().startsWith("Atinge o parcelă ca s-o") || ((TextView) v).getText().toString().startsWith("Ordinea din listă"))) continue;
 			fail(what + " " + r + " over " + (btn ? "a button " : "text ") + z + " " + v.getClass().getSimpleName() + " " + (v instanceof TextView ? ((TextView) v).getText() : ""));
 		}
 	}

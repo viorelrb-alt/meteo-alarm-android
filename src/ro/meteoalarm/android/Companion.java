@@ -1422,6 +1422,10 @@ final class Companion {
 		int l = ox + v.getLeft() + Math.round(v.getTranslationX()), t = oy + v.getTop() + Math.round(v.getTranslationY()), r = l + v.getWidth(), b = t + v.getHeight();
 		int cl = Math.max(l, clip[0]), ct = Math.max(t, clip[1]), cr = Math.min(r, clip[2]), cb = Math.min(b, clip[3]);
 		if (cr <= cl || cb <= ct) return;
+		if (v.getTag() == Farm3Page.UNDO) { // "Saved · Undo", there for a few seconds
+			out.add(new Obs(cl, ct, cr, cb, 5000));
+			return;
+		}
 		boolean own = v.isClickable() || v.hasOnClickListeners();
 		boolean touch = own || inTouch;
 		// a pill or a card that is a button: all of it counts (its text is inside)

@@ -69,7 +69,6 @@ final class CropUi {
 		if (sheet != null && sheet.open()) {
 			sheet.close();
 			sheet = null;
-			thenSpray = null;
 			return true;
 		}
 		return false;
@@ -833,9 +832,6 @@ final class CropUi {
 	}
 
 	/** Treatment (mockup 03, 9): date and time, the product (from the "used" list), type, dose, where, and whether the weather was right. */
-	/** v3.030.04: run after the next treatment is saved (the quick "Sprayed" sheet comes back with the new product); cleared when the window is closed. */
-	Runnable thenSpray;
-
 	void treatment(final Parcels.Parcel p, final Crops.Ev old) {
 		closeSheet();
 		final Crops.State st = CropStore.state(a, p);
@@ -951,10 +947,7 @@ final class CropUi {
 				if (hi >= 0) sprayValues(Parcels.data(a, p.id), hi, e);
 				else if (sameHour) for (String key : new String[] { "wx", "wT", "wW", "wH", "wD", "wR" }) if (was.containsKey(key)) e.f.put(key, was.get(key));
 				CropStore.used(a, pr);
-				Runnable back = thenSpray;
-				thenSpray = null;
 				keep(p, e, old == null, "tratament " + pr);
-				if (back != null) back.run();
 			}
 		});
 		sheet.tour(WinTours.treatment());

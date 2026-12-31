@@ -377,6 +377,10 @@ final class Tour {
 		return robot ? inL : 0;
 	}
 
+	static int insetRight() {
+		return robot ? inR : 0;
+	}
+
 	/** V (in a column) keeps to the page's half; its own side margins are put aside. */
 	static void half(View v) {
 		if (!(v.getLayoutParams() instanceof ViewGroup.MarginLayoutParams)) return;

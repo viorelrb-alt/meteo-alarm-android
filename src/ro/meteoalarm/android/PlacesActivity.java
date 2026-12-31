@@ -468,7 +468,10 @@ public final class PlacesActivity extends Activity {
 		// v3.027 (Viorel 29.12): upright the explanation is the last row of the list; sideways it stays fixed at the bottom edge, on one or two lines.
 		LinearLayout under = sideways ? col : inner;
 		sv.setFillViewport(true);
-		if (!sideways && (mode.equals("list") || sel)) inner.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 1));
+		if (!sideways && (mode.equals("list") || sel)) {
+			inner.addView(new View(this), new LinearLayout.LayoutParams(-1, 0, 1));
+			inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), 0); // the note ends at the edge
+		}
 		if (mode.equals("list")) {
 			under.addView(note(Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
 					"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta.")), new LinearLayout.LayoutParams(-1, -2));
@@ -3312,7 +3315,9 @@ public final class PlacesActivity extends Activity {
 			v.setEllipsize(android.text.TextUtils.TruncateAt.END);
 			v.setAutoSizeTextTypeUniformWithConfiguration(8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
 		}
-		v.setPadding(px(20), px(6), px(HelpButton.SIZE + 4 + 37), px(14)); // the (?) button and the robot's stand at its right
+		// v3.032.01 (Viorel 31.12): upright it takes the whole width at the very bottom, the (?) button and the robot's float over it; sideways they stand at its right
+		boolean side = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		v.setPadding(px(side ? 20 : 4), px(6), px(side ? HelpButton.SIZE + 4 + 37 : 4), px(side ? 14 : 4));
 		return v;
 	}
 

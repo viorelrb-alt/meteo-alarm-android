@@ -1085,12 +1085,7 @@ final class Farm3Page {
 				closeSheet();
 				crops.attach(root);
 				crops.treatment(p, null);
-				// v3.030.04 (Viorel 30.12): after the new product is saved, back to "Sprayed" with it chosen
-				crops.thenSpray = new Runnable() {
-					public void run() {
-						spraySheet(p);
-					}
-				};
+				// v3.032.01 (Viorel 31.12): the full form's Save notes the spraying; "Sprayed" does not come back (a second Save noted it twice)
 			}
 		}));
 		c.addView(Tour.mark(more, "sp_more"), k.lp(-2, -2, 10));
@@ -1317,6 +1312,11 @@ sheet.tour(WinTours.sow());
 	}
 
 	private View undoBar;
+	/** The tag of the "Saved · Undo" bar: the robot's phone never covers it. */
+	static final Object UNDO = new Object();
+	private String undoMsg;
+	private Runnable undoRun;
+	private long undoEnd;
 
 	/** v3.031: the farmer saved a record here (the companion asks what else). */
 	Runnable changed;
@@ -1329,9 +1329,16 @@ sheet.tour(WinTours.sow());
 		if (changed != null) changed.run();
 	}
 
-	private void showUndo(String msg, final Runnable undo) {
+	private void showUndo(String msg, Runnable undo) {
 		dropUndo();
-		if (undo == null) return;
+		if (undo != null) undoBar(msg, undo, android.os.SystemClock.uptimeMillis() + 8000);
+	}
+
+	/** The bar, until END; a page built again meanwhile (refresh) puts it back. */
+	private void undoBar(String msg, final Runnable undo, long end) {
+		undoMsg = msg;
+		undoRun = undo;
+		undoEnd = end;
 		final LinearLayout r = k.row();
 		r.setGravity(Gravity.CENTER_VERTICAL);
 		r.setPadding(k.px(16), k.px(6), k.px(8), k.px(6));
@@ -1351,17 +1358,21 @@ sheet.tour(WinTours.sow());
 			}
 		});
 		r.addView(u);
-		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
-		lp.bottomMargin = k.px(tab >= 0 && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE ? 24 : 96);
-		lp.leftMargin = k.px(16);
-		lp.rightMargin = k.px(16);
-		undoBar = r;
-		root.addView(r, lp);
-		r.postDelayed(new Runnable() {
+		// in the middle of the part of the page that is free (half of it beside the robot's phone)
+		final FrameLayout hold = new FrameLayout(act);
+		hold.addView(r, new FrameLayout.LayoutParams(-2, -2, Gravity.CENTER_HORIZONTAL));
+		FrameLayout.LayoutParams lp = new FrameLayout.LayoutParams(-1, -2, Gravity.BOTTOM);
+		lp.bottomMargin = k.px(!Tour.robotSide() && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE ? 24 : 96);
+		lp.leftMargin = Tour.insetLeft() + k.px(16);
+		lp.rightMargin = Tour.insetRight() + k.px(16);
+		r.setTag(UNDO);
+		undoBar = hold;
+		root.addView(hold, lp);
+		hold.postDelayed(new Runnable() {
 			public void run() {
-				if (undoBar == r) dropUndo();
+				if (undoBar == hold) dropUndo();
 			}
-		}, 8000);
+		}, Math.max(0, end - android.os.SystemClock.uptimeMillis()));
 	}
 
 	private void dropUndo() {
@@ -1371,6 +1382,9 @@ sheet.tour(WinTours.sow());
 
 	/** Redraws the page (a record was saved elsewhere). */
 	void refresh() {
+		// v3.032.01: "Saved · Undo" stays when the page is built again (sideways, the robot's "What else?" took it away at once)
+		boolean told = undoBar != null && undoBar.getParent() == root && android.os.SystemClock.uptimeMillis() < undoEnd;
 		show(focus, tab);
+		if (told) undoBar(undoMsg, undoRun, undoEnd);
 	}
 }
