@@ -281,7 +281,7 @@ public final class WidgetConfig extends Activity {
 
 		opts = new LinearLayout(this);
 		opts.setOrientation(LinearLayout.VERTICAL);
-		opts.setPadding(pad, (int) ((land ? 20 : 4) * dp), pad, (int) (90 * dp));
+		opts.setPadding(pad, (int) ((land ? 20 : 4) * dp), pad, (int) ((90 + HelpButton.ROOM) * dp)); // v3.032: the list runs to the edge, its end comes up over the buttons
 		optScroll = new ScrollView(this);
 		optScroll.setBackgroundColor(page);
 		optScroll.addView(opts);
@@ -292,12 +292,10 @@ public final class WidgetConfig extends Activity {
 		if (land) {
 			body.addView(head, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 0.45f));
 			LinearLayout.LayoutParams ol = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.MATCH_PARENT, 0.55f);
-			ol.bottomMargin = (int) (HelpButton.ROOM * dp); // the list ends above the (?) button
 			body.addView(optScroll, ol);
 		} else {
 			body.addView(head, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			LinearLayout.LayoutParams ol = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1);
-			ol.bottomMargin = (int) (HelpButton.ROOM * dp);
 			body.addView(optScroll, ol);
 		}
 

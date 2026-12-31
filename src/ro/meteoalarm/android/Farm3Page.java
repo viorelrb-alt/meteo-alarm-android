@@ -108,7 +108,7 @@ final class Farm3Page {
 				if (changed != null) changed.run();
 			}
 		};
-		boolean land = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+		boolean land = !Tour.robotSide() && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE; // on half a screen: as upright
 		barView = null;
 		final String[] ti = titles();
 		View top = topSheet(ti[0], ti[1]);
@@ -158,7 +158,7 @@ final class Farm3Page {
 				}
 			});
 			col.addView(barView, bl);
-			root.addView(col, 0, Tour.pageLp());
+			Tour.put(root, col);
 			inner.setPadding(k.px(12), k.px(8), k.px(12), k.px(HelpButton.ROOM)); // the (?) stands over its end
 		}
 		int availW = Tour.pageW(act) - (land ? k.px(170) : 0);

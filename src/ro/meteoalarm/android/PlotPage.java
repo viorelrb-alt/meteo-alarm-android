@@ -380,7 +380,7 @@ final class PlotPage {
 		FrameLayout.LayoutParams pl = land ? new FrameLayout.LayoutParams(panelW, -2, Gravity.BOTTOM | Gravity.RIGHT) : new FrameLayout.LayoutParams(-1, -2, Gravity.BOTTOM);
 		pl.setMargins(mg, mg, mg, under);
 		// The (?) button stands on the panel's corner: Save keeps left of it.
-		foot.setPadding(0, 0, k.px(HelpButton.ROOM), 0);
+		foot.setPadding(0, 0, k.px(HelpButton.ROOM + (Companion.on(act) ? 37 : 0)), 0);
 		page.addView(Tour.mark(panel, "plotpanel"), pl);
 
 		scale = new ScaleBar(act, map, k.dark);

@@ -113,7 +113,6 @@ final class SplitPage {
 	void show() {
 		root.removeAllViews();
 		LinearLayout col = k.col();
-		col.setPadding(0, 0, 0, k.px(HelpButton.ROOM)); // v2.353: the (?) button stands under the page's end
 		root.addView(col, Tour.pageLp());
 		LinearLayout hdr = k.row();
 		hdr.setPadding(k.px(6), k.px(4), k.px(10), k.px(4));
@@ -136,7 +135,7 @@ final class SplitPage {
 		ScrollView sv = new ScrollView(act);
 		col.addView(sv, new LinearLayout.LayoutParams(-1, 0, 1));
 		LinearLayout body = k.col();
-		body.setPadding(k.px(14), k.px(4), k.px(14), k.px(20));
+		body.setPadding(k.px(14), k.px(4), k.px(14), k.px(20 + HelpButton.ROOM)); // v3.032: the page runs to the edge, the (?) stands over the end of what scrolls
 		FrameLayout centre = new FrameLayout(act);
 		int w = Math.min(Tour.pageW(act), k.px(600));
 		centre.addView(body, new FrameLayout.LayoutParams(w, -2, Gravity.CENTER_HORIZONTAL));

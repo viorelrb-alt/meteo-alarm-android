@@ -1,5 +1,6 @@
-Trenutačna verzija: v.3.031 · 30.12.2026
+Trenutačna verzija: v.3.032 · 31.12.2026
 » Ukratko, što donosi ova verzija:
+»+ 3.032 @book Robotov telefon|Robotov prozor izgleda kao mali telefon, sa širokim gumbima koje je lako dodirnuti.
 »+ 3.031 @book Vodič za poljoprivrednika|Robot pita što želite učiniti.
 »+ 3.030.06 @help Vodič u prozorima|Dodirni (?) i dijelovi prozora redom se osvijetle, uz objašnjenja.
 »+ 3.030 @f3 Potpuniji dnevnik|Pri sjetvi i žetvi upišite više i zabilježite što vidite u polju (Fermier 3.0).
@@ -10,6 +11,7 @@ Trenutačna verzija: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Reljef parcele|Vidite gdje se može skupljati voda i kolik je nagib.
 »+ 3.027 @flag Ikona za mjesto|Kuću, posao ili vikendicu prepoznajete na prvi pogled.
 »+ 3.029 @info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
+»* 3.032 Poboljšanja sučelja
 »* 3.030.06 Poboljšanja sučelja
 »* 3.030.05 Ispravci i stabilniji rad
 »* 3.030.04 Ispravci i stabilniji rad
@@ -19,6 +21,7 @@ Trenutačna verzija: v.3.031 · 30.12.2026
 »* 3.029.01 Poboljšanja sučelja
 »* 3.029 Poboljšanja sučelja
 »* 3.028.02 Ispravci i stabilniji rad
+»@book Robotov telefon|Njegov prozor izgleda kao mali telefon. Kad se mjesto promijeni, robot onamo odleti i telefon se ponovno otvori. Povucite robota na drugu stranu da premjestite i telefon. Kad svoj telefon držite vodoravno, „Uredi parcelu“ ima dva stupca; dok je robotov telefon otvoren, stranica ostaje na drugoj polovici zaslona.
 »@book Vodič za poljoprivrednika|Na stranicama poljoprivrednika robot pita što želite učiniti, vodi vas do pravog prozora i nakon spremanja pita što još. Dodirnite ga da pitate što broj znači, odakle dolazi i kada je ažuriran. Držite i povucite za pomicanje. „Zaustavi vodič“ u njemu ili ⚙︎ › Vodič za poljoprivrednika isključuje ga i uključuje. Nikad sam ništa ne zapisuje: spremate samo vi.
 »@help Vodič u svakom prozoru|(?) u naslovu prozora pokreće obilazak: dijelovi se redom osvijetle i vidiš što koji radi. Kod velikog teksta riječi na gumbima se više ne lome.
 »@f3 Fermier 3.0 · potpuni dnevnik|Pri sjetvi možete dodati gustoću, redove i gnojivo; „Bilješka“ ima Opažanje za korove, bolesti, štetnike i biljke po m²; pri žetvi možete upisati vlagu i gubitke. Zob je na popisu usjeva.

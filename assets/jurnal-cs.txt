@@ -1,5 +1,6 @@
-Současná verze: v.3.031 · 30.12.2026
+Současná verze: v.3.032 · 31.12.2026
 » Stručně, co přináší tato verze:
+»+ 3.032 @book Telefon robota|Okno robota vypadá jako malý telefon se širokými tlačítky, na která se snadno klepe.
 »+ 3.031 @book Průvodce pro zemědělce|Robot se ptá, co chcete dělat.
 »+ 3.030.06 @help Návod v oknech|Klepni na (?) a části okna se postupně rozsvítí s vysvětlením.
 »+ 3.030 @f3 Úplnější deník|Při setí a sklizni zapíšete víc a poznamenáte, co vidíte na poli (Fermier 3.0).
@@ -10,6 +11,7 @@ Současná verze: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde se může držet voda a jaký je sklon.
 »+ 3.027 @flag Ikona místa|Domov, práci nebo chatu poznáte na první pohled.
 »+ 3.029 @info Novinky stručně|Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
+»* 3.032 Vylepšení rozhraní
 »* 3.030.06 Vylepšení rozhraní
 »* 3.030.05 Opravy a stabilnější chod
 »* 3.030.04 Opravy a stabilnější chod
@@ -19,6 +21,7 @@ Současná verze: v.3.031 · 30.12.2026
 »* 3.029.01 Vylepšení rozhraní
 »* 3.029 Vylepšení rozhraní
 »* 3.028.02 Opravy a stabilnější chod
+»@book Telefon robota|Jeho okno vypadá jako malý telefon. Když se jeho místo změní, robot tam doletí a telefon se znovu otevře. Přetažením robota na druhou stranu přesunete i telefon. Když držíte svůj telefon na šířku, „Upravit pozemek“ má dva sloupce; dokud je telefon robota otevřený, stránka zůstává na druhé polovině obrazovky.
 »@book Průvodce pro zemědělce|Na stránkách zemědělce se robot ptá, co chcete dělat, zavede vás do správného okna a po uložení se zeptá, co dál. Klepněte na něj a zeptejte se, co číslo znamená, odkud je a kdy se aktualizovalo. Podržte a táhněte pro přesun. „Zastavit průvodce“ v něm nebo ⚙︎ › Průvodce pro zemědělce ho vypne a zapne. Nikdy sám nic nezapisuje: ukládáte jen vy.
 »@help Návod v každém okně|(?) v názvu okna spustí prohlídku: části se postupně rozsvítí a vidíš, co každá dělá. Při velkém textu se slova na tlačítkách už nelámou.
 »@f3 Fermier 3.0 · úplný deník|Při setí můžete přidat hustotu, řádky a hnojivo; „Poznámka“ má Pozorování pro plevele, choroby, škůdce a rostliny na m²; při sklizni můžete zapsat vlhkost a ztráty. Oves je v seznamu plodin.

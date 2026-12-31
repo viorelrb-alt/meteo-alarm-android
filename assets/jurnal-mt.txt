@@ -1,5 +1,6 @@
-Verżjoni attwali: v.3.031 · 30.12.2026
+Verżjoni attwali: v.3.032 · 31.12.2026
 » Fil-qosor, x’iġib din il-verżjoni:
+»+ 3.032 @book It-telefon tar-robot|It-tieqa tar-robot tidher bħal telefon żgħir, b’buttuni wesgħin li jintmessu faċilment.
 »+ 3.031 @book Gwida għall-bidwi|Ir-robot jistaqsi x’tixtieq tagħmel.
 »+ 3.030.06 @help Tutorja fit-twieqi|Messu (?) u l-partijiet tat-tieqa jixegħlu waħda waħda, bi spjegazzjonijiet.
 »+ 3.030 @f3 Djarju aktar sħiħ|Ikteb aktar fiż-żrigħ u l-ħsad, u dak li tara fl-għalqa (Fermier 3.0).
@@ -10,6 +11,7 @@ Verżjoni attwali: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Ir-riljev tar-raba’|Ara fejn jista’ jinġabar l-ilma u kemm hu wieqaf.
 »+ 3.027 @flag Ikona għal post|Agħraf id-dar, ix-xogħol jew il-kabina f’daqqa t’għajn.
 »+ 3.029 @info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
+»* 3.032 Titjib fl-interfaċċja
 »* 3.030.06 Titjib fl-interfaċċja
 »* 3.030.05 Tiswijiet u tħaddim aktar stabbli
 »* 3.030.04 Tiswijiet u tħaddim aktar stabbli
@@ -19,6 +21,7 @@ Verżjoni attwali: v.3.031 · 30.12.2026
 »* 3.029.01 Titjib fl-interfaċċja
 »* 3.029 Titjib fl-interfaċċja
 »* 3.028.02 Tiswijiet u tħaddim aktar stabbli
+»@book It-telefon tar-robot|It-tieqa tiegħu tidher bħal telefon żgħir. Meta postha jinbidel, ir-robot itir hemm u t-telefon jerġa’ jinfetaħ. Kaxkar ir-robot lejn in-naħa l-oħra biex tmexxi t-telefon ukoll. Bit-telefon tiegħek imqiegħed fuq ġenbu, “Editja l-għalqa” għandha żewġ kolonni; sakemm it-telefon tar-robot ikun miftuħ, il-paġna tibqa’ fuq in-nofs l-ieħor tal-iskrin.
 »@book Gwida għall-bidwi|Fil-paġni tal-bidwi robot jistaqsi x’tixtieq tagħmel, jeħodok lejn it-tieqa t-tajba u wara s-sejvjar jistaqsi x’aktar. Messu biex tistaqsi xi jfisser numru, minn fejn ġej u meta ġie aġġornat. Żomm u kaxkar biex tmexxih. “Waqqaf il-gwida” fih jew ⚙︎ › Gwida għall-bidwi jitfih u jixgħelu. Qatt ma jikteb xejn waħdu: int biss issejvja.
 »@help Tutorja f’kull tieqa|Il-(?) fit-titlu ta’ tieqa jibda ġirja: il-partijiet jixegħlu waħda waħda u tara x’tagħmel kull waħda. Bit-test kbir il-kliem fuq il-buttuni ma jinkisirx aktar.
 »@f3 Fermier 3.0 · id-djarju sħiħ|Fiż-żrigħ tista’ żżid id-densità, il-filati u l-fertilizzant; “Nota” għandha Osservazzjoni għal ħaxix ħażin, mard, organiżmi ta’ ħsara u pjanti f’kull m²; fil-ħsad tista’ tikteb l-umdità u t-telf. Il-ħafur jinsab fil-lista tal-uċuħ.

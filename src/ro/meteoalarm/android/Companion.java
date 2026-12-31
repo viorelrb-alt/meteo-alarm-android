@@ -66,8 +66,8 @@ final class Companion {
 
 		boolean keys();
 
-		/** v3.031 (landscape phone): the open panel is a band at the bottom; the page makes room for it (0 = none). */
-		void room(int bottomPx);
+		/** v3.032 (a phone sideways): the page takes the width Tour gives it now, beside the robot's phone or the whole screen; TYPING: a field has just been touched. */
+		void side(boolean typing);
 
 		/** v3.031: the card and the ring of a running tutorial, in window pixels (the robot keeps off them). */
 		java.util.List<RectF> zones();
@@ -102,7 +102,6 @@ final class Companion {
 	private LinearLayout foot;
 	private boolean footUsed;
 	private LinearLayout into;
-	private int snapLine, snapNext;
 	private final TextView title;
 	private final LinearLayout body;
 	private final ScrollView scroll;
@@ -110,8 +109,13 @@ final class Companion {
 	/** The farmer has opened a window by the companion's way: after "Salvează" it asks what else. */
 	boolean waiting;
 	private LinearLayout headRow;
-	private TextView minBtn;
-	private boolean merged;
+	/** The robot's phone (v3.032): its place and size, the shrinking of its text where a small screen leaves no room, and the place it was measured for. */
+	private int phX, phY, phW, phH;
+	private float fit = 1f;
+	private boolean flying, flyHome;
+	private android.animation.ValueAnimator flight;
+	/** The colours of the robot's phone (orange, Viorel 31.12). */
+	private final int pBody, pHead, pHeadInk, pEdge, pInk, pFill, pFillInk, pPlain, pBezel, pDim;
 	private final int card, ink, dim, accent, line;
 	private float fx, fy;
 	/** A tutorial is shown: the robot keeps off its card and ring; touched there it goes away until the next tutorial. */
@@ -135,6 +139,9 @@ final class Companion {
 
 	/** The activity goes away: its robot stops watching the tutorials. */
 	void release() {
+		if (!guest) Tour.robotBack();
+		land();
+		layer.removeCallbacks(settleRun);
 		Tour.watchers.remove(myWatch);
 		BY.remove(ctx);
 		layer.removeCallbacks(bubbleOff);
@@ -226,7 +233,7 @@ final class Companion {
 				return false;
 			}
 
-			public void room(int bottomPx) {
+			public void side(boolean typing) {
 			}
 
 			public List<RectF> zones() {
@@ -261,6 +268,16 @@ final class Companion {
 		dim = ro.meteoalarm.android.core.Theme.dim(dark);
 		accent = ro.meteoalarm.android.core.Theme.accent(dark);
 		line = ro.meteoalarm.android.core.Theme.line(dark);
+		pBody = dark ? 0xFF2B1A0C : 0xFFFFF4E5;
+		pHead = dark ? 0xFFB05600 : 0xFFF28C28;
+		pHeadInk = dark ? 0xFFFFF0DC : 0xFF3C1E00;
+		pEdge = dark ? 0xFFFF9A2E : 0xFFE8710A;
+		pInk = dark ? 0xFFFFE9CF : 0xFF3A2A14;
+		pFill = dark ? 0xFFFF9A2E : 0xFFE8710A;
+		pFillInk = dark ? 0xFF1F1206 : 0xFFFFFFFF;
+		pPlain = dark ? 0xFF3B2410 : 0xFFFFFFFF;
+		pBezel = dark ? 0xFF463E38 : 0xFF1E1E22;
+		pDim = dark ? 0xFFD2AA78 : 0xFF785A32;
 		SharedPreferences sp = Fetcher.prefs(ctx);
 		fx = sp.getFloat("cmpX", 1f); // the right edge, everywhere, until the farmer moves it
 		fy = sp.getFloat("cmpY", 0.72f);
@@ -301,15 +318,14 @@ final class Companion {
 		Tour.watchers.add(myWatch);
 		layer.setClipChildren(false);
 		panel = new LinearLayout(ctx) {
-			// the head and the foot (Got it, Stop the guide) keep their place; only the text between them scrolls
+			// the head and the foot (Got it, Stop the guide) keep their place; only the text or the options between them scroll
 			@Override
 			protected void onMeasure(int wm, int hm) {
 				int w = MeasureSpec.getSize(wm), hMode = MeasureSpec.getMode(hm), hSize = MeasureSpec.getSize(hm);
 				int inner = MeasureSpec.makeMeasureSpec(Math.max(0, w - getPaddingLeft() - getPaddingRight()), MeasureSpec.EXACTLY);
 				int unspec = MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED);
-				View hd = getChildAt(0);
-				if (hd.getVisibility() != View.GONE) hd.measure(inner, unspec);
-				int used = getPaddingTop() + getPaddingBottom() + (hd.getVisibility() == View.GONE ? 0 : hd.getMeasuredHeight());
+				headRow.measure(inner, unspec);
+				int used = getPaddingTop() + getPaddingBottom() + headRow.getMeasuredHeight();
 				if (foot.getVisibility() != View.GONE) {
 					foot.measure(inner, unspec);
 					used += foot.getMeasuredHeight();
@@ -318,65 +334,81 @@ final class Companion {
 				scroll.measure(inner, MeasureSpec.makeMeasureSpec(room, MeasureSpec.AT_MOST));
 				// the text that does not fit scrolls, but the window shows whole lines (never half a line at the edge)
 				View inside = scroll.getChildAt(0);
-				if (snapLine > 0 && inside != null && inside.getMeasuredHeight() > scroll.getMeasuredHeight()) {
-					int lead = px(4), vh = scroll.getMeasuredHeight();
-					int lines = Math.max(1, (vh - lead) / snapLine);
-					int wh = lead + lines * snapLine;
-					// the window ends where a whole line ends (the text's own line bottom, which counts the line spacing)
-					View lastText = body.getChildAt(body.getChildCount() - 1);
-					if (lastText instanceof TextView && ((TextView) lastText).getLayout() != null && lines <= ((TextView) lastText).getLineCount())
-						wh = Math.max(wh, ((LinearLayout.LayoutParams) lastText.getLayoutParams()).topMargin + ((TextView) lastText).getLayout().getLineBottom(lines - 1));
-					scroll.measure(inner, MeasureSpec.makeMeasureSpec(wh, MeasureSpec.EXACTLY));
-				}
-				// v3.031: a list of options ends at a whole option (never one cut at the edge)
-				if (rows && inside != null && inside.getMeasuredHeight() > scroll.getMeasuredHeight()) {
-					int vh = scroll.getMeasuredHeight(), k = 1;
-					for (int i = 1; i <= body.getChildCount(); i++) if (rowsHeight(i) <= vh) k = i;
-					scroll.measure(inner, MeasureSpec.makeMeasureSpec(rowsHeight(k), MeasureSpec.EXACTLY));
+				if (inside != null && inside.getMeasuredHeight() > scroll.getMeasuredHeight()) {
+					int vh = scroll.getMeasuredHeight();
+					if (rows) {
+						int k = 1;
+						for (int i = 1; i <= body.getChildCount(); i++) if (rowsHeight(i) <= vh) k = i;
+						vh = Math.min(vh, rowsHeight(k));
+					} else vh = Math.min(vh, wholeLines(vh));
+					scroll.measure(inner, MeasureSpec.makeMeasureSpec(vh, MeasureSpec.EXACTLY));
 				}
 				int total = used + scroll.getMeasuredHeight();
 				setMeasuredDimension(w, hMode == MeasureSpec.EXACTLY ? hSize : hMode == MeasureSpec.AT_MOST ? Math.min(total, hSize) : total);
 			}
+
+			@Override
+			protected void onLayout(boolean ch, int l, int t, int r, int b) {
+				int x = getPaddingLeft(), y = getPaddingTop();
+				headRow.layout(x, y, x + headRow.getMeasuredWidth(), y + headRow.getMeasuredHeight());
+				y += headRow.getMeasuredHeight();
+				scroll.layout(x, y, x + scroll.getMeasuredWidth(), y + scroll.getMeasuredHeight());
+				int e = b - t - getPaddingBottom();
+				if (foot.getVisibility() != View.GONE) foot.layout(x, e - foot.getMeasuredHeight(), x + foot.getMeasuredWidth(), e);
+			}
 		};
 		panel.setOrientation(LinearLayout.VERTICAL);
-		GradientDrawable bg = new GradientDrawable();
-		bg.setColor(card);
-		bg.setCornerRadius(px(16));
-		bg.setStroke(Math.max(1, px(1)), line);
-		panel.setBackground(bg);
-		panel.setPadding(px(14), px(10), px(14), px(12));
-		panel.setClipToPadding(false); // the foot's buttons are never cut at the inner edge
+		panel.setBackground(new PhoneBg());
+		panel.setPadding(px(BEZEL), px(BEZEL), px(BEZEL), px(BEZEL + 9));
+		panel.setClickable(true); // a touch between its buttons does not reach the page under it
 		panel.setElevation(px(8));
 		LinearLayout head = headRow = new LinearLayout(ctx);
 		head.setOrientation(LinearLayout.HORIZONTAL);
 		head.setGravity(Gravity.CENTER_VERTICAL);
-		title = text("", 15, ink, true);
+		head.setPadding(px(9), px(6), 0, 0);
+		title = ptext("", 15, pHeadInk, true);
 		head.addView(title, new LinearLayout.LayoutParams(0, -2, 1f));
-		TextView min = minBtn = button("–", false);
+		View min = new View(ctx) {
+			@Override
+			protected void onDraw(Canvas c) {
+				Paint q = new Paint(Paint.ANTI_ALIAS_FLAG);
+				q.setColor(pHeadInk);
+				q.setStyle(Paint.Style.STROKE);
+				q.setStrokeWidth(px(1.5f));
+				float cx = getWidth() / 2f, cy = getHeight() / 2f, h = px(10);
+				c.drawRoundRect(new RectF(cx - h, cy - h, cx + h, cy + h), px(5), px(5), q);
+				q.setStrokeWidth(px(2));
+				c.drawLine(cx - px(5), cy, cx + px(5), cy, q);
+			}
+		};
 		min.setContentDescription(Tr.t("Minimize", "Micșorează"));
 		min.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				close();
 			}
 		});
-		head.addView(min, new LinearLayout.LayoutParams(-2, px(48)));
+		head.addView(min, new LinearLayout.LayoutParams(px(44), px(42)));
 		panel.addView(head);
 		body = new LinearLayout(ctx);
 		body.setOrientation(LinearLayout.VERTICAL);
+		body.setPadding(px(7), px(3), px(7), 0);
 		scroll = new ScrollView(ctx);
 		scroll.addView(body);
 		panel.addView(scroll, new LinearLayout.LayoutParams(-1, -2));
 		foot = new LinearLayout(ctx);
 		foot.setOrientation(LinearLayout.VERTICAL);
+		foot.setPadding(px(7), 0, px(7), 0);
 		foot.setVisibility(View.GONE);
 		panel.addView(foot, new LinearLayout.LayoutParams(-1, -2));
 		panel.setVisibility(View.GONE);
 		book = new Book(ctx);
+		book.setElevation(px(9)); // over the edge of its phone
+		book.setOutlineProvider(null);
 		bubble = text("", 15, ink, false); // not smaller than the tutorial card (14.5)
 		bubble.setLineSpacing(0, 1.1f);
 		bubbleBg = new BubbleBg(card, line, ink);
 		bubble.setBackground(bubbleBg);
-		bubble.setElevation(px(8));
+		bubble.setElevation(px(10));
 		bubble.setClickable(false); // touches go through it
 		bubble.setFocusable(false);
 		bubble.setVisibility(View.GONE);
@@ -412,22 +444,95 @@ final class Companion {
 		return t;
 	}
 
-	/** A button as wide as its text (touch height 48 dp). */
+	/** The part of its size the text of the robot's phone has: 70%, like a small phone's, but never under 11 sp on a button (Viorel 31.12). */
+	private float small() {
+		return Math.max(0.7f, MIN_SP / (BTN_SP * scale()));
+	}
+
+	/** The smallest further shrinking that still leaves 11 sp on the buttons. */
+	private float leastFit() {
+		return Math.min(1f, MIN_SP / (BTN_SP * scale() * small()));
+	}
+
+	private static final float MIN_SP = 11f, BTN_SP = 14f, BEZEL = 3;
+
+	/** A text of the robot's phone; its size follows the phone's scale (resize). */
+	private TextView ptext(String s, float sp, int color, boolean bold) {
+		TextView t = text(s, sp, color, bold);
+		t.setTag(Float.valueOf(sp));
+		t.setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, sp * TextSize.get(ctx) * small() * fit);
+		return t;
+	}
+
+	private void resize(View v) {
+		if (v instanceof TextView && v.getTag() instanceof Float) ((TextView) v).setTextSize(android.util.TypedValue.COMPLEX_UNIT_SP, (Float) v.getTag() * TextSize.get(ctx) * small() * fit);
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) resize(((ViewGroup) v).getChildAt(i));
+	}
+
+	/** A button of the robot's phone: as wide as the phone, drawn 34 dp high, touched on 48 dp. */
 	private TextView button(String s, boolean primary) {
-		TextView t = text(s, 14, primary ? (dark ? 0xFF10161C : 0xFFFFFFFF) : ink, true);
+		TextView t = ptext(s, BTN_SP, primary ? pFillInk : pInk, true);
 		t.setGravity(Gravity.CENTER);
 		t.setMinHeight(px(48));
-		t.setPadding(px(12), px(6), px(12), px(6));
 		GradientDrawable g = new GradientDrawable();
-		g.setCornerRadius(px(12));
-		if (primary) g.setColor(accent);
-		else {
-			g.setColor(card);
-			g.setStroke(Math.max(1, px(1)), line);
-		}
-		t.setBackground(g);
+		g.setCornerRadius(px(8));
+		g.setColor(primary ? pFill : pPlain);
+		g.setStroke(px(1.5f), pEdge);
+		t.setBackground(new android.graphics.drawable.InsetDrawable(g, 0, px(7), 0, px(7)));
+		t.setPadding(px(8), px(10), px(8), px(10));
 		t.setClickable(true);
 		return t;
+	}
+
+	/** The robot's phone: a dark rim with an orange line, an orange bar on top with the camera, the page, and the line at the bottom. */
+	private final class PhoneBg extends android.graphics.drawable.Drawable {
+		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+
+		@Override
+		public void draw(Canvas c) {
+			RectF b = new RectF(getBounds());
+			float r = px(21), z = px(BEZEL), w = px(1.6f);
+			p.setStyle(Paint.Style.FILL);
+			p.setColor(pEdge);
+			c.drawRoundRect(b, r, r, p);
+			b.inset(w, w);
+			p.setColor(pBezel);
+			c.drawRoundRect(b, r - w, r - w, p);
+			b.set(getBounds());
+			b.inset(z, z);
+			float q = r - z;
+			p.setColor(pBody);
+			c.drawRoundRect(b, q, q, p);
+			// the bar: round on top, straight at the bottom
+			float hb = getBounds().top + headRow.getBottom();
+			android.graphics.Path bar = new android.graphics.Path();
+			bar.addRoundRect(new RectF(b.left, b.top, b.right, hb), new float[] { q, q, q, q, 0, 0, 0, 0 }, android.graphics.Path.Direction.CW);
+			p.setColor(pHead);
+			c.drawPath(bar, p);
+			float cx = b.centerX();
+			p.setColor(pBezel);
+			c.drawRoundRect(new RectF(cx - px(12), b.top + px(2), cx + px(12), b.top + px(6)), px(2), px(2), p);
+			p.setColor(pDim);
+			c.drawRoundRect(new RectF(cx - px(17), b.bottom - px(5), cx + px(17), b.bottom - px(3)), px(1), px(1), p);
+		}
+
+		@Override
+		public void getOutline(android.graphics.Outline o) {
+			o.setRoundRect(getBounds(), px(21));
+		}
+
+		@Override
+		public void setAlpha(int a) {
+		}
+
+		@Override
+		public void setColorFilter(android.graphics.ColorFilter f) {
+		}
+
+		@Override
+		public int getOpacity() {
+			return android.graphics.PixelFormat.TRANSLUCENT;
+		}
 	}
 
 	// --- the book and the layer ------------------------------------------------------------------
@@ -549,6 +654,7 @@ final class Companion {
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
 				animate().cancel();
+				if (flying) land();
 				down = true;
 				moved = false;
 				downX = e.getRawX();
@@ -563,15 +669,18 @@ final class Companion {
 				float slop = px(8);
 				if (!moved && Math.abs(e.getRawX() - downX) < slop && Math.abs(e.getRawY() - downY) < slop) return true;
 				moved = true;
+				if (open) panel.setVisibility(View.INVISIBLE); // the phone waits until the robot stands
 				setX(layer.clampX(e.getRawX() + dx));
 				setY(layer.clampY(e.getRawY() + dy));
-				if (open) layer.requestLayout();
 				return true;
 			case MotionEvent.ACTION_UP:
 				down = false;
 				if (moved) {
-					book.snap();
-					save();
+					if (open) dropped();
+					else {
+						book.snap();
+						save();
+					}
 				} else if (open) close();
 				else if (tourOn()) {
 					// in a tutorial the robot says goodbye and gets out of the way; it is back with the next tutorial
@@ -586,8 +695,11 @@ final class Companion {
 			case MotionEvent.ACTION_CANCEL:
 				down = false;
 				if (moved) {
-					book.snap();
-					save();
+					if (open) dropped();
+					else {
+						book.snap();
+						save();
+					}
 				}
 				return true;
 			}
@@ -652,34 +764,12 @@ final class Companion {
 			int w = MeasureSpec.getSize(wm), h = MeasureSpec.getSize(hm);
 			setMeasuredDimension(w, h);
 			book.measure(MeasureSpec.makeMeasureSpec(bookPx(), MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(bookPx(), MeasureSpec.EXACTLY));
-			if (panel.getVisibility() != View.VISIBLE) return;
-			boolean land = w > h;
-			// from the size asked, not from the laid out one: the first question comes before the first layout
-			int availW = w - getPaddingLeft() - getPaddingRight() - 2 * px(MARGIN_DP), availH = h - getPaddingTop() - getPaddingBottom() - 2 * px(MARGIN_DP);
-			if (band(w, h)) {
-				// v3.031: a band at the bottom, left of the (?) button; the text beyond the cap scrolls, in whole lines
-				int bw = Math.max(px(160), availW - px(HelpButton.SIZE + 14 + 37)), cap = Math.round(h * (scale() >= 1.8f ? 0.38f : 0.42f));
-				panel.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(0, MeasureSpec.UNSPECIFIED));
-				// never lower than the head, the foot and two whole lines of text (the text scrolls between them)
-				int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + headH() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
-				int minH = Math.min(panel.getMeasuredHeight(), fixedH + (snapLine > 0 ? px(4) + (scale() >= 1.4f ? 1 : 2) * snapLine + px(4) : px(60)));
-				int cah = Math.max(cap, minH);
-				for (int k = 0; k < 3; k++) {
-					panel.measure(MeasureSpec.makeMeasureSpec(bw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(cah, MeasureSpec.AT_MOST));
-					int need = panel.getPaddingTop() + panel.getPaddingBottom() + headH() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0) + scroll.getMeasuredHeight();
-					if (need <= panel.getMeasuredHeight()) break;
-					cah = need; // the window of whole lines needs a little more than asked: never cut the foot
-				}
-				return;
-			}
-			int pw = land ? Math.min(availW, Math.min(px(360), Math.round(availW * 0.5f))) : Math.min(availW, px(420));
-			int ph = Math.round(availH * (land ? 0.92f : (big() ? 0.5f : 0.6f)));
-			panel.measure(MeasureSpec.makeMeasureSpec(pw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(ph, MeasureSpec.AT_MOST));
+			if (panel.getVisibility() != View.GONE && phW > 0) panel.measure(MeasureSpec.makeMeasureSpec(phW, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(phH, MeasureSpec.EXACTLY));
 		}
 
 		private int lastW, lastH;
 
-		/** A phone held sideways (a low screen): the open panel is a band at the bottom and the book hides while it is open. */
+		/** A phone held sideways (a low screen): the robot's phone takes one half of it, the page the other. */
 		boolean band(int w, int h) {
 			return w > h && h < px(500);
 		}
@@ -693,10 +783,11 @@ final class Companion {
 
 		private void layoutMain(boolean ch, int l, int t, int r, int b) {
 			int w = r - l, h = b - t, bp = bookPx();
-			boolean turned = (w != lastW || h != lastH) && lastW != 0;
+			boolean turned = (Math.abs(w - lastW) > px(4) || Math.abs(h - lastH) > px(4)) && lastW != 0;
 			boolean unplaced = book.getX() == 0 && book.getY() == 0;
-			float bx = unplaced || turned ? sideX(fx >= 0.5f) : clampX(book.getX());
-			float by = clampY(unplaced || turned ? top() + fy * Math.max(0, h - top() - px(MARGIN_DP) - bp) : book.getY());
+			boolean own = open || flying || flyHome; // beside its phone or on its way: not on an edge
+			float bx = unplaced || turned ? sideX(fx >= 0.5f) : own ? book.getX() : clampX(book.getX());
+			float by = unplaced || turned || !own ? clampY(unplaced || turned ? top() + fy * Math.max(0, h - top() - px(MARGIN_DP) - bp) : book.getY()) : book.getY();
 			// held sideways and not moved by the farmer: the book starts in the gap of the window's top row
 			if ((unplaced || turned) && band(w, h) && !Fetcher.prefs(ctx).getBoolean("cmpMoved", false)) {
 				float[] hm = home();
@@ -710,72 +801,309 @@ final class Companion {
 			book.layout(0, 0, bp, bp);
 			book.setX(bx);
 			book.setY(by);
-			if (turned || unplaced) dodgeSoon();
-			boolean bandOpen = band(w, h) && panel.getVisibility() == View.VISIBLE;
-			bandHead(bandOpen && foot.getVisibility() != View.GONE);
+			if (turned && open) {
+				// the screen has been turned with the phone open: the page and the phone take their new places
+				panel.setVisibility(View.INVISIBLE);
+				phW = 0;
+				post(new Runnable() {
+					public void run() {
+						if (!open) return;
+						makeSide();
+						relight();
+						settleSoon(400);
+					}
+				});
+			} else if (turned || unplaced) dodgeSoon();
 			applyBook();
-			if (panel.getVisibility() != View.VISIBLE) {
-				applyRoom(0);
-				return;
-			}
-			int pw = panel.getMeasuredWidth(), ph = panel.getMeasuredHeight();
-			boolean land = w > h;
-			if (band(w, h)) {
-				int bl = left(), bb = bottom(), bt = bb - ph;
-				panel.layout(bl, bt, bl + pw, bb);
-				applyRoom(h - bt + px(4));
-				return;
-			}
-			applyRoom(0);
-			// the place where the panel covers least of what the farmer touches or reads (the Save button, the fields, the part the
-			// hint speaks of, the labels), near the book; always inside the screen. When no place of the full size touches none of the
-			// buttons, fields and named parts, the panel is made narrower and lower (its text scrolls) until one does.
-			List<Obs> obs = obstacles();
-			buttonObs(layer.getParent() instanceof ViewGroup ? (ViewGroup) layer.getParent() : null, obs); // (?) and the robot's button stay free to touch
-			int gap = px(6), step = px(12);
-			int natW = pw, natH = ph;
-			int bestX = left(), bestY = top(), bestW = natW, bestH = natH;
-			double best = Double.MAX_VALUE;
-			float[] wf = { 1f };
-			float[] hf = { 1f, 0.8f, 0.65f, 0.5f, 0.4f };
-			// never lower than the head, the foot and two whole lines of text (the text scrolls between them)
-			int fixedH = panel.getPaddingTop() + panel.getPaddingBottom() + headH() + (foot.getVisibility() != View.GONE ? foot.getMeasuredHeight() : 0);
-			int minH = Math.min(natH, fixedH + (snapLine > 0 ? px(4) + 2 * snapLine : rows ? rowsHeight(Math.min(3, body.getChildCount())) : px(80)));
-			for (float fw : wf) {
-				for (float fh : hf) {
-					int cw = Math.round(natW * fw), chh = Math.max(minH, Math.round(natH * fh));
-					panel.measure(MeasureSpec.makeMeasureSpec(cw, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(chh, MeasureSpec.AT_MOST));
-					int tw = panel.getMeasuredWidth(), th = panel.getMeasuredHeight();
-					int x0 = left(), x1 = Math.max(left(), right() - tw), y0 = top(), y1 = Math.max(top(), bottom() - th);
-					// less room = a small cost, so the biggest panel that touches nothing wins
-					double lessRoom = ((natW * (double) natH) - tw * (double) th) / (dp * dp) * 0.5;
-					for (int y = y0; ; y += step) {
-						int cy = Math.min(y, y1);
-						for (int x = x0; ; x += step) {
-							int cx = Math.min(x, x1);
-							double sc = score(obs, cx - gap, cy - gap, cx + tw + gap, cy + th + gap);
-							for (Obs o : obs) if (o.w >= 300 && overlap(cx, cy, cx + tw, cy + th, o.l, o.t, o.r, o.b) > 0) sc += o.w >= 600 ? 1000000.0 : 100000.0; // the part the hint names and Save weigh most
-							// the book itself: a little, so the panel does not sit on it
-							sc += overlap(Math.round(bx), Math.round(by), Math.round(bx) + bp, Math.round(by) + bp, cx, cy, cx + tw, cy + th) * 20.0 / (dp * dp); // less than touching one button: the book moves away afterwards
-							sc += lessRoom;
-							// near the book
-							sc += Math.hypot(cx + tw / 2.0 - (bx + bp / 2.0), cy + th / 2.0 - (by + bp / 2.0)) / dp * 0.05;
-							if (sc < best) {
-								best = sc;
-								bestX = cx;
-								bestY = cy;
-								bestW = tw;
-								bestH = th;
-							}
-							if (cx >= x1) break;
-						}
-						if (cy >= y1) break;
+			if (panel.getVisibility() != View.GONE && phW > 0) panel.layout(phX, phY, phX + phW, phY + phH);
+		}
+	}
+
+	// --- the robot's phone (v3.032, Viorel 31.12) -------------------------------------------------------
+
+	/** A place of the phone and of the robot beside it (the robot's view, with its shadow). */
+	private static final class Spot {
+		int x, y, w, h, rx, ry;
+		/** What it covers of the lit parts and of Save (dp², weighted), and in all. */
+		double heavy, cost;
+	}
+
+	private final Runnable settleRun = new Runnable() {
+		public void run() {
+			settle();
+		}
+	};
+
+	private void settleSoon(long ms) {
+		layer.removeCallbacks(settleRun);
+		layer.postDelayed(settleRun, ms);
+	}
+
+	private static boolean still(Context c) {
+		return System.getProperty("companion.nowave") != null || android.provider.Settings.Global.getFloat(c.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f;
+	}
+
+	/** The height of the phone when K rows of text or K options show (its texts measured at width W). */
+	private int heightFor(int w, int k) {
+		panel.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+		int fixed = panel.getMeasuredHeight() - scroll.getMeasuredHeight();
+		return fixed + (rows ? rowsHeight(Math.min(k, body.getChildCount())) : wholeHeight(k));
+	}
+
+	private int wholeHeight(int k) {
+		View v = body.getChildAt(0);
+		int lh = v instanceof TextView ? ((TextView) v).getLineHeight() : px(16);
+		return body.getPaddingTop() + px(6) + k * lh;
+	}
+
+	/** Of VH pixels, those that show whole lines of the text. */
+	private int wholeLines(int vh) {
+		int best = 0;
+		for (int i = 0; i < body.getChildCount(); i++) {
+			View v = body.getChildAt(i);
+			if (!(v instanceof TextView) || ((TextView) v).getLayout() == null) continue;
+			android.text.Layout l = ((TextView) v).getLayout();
+			int top = v.getTop() > 0 ? v.getTop() : body.getPaddingTop() + ((LinearLayout.LayoutParams) v.getLayoutParams()).topMargin;
+			for (int k = 0; k < l.getLineCount(); k++) if (top + v.getPaddingTop() + l.getLineBottom(k) <= vh) best = Math.max(best, top + v.getPaddingTop() + l.getLineBottom(k));
+		}
+		return best > 0 ? best : vh;
+	}
+
+	private boolean oneLineButtons(View v) {
+		if (v instanceof TextView && v.hasOnClickListeners()) return ((TextView) v).getLineCount() <= 1;
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) if (!oneLineButtons(((ViewGroup) v).getChildAt(i))) return false;
+		return true;
+	}
+
+	/** The best place at the present size of the text. */
+	private Spot spot() {
+		int W = layer.getWidth(), H = layer.getHeight(), bp = layer.bookPx(), pd = px(PAD_DP);
+		Spot s = new Spot();
+		if (layer.band(W, H)) {
+			int[] at = new int[2];
+			layer.getLocationInWindow(at);
+			int hb = Tour.headBottom(ctx) - at[1];
+			boolean right = fx >= 0.5f;
+			s.w = sideWidth(W - layer.getPaddingLeft() - layer.getPaddingRight());
+			s.y = Math.max(layer.getPaddingTop() + px(6), hb + px(4));
+			s.h = H - layer.getPaddingBottom() - px(8) - s.y;
+			s.x = right ? W - layer.getPaddingRight() - px(8) - s.w : layer.getPaddingLeft() + px(8);
+			s.rx = right ? s.x - bp : s.x + s.w;
+			s.ry = s.y + (s.h - bp) / 2;
+			s.heavy = heightFor(s.w, rows ? 3 : 4) > s.h ? 1 : 0;
+			return s;
+		}
+		boolean big = Math.min(W, H) >= px(600);
+		int w = px(big ? 280 : W < px(350) ? 170 : 204), draw = bp - 2 * pd, m = px(8);
+		int need = heightFor(w, rows ? 4 : 4), most = Math.round(H * 0.62f);
+		// as tall as a phone; lower only where that leaves more of the page free
+		int[] hs = { Math.min(Math.max(need, Math.round(w * 1.7f)), most), Math.min(need, most) };
+		List<Obs> obs = obstacles();
+		buttonObs(layer.getParent() instanceof ViewGroup ? (ViewGroup) layer.getParent() : null, obs);
+		int top = layer.getPaddingTop() + m, end = H - layer.getPaddingBottom() - m;
+		int over = Math.round(draw * 0.78f); // what of the robot stands out of the phone
+		Spot best = null;
+		for (int h : hs) for (int side = 0; side < 2; side++) for (int under = 0; under < 2; under++) {
+			boolean right = side == 1;
+			int x = right ? W - layer.getPaddingRight() - m - w : layer.getPaddingLeft() + m;
+			int y0 = top + (under == 0 ? over : 0), y1 = end - h - (under == 1 ? over : 0);
+			if (y1 < y0) continue;
+			for (int y = y1; ; y -= px(8)) {
+				int cy = Math.max(y, y0);
+				Spot c = new Spot();
+				c.x = x;
+				c.y = cy;
+				c.w = w;
+				c.h = h;
+				int dx = right ? x + w - draw - px(4) : x + px(4), dy = under == 0 ? cy - over : cy + h - (draw - over);
+				c.rx = dx - pd;
+				c.ry = dy - pd;
+				for (Obs o : obs) {
+					double a = overlap(x, cy, x + w, cy + h, o.l, o.t, o.r, o.b) + overlap(dx, dy, dx + draw, dy + draw, o.l, o.t, o.r, o.b);
+					if (a <= 0) continue;
+					a = a * o.w / (dp * dp);
+					c.cost += a;
+					if (o.w >= 600) {
+						c.cost += 1e7 + a * 100;
+						c.heavy += a;
 					}
 				}
+				c.cost += (y1 - cy) / dp * 300 + (right == (fx >= 0.5f) ? 0 : dragged ? 1e12 : 60000) + under * 20000 + (hs[0] - h) / dp * 1500;
+				if (panel.getVisibility() == View.VISIBLE && Math.abs(c.x - phX) < 2 && Math.abs(c.y - phY) < 2) c.cost -= 80000; // it stays where it is unless another place is clearly better
+				if (best == null || c.cost < best.cost) best = c;
+				if (cy <= y0) break;
 			}
-			panel.measure(MeasureSpec.makeMeasureSpec(bestW, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(bestH, MeasureSpec.EXACTLY));
-			panel.layout(bestX, bestY, bestX + bestW, bestY + bestH);
 		}
+		return best != null ? best : s;
+	}
+
+	/** The phone's width on a phone held sideways, of the W pixels it has. */
+	private int sideWidth(int w) {
+		return Math.max(px(200), Math.min(Math.min(px(390), Math.round(w * 0.486f)), w - px(376)));
+	}
+
+	/**
+	 * The phone takes its place: the window is away while the robot flies there, and shows again only when the robot has arrived (Viorel 31.12).
+	 * On a small screen with a large text the text shrinks, never under 11 sp, until the words of the buttons are whole and the lit part is free.
+	 */
+	private void settle() {
+		if (!open || !visible() || layer.getWidth() == 0 || (book.down && book.moved)) return;
+		if (Tour.robotSide() != layer.band(layer.getWidth(), layer.getHeight()) && !guest) {
+			makeSide();
+			settleSoon(260); // once the page has been laid out on its half
+			return;
+		}
+		fit = 1f;
+		resize(panel);
+		Spot s = spot();
+		float least = leastFit();
+		while ((s.heavy > 0 || !oneLineButtons(panel)) && fit > least + 0.001f) {
+			fit = Math.max(least, fit - 0.04f);
+			resize(panel);
+			s = spot();
+		}
+		if (s.w <= 0) return;
+		boolean shown = panel.getVisibility() == View.VISIBLE;
+		boolean same = Math.abs(book.getX() - s.rx) < px(3) && Math.abs(book.getY() - s.ry) < px(3);
+		phX = s.x;
+		phY = s.y;
+		phW = s.w;
+		phH = s.h;
+		panel.forceLayout();
+		if (!same) panel.setVisibility(View.INVISIBLE);
+		layer.requestLayout();
+		final boolean says = !shown || !same;
+		fly(s.rx, s.ry, new Runnable() {
+			public void run() {
+				if (!open) return;
+				panel.setVisibility(View.VISIBLE);
+				layer.requestLayout();
+				if (says) panel.announceForAccessibility(title.getText());
+			}
+		});
+	}
+
+	/** The robot flies to X, Y in a low arch, leaning a little; at once when the phone has animations off. */
+	private void fly(final float x, final float y, final Runnable then) {
+		if (flight != null) flight.cancel();
+		final float x0 = book.getX(), y0 = book.getY();
+		double far = Math.hypot(x - x0, y - y0);
+		if (far < px(3) || still(ctx) || !visible()) {
+			book.setX(x);
+			book.setY(y);
+			flyHome = false;
+			if (then != null) then.run();
+			return;
+		}
+		flying = true;
+		final float arch = (float) Math.min(px(48), far * 0.18), lean = x > x0 ? 9 : -9;
+		flight = android.animation.ValueAnimator.ofFloat(0f, 1f);
+		flight.setDuration(Math.round(Math.min(700, 300 + far / dp)));
+		flight.setInterpolator(new android.view.animation.AccelerateDecelerateInterpolator());
+		flight.addUpdateListener(new android.animation.ValueAnimator.AnimatorUpdateListener() {
+			public void onAnimationUpdate(android.animation.ValueAnimator v) {
+				float t = (Float) v.getAnimatedValue(), up = (float) Math.sin(Math.PI * t);
+				book.setX(x0 + (x - x0) * t);
+				book.setY(Math.max(layer.getPaddingTop(), y0 + (y - y0) * t - arch * up));
+				book.setRotation(lean * up);
+			}
+		});
+		flight.addListener(new android.animation.AnimatorListenerAdapter() {
+			private boolean off;
+
+			@Override
+			public void onAnimationCancel(android.animation.Animator v) {
+				off = true;
+			}
+
+			@Override
+			public void onAnimationEnd(android.animation.Animator v) {
+				flight = null;
+				flying = false;
+				flyHome = false;
+				book.setRotation(0);
+				if (off) return;
+				book.setX(x);
+				book.setY(y);
+				if (then != null) then.run();
+			}
+		});
+		flight.start();
+	}
+
+	/** The flight ends where the robot is now (it has been caught). */
+	private void land() {
+		if (flight != null) flight.cancel();
+	}
+
+	/** The farmer has just put the phone on this side: it stays there until its next page. */
+	private boolean dragged;
+
+	/** Let go with the phone open: the phone goes to the side where the robot was put. */
+	private void dropped() {
+		dragged = true;
+		float mid = book.getX() + layer.bookPx() / 2f, w = layer.getWidth();
+		if (layer.band(layer.getWidth(), layer.getHeight())) {
+			if (mid < w * 0.3f) fx = 0f;
+			else if (mid > w * 0.7f) fx = 1f;
+		} else fx = mid >= w / 2 ? 1f : 0f;
+		Fetcher.prefs(ctx).edit().putFloat("cmpX", fx).putBoolean("cmpMoved", true).apply();
+		makeSide();
+		relight();
+		settleSoon(layer.band(layer.getWidth(), layer.getHeight()) ? 260 : 60);
+	}
+
+	/** Sideways on a phone: the page goes to the half the robot's phone leaves it (built again only when that changes). */
+	private void makeSide() {
+		int w = layer.getWidth(), h = layer.getHeight();
+		android.util.DisplayMetrics dm = ctx.getResources().getDisplayMetrics();
+		if (w == 0 || (w > h) != sidewaysNow()) { // not laid out yet, or just turned
+			w = dm.widthPixels;
+			h = dm.heightPixels;
+		}
+		if (!open || guest || !layer.band(w, h)) {
+			wide(false);
+			return;
+		}
+		int in = w - layer.getPaddingLeft() - layer.getPaddingRight(), strip = in - px(8) - sideWidth(in) - layer.bookPx() + px(PAD_DP);
+		boolean right = fx >= 0.5f;
+		boolean changed = !Tour.robotSide() || Math.abs(Tour.besideW() - strip) > px(4) || (Tour.insetLeft() == 0) != right;
+		Tour.robotRoom(strip, right ? 0 : in - strip, right ? in - strip : 0);
+		HelpButton.covered(ctx, right);
+		if (changed) host.side(false);
+	}
+
+	private boolean sidewaysNow() {
+		return ctx.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
+	}
+
+	/** Before the pages are built again for a turned screen. */
+	void turning() {
+		HelpButton.covered(ctx, false);
+		Tour.robotBack();
+		if (open) panel.setVisibility(View.INVISIBLE);
+	}
+
+	/** The page was made wider under the keyboard: it is built again (two columns) once the typing is over. */
+	private boolean widened;
+
+	/** The page has the whole screen again. */
+	private void wide(boolean typing) {
+		if (!Tour.robotSide() || guest) return;
+		Tour.robotBack();
+		HelpButton.covered(ctx, false);
+		widened = typing;
+		host.side(typing);
+		if (!typing) relight();
+	}
+
+	/** The page has been built again: the parts the hint named get their outline back and come into view. */
+	private void relight() {
+		if (hintMarks.length > 0 && waiting) layer.postDelayed(new Runnable() {
+			public void run() {
+				if (visible()) outline();
+			}
+		}, 140);
 	}
 
 	// --- the speech bubble (v3.031, Viorel 30.12) -----------------------------------------------------
@@ -1067,7 +1395,7 @@ final class Companion {
 			for (RectF z : zs) out.add(new Obs(Math.round(z.left) - at[0] - g, Math.round(z.top) - at[1] - g, Math.round(z.right) - at[0] + g, Math.round(z.bottom) - at[1] + g, 5000));
 		}
 		// the parts the hint speaks of (the crop, the sowing date): the panel must not cover them
-		if (isOpen() || panel.getVisibility() == View.VISIBLE) for (String m : hintMarks) {
+		if (isOpen()) for (String m : hintMarks) {
 			View v = Tour.find(p, m);
 			if (v == null || v.getVisibility() != View.VISIBLE || v.getWidth() <= 0) continue;
 			int x = 0, y = 0;
@@ -1082,8 +1410,8 @@ final class Companion {
 				}
 				c = par;
 			}
-			// only the part that is on the screen above the band (the page scrolls under it)
-			int vb = Math.min(y + v.getHeight(), H - roomNow), vt = Math.max(y, 0);
+			// only the part that is on the screen
+			int vb = Math.min(y + v.getHeight(), H), vt = Math.max(y, 0);
 			if (vb > vt) out.add(new Obs(x, vt, x + v.getWidth(), vb, 600));
 		}
 		return out;
@@ -1129,7 +1457,10 @@ final class Companion {
 		if (v instanceof ViewGroup) {
 			ViewGroup g = (ViewGroup) v;
 			int[] nc = { cl, ct, cr, cb };
-			for (int i = 0; i < g.getChildCount(); i++) collect(g.getChildAt(i), l - g.getScrollX(), t - g.getScrollY(), nc, out, touch);
+			// what is under an open window is not seen or touched: only the window counts
+			int from = 0;
+			for (int i = 1; i < g.getChildCount(); i++) if (g.getChildAt(i).getTag() instanceof UiKit.Sheet && g.getChildAt(i).getVisibility() == View.VISIBLE) from = i;
+			for (int i = from; i < g.getChildCount(); i++) collect(g.getChildAt(i), l - g.getScrollX(), t - g.getScrollY(), nc, out, touch);
 		}
 	}
 
@@ -1139,54 +1470,7 @@ final class Companion {
 		}
 	};
 
-	/** Soon, once the page under has been laid out. */
-	private int roomNow;
-
-	/** Sideways, with a hint: the title row goes away and the minimize button joins the foot row, so the band is lower. */
-	private void bandHead(boolean on) {
-		if (on == merged || headRow == null || minBtn == null) return;
-		if (on) {
-			if (foot.getChildCount() == 0 || !(foot.getChildAt(0) instanceof LinearLayout)) return;
-			merged = true;
-			headRow.setVisibility(View.GONE);
-			if (minBtn.getParent() instanceof ViewGroup) ((ViewGroup) minBtn.getParent()).removeView(minBtn);
-			LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, px(48));
-			lp.leftMargin = px(12);
-			((LinearLayout) foot.getChildAt(0)).addView(minBtn, lp);
-		} else {
-			merged = false;
-			headRow.setVisibility(View.VISIBLE);
-			if (minBtn.getParent() instanceof ViewGroup) ((ViewGroup) minBtn.getParent()).removeView(minBtn);
-			headRow.addView(minBtn, new LinearLayout.LayoutParams(-2, px(48)));
-		}
-	}
-
-	private int headH() {
-		return headRow == null || headRow.getVisibility() == View.GONE ? 0 : headRow.getMeasuredHeight();
-	}
-
-	/** The page above the band: the host shrinks its pages by the height of the band (0 when there is no band). */
-	private void applyRoom(final int bottom) {
-		if (bottom == roomNow) return;
-		roomNow = bottom;
-		layer.post(new Runnable() {
-			public void run() {
-				host.room(roomNow);
-				// after the page has been laid out smaller, so that the scrolling counts the new height
-				if (roomNow > 0) {
-					final android.view.ViewTreeObserver vo = layer.getViewTreeObserver();
-					vo.addOnGlobalLayoutListener(new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
-						public void onGlobalLayout() {
-							if (layer.getViewTreeObserver().isAlive()) layer.getViewTreeObserver().removeOnGlobalLayoutListener(this);
-							reveal();
-						}
-					});
-				}
-			}
-		});
-	}
-
-	/** The page above the band scrolls so that the part the hint names last (the sowing date) is whole above the band; the first stays in view when both fit. */
+	/** The page on its half of the screen scrolls so that the part the hint names last (the sowing date) is whole; the first stays in view when both fit. */
 	private void reveal() {
 		if (!(layer.getParent() instanceof ViewGroup) || hintMarks.length == 0) return;
 		ViewGroup p = (ViewGroup) layer.getParent();
@@ -1228,11 +1512,9 @@ final class Companion {
 		return t != null && t.activity() == ctx && t.active();
 	}
 
-	/** The robot's visibility: away while the band is open, after a touch in a tutorial, or when a tutorial step leaves it no free place. */
+	/** The robot's visibility: away after a touch in a tutorial, or when a tutorial step leaves it no free place. */
 	private void applyBook() {
-		int w = layer.getWidth(), h = layer.getHeight();
-		boolean bandOpen = layer.band(w, h) && panel.getVisibility() == View.VISIBLE;
-		book.setVisibility(bandOpen || (tourOn() && (tourGone || tourNoRoom)) ? View.INVISIBLE : View.VISIBLE);
+		book.setVisibility(tourOn() && (tourGone || tourNoRoom) ? View.INVISIBLE : View.VISIBLE);
 	}
 
 	void dodgeSoon() {
@@ -1246,10 +1528,9 @@ final class Companion {
 	 */
 	void dodge() {
 		if (!visible() || layer.getWidth() == 0) return;
+		if (open || flying) return; // beside its phone, or on its way
 		int bp = layer.bookPx(), w = layer.getWidth(), h = layer.getHeight();
 		List<Obs> obs = obstacles();
-		// with the panel open, the book keeps out of the panel too
-		if (panel.getVisibility() == View.VISIBLE && panel.getWidth() > 0) obs.add(new Obs(panel.getLeft(), panel.getTop(), panel.getRight(), panel.getBottom(), 5000));
 		float sx = layer.sideX(fx >= 0.5f), sy = layer.clampY(layer.top() + fy * Math.max(0, h - layer.top() - px(MARGIN_DP) - bp));
 		boolean homed = false;
 		// v3.031: held sideways and not moved by the farmer yet: the book starts in the gap of the top row
@@ -1285,6 +1566,15 @@ final class Companion {
 				}
 		}
 		boolean movedNow = Math.abs(book.getX() - bx) > 1 || Math.abs(book.getY() - by) > 1;
+		if (flyHome && !tourOn()) {
+			fly(bx, by, new Runnable() {
+				public void run() {
+					dodge();
+				}
+			});
+			if (flying) return;
+		}
+		flyHome = false;
 		book.setX(bx);
 		book.setY(by);
 		// the step that explains the robot: its ring follows it where it stands (the card has been placed already)
@@ -1302,8 +1592,7 @@ final class Companion {
 			tourNoRoom = noRoom;
 			applyBook();
 		}
-		if (panel.getVisibility() == View.VISIBLE) layer.requestLayout();
-		else if (saying) {
+		if (saying) {
 			// the robot moved (a rotation, the next step): the bubble follows or goes
 			if (!placeBubble(bubble.getText().toString(), bubbleTour)) hideBubbleNow();
 			else {
@@ -1429,12 +1718,31 @@ final class Companion {
 		if (byeRunning) return; // the goodbye is on its way: it ends by itself
 		boolean show = pageOk && on(ctx);
 		layer.setVisibility(show ? View.VISIBLE : View.GONE);
-		if (!show) applyRoom(0);
 		if (!show) {
 			open = false;
+			land();
 			panel.setVisibility(View.GONE);
+			if (Tour.robotSide() && !guest) {
+				// another page is coming: it has the whole screen
+				Tour.robotBack();
+				HelpButton.covered(ctx, false);
+				layer.post(new Runnable() {
+					public void run() {
+						if (!open) host.side(false);
+					}
+				});
+			}
 		} else {
-			if (host.keys() && open) close();
+			if (host.keys() && open) close(true);
+			if (widened && !open && !host.keys()) {
+				widened = false;
+				layer.postDelayed(new Runnable() {
+					public void run() {
+						if (!open && !host.keys()) host.side(false);
+						else widened = !open;
+					}
+				}, 1200); // the keyboard may still be on its way up
+			}
 			dodgeSoon();
 			String sc = host.screen();
 			if ("farm3".equals(sc) && host.tab() == 0)
@@ -1476,7 +1784,7 @@ final class Companion {
 	}
 
 	boolean isOpen() {
-		return open && panel.getVisibility() == View.VISIBLE;
+		return open;
 	}
 
 	/** Back closes the panel first. */
@@ -1487,15 +1795,29 @@ final class Companion {
 	}
 
 	void close() {
+		close(false);
+	}
+
+	/** TYPING: a field has just been touched; the page is not built again under the keyboard. */
+	private void close(boolean typing) {
+		fold();
+		wide(typing);
+	}
+
+	/** The phone goes away and the robot flies back to its edge; the page keeps its half (another window with a hint comes at once). */
+	private void fold() {
+		if (open) flyHome = true;
 		open = false;
+		layer.removeCallbacks(settleRun);
 		panel.setVisibility(View.GONE);
+		land();
 		layer.requestLayout();
 		dodgeSoon();
 	}
 
 	/** The height of the first K options of the panel's list, with their margins (they are measured already). */
 	private int rowsHeight(int k) {
-		int h = body.getPaddingTop() + px(4);
+		int h = body.getPaddingTop();
 		for (int i = 0; i < k && i < body.getChildCount(); i++) {
 			View c = body.getChildAt(i);
 			LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) c.getLayoutParams();
@@ -1506,18 +1828,27 @@ final class Companion {
 
 	private void show(String head) {
 		if (!byeRunning) hideBubbleNow(); // v3.031: a hint of the window before does not stay over the options of the panel
-		bandHead(false);
 		title.setText(head);
 		open = true;
 		foot.setVisibility(footUsed ? View.VISIBLE : View.GONE);
+		boolean footUsed0 = footUsed;
 		footUsed = false;
-		snapLine = snapNext;
-		snapNext = 0;
-		rows = snapLine == 0 && body.getChildCount() > 1;
+		rows = body.getChildCount() > 1;
 		for (int i = 0; rows && i < body.getChildCount(); i++) if (!body.getChildAt(i).hasOnClickListeners()) rows = false;
-		panel.setVisibility(View.VISIBLE);
+		if (rows) {
+			// the first choice is the filled one
+			TextView f = (TextView) body.getChildAt(0);
+			TextView main = button("", true);
+			f.setBackground(main.getBackground());
+			f.setPadding(main.getPaddingLeft(), main.getPaddingTop(), main.getPaddingRight(), main.getPaddingBottom());
+			f.setTextColor(pFillInk);
+		}
+		dragged = false;
+		if (panel.getVisibility() == View.GONE) panel.setVisibility(View.INVISIBLE); // it shows when the robot has come to its place
 		scroll.scrollTo(0, 0);
-		layer.requestLayout();
+		makeSide();
+		// after the page has taken its place: a window that has just been opened has come up, a named part has been brought up (outline)
+		settleSoon(!footUsed0 ? 90 : hintMarks.length > 0 ? 520 : 380);
 	}
 
 	// --- what the panel says ---------------------------------------------------------------------
@@ -1527,76 +1858,39 @@ final class Companion {
 	}
 
 	private void option(String label, final Runnable r) {
-		TextView b = button(label, false);
+		TextView b = button(label, into != null && into.getChildCount() == 0);
 		b.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				r.run();
 			}
 		});
-		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
-		lp.topMargin = px(6);
-		if (into != null) lp.bottomMargin = px(4); // the foot row is a little lower than its button, so the button's edge is never cut
-		(into != null ? into : body).addView(b, lp);
+		(into != null ? into : body).addView(b, new LinearLayout.LayoutParams(-1, -2));
+	}
+
+	/** The buttons that follow stand under the text, always in view, one under the other. */
+	private void startFoot() {
+		foot.removeAllViews();
+		footUsed = true;
+		into = foot;
 	}
 
 	private void note(String s) {
-		TextView t = text(s, 14, ink, false);
+		TextView t = ptext(s, 15, pInk, false);
 		t.setLineSpacing(0, 1.1f);
 		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
-		lp.topMargin = px(4);
-		body.addView(t, lp);
-	}
-
-	/**
-	 * What the window is for. Held sideways at the largest text the band is short: the first sentence and "more ›" (v3.031, the drawing Viorel
-	 * accepted 30.12); touching it shows the whole text.
-	 */
-	private void noteHint(final String hint) {
-		int cut = hint.indexOf(". ");
-		if (!Companion.sideways(ctx) || scale() < 1.8f || cut < 0) {
-			note(hint);
-			return;
-		}
-		final String first = hint.substring(0, cut + 1), more = Tr.t("more ›", "mai mult ›");
-		final TextView t = text("", 14, ink, false);
-		t.setLineSpacing(0, 1.1f);
-		android.text.SpannableStringBuilder sb = new android.text.SpannableStringBuilder(first + " ");
-		int from = sb.length();
-		sb.append(more);
-		sb.setSpan(new android.text.style.StyleSpan(Typeface.BOLD), from, sb.length(), 0);
-		sb.setSpan(new android.text.style.ClickableSpan() {
-			@Override
-			public void onClick(View v) {
-				t.setText(hint);
-				snapNext = t.getLineHeight();
-				snapLine = snapNext;
-				layer.requestLayout();
-			}
-
-			@Override
-			public void updateDrawState(android.text.TextPaint ds) {
-				ds.setUnderlineText(false);
-				ds.setColor(ink);
-			}
-		}, from, sb.length(), 0);
-		t.setText(sb);
-		t.setMovementMethod(android.text.method.LinkMovementMethod.getInstance());
-		LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
-		lp.topMargin = px(4);
+		lp.topMargin = px(3);
+		lp.leftMargin = lp.rightMargin = px(3);
 		body.addView(t, lp);
 	}
 
 	private void stopOption() {
-		TextView t = text(Tr.t("Stop the guide", "Oprește ghidul"), 13, dim, true);
-		t.setMinHeight(px(48));
-		t.setGravity(Gravity.CENTER_VERTICAL);
-		t.setClickable(true);
+		TextView t = button(Tr.t("Stop the guide", "Oprește ghidul"), false);
 		t.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				waiting = false;
 				close();
-				applyRoom(0);
-				applyBook(); // the robot comes back at once (a band over the page hid it) to say goodbye
+				flyHome = false; // it says goodbye from its edge
+				applyBook();
 				dodge();
 				bye(new Runnable() {
 					public void run() {
@@ -1607,9 +1901,7 @@ final class Companion {
 				Log.i(ctx, "GHID", "oprit de fermier (se repornește din Setări)");
 			}
 		});
-		LinearLayout.LayoutParams slp = new LinearLayout.LayoutParams(into != null ? 0 : -2, -2, into != null ? 1f : 0f);
-		if (into != null) slp.leftMargin = px(12);
-		(into != null ? into : body).addView(t, slp);
+		(into != null ? into : body).addView(t, new LinearLayout.LayoutParams(-1, -2));
 	}
 
 	/** "Ce vrei să faci acum?": the choices, from what exists in the app now. */
@@ -1642,7 +1934,7 @@ final class Companion {
 				public void run() {
 					pickParcel(false, new ParcelPick() {
 						public void pick(Parcels.Parcel p) {
-							close();
+							fold();
 							waiting = true;
 							host.edit(p);
 							fieldsHint(CompanionText.what("pedit", 0, null, false), "crop", "sowdate");
@@ -1685,7 +1977,7 @@ final class Companion {
 			public void run() {
 				pickParcel(false, new ParcelPick() {
 					public void pick(Parcels.Parcel p) {
-						close();
+						fold();
 						waiting = true;
 						host.work(k, p);
 						if (k == CompanionText.SOW && !host.f3()) fieldsHint(CompanionText.hint(k, false), "crop", "sowdate");
@@ -1734,16 +2026,8 @@ final class Companion {
 		hintMarks = marks;
 		body.removeAllViews();
 		if (marks.length == 0) hintMarks = new String[0];
-		noteHint(hint);
-		snapNext = ((TextView) body.getChildAt(body.getChildCount() - 1)).getLineHeight();
-		foot.removeAllViews();
-		footUsed = true;
-		// Got it and Stop the guide on one row, always in view (the text above scrolls); on a narrow panel the second wraps
-		LinearLayout row = new LinearLayout(ctx);
-		row.setOrientation(LinearLayout.HORIZONTAL);
-		row.setGravity(Gravity.CENTER_VERTICAL);
-		foot.addView(row, new LinearLayout.LayoutParams(-1, -2));
-		into = row;
+		note(hint);
+		startFoot();
 		option(Tr.t("Got it", "Am înțeles"), new Runnable() {
 			public void run() {
 				boolean lit = hintMarks.length > 0;
@@ -1802,12 +2086,14 @@ final class Companion {
 		if (hintMarks.length > 0) {
 			highlight(hintMarks);
 			dodge();
-			// the band is open: the page, scrolled to the first part, goes on to the last one if both do not fit above the band
-			if (roomNow > 0) layer.postDelayed(new Runnable() {
+			// the robot chooses its place only once the page has been scrolled to the lit part, also on a phone that is slow to build the page
+			if (open && !dragged) settleSoon(170);
+			// the page has half a screen: scrolled to the first part, it goes on to the last one if both do not fit
+			if (Tour.robotSide()) layer.postDelayed(new Runnable() {
 				public void run() {
 					reveal();
 				}
-			}, 120);
+			}, 80);
 			return;
 		}
 		View top = layer.getParent() instanceof ViewGroup ? (View) layer.getParent() : null;
@@ -1825,7 +2111,7 @@ final class Companion {
 			e.setOnFocusChangeListener(new View.OnFocusChangeListener() {
 				public void onFocusChange(View x, boolean f) {
 					e.setForeground(frame(f));
-					if (f && isOpen()) close();
+					if (f && isOpen()) close(true);
 				}
 			});
 		}
@@ -1898,13 +2184,16 @@ final class Companion {
 
 	private void answer(String head, String text) {
 		body.removeAllViews();
+		hintMarks = new String[0];
 		note(text);
+		startFoot();
 		option(big() ? Tr.t("Other questions", "Alte întrebări") : Tr.t("Back", "Înapoi"), new Runnable() {
 			public void run() {
 				openMenu();
 			}
 		});
 		stopOption();
+		into = null;
 		show(head);
 	}
 
