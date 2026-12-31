@@ -177,6 +177,30 @@ public class ListShotTest {
 		hard("2-land");
 		whole();
 		turn(false);
+		if (lang.equals("ro")) notes("long");
+		int left = 0;
+		for (Parcels.Parcel p : Parcels.all(a)) if (left++ >= 2) Parcels.delete(a, p.id);
+		if (lang.equals("ro")) notes("short");
+	}
+
+	/** v3.032.01: the small text at the bottom, upright: the list and the ticking, at the top and at the end. */
+	private void notes(String what) throws Exception {
+		Object list = field("plist");
+		Field sel = ParcelList.class.getDeclaredField("select"), tk = ParcelList.class.getDeclaredField("ticked");
+		sel.setAccessible(true);
+		tk.setAccessible(true);
+		for (int pass = 0; pass < 2; pass++) {
+			sel.set(list, pass == 1);
+			@SuppressWarnings("unchecked") java.util.Set<Long> t = (java.util.Set<Long>) tk.get(list);
+			t.clear();
+			if (pass == 1) t.add(Parcels.all(a).get(0).id);
+			((ParcelList) list).show();
+			ShadowLooper.idleMainLooper();
+			String n = "note-" + what + (pass == 1 ? "-sel" : "");
+			end(n);
+			TownsShotTest.bottomNote(root(), pass == 1 ? "Atinge o parcelă ca s-o bifezi" : "Atinge o parcelă ca s-o deschizi", pw, n);
+		}
+		sel.set(list, false);
 	}
 
 	/** v3.026.01: sideways, no card past the edges of the room it stands in, and the map card drawn to its bottom. */

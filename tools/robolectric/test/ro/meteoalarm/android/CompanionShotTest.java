@@ -922,39 +922,77 @@ public class CompanionShotTest {
 			check(sr[3] <= outer().getHeight() || sr[3] <= lh, "end " + name + ": Save is off the screen");
 			shot("09-" + k + "-capat");
 		}
-		// 3c. only told, nothing is asked of it: "Sprayed" comes back after a new product was saved in the full form (v3.030.04). A second Save?
-		if (f3) for (int withDose = 0; withDose < 2; withDose++) {
+		// 3c. v3.032.01 (Viorel 31.12): "Sprayed" > "Another product" > Save notes one record and "Sprayed" does not come back
+		//     0: no dose, 1: with a dose, 2: by the companion's way (it asks "What else?"), 3: Cancel, 4: Back, 5: Undo
+		if (f3) for (int way = 0; way < 6; way++) {
+			String name = "spray " + way, moreT = Tr.t("Another product, more details", "Alt produs, mai multe detalii") + " ›";
+			String quick = Tr.t("When: now · all the parcel", "Când: acum · toată parcela"), prod = "Produs nou " + way;
 			leave();
 			home();
-			Parcels.Parcel one = Parcels.sorted(a).get(1 + withDose);
-			Method cw = FarmActivity.class.getDeclaredMethod("companionWork", int.class, Parcels.Parcel.class);
-			cw.setAccessible(true);
-			cw.invoke(a, CompanionText.SPRAY, one);
+			Parcels.Parcel one = Parcels.sorted(a).get(1);
+			if (way == 2) {
+				if (!comp().isOpen()) ask();
+				tapPanel(Tr.t("Note a work", "Notez o lucrare"));
+				tapPanel(CompanionText.workName(CompanionText.SPRAY));
+				if (find(panel(), Tr.t("Which parcel?", "Pe ce parcelă?")) != null) tapPanel(one.name);
+				check(comp().waiting, name + ": the companion does not wait for the record");
+			} else {
+				Method cw = FarmActivity.class.getDeclaredMethod("companionWork", int.class, Parcels.Parcel.class);
+				cw.setAccessible(true);
+				cw.invoke(a, CompanionText.SPRAY, one);
+			}
 			idle();
 			comp().close();
 			idle();
 			int n0 = events(one.id);
-			tapIn(root(), Tr.t("Another product, more details", "Alt produs, mai multe detalii") + " ›");
+			check(tapIn(root(), moreT), name + ": no way to the full form");
 			idle();
 			List<EditText> ed = new ArrayList<EditText>();
 			all(root(), EditText.class, ed);
 			int nth = 0;
 			for (EditText e : ed) if (e.isShown()) {
-				if (nth == 0) e.setText("Produs nou " + withDose);
-				if (nth == 2 && withDose == 1) e.setText("0,8");
+				if (nth == 0) e.setText(prod);
+				if (nth == 2 && way > 0) e.setText("0,8");
 				nth++;
 			}
-			tapIn(root(), Tr.t("Save", "Salvează"));
+			check(nth > 2, name + ": the full form is not open");
+			if (way == 3) check(tapIn(root(), Tr.t("Cancel", "Renunță")), name + ": no Cancel");
+			else if (way == 4) a.onBackPressed();
+			else check(tapIn(root(), Tr.t("Save", "Salvează")), name + ": no Save");
 			idle();
 			int n1 = events(one.id);
-			boolean again = find(root(), Tr.t("When: now · all the parcel", "Când: acum · toată parcela")) != null;
-			shot("10-stropit-dupa-salvare-" + (withDose == 1 ? "cu" : "fara") + "-doza");
-			ed.clear();
-			all(root(), EditText.class, ed);
-			for (EditText e : ed) if (e.isShown()) e.setText("0,8");
-			tapIn(root(), Tr.t("Save", "Salvează"));
-			idle();
-			said.add("SPRAY TWICE, dose " + (withDose == 1 ? "written" : "not written") + " in the full form: records " + n0 + " > " + n1 + " after the first Save, \"Sprayed\" comes back " + again + ", > " + events(one.id) + " after the second");
+			boolean again = find(root(), quick) != null, form = find(root(), Tr.t("Dose (optional)", "Doză (opțional)")) != null;
+			boolean told = find(root(), Tr.t("Saved in the parcel's history", "Salvat în istoricul parcelei")) != null;
+			said.add("SPRAY " + way + ": records " + n0 + " > " + n1 + ", Sprayed open " + again + ", form open " + form + ", Saved shown " + told + ", companion open " + comp().isOpen());
+			check(n1 - n0 == (way == 3 || way == 4 ? 0 : 1), name + ": records " + n0 + " > " + n1);
+			check(!again, name + ": \"Sprayed\" comes back");
+			check(!form, name + ": the full form stays open");
+			check(told == (way != 3 && way != 4), name + ": \"Saved\" shown: " + told);
+			check("farm3".equals(screen()), name + ": the page is " + screen());
+			if (way == 2) check(comp().isOpen() && find(panel(), Tr.t("What else do you want?", "Ce mai dorești?")) != null, name + ": no \"What else?\" (" + texts(panel()) + ")");
+			if (told) { // whole on the screen, and nothing of the robot over it
+				View bar = (View) find(root(), Tr.t("Undo", "Anulează")).getParent();
+				int[] u = rect(bar, outer()), ph = rect(panel(), outer());
+				check(u[0] >= 0 && u[1] >= 0 && u[2] <= outer().getWidth() && u[3] <= outer().getHeight(), name + ": the Saved bar is off the screen " + java.util.Arrays.toString(u));
+				if (comp().isOpen() && panel().getVisibility() == View.VISIBLE) check(ph[2] <= u[0] || ph[0] >= u[2] || ph[3] <= u[1] || ph[1] >= u[3], name + ": the robot's phone covers Saved " + java.util.Arrays.toString(u) + " / " + java.util.Arrays.toString(ph));
+			}
+			if (way < 4) shot("10-stropit-" + new String[] { "fara-doza", "cu-doza", "prin-robot", "renunta" }[way]);
+			if (way == 5) {
+				check(tapIn(root(), Tr.t("Undo", "Anulează")), name + ": no Undo");
+				idle();
+				check(events(one.id) == n0, name + ": Undo leaves " + events(one.id) + " of " + n0);
+			}
+			if (way == 1) { // the product just written is the one chosen next time, with its dose
+				comp().close();
+				Method cw = FarmActivity.class.getDeclaredMethod("companionWork", int.class, Parcels.Parcel.class);
+				cw.setAccessible(true);
+				cw.invoke(a, CompanionText.SPRAY, one);
+				idle();
+				check(find(root(), prod) != null && find(root(), "0,8 l/ha · " + Tr.t("as last time", "ca data trecută")) != null, name + ": the new product is not there next time");
+				check(tapIn(root(), Tr.t("Save", "Salvează")), name + ": no Save in Sprayed");
+				idle();
+				check(events(one.id) == n1 + 1, name + ": the quick Save writes " + (events(one.id) - n1));
+			}
 		}
 
 		if (f3) leave();

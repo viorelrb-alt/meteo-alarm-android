@@ -1,4 +1,4 @@
-Aktuelle Version: v.3.032 · 31.12.2026
+Aktuelle Version: v.3.032.01 · 31.12.2026
 » Kurz gesagt, was diese Version bringt:
 »+ 3.032 @book Das Telefon des Roboters|Das Fenster des Roboters sieht aus wie ein kleines Telefon, mit breiten, leicht zu tippenden Tasten.
 »+ 3.031 @book Ratgeber für Landwirte|Der Roboter fragt, was Sie tun möchten.
@@ -11,6 +11,7 @@ Aktuelle Version: v.3.032 · 31.12.2026
 »+ 3.012 @mountain Relief des Feldes|Sehen, wo sich Wasser sammeln kann und wie steil es ist.
 »+ 3.027 @flag Symbol für einen Ort|Zuhause, Arbeit oder Hütte auf einen Blick erkennen.
 »+ 3.029 @info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+»* 3.032.01 Korrekturen und stabilerer Betrieb
 »* 3.032 Verbesserungen der Oberfläche
 »* 3.030.06 Verbesserungen der Oberfläche
 »* 3.030.05 Korrekturen und stabilerer Betrieb
