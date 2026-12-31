@@ -492,7 +492,7 @@ final class Companion {
 		lying = on;
 		if (on) panel.setPadding(px(21), px(8.5f), px(6), px(15));
 		else panel.setPadding(px(8.5f), px(6), px(8.5f), px(16));
-		headRow.setPadding(px(9), px(on ? 15 : 20), 0, 0);
+		headRow.setPadding(px(9), px(on ? 5 : 20), 0, 0); // on its side the clock stands over the left of the title, clear of it
 	}
 
 	/** The battery of the farmer's phone, 0..1, read when the robot's phone opens. */
@@ -568,7 +568,7 @@ final class Companion {
 			p.setColor(0xFF2C3E63);
 			c.drawCircle(lying ? cx : cx + a - e, lying ? cy + a - e : cy, 1.8f * dp, p);
 			// the clock, the signal, the battery
-			float y = b.top + 10 * dp, right = b.right - 16 * dp;
+			float y = b.top + (lying ? 8 : 10) * dp, right = b.right - 16 * dp;
 			long now = System.currentTimeMillis();
 			p.setColor(pInk);
 			p.setTypeface(Fonts.of(ctx, true));
@@ -915,8 +915,15 @@ final class Companion {
 		return System.getProperty("companion.nowave") != null || android.provider.Settings.Global.getFloat(c.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f;
 	}
 
+	/** Android remembers the sizes it measured: without this a text measured at another width in between would keep that width's rows. */
+	private static void fresh(View v) {
+		v.forceLayout();
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) fresh(((ViewGroup) v).getChildAt(i));
+	}
+
 	/** The height of the phone when K rows of text or K options show (its texts measured at width W). */
 	private int heightFor(int w, int k) {
+		fresh(panel);
 		panel.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
 		int fixed = panel.getMeasuredHeight() - scroll.getMeasuredHeight();
 		return fixed + (rows ? rowsHeight(Math.min(k, body.getChildCount())) : wholeHeight(k));
@@ -928,10 +935,21 @@ final class Companion {
 		return all > w * 1.7f ? Math.max(need, 2 * w) : Math.max(all, Math.round(w * (w >= px(280) ? 1.1f : 1.5f))); // the wide phone of a tablet is lower, so a short text leaves no large gap
 	}
 
+	/** The height that shows the first K rows of the text, over its paragraphs, as wholeLines counts them. */
 	private int wholeHeight(int k) {
-		View v = body.getChildAt(0);
-		int lh = v instanceof TextView ? ((TextView) v).getLineHeight() : px(16);
-		return body.getPaddingTop() + px(6) + k * lh;
+		int y = body.getPaddingTop(), lh = px(16);
+		for (int i = 0; i < body.getChildCount(); i++) {
+			View v = body.getChildAt(i);
+			LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) v.getLayoutParams();
+			android.text.Layout l = v instanceof TextView ? ((TextView) v).getLayout() : null;
+			if (l != null) {
+				lh = ((TextView) v).getLineHeight();
+				if (l.getLineCount() >= k) return y + lp.topMargin + v.getPaddingTop() + l.getLineBottom(k - 1) + px(2);
+				k -= l.getLineCount();
+			}
+			y += lp.topMargin + v.getMeasuredHeight() + lp.bottomMargin;
+		}
+		return y + k * lh + px(2);
 	}
 
 	/** Of VH pixels, those that show whole lines of the text. */
@@ -981,6 +999,7 @@ final class Companion {
 		for (int i = 0; i < foot.getChildCount(); i++) {
 			LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(on ? 0 : -1, -2, on ? 1 : 0);
 			if (on && i > 0) l.leftMargin = px(6);
+			foot.getChildAt(i).setPadding(px(on ? 4 : 8), px(10), px(on ? 4 : 8), px(10)); // side by side the words need the room
 			foot.getChildAt(i).setLayoutParams(l);
 		}
 	}
@@ -1040,15 +1059,16 @@ final class Companion {
 				if (least > room) {
 					// v3.032.04: a wider, lower phone, its two buttons side by side, so the title of the window stays free
 					int wide = Math.max(ww, Math.min(px(330), W - layer.getPaddingLeft() - layer.getPaddingRight() - px(20) - dr));
-					pick: for (int f = 0; f < 2; f++) {
+					boolean found = false;
+					for (int k = 4; k >= 2 && !found; k--) for (int f = 0; f < 2 && !found; f++) { // as many rows of the text as there is room for
 						flatFoot(f == 1);
-						for (int k = 4; k >= 2; k--) if (heightFor(wide, k) <= room && oneLineButtons(foot)) {
+						if (heightFor(wide, k) <= room && oneLineButtons(foot)) {
 							ww = wide;
 							least = heightFor(wide, k);
-							break pick;
+							found = true;
 						}
-						if (f == 1) flatFoot(false);
 					}
+					if (!found) flatFoot(false);
 				}
 				s.w = ww;
 				s.x = right ? W - layer.getPaddingRight() - px(8) - ww : layer.getPaddingLeft() + px(8);
@@ -1139,7 +1159,7 @@ final class Companion {
 		phY = s.y;
 		phW = s.w;
 		phH = s.h;
-		panel.forceLayout();
+		fresh(panel);
 		if (!same) panel.setVisibility(View.INVISIBLE);
 		layer.requestLayout();
 		final boolean says = !shown || !same;
