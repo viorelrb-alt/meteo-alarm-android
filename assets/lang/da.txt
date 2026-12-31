@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Skøn, ikke et officielt varsel.
 Values: Open-Meteo forecast.	Værdier: prognosen fra Open-Meteo.
 Texts in English.	Teksterne er på engelsk.
 For Google Drive, tap the menu in that window.	Til Google Drive: tryk på menuen i det vindue.
+Tap a town to tick it; drag the mark at its right to move it.	Tryk på en by for at markere den; træk i mærket til højre for at flytte den.

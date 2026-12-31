@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Meastachán, ní rabhadh oifigiúil.
 Values: Open-Meteo forecast.	Luachanna: réamhaisnéis Open-Meteo.
 Texts in English.	Téacsanna i mBéarla.
 For Google Drive, tap the menu in that window.	Le haghaidh Google Drive, tapáil an roghchlár san fhuinneog sin.
+Tap a town to tick it; drag the mark at its right to move it.	Tapáil baile chun tic a chur leis; tarraing an marc ar dheis chun é a bhogadh.

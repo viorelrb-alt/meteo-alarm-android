@@ -3694,3 +3694,4 @@ Estimate, not an official warning.	Оценка, а не официальное 
 Values: Open-Meteo forecast.	Значения: прогноз Open-Meteo.
 Texts in English.	Тексты на английском.
 For Google Drive, tap the menu in that window.	Для Google Диска коснитесь меню в этом окне.
+Tap a town to tick it; drag the mark at its right to move it.	Нажмите на населённый пункт, чтобы отметить его; потяните за значок справа, чтобы переместить.

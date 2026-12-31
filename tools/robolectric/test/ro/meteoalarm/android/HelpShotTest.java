@@ -935,10 +935,14 @@ public class HelpShotTest {
 			fail("no (?) in " + which);
 			return;
 		}
+		Tour.current = null;
 		q.performClick();
 		settle(2);
 		android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
-		if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
+		if (Tour.current != null && Tour.current.active()) { // v3.030.06: the (?) starts its tutorial
+			Tour.current.end();
+			settle(2);
+		} else if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
 		else {
 			System.out.println("DBG window " + which + ": " + org.robolectric.Shadows.shadowOf(d).getTitle() + " | " + org.robolectric.Shadows.shadowOf(d).getMessage().toString().length() + " chars");
 			d.dismiss();

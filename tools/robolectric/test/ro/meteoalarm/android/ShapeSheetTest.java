@@ -59,7 +59,7 @@ public class ShapeSheetTest {
 						c.drawText(NAME[r], 40, y + 100, p);
 						for (int s = 0; s < sz.length; s++) {
 							float w = sz[s] * d;
-							ParcelShape.draw(c, p, 330 + s * 180, y + (200 - w) / 2, w, w, P[r], P[r].length == 3 ? tri : one, Math.max(1.5f, sz[s] / 56f * 1.6f) * d / 3 * 3 / 3);
+							ParcelShape.draw(c, p, 330 + s * 180, y + (200 - w) / 2, w, w, P[r], P[r].length == 3 ? tri : one, Math.max(1.5f, sz[s] / 56f * 1.6f) * d / 3 * 3 / 3, 1f);
 						}
 					}
 				}

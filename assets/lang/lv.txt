@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Aplēse, nevis oficiāls brīdinājums.
 Values: Open-Meteo forecast.	Vērtības: Open-Meteo prognoze.
 Texts in English.	Teksti angļu valodā.
 For Google Drive, tap the menu in that window.	Google Drive gadījumā pieskarieties izvēlnei tajā logā.
+Tap a town to tick it; drag the mark at its right to move it.	Pieskarieties apdzīvotai vietai, lai to atzīmētu; velciet zīmi labajā pusē, lai to pārvietotu.

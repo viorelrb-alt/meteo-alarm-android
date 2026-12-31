@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Įvertis, ne oficialus perspėjimas.
 Values: Open-Meteo forecast.	Reikšmės: Open-Meteo prognozė.
 Texts in English.	Tekstai anglų kalba.
 For Google Drive, tap the menu in that window.	Jei reikia „Google Drive“, tame lange palieskite meniu.
+Tap a town to tick it; drag the mark at its right to move it.	Palieskite vietovę, kad ją pažymėtumėte; vilkite dešinėje esantį ženklą, kad perkeltumėte.

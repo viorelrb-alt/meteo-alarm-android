@@ -11,7 +11,7 @@ Versione attuale: v.3.032.03 · 31.12.2026
 »+ 3.012 @mountain Rilievo dell’appezzamento|Vedi dove può raccogliersi l’acqua e quanta pendenza c’è.
 »+ 3.027 @flag Icona per una località|Riconosci a colpo d’occhio casa, lavoro o baita.
 »+ 3.029 @info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
-»* 3.032.03 Correzioni e funzionamento più stabile
+»* 3.032.03 Miglioramenti dell’interfaccia
 »* 3.032.02 Correzioni e funzionamento più stabile
 »* 3.032.01 Correzioni e funzionamento più stabile
 »* 3.032 Miglioramenti dell’interfaccia

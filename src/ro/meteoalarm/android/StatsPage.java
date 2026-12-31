@@ -1054,27 +1054,33 @@ final class StatsPage {
 
 			@Override
 			protected void onMeasure(int ws, int hs2) {
-				setMeasuredDimension(Math.round(n * cell() + px(4)), px(hours > 24 ? 88 : 72));
+				// v3.032.03 (Viorel 31.12): the same height for 24 and 72 hours, so only the squares change and the page stays where it is
+				setMeasuredDimension(Math.round(n * cell() + px(4)), Math.round(dayRoom()) + px(72));
 			}
 
 			float cell() {
 				return px(42);
 			}
 
+			/** The room over the squares for "Today" and the day's name, whole at any text size. */
+			float dayRoom() {
+				return Math.max(px(16), Math.min(11 * dp * fs, 15 * dp) + px(5));
+			}
+
 			@Override
 			protected void onDraw(Canvas cv) {
-				float top = hours > 24 ? px(16) : px(2), h = px(64), w = px(36);
+				float top = dayRoom(), h = px(64), w = px(36);
 				pt.setTextAlign(Paint.Align.CENTER);
 				for (int k = 0; k < n; k++) {
 					int i = cur + k;
 					float x = px(2) + k * cell();
-					if (hours > 24 && (k == 0 || d.hourOf(i).startsWith("00"))) {
+					if (k == 0 || d.hourOf(i).startsWith("00")) {
 						pt.setStyle(Paint.Style.FILL);
 						pt.setColor(dim);
 						pt.setTextAlign(Paint.Align.LEFT);
 						pt.setTypeface(Fonts.bold());
-						pt.setTextSize(11 * dp * fs);
-						cv.drawText(d.dateOf(i).equals(today) ? Tr.t("Today", "Azi") : weekday(d.dateOf(i)), x + px(2), px(11), pt);
+						pt.setTextSize(Math.min(11 * dp * fs, 15 * dp));
+						cv.drawText(d.dateOf(i).equals(today) ? Tr.t("Today", "Azi") : weekday(d.dateOf(i)), x + px(2), top - px(5), pt);
 						pt.setTextAlign(Paint.Align.CENTER);
 					}
 					int s = Agro.score(d, i), lv = Agro.level(s), b = Agro.block(d, i);

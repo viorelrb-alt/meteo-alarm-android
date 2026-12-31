@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Оцінка, а не офіційне поп
 Values: Open-Meteo forecast.	Значення: прогноз Open-Meteo.
 Texts in English.	Тексти англійською.
 For Google Drive, tap the menu in that window.	Для Google Диска торкніться меню в цьому вікні.
+Tap a town to tick it; drag the mark at its right to move it.	Торкніться населеного пункту, щоб позначити його; перетягніть значок праворуч, щоб перемістити.

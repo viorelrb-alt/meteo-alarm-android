@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Schatting, geen officiële waarschuwing.
 Values: Open-Meteo forecast.	Waarden: verwachting van Open-Meteo.
 Texts in English.	Teksten in het Engels.
 For Google Drive, tap the menu in that window.	Voor Google Drive tik je in dat venster op het menu.
+Tap a town to tick it; drag the mark at its right to move it.	Tik op een plaats om haar aan te vinken; sleep het teken rechts om haar te verplaatsen.

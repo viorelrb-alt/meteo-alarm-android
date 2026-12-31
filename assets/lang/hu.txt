@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Becslés, nem hivatalos riasztás.
 Values: Open-Meteo forecast.	Értékek: az Open-Meteo előrejelzése.
 Texts in English.	A szövegek angol nyelvűek.
 For Google Drive, tap the menu in that window.	Google Drive-hoz koppintson a menüre abban az ablakban.
+Tap a town to tick it; drag the mark at its right to move it.	Koppintson egy településre a kijelöléshez; a jobb oldali jelet húzva áthelyezheti.

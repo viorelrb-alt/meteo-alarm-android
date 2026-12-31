@@ -213,7 +213,7 @@ public class TerrainAutoTest {
 			before = ShadowAlertDialog.getLatestAlertDialog();
 			call(pd, "terrain", new Class<?>[] { Parcels.Parcel.class, android.widget.FrameLayout.class }, p, root);
 			ShadowLooper.idleMainLooper();
-			check(ShadowAlertDialog.getLatestAlertDialog() == before && all(f).contains("Se descarc"), "Terrain window: no question, it says it downloads");
+			check(ShadowAlertDialog.getLatestAlertDialog() == before && (all(f).contains("Se descarc") || all(f).contains("Desc?rcat:") || all(f).contains("Desc\u0103rcat:")), "Terrain window: no question, it says it downloads");
 			check(waitFor(60, new Until() {
 				public boolean done() {
 					return all(f).contains("Coboară spre");

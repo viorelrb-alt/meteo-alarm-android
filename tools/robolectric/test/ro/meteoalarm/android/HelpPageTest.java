@@ -216,7 +216,8 @@ public class HelpPageTest {
 		Tour t = (Tour) get(demo, "tour");
 		Tour.Step s = (Tour.Step) ((List<?>) get(t, "steps")).get(t.step());
 		System.out.println("DBG farmer '" + mark + "' -> step " + (t.step() + 1) + " " + s.title + " / " + s.mark);
-		if (mark.length() > 0 && !s.mark.equals(mark.split("/")[0])) fail("farmer step " + s.mark + " not " + mark);
+		// v3.032.03 (Viorel 31.12): the guide's "Show me" starts at step 1, on purpose
+		if (mark.length() > 0 && !mark.equals("guide") && !s.mark.equals(mark.split("/")[0])) fail("farmer step " + s.mark + " not " + mark);
 		if (farmed++ == 2) shot("farmer");
 		c.pause().stop().destroy();
 		top = old;

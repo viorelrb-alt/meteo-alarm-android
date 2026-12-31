@@ -44,7 +44,21 @@ public class CropShotTest {
 		if (v instanceof android.view.ViewGroup) for (int i = 0; i < ((android.view.ViewGroup) v).getChildCount(); i++) smallNotes(((android.view.ViewGroup) v).getChildAt(i));
 	}
 
+	static void stripHeights(View v) {
+		if (v instanceof UiKit.Strip && v.isShown()) {
+			UiKit.Strip st = (UiKit.Strip) v;
+			float min = 47 * v.getResources().getDisplayMetrics().density;
+			for (int i = 0; i < st.row.getChildCount(); i++) {
+				View c = st.row.getChildAt(i);
+				if (c instanceof android.widget.TextView && c.hasOnClickListeners() && c.getHeight() > 0 && c.getHeight() < min)
+					throw new AssertionError("flat button on a row: " + ((android.widget.TextView) c).getText() + " " + c.getHeight() + " px");
+			}
+		}
+		if (v instanceof android.view.ViewGroup) for (int i = 0; i < ((android.view.ViewGroup) v).getChildCount(); i++) stripHeights(((android.view.ViewGroup) v).getChildAt(i));
+	}
+
 	static void shot(View v, int w, int h, boolean dark, String out) throws Exception {
+		stripHeights(v); // v3.032.03: a button on a moving row keeps its 48 dp
 		for (int k = 0; k < 2; k++) {
 			v.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
 			v.layout(0, 0, w, h);

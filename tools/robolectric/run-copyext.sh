@@ -6,6 +6,6 @@ mkdir -p stub_out t_out
 CPL="$(ls lib/*.jar | tr '\n' ':')"
 [ -z "$(ls -A stub_out)" ] && javac -nowarn -cp "$CPL" -d stub_out $(find stub -name '*.java')
 CP="$REPO/build/classes:t_out:stub_out:$CPL"
-javac -encoding UTF-8 -nowarn -cp "$CP" -d t_out test/ro/meteoalarm/android/CopyExtTest.java 2>&1 | grep -v "Picked\|Note:"
+javac -encoding UTF-8 -nowarn -cp "$CP" -d t_out test/ro/meteoalarm/android/ShadowPdf.java test/ro/meteoalarm/android/CopyExtTest.java 2>&1 | grep -v "Picked\|Note:"
 APK=$(ls $REPO/build/MeteoAlarmAndroid-v*.apk | grep -v direct | head -1)
-java --add-opens java.base/java.io=ALL-UNNAMED -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dapk=$APK -Drobolectric.offline=true -Drobolectric.dependency.dir=lib -cp "$CP" org.junit.runner.JUnitCore ro.meteoalarm.android.CopyExtTest ro.meteoalarm.android.CopyExtTest 2>&1 | grep -v "Picked up" | grep -A14 " OK \|^OK\|xception\|ailure\|rror"
+java --add-opens java.base/java.io=ALL-UNNAMED -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dapk=$APK -Drobolectric.offline=true -Drobolectric.dependency.dir=lib -cp "$CP" org.junit.runner.JUnitCore ro.meteoalarm.android.CopyExtTest 2>&1 | grep -v "Picked up" | grep -A14 " OK \|^OK\|xception\|ailure\|rror"

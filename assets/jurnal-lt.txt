@@ -11,7 +11,7 @@ Dabartinė versija: v.3.032.03 · 31.12.2026
 »+ 3.012 @mountain Sklypo reljefas|Matykite, kur gali kauptis vanduo ir koks nuolydis.
 »+ 3.027 @flag Vietovės piktograma|Namus, darbą ar sodybą atpažinsite iš pirmo žvilgsnio.
 »+ 3.029 @info Naujienos trumpai|Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
-»* 3.032.03 Pataisymai ir stabilesnis veikimas
+»* 3.032.03 Sąsajos patobulinimai
 »* 3.032.02 Pataisymai ir stabilesnis veikimas
 »* 3.032.01 Pataisymai ir stabilesnis veikimas
 »* 3.032 Sąsajos patobulinimai

@@ -131,26 +131,24 @@ final class CropUi {
 	/** v3.010: "Parcel data" and "Terrain" (Fermier 3.0, faza 1.b and 1.c). */
 	private View f3Row(final Parcels.Parcel p, final FrameLayout rt) {
 		if (pd3 == null) pd3 = new ParcelData3(a, k);
-		android.view.ViewGroup r = new UiKit.Wrap(a, k.px(8));
+		UiKit.Strip r = new UiKit.Strip(a, k.px(8));
 		TextView d = k.button(Tr.t("Parcel data", "Datele parcelei"), false);
-		d.setMinHeight(k.px(44));
-		d.setPadding(k.px(18), 0, k.px(18), 0);
+		k.small(d, 14);
 		d.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				pd3.data(p, rt);
 			}
 		});
 		TextView t = k.button(Tr.t("Terrain", "Terenul"), false);
-		t.setMinHeight(k.px(44));
-		t.setPadding(k.px(18), 0, k.px(18), 0);
+		k.small(t, 14);
 		t.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				pd3.terrain(p, rt);
 			}
 		});
 		// v3.012: "Terrain" is in Fermier 2.0 too; "Parcel data" stays with 3.0.
-		if (Demo3.on(a)) r.addView(d);
-		r.addView(t);
+		if (Demo3.on(a)) r.add(d);
+		r.add(t);
 		// v3.013 (Viorel 27.12): straight to the map, on this parcel.
 		if (onMap != null) {
 			TextView om = k.button(Tr.t("On the map", "Pe hartă"), false);
@@ -158,14 +156,13 @@ final class CropUi {
 			ic.setBounds(0, 0, k.px(20), k.px(20));
 			om.setCompoundDrawables(ic, null, null, null);
 			om.setCompoundDrawablePadding(k.px(8));
-			om.setMinHeight(k.px(44));
-			om.setPadding(k.px(16), 0, k.px(18), 0);
+			k.small(om, 14);
 			om.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					onMap.show(p);
 				}
 			});
-			r.addView(om);
+			r.add(om);
 		}
 		return r;
 	}
@@ -849,14 +846,15 @@ final class CropUi {
 			final String[] us = used.toArray(new String[0]);
 			TextView ub = k.text(Tr.t("Used before:", "Folosite:"), 12.5f, k.dim, false);
 			// v2.348: the word and the products on one row (sideways the types no longer fall under the edge)
-			ViewGroup products = (ViewGroup) k.chipsWrap(us, null, false, new UiKit.Pick() {
+			final UiKit.Strip products = k.chipsWrap(us, null, false, new UiKit.Pick() {
 				public void pick(int i) {
 					if (i >= 0) prod.setText(us[i]);
 				}
 			});
 			ub.setGravity(Gravity.CENTER_VERTICAL);
 			ub.setMinHeight(k.px(44));
-			products.addView(ub, 0);
+			ub.setPadding(0, 0, k.px(8), 0);
+			products.row.addView(ub, 0);
 			c.addView(products, k.lp(-1, -2, 8));
 		}
 		// v2.360: the active substance, from the label; the treatment register of the PDF prints it after the product

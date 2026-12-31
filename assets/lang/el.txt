@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Εκτίμηση, όχι επίσημη πρ�
 Values: Open-Meteo forecast.	Τιμές: πρόγνωση Open-Meteo.
 Texts in English.	Κείμενα στα αγγλικά.
 For Google Drive, tap the menu in that window.	Για το Google Drive, πατήστε το μενού σε εκείνο το παράθυρο.
+Tap a town to tick it; drag the mark at its right to move it.	Πατήστε μια τοποθεσία για να την επιλέξετε· σύρετε το σημάδι δεξιά για να τη μετακινήσετε.

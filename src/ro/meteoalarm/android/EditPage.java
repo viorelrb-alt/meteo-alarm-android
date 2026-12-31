@@ -747,7 +747,7 @@ final class EditPage {
 	private View maturityCard(final ro.meteoalarm.android.core.Crops.Sub u, String code) {
 		LinearLayout mc = card();
 		mc.addView(caps(Tr.t("Maturity", "Maturitate"), dim));
-		UiKit.Wrap w = new UiKit.Wrap(a, px(8));
+		UiKit.Strip w = new UiKit.Strip(a, px(8));
 		String[] names = { Tr.t("Early", "Timpurie"), Tr.t("Mid-season", "Semitimpurie"), Tr.t("Late", "Tardivă") };
 		for (int i = 0; i < names.length; i++) {
 			final int m = i;
@@ -764,7 +764,7 @@ final class EditPage {
 					draw();
 				}
 			});
-			w.addView(ch);
+			w.add(ch);
 		}
 		mc.addView(w, wide(8));
 		mc.addView(TextSize.fixed(tv(Tr.t("Early ripens sooner, late later (an estimate).", "Cea timpurie se coace mai devreme, cea tardivă mai târziu (estimare)."), 13, false, dim), 13), wide(6));
@@ -959,7 +959,7 @@ final class EditPage {
 		}
 		sh.addView(list, wide(6));
 		sh.addView(caps(Tr.t("Other crops · in another season", "Alte culturi · în alt sezon"), dim), wide(16));
-		Flow chips = new Flow(a, px(8));
+		Flow chips = new Flow(a, px(6));
 		for (final Agro.Crop c : other) {
 			TextView ch = chip(c.name(), fmt.season(c), c.key.equals(cs.crop));
 			ch.setOnClickListener(new View.OnClickListener() {
@@ -993,7 +993,7 @@ final class EditPage {
 		et.setPadding(px(12), px(10), px(12), px(10));
 		own.addView(et);
 		own.addView(caps(Tr.t("Crop type · for the thresholds", "Tipul culturii · pentru praguri"), dim), wide(10));
-		Flow types = new Flow(a, px(8));
+		Flow types = new Flow(a, px(6));
 		for (int k = 0; k <= Agro.FORAGE; k++) {
 			final int type = k;
 			boolean on = Agro.crop(cs.crop) == null && cs.crop.length() > 0 && cs.ctype == k;
@@ -1051,10 +1051,12 @@ final class EditPage {
 			sp.setSpan(new android.text.style.RelativeSizeSpan(0.82f), name.length(), s.length(), 0);
 		}
 		t.setText(sp);
-		t.setTextSize(14.5f * fs);
+		t.setTextSize(UiKit.SMALL_SP * fs);
 		t.setTextColor(on ? accent : ink);
-		t.setPadding(px(12), px(8), px(12), px(8));
-		t.setBackground(Glass.pill(on ? Glass.alpha(accent, 0.18f) : Glass.disc(dark), on ? accent : Glass.edge(dark), px(18), dp));
+		t.setGravity(Gravity.CENTER);
+		t.setMinHeight(px(48));
+		t.setBackground(new android.graphics.drawable.InsetDrawable(Glass.pill(on ? Glass.alpha(accent, 0.18f) : Glass.disc(dark), on ? accent : Glass.edge(dark), px(18), dp), 0, px(4), 0, px(4)));
+		t.setPadding(px(11), px(6), px(11), px(6));
 		return t;
 	}
 

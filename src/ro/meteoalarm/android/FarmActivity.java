@@ -1769,14 +1769,13 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				+ Tr.t("slope %s", "pantă %s").replace("%s", it.t.slopeText().split(" · ")[0]) + " · " + Tr.t("falls towards: %s", "coboară spre: %s").replace("%s", it.t.aspectText()), 16, k.ink, true), k.lp(-1, -2, 8));
 		c.addView(TextSize.fixed(k.text(Tr.t("Water may stand here (relief estimate).", "Aici poate bălti apa (estimare din relief)."), 14, k.dim, false), 13), k.lp(-1, -2, 8));
 		if (Demo3.on(this)) {
-			UiKit.Wrap w = new UiKit.Wrap(this, k.px(8));
+			UiKit.Strip w = new UiKit.Strip(this, k.px(8));
 			String[] say = { Tr.t("Water stands here", "Băltește aici"), Tr.t("No water stands", "Nu băltește") };
 			final int[] value = { 2, 0 };
 			for (int i = 0; i < 2; i++) {
 				final int v = value[i];
 				android.widget.TextView b = k.button(say[i], false);
-				b.setMinHeight(k.px(44));
-				b.setPadding(k.px(18), 0, k.px(18), 0);
+				k.small(b, 12);
 				b.setOnClickListener(new View.OnClickListener() {
 					public void onClick(View x) {
 						ParcelData3.water(FarmActivity.this, it.id, v);
@@ -1784,7 +1783,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 						toast(Tr.t("Saved in the parcel's data", "Salvat în datele parcelei"));
 					}
 				});
-				w.addView(b);
+				w.add(b);
 			}
 			c.addView(Tour.mark(w, "lj_choice"), k.lp(-1, -2, 10));
 		}
@@ -5443,6 +5442,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			}
 		});
 		android.view.ViewGroup row = new UiKit.Wrap(this, k.px(8));
+		k.small(clear, 14);
 		row.addView(Tour.mark(save, "jp_save"));
 		row.addView(Tour.mark(clear, "jp_delete"));
 		c.addView(row, k.lp(-1, -2, 12));

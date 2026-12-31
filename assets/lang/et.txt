@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Hinnang, mitte ametlik hoiatus.
 Values: Open-Meteo forecast.	Väärtused: Open-Meteo prognoos.
 Texts in English.	Tekstid on inglise keeles.
 For Google Drive, tap the menu in that window.	Google Drive’i jaoks puuduta selles aknas menüüd.
+Tap a town to tick it; drag the mark at its right to move it.	Puuduta asulat, et see märkida; lohista paremal olevat märki, et seda liigutada.

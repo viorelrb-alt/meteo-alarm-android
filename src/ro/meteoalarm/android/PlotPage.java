@@ -589,7 +589,7 @@ final class PlotPage {
 		}
 		head.addView(Tour.mark(seg, "plotmode"));
 		panelBody.addView(head, k.lp(-1, -2, 0));
-		UiKit.Wrap chips = new UiKit.Wrap(act, k.px(8));
+		UiKit.Strip chips = new UiKit.Strip(act, k.px(8));
 		TextView hint;
 		LinearLayout r = k.row();
 		haText = k.text(ha(hectares(corners)), 24, k.ink, true);
@@ -598,18 +598,18 @@ final class PlotPage {
 		r.addView(countText);
 		panelBody.addView(r, k.lp(-1, -2, 6));
 		hint = TextSize.fixed(k.text(Tr.t("Drag a corner. Tap + on a side to add one; hold a corner to delete it.", "Trage de un colț. Atinge + pe latură ca să adaugi unul; ține apăsat pe un colț ca să-l ștergi."), 14, k.dim, false), 13);
-		chips.addView(chip(Tr.t("Find the edges", "Găsește marginile"), new Runnable() {
+		chips.add(chip(Tr.t("Find the edges", "Găsește marginile"), new Runnable() {
 			public void run() {
 				findEdges();
 			}
 		}));
-		chips.addView(chip(Tr.t("Coordinates", "Coordonate"), new Runnable() {
+		chips.add(chip(Tr.t("Coordinates", "Coordonate"), new Runnable() {
 			public void run() {
 				coordinates();
 			}
 		}));
-		chips.addView(terrainChip());
-		chips.addView(chip(Tr.t("Name and crop", "Nume și cultură"), new Runnable() {
+		chips.add(terrainChip());
+		chips.add(chip(Tr.t("Name and crop", "Nume și cultură"), new Runnable() {
 			public void run() {
 				act.plotForm();
 			}
@@ -694,24 +694,24 @@ final class PlotPage {
 		else say = "\uD83D\uDCCD " + Tr.t("You are here. GPS precision: \u00B1%s m.", "Ești aici. Precizie GPS: ±%s m.").replace("%s", acc);
 		if (pressed.length() > 0) gpsBox.addView(tinted(pressed, k.dark ? 0xFF17301F : 0xFFE9F0E6), k.lp(-1, -2, 4));
 		gpsBox.addView(tinted(say, weak ? k.dark ? 0xFF4A3200 : 0xFFFFE7C2 : k.dark ? 0xFF17301F : 0xFFE9F0E6), k.lp(-1, -2, 6));
-		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
+		UiKit.Strip w = new UiKit.Strip(act, k.px(8));
 		TextView here = chip("\u2316 " + (pick >= 0 ? Tr.t("Point here (corner %s)", "Punct aici (colțul %s)").replace("%s", "" + (pick + 1)) : Tr.t("Point here", "Punct aici")), new Runnable() {
 			public void run() {
 				pointHere();
 			}
 		});
 		here.setTextColor(k.onAcc);
-		here.setBackground(k.round(k.accent, k.px(22), 0));
+		k.skin(here, k.round(k.accent, k.px(22), 0));
 		here.setAlpha(has ? 1f : 0.45f);
 		here.setEnabled(has);
-		w.addView(here);
-		if (pick >= 0) w.addView(chip(Tr.t("Drop the choice", "Renunță la alegere"), new Runnable() {
+		w.add(here);
+		if (pick >= 0) w.add(chip(Tr.t("Drop the choice", "Renunță la alegere"), new Runnable() {
 			public void run() {
 				pick = -1;
 				refresh();
 			}
 		}));
-		if (pressed.length() > 0 && !undo.isEmpty()) w.addView(chip("\u21B6 " + Tr.t("Undo", "Anulează"), new Runnable() {
+		if (pressed.length() > 0 && !undo.isEmpty()) w.add(chip("\u21B6 " + Tr.t("Undo", "Anulează"), new Runnable() {
 			public void run() {
 				stepBack();
 			}
@@ -772,9 +772,8 @@ final class PlotPage {
 	private TextView chip(String s, final Runnable r) {
 		TextView t = k.text(s, 15, k.ink, true);
 		t.setGravity(Gravity.CENTER);
-		t.setMinHeight(k.px(44));
-		t.setPadding(k.px(16), k.px(6), k.px(16), k.px(6));
 		t.setBackground(k.round(Glass.disc(k.dark), k.px(22), k.edge));
+		k.small(t, 12);
 		t.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				r.run();

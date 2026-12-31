@@ -3694,3 +3694,4 @@ Estimate, not an official warning.	Процена, не званично упо�
 Values: Open-Meteo forecast.	Вредности: прогноза Open-Meteo.
 Texts in English.	Текстови су на енглеском.
 For Google Drive, tap the menu in that window.	За Google Drive додирните мени у том прозору.
+Tap a town to tick it; drag the mark at its right to move it.	Додирните место да бисте га означили; повуците знак десно да бисте га преместили.

@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Stima, mhux twissija uffiċjali.
 Values: Open-Meteo forecast.	Valuri: tbassir ta’ Open-Meteo.
 Texts in English.	Testi bl-Ingliż.
 For Google Drive, tap the menu in that window.	Għal Google Drive, agħfas il-menu f’dik it-tieqa.
+Tap a town to tick it; drag the mark at its right to move it.	Tektek fuq lokalità biex timmarkaha; kaxkar is-sinjal fuq il-lemin biex iċċaqalqaha.

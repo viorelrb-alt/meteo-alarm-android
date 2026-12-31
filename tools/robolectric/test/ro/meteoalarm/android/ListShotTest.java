@@ -198,7 +198,7 @@ public class ListShotTest {
 			ShadowLooper.idleMainLooper();
 			String n = "note-" + what + (pass == 1 ? "-sel" : "");
 			end(n);
-			if (pass == 1) TownsShotTest.bottomNote(root(), "Ordinea listei", pw, n); // v3.032.03: no how-to note out of the ordering
+			if (pass == 1) TownsShotTest.noNote(root(), "Ordinea listei", n); // v3.032.03: no note while ticking
 		}
 		sel.set(list, false);
 	}

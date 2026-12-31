@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Odhad, ne oficiální výstraha.
 Values: Open-Meteo forecast.	Hodnoty: předpověď Open-Meteo.
 Texts in English.	Texty jsou v angličtině.
 For Google Drive, tap the menu in that window.	Pro Google Drive klepněte v tom okně na nabídku.
+Tap a town to tick it; drag the mark at its right to move it.	Klepnutím na obec ji zaškrtnete; tažením za značku vpravo ji přesunete.

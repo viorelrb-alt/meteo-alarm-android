@@ -4409,6 +4409,18 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		return b;
 	}
 
+	/** v3.032.03 (Viorel 31.12): the robot's face, as on its button, for the guide's line in Help. */
+	private android.graphics.Bitmap face() {
+		android.graphics.Bitmap f = Companion.face(this);
+		if (f == null) return line("book");
+		int px = Math.round(40 * getResources().getDisplayMetrics().density);
+		android.graphics.Bitmap b = android.graphics.Bitmap.createBitmap(px, px, android.graphics.Bitmap.Config.ARGB_8888);
+		float k = Math.min(px / (float) f.getWidth(), px / (float) f.getHeight()), w = f.getWidth() * k, h = f.getHeight() * k;
+		android.graphics.Paint p = new android.graphics.Paint(android.graphics.Paint.FILTER_BITMAP_FLAG | android.graphics.Paint.ANTI_ALIAS_FLAG);
+		new android.graphics.Canvas(b).drawBitmap(f, null, new android.graphics.RectF((px - w) / 2, (px - h) / 2, (px + w) / 2, (px + h) / 2), p);
+		return b;
+	}
+
 	private android.graphics.Bitmap mini(String which) {
 		int px = Math.round(40 * getResources().getDisplayMetrics().density);
 		android.graphics.Bitmap b = android.graphics.Bitmap.createBitmap(px, px, android.graphics.Bitmap.Config.ARGB_8888);
@@ -5841,7 +5853,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				Tr.t("Hold the home screen › Widgets › Meteo Alarm. Drag it where you want; drag its edges to change the layout.", "Ține apăsat pe ecranul de pornire › Widgeturi › Meteo Alarm. Trage-l unde vrei; trage de margini ca să schimbi modelul."));
 		help.brief(Tr.t("Turn on Farmer mode, then press ＋ on the Parcels page.", "Pornește Modul Fermier, apoi apasă ＋ pe pagina Parcele."), "farmer:plus").entry(mini("parcel"), Tr.t("How do I add a parcel?", "Cum adaug o parcelă?"),
 				Tr.t("⚙︎ › Parcels, then the card with the map or ＋. Put the pin on the field and press Save. Then choose the crop and the sowing date.", "⚙︎ › Parcele, apoi cardul cu harta sau ＋. Pui acul pe teren și apeși Salvează. Apoi alegi cultura și data semănatului."));
-		help.brief(Tr.t("The robot asks what you want to do.", "Robotul te întreabă ce vrei să faci."), "farmer:guide").entry(mini("book"), Tr.t("The guide for the farmer", "Ghidul pentru fermier"),
+		help.brief(Tr.t("The robot asks what you want to do.", "Robotul te întreabă ce vrei să faci."), "farmer:guide").entry(face(), Tr.t("The guide for the farmer", "Ghidul pentru fermier"),
 				Tr.t("On the Farmer pages a robot asks what you want to do, takes you to the right window and, after you save, asks what else. Touch it to ask what a number means, where it comes from and when it was updated. Hold and drag to move it. “Stop the guide” in it, or ⚙︎ › Guide for the farmer, turns it off and on. It never writes anything itself: only you save.",
 						"Pe paginile Fermierului un robot te întreabă ce vrei să faci, te duce la fereastra potrivită și, după ce salvezi, te întreabă ce mai dorești. Atinge-l ca să întrebi ce înseamnă o cifră, de unde vine și când s-a actualizat. Ține-l apăsat și trage ca să-l muți. „Oprește ghidul” din el, sau ⚙︎ › Ghid pentru fermier, îl oprește și îl pornește. Nu scrie niciodată nimic singur: salvezi doar tu.") + " " + Tr.t("It also greets you in the tutorials and when the farmer mode starts; touched in a tutorial it says goodbye. A few short hints show once for each screen.", "Te salută și în tutoriale și când pornește Modul Fermier; atins într-un tutorial, își ia rămas-bun. Câteva indicii scurte apar o singură dată pentru fiecare ecran.")
 				+ " " + Tr.t("The button with the robot's face beside (?) calls the guide with a short tip.", "Butonul cu fața robotului de lângă (?) cheamă ghidul cu un sfat scurt.")

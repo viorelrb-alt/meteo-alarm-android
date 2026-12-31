@@ -3694,3 +3694,4 @@ Estimate, not an official warning.	Tahmin, resmi uyarı değil.
 Values: Open-Meteo forecast.	Değerler: Open-Meteo tahmini.
 Texts in English.	Metinler İngilizce.
 For Google Drive, tap the menu in that window.	Google Drive için o pencerede menüye dokunun.
+Tap a town to tick it; drag the mark at its right to move it.	İşaretlemek için bir yere dokunun; taşımak için sağındaki işareti sürükleyin.

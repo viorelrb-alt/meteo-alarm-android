@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Szacunek, nie oficjalne ostrzeżenie.
 Values: Open-Meteo forecast.	Wartości: prognoza Open-Meteo.
 Texts in English.	Teksty po angielsku.
 For Google Drive, tap the menu in that window.	Dla Dysku Google dotknij menu w tym oknie.
+Tap a town to tick it; drag the mark at its right to move it.	Stuknij miejscowość, aby ją zaznaczyć; przeciągnij znak po prawej, aby ją przenieść.

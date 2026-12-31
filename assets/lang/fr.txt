@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Estimation, pas une alerte officielle.
 Values: Open-Meteo forecast.	Valeurs : prévision Open-Meteo.
 Texts in English.	Textes en anglais.
 For Google Drive, tap the menu in that window.	Pour Google Drive, touchez le menu dans cette fenêtre.
+Tap a town to tick it; drag the mark at its right to move it.	Touchez une localité pour la cocher ; faites glisser le repère à droite pour la déplacer.

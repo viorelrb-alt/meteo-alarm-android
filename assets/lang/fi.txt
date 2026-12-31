@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Arvio, ei virallinen varoitus.
 Values: Open-Meteo forecast.	Arvot: Open-Meteon ennuste.
 Texts in English.	Tekstit englanniksi.
 For Google Drive, tap the menu in that window.	Google Drivea varten napauta valikkoa siinä ikkunassa.
+Tap a town to tick it; drag the mark at its right to move it.	Merkitse paikkakunta napauttamalla; siirrä sitä vetämällä oikealla olevasta merkistä.

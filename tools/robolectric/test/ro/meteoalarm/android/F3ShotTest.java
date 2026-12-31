@@ -320,8 +320,8 @@ public class F3ShotTest {
 		ShadowLooper.idleMainLooper();
 		tap(Tr.t("Terrain", "Terenul"));
 		Dialog d = ShadowDialog.getLatestDialog();
-		check(d != null && d.isShowing(), "download question");
-		CropShotTest.shot(d.getWindow().getDecorView(), pw, ph, dark, out + "-10-ask.png");
+		check(d == null || !d.isShowing(), "the relief comes by itself, no question");
+		end("10-terrain-no-question");
 		Demo3.set(app, false);
 		check(Parcels.all(app).size() == 1 && Parcels.all(app).get(0).id == 7, "the real parcel is back");
 		System.out.println("DBG ok");

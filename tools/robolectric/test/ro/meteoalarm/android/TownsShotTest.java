@@ -34,6 +34,12 @@ public class TownsShotTest {
 	}
 
 	/** v3.032.01 (Viorel 31.12): upright, the small text at the bottom takes the whole width and ends at the bottom edge of the list; the round buttons float over it. */
+	static void noNote(View root, String start, String what) {
+		List<android.widget.TextView> l = new ArrayList<android.widget.TextView>();
+		all(root, l, android.widget.TextView.class);
+		for (android.widget.TextView t : l) if (t.getText().toString().startsWith(start)) throw new AssertionError(what + ": the note is still there");
+	}
+
 	static void bottomNote(View root, String start, int w, String what) {
 		List<android.widget.TextView> l = new ArrayList<android.widget.TextView>();
 		all(root, l, android.widget.TextView.class);
@@ -128,7 +134,7 @@ public class TownsShotTest {
 		View root = a.findViewById(android.R.id.content);
 		CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel.png"));
 		if (!land) {
-			bottomNote(root, "Ordinea listei", w, name + " select");
+			noNote(root, "Ordinea listei", name + " select"); // v3.032.03: no note while ticking
 			CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel-end.png"));
 			List<ScrollView> back = new ArrayList<ScrollView>();
 			all(root, back, ScrollView.class);

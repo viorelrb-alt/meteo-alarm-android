@@ -3760,3 +3760,4 @@ Estimate, not an official warning.	Ocena, ne uradno opozorilo.
 Values: Open-Meteo forecast.	Vrednosti: napoved Open-Meteo.
 Texts in English.	Besedila so v angleščini.
 For Google Drive, tap the menu in that window.	Za Google Drive se v tem oknu dotaknite menija.
+Tap a town to tick it; drag the mark at its right to move it.	Tapnite kraj, da ga označite; povlecite znak na desni, da ga premaknete.

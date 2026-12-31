@@ -113,6 +113,7 @@ public class WinShotTest {
 	/** The tallest scrolling part of the top of the screen. */
 	/** v3.030.02: scrolled to the end, the content stands over the (?) and the floating buttons, which do not touch. */
 	private void over(String what, UiKit.Sheet w) throws Exception {
+		if (!w.full) return; // v3.032.03: a small window has no floating buttons to stand under
 		layout();
 		ScrollView s = (ScrollView) get(w, "scroll");
 		s.scrollTo(0, 100000);
@@ -420,7 +421,7 @@ public class WinShotTest {
 				}
 				layout();
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("which") ? staticOf(ParcelCopy.class, "sheet") : get(ui, "sheet"));
-				check(w != null && w.open() && w.full, n + " is a whole window");
+				check(w != null && w.open(), n + " is open"); // v3.032.03: whole only when the content needs it
 				narrow(n + o, w.scrim);
 				shot("btn-" + n + o);
 				over(n + o, w);
@@ -464,7 +465,7 @@ public class WinShotTest {
 				layout();
 				boolean mine = !n.equals("copy") && !n.equals("restore");
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("terrain") ? get(get(ui, "pd3"), "sheet") : mine ? get(ui, "sheet") : staticOf(ParcelCopy.class, "sheet"));
-				check(w != null && w.open() && w.full, n + " is a whole window");
+				check(w != null && w.open(), n + " is open"); // v3.032.03: whole only when the content needs it
 				narrow(n + o, w.scrim);
 				shot("all-" + n + o);
 				ScrollView sv = (ScrollView) get(w, "scroll");
@@ -598,14 +599,7 @@ public class WinShotTest {
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);
 				s.scrollTo(0, 100000); // the picture lays the page out again at another size, which drops a short scroll
-				TextView note = find(root(), Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."));
-				View bar = (View) find(root(), Tr.t("Edit", "Editează")).getParent().getParent();
-				int[] at = new int[2], bt = new int[2];
-				note.getLocationInWindow(at);
-				bar.getLocationInWindow(bt);
-				int gap = bt[1] - (at[1] + note.getHeight() - note.getPaddingBottom());
-				System.out.println("GAP" + o + " " + gap + " px, bar " + bar.getWidth() + "x" + bar.getHeight() + ", scroll " + s.getScrollY());
-				check(gap >= 0 && (s.getScrollY() == 0 || gap < 60), "the text ends just above the buttons: " + gap);
+				TownsShotTest.noNote(root(), Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "select" + o); // v3.032.03: no note while ticking
 			}
 		}
 		turn(false);

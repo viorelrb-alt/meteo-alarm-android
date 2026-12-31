@@ -474,8 +474,6 @@ public final class PlacesActivity extends Activity {
 		}
 		if (mode.equals("list")) {
 			under.addView(note(Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
-		} else if (sel) {
-			under.addView(note(Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
 		}
 		if (sel) {
 			// v2.270 (Viorel 30.11): Label and Delete in a frosted-glass bar in the app's theme, round icons as the main screen's bar.
@@ -489,7 +487,7 @@ public final class PlacesActivity extends Activity {
 			}
 			LinearLayout bar = new LinearLayout(this);
 			bar.setGravity(Gravity.CENTER);
-			bar.setPadding(px(10), px(8), px(10), px(8));
+			bar.setPadding(px(8), px(6), px(8), px(5));
 			bar.setBackground(round(Glass.alpha(cardC, 0.86f), px(32), edge));
 			if (Build.VERSION.SDK_INT >= 21) bar.setElevation(px(6));
 			boolean one = ticked.size() == 1;
@@ -497,17 +495,30 @@ public final class PlacesActivity extends Activity {
 				public void run() {
 					if (ticked.size() == 1) askLabel(ticked.iterator().next());
 				}
-			}, one ? null : Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă.")), "label"), new LinearLayout.LayoutParams(px(132), -2));
+			}, one ? null : Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă.")), "label"), new LinearLayout.LayoutParams(-2, -2));
 			boolean ok = ticked.size() > 0 && !allSel;
-			bar.addView(Tour.mark(footBtn("trash", Tr.t("Delete", "Șterge") + (ticked.size() > 0 ? " (" + ticked.size() + ")" : ""), ok, warnR, new Runnable() {
+			bar.addView(Tour.mark(footBtn("trash", Tr.t("Delete", "Șterge"), ok, warnR, new Runnable() {
 				public void run() {
 					deleteTicked();
 				}
-			}, ok ? null : allSel ? Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.")), "delete"), new LinearLayout.LayoutParams(px(132), -2));
+			}, ok ? null : allSel ? Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.")), "delete"), new LinearLayout.LayoutParams(-2, -2));
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-2, -2);
 			bl.gravity = Gravity.CENTER_HORIZONTAL;
 			bl.setMargins(0, px(8), 0, px(flow ? 18 : HelpButton.ROOM)); // the (?) button stands under it, on a wide screen beside it
-			col.addView(bar, bl);
+			if (sideways) {
+				bar.setOrientation(LinearLayout.VERTICAL);
+				int at = col.indexOfChild(sv);
+				col.removeView(sv);
+				LinearLayout side = new LinearLayout(this);
+				side.setGravity(Gravity.CENTER_VERTICAL);
+				side.addView(sv, new LinearLayout.LayoutParams(0, -1, 1));
+				LinearLayout.LayoutParams br = new LinearLayout.LayoutParams(-2, -2);
+				br.rightMargin = px(16);
+				br.leftMargin = px(8);
+				br.bottomMargin = px(HelpButton.SIZE);
+				side.addView(bar, br);
+				col.addView(side, at, new LinearLayout.LayoutParams(-1, 0, 1));
+			} else col.addView(bar, bl);
 		}
 		helpButton();
 		if (highlight != null) {
@@ -1128,7 +1139,7 @@ public final class PlacesActivity extends Activity {
 		LinearLayout b = new LinearLayout(this);
 		b.setOrientation(LinearLayout.VERTICAL);
 		b.setGravity(Gravity.CENTER_HORIZONTAL);
-		b.setPadding(0, px(2), 0, px(2));
+		b.setPadding(px(12), px(2), px(12), px(2));
 		IconView d = new IconView(icon, on ? col : dim);
 		d.setBackground(round(page, px(22), edge));
 		if (Build.VERSION.SDK_INT >= 21) d.setElevation(px(2));
@@ -1136,15 +1147,16 @@ public final class PlacesActivity extends Activity {
 		LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(px(44), px(44));
 		dl.bottomMargin = px(4);
 		b.addView(d, dl);
-		TextView t = text(name, 13.5f, on ? ink : dim, false);
+		TextView t = text(name, 11.475f, on ? ink : dim, false);
 		t.setGravity(Gravity.CENTER);
 		t.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
-		b.addView(t);
+		t.setSingleLine(true);
+		b.addView(t, new LinearLayout.LayoutParams(-2, -2));
 		b.setMinimumHeight(px(64));
 		b.setClickable(true);
 		b.setFocusable(true);
 		b.setBackground(ripple());
-		b.setContentDescription(name + (on ? "" : ", " + Tr.t("unavailable", "indisponibil")));
+		b.setContentDescription(name + (icon.equals("trash") && ticked.size() > 0 ? " (" + ticked.size() + ")" : "") + (on ? "" : ", " + Tr.t("unavailable", "indisponibil")));
 		b.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				if (on) r.run();
@@ -1452,7 +1464,7 @@ public final class PlacesActivity extends Activity {
 			l.add(step(Tr.t("Map views", "Vederile hărții"), Tr.t("The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.",
 					"Hărțile Parcele, căutare și cutremur arată și ele punctul tău albastru; ⌖ centrează harta pe tine, ≡ alege Hartă sau Satelit și un strat meteo. Cu un strat pornit, legenda și ▶ merg ca pe harta meteo."), "layers"));
 		} else if (mode.equals("select")) {
-			l.add(step(Tr.t("Select towns", "Selectează localități"), Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "rows"));
+			l.add(step(Tr.t("Select towns", "Selectează localități"), Tr.t("Tap a town to tick it; drag the mark at its right to move it.", "Atinge o localitate ca s-o bifezi; trage de semnul din dreapta ca s-o muți.") + " " + Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "rows"));
 			l.add(step(Tr.t("Label", "Etichetă"), Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă."), "label"));
 			l.add(step(Tr.t("Delete", "Șterge"), Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.") + " " + Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge."), "delete"));
 		} else {
@@ -3405,6 +3417,17 @@ public final class PlacesActivity extends Activity {
 		@Override
 		protected void onDraw(Canvas c) {
 			icon(c, name, getWidth() / 2f, getHeight() / 2f, Math.min(getWidth(), getHeight()) * (getWidth() > px(40) ? 0.5f : 1f), isEnabled() ? color : dim);
+			if (name.equals("trash") && getWidth() > px(40) && ticked.size() > 0) {
+				Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+				p.setColor(dark ? 0xFFF2B8B5 : 0xFFB3261E);
+				float r = px(9), x = getWidth() - r, y = r;
+				c.drawCircle(x, y, r, p);
+				p.setColor(dark ? 0xFF1A1A1A : 0xFFFFFFFF);
+				p.setTypeface(Fonts.bold(PlacesActivity.this));
+				p.setTextSize(px(ticked.size() > 9 ? 10 : 12));
+				p.setTextAlign(Paint.Align.CENTER);
+				c.drawText("" + ticked.size(), x, y + px(4.2f), p);
+			}
 		}
 	}
 

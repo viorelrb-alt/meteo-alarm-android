@@ -149,12 +149,39 @@ final class UiKit {
 
 	/** A pill (chip): ON filled in the theme's pastel. */
 	TextView pill(String t, boolean on) {
-		TextView v = text(t, 14.5f, on ? onPastel : ink, on);
+		TextView v = text(t, SMALL_SP, on ? onPastel : ink, on);
 		v.setGravity(Gravity.CENTER);
-		v.setMinHeight(px(44));
-		v.setPadding(px(14), 0, px(14), 0);
-		v.setBackground(round(on ? pastel : 0, px(22), on ? accent : edge));
+		v.setMinHeight(px(48));
+		v.setBackground(inset(round(on ? pastel : 0, px(22), on ? accent : edge)));
+		v.setPadding(px(11), 0, px(11), 0);
 		v.setSelected(on);
+		return v;
+	}
+
+	/**
+	 * v3.032.03 (Viorel 31.12): the secondary and choice buttons of a window are 20% smaller than the main ones: 40 dp
+	 * high and 12.8 sp. The view stays 48 dp high, so the finger's room is the same; only the drawn shape is smaller.
+	 */
+	static final float SMALL_SP = 12.8f;
+
+	android.graphics.drawable.Drawable inset(android.graphics.drawable.Drawable d) {
+		return new android.graphics.drawable.InsetDrawable(d, 0, px(4), 0, px(4));
+	}
+
+	/** The smaller shape behind V; its padding stays. */
+	void skin(View v, android.graphics.drawable.Drawable d) {
+		int l = v.getPaddingLeft(), t = v.getPaddingTop(), r = v.getPaddingRight(), b = v.getPaddingBottom();
+		v.setBackground(inset(d));
+		v.setPadding(l, t, r, b);
+	}
+
+	/** Turns a button made like a main one into a secondary one (call after its background is set). */
+	TextView small(TextView v, int side) {
+		TextSize.size(v, SMALL_SP, ts);
+		v.setMinHeight(px(48));
+		v.setMinimumHeight(px(48));
+		if (v.getBackground() != null) skin(v, v.getBackground());
+		v.setPadding(px(side), 0, px(side), 0);
 		return v;
 	}
 
@@ -180,9 +207,7 @@ final class UiKit {
 
 	/** A row of pills of which one (or none, -1) is picked; PICK gets the index. */
 	View chips(final String[] labels, final int on, final Pick pick) {
-		HorizontalScrollView hs = new HorizontalScrollView(a);
-		hs.setHorizontalScrollBarEnabled(false);
-		final LinearLayout r = row();
+		Strip hs = new Strip(a, px(8));
 		final List<TextView> all = new ArrayList<TextView>();
 		for (int k = 0; k < labels.length; k++) {
 			final int i = k;
@@ -195,17 +220,14 @@ final class UiKit {
 					pick.pick(was ? -1 : i);
 				}
 			});
-			LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
-			l.rightMargin = px(8);
-			r.addView(t, l);
+			hs.add(t);
 		}
-		hs.addView(r);
 		return hs;
 	}
 
-	/** Pills that wrap on several lines (the phases, what was seen). */
-	View chipsWrap(final String[] labels, final boolean[] on, final boolean multi, final Pick pick) {
-		Wrap w = new Wrap(a, px(8));
+	/** Pills on one row that moves by itself (the phases, what was seen). v3.032.03: they no longer wrap. */
+	Strip chipsWrap(final String[] labels, final boolean[] on, final boolean multi, final Pick pick) {
+		Strip w = new Strip(a, px(8));
 		final List<TextView> all = new ArrayList<TextView>();
 		for (int k = 0; k < labels.length; k++) {
 			final int i = k;
@@ -219,7 +241,7 @@ final class UiKit {
 					pick.pick(was && !multi ? -1 : i);
 				}
 			});
-			w.addView(t);
+			w.add(t);
 		}
 		return w;
 	}
@@ -228,7 +250,7 @@ final class UiKit {
 		t.setSelected(on);
 		t.setTextColor(on ? onPastel : ink);
 		t.setTypeface(Fonts.of(a, on));
-		t.setBackground(round(on ? pastel : 0, px(22), on ? accent : edge));
+		skin(t, round(on ? pastel : 0, px(22), on ? accent : edge));
 	}
 
 	interface Pick {
@@ -340,14 +362,14 @@ final class UiKit {
 			icon(c, name, w / 2f, h / 2f, Math.min(w, h) * (w > px(40) ? 0.5f : 0.9f), isEnabled() ? color : Glass.alpha(dim, 0.5f));
 			if (badge > 0) {
 				Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
-				p.setColor(warnR);
-				float r = px(8);
-				c.drawCircle(w - r - px(4), r + px(4), r, p);
-				p.setColor(0xFFFFFFFF);
+				p.setColor(dark ? 0xFFF2B8B5 : 0xFFB3261E);
+				float r = px(8), x = w - px(5), y = px(6);
+				c.drawCircle(x, y, r, p);
+				p.setColor(dark ? 0xFF1A1A1A : 0xFFFFFFFF);
 				p.setTextSize(px(10.5f));
 				p.setTypeface(Fonts.bold(a));
 				p.setTextAlign(Paint.Align.CENTER);
-				c.drawText(String.valueOf(badge), w - r - px(4), r + px(4) + px(3.8f), p);
+				c.drawText(String.valueOf(badge), x, y + px(3.8f), p);
 			}
 		}
 	}
@@ -668,6 +690,8 @@ final class UiKit {
 
 		/** Shows it with CONTENT (scrolls when long). */
 		void show(View content) {
+			Companion robot = a instanceof android.app.Activity ? Companion.of((android.app.Activity) a) : null;
+			if (robot != null) robot.windowOpened();
 			if (help == null && aboutText == null && question != null) head.removeView(question);
 			// v2.347: as many columns as the width holds, in the form's order
 			if (!one && content instanceof LinearLayout) Columns.spread((LinearLayout) content, Math.round(px(270) * Math.max(1f, ts * 0.85f)), px(14));
@@ -677,6 +701,7 @@ final class UiKit {
 			body.addView(content, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 			sv.addView(body);
 			holder = sv;
+			if (full && fits()) full = false;
 			if (full) holder = whole(sv);
 			else if (footer != null) {
 				LinearLayout box = col(), foot = col();
@@ -696,6 +721,25 @@ final class UiKit {
 				holder.setAlpha(0);
 				holder.animate().translationY(0).alpha(1).setDuration(220).start();
 			}
+		}
+
+		/**
+		 * v3.032.03 (Viorel 31.12): a window takes the whole screen only when it needs it. When more than 15 % of the
+		 * screen would stay empty, it is a sheet at the bottom, as tall as its content.
+		 */
+		private boolean fits() {
+			android.util.DisplayMetrics d = a.getResources().getDisplayMetrics();
+			boolean wide = d.widthPixels >= px(600);
+			int any = View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED);
+			int width = View.MeasureSpec.makeMeasureSpec(wide ? Math.min(d.widthPixels - px(32), px(1100)) : d.widthPixels, View.MeasureSpec.EXACTLY);
+			body.measure(width, any);
+			// upright, Cancel and Save are added under the form
+			int need = body.getMeasuredHeight() + (save != null && !wide ? px(66) : 0);
+			if (footer != null) {
+				footer.measure(width, any);
+				need += footer.getMeasuredHeight() + px(22);
+			}
+			return need <= d.heightPixels * 0.85f;
 		}
 
 		/** v3.030.02: the title row on top, the content scrolling under it, the (?) floating over its bottom right. */
@@ -1061,6 +1105,76 @@ final class UiKit {
 	void hideKeys(View v) {
 		android.view.inputmethod.InputMethodManager im = (android.view.inputmethod.InputMethodManager) a.getSystemService(android.content.Context.INPUT_METHOD_SERVICE);
 		if (im != null) im.hideSoftInputFromWindow(v.getWindowToken(), 0);
+	}
+
+	/**
+	 * v3.032.03 (Viorel 31.12): the secondary buttons of a window stand on one row. When they do not fit, the row moves
+	 * on by itself (AutoScroll, as the warnings on the main screen) and can be pushed with the finger. The chosen one
+	 * is in sight when the window opens.
+	 */
+	static final class Strip extends HorizontalScrollView {
+		final LinearLayout row;
+		private final int gap;
+		private final AutoScroll auto;
+		private boolean placed;
+
+		Strip(android.content.Context c, int gap) {
+			super(c);
+			this.gap = gap;
+			row = new LinearLayout(c);
+			row.setGravity(Gravity.CENTER_VERTICAL);
+			setHorizontalScrollBarEnabled(false);
+			addView(row);
+			auto = AutoScroll.attach(this, row);
+		}
+
+		void add(View v) {
+			// not setSingleLine: that replaces the least height (48 dp) with "one line" and the button comes out flat
+			if (v instanceof TextView) ((TextView) v).setMaxLines(1);
+			LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+			if (row.getChildCount() > 0) l.leftMargin = gap;
+			row.addView(v, l);
+		}
+
+		View item(int i) {
+			return row.getChildAt(i);
+		}
+
+		/** A tap on a button stops the movement too, not only a touch between the buttons. */
+		@Override
+		public boolean dispatchTouchEvent(android.view.MotionEvent e) {
+			auto.touched();
+			return super.dispatchTouchEvent(e);
+		}
+
+		@Override
+		protected void onLayout(boolean changed, int l, int t, int r, int b) {
+			super.onLayout(changed, l, t, r, b);
+			if (placed || getWidth() == 0) return;
+			placed = true;
+			for (int i = 0; i < row.getChildCount(); i++)
+				if (row.getChildAt(i).isSelected()) {
+					show(row.getChildAt(i));
+					break;
+				}
+		}
+
+		/** Brings an item of this row into sight. */
+		void show(View v) {
+			int l = v.getLeft(), r = v.getRight(), x = getScrollX(), room = getWidth();
+			if (room <= 0) return;
+			if (l < x) scrollTo(l, 0);
+			else if (r > x + room) scrollTo(Math.min(l, r - room), 0);
+		}
+
+		/** V, wherever it is, into sight in the rows that hold it (a tutorial explains it). */
+		static void reveal(View v) {
+			for (View c = v; c.getParent() instanceof View; c = (View) c.getParent()) {
+				View p = (View) c.getParent();
+				// c is an item of a row when its parent is the row of a Strip
+				if (p.getParent() instanceof Strip && ((Strip) p.getParent()).row == p) ((Strip) p.getParent()).show(c);
+			}
+		}
 	}
 
 	/** Views laid out left to right, wrapping to the next line. */

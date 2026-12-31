@@ -23,10 +23,23 @@ final class AutoScroll implements Runnable, View.OnTouchListener {
 		this.row = row;
 	}
 
-	static void attach(HorizontalScrollView hs, LinearLayout row) {
+	static AutoScroll attach(HorizontalScrollView hs, LinearLayout row) {
 		AutoScroll a = new AutoScroll(hs, row);
 		hs.setOnTouchListener(a);
 		hs.postDelayed(a, STEP);
+		return a;
+	}
+
+	/** A touch anywhere on the row: it stays put for a while. */
+	void touched() {
+		touched = SystemClock.uptimeMillis();
+	}
+
+	/** Nothing moves under a tutorial's ring or under TalkBack's focus. */
+	private boolean held() {
+		if (Tour.current != null && Tour.current.active()) return true;
+		android.view.accessibility.AccessibilityManager m = (android.view.accessibility.AccessibilityManager) hs.getContext().getSystemService(android.content.Context.ACCESSIBILITY_SERVICE);
+		return m != null && m.isTouchExplorationEnabled();
 	}
 
 	public boolean onTouch(View v, MotionEvent e) {
@@ -38,7 +51,7 @@ final class AutoScroll implements Runnable, View.OnTouchListener {
 		if (!hs.isAttachedToWindow()) return;
 		hs.postDelayed(this, STEP);
 		if (Boolean.FALSE.equals(hs.getTag())) return; // v3.023: Help's tabs stay put
-		if (!hs.isShown() || SystemClock.uptimeMillis() - touched < PAUSE) return;
+		if (!hs.isShown() || SystemClock.uptimeMillis() - touched < PAUSE || held()) return;
 		int n = row.getChildCount(), room = hs.getWidth(), full = row.getWidth();
 		if (n < 2 || full <= room) return;
 		// The first button whose left edge is past the scroll: go there; past the end, start over.
