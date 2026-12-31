@@ -166,6 +166,20 @@ public class HoldShotTest {
 		while (!(bar instanceof ViewGroup) || ((ViewGroup) bar).getChildCount() < 3) bar = (View) bar.getParent();
 		android.graphics.Rect seen = new android.graphics.Rect();
 		check(bar.getGlobalVisibleRect(seen) && seen.width() == bar.getWidth() && seen.height() == bar.getHeight(), name + ": the bar of the ticking is whole: " + seen.height() + " of " + bar.getHeight());
+		// the number on the bin is a whole circle: its colour near each of its four ends
+		View bin = ((ViewGroup) ((ViewGroup) bar).getChildAt(1)).getChildAt(0);
+		boolean parcel = name.startsWith("parcels");
+		float bx = bin.getWidth() - (parcel ? 5 : 9) * 3, by = (parcel ? 6 : 9) * 3, br = ((parcel ? 8 : 9) - 1) * 3;
+		int[] ba = new int[2];
+		bin.getLocationInWindow(ba);
+		java.awt.image.BufferedImage img = javax.imageio.ImageIO.read(new java.io.File(out + "-" + name + "-ticked.png"));
+		int want = dark ? 0xF2B8B5 : 0xB3261E;
+		float[][] ends = { { 0, -br }, { 0, br }, { -br, 0 }, { br, 0 } };
+		for (float[] q : ends) {
+			int px = img.getRGB(Math.round(ba[0] + bx + q[0]), Math.round(ba[1] + by + q[1]));
+			int far = Math.abs((px >> 16 & 255) - (want >> 16 & 255)) + Math.abs((px >> 8 & 255) - (want >> 8 & 255)) + Math.abs((px & 255) - (want & 255));
+			check(far < 40, name + ": the number on the bin is whole at " + q[0] + "," + q[1] + " (" + Integer.toHexString(px) + ")");
+		}
 		View last = ((ViewGroup) bar).getChildAt(((ViewGroup) bar).getChildCount() - 1);
 		check(last.getBottom() <= bar.getHeight(), name + ": the buttons fit in the bar");
 		while (!done.hasOnClickListeners()) done = (View) done.getParent();

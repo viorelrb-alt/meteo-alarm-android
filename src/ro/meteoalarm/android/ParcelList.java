@@ -512,6 +512,7 @@ final class ParcelList {
 		UiKit.IconView iv = k.new IconView(icon, on ? col : k.dim);
 		iv.disc = true;
 		c.setClipChildren(false);
+		c.setClipToPadding(false); // v3.032.04: the number on the bin goes a little over the icon: whole, not cut at the padding
 		if (icon.equals("trash") && on) iv.badge = ticked.size();
 		c.addView(iv, new LinearLayout.LayoutParams(k.px(36), k.px(36)));
 		TextView t = k.text(name, 11.05f, on ? col : k.dim, true); // v3.030.04: bolder, the colour of its icon

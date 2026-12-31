@@ -515,7 +515,7 @@ public final class PlacesActivity extends Activity {
 				}
 			}, one ? null : Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă.")), "label"), new LinearLayout.LayoutParams(-2, -2));
 			boolean ok = ticked.size() > 0 && !allSel;
-			bar.addView(Tour.mark(footBtn("trash", Tr.t("Delete", "Șterge"), ok, warnR, new Runnable() {
+			bar.addView(Tour.mark(footBtn("trash", Tr.t("Delete", "Șterge"), ok, dark ? warnR : 0xFFB3261E, new Runnable() {
 				public void run() {
 					deleteTicked();
 				}
