@@ -167,6 +167,17 @@ public class HelpShotTest {
 		}
 	}
 
+	/** v3.032: the page passes under the floating buttons to the edge of the screen: V comes up over Q when its page is scrolled to the end. */
+	private boolean comesUp(View v, Rect q) {
+		for (android.view.ViewParent p = v.getParent(); p instanceof ViewGroup && p != top; p = p.getParent()) if (p instanceof android.widget.ScrollView) {
+			android.widget.ScrollView sv = (android.widget.ScrollView) p;
+			if (sv.getChildCount() == 0) return false;
+			int left = Math.max(0, sv.getChildAt(0).getHeight() - (sv.getHeight() - sv.getPaddingTop() - sv.getPaddingBottom()) - sv.getScrollY());
+			return at(v).bottom - left <= q.top;
+		}
+		return false;
+	}
+
 	/** The (?) covers no button (a view that can be clicked) and is whole on the screen. */
 	private void checkButton(Rect q) {
 		if (q.left < barL || q.right > w - barR || q.bottom > h - barB || q.top < 0) fail("(?) off the screen " + q);
@@ -175,7 +186,7 @@ public class HelpShotTest {
 		for (View v : l) if (!(v instanceof HelpButton) && !(v instanceof RobotButton) && !(v instanceof MapView) && !(v instanceof WeatherView) && v.hasOnClickListeners()) {
 			Rect r = at(v);
 			for (android.view.ViewParent p = v.getParent(); p instanceof ViewGroup && p != top; p = p.getParent()) if (!r.intersect(at((View) p))) r.setEmpty();
-			if (!r.isEmpty() && Rect.intersects(r, q)) fail("(?) " + q + " over a button " + r + " " + v.getClass().getSimpleName() + " " + (v instanceof TextView ? ((TextView) v).getText() : v.getContentDescription()));
+			if (!r.isEmpty() && Rect.intersects(r, q) && !comesUp(v, q)) fail("(?) " + q + " over a button " + r + " " + v.getClass().getSimpleName() + " " + (v instanceof TextView ? ((TextView) v).getText() : v.getContentDescription()));
 		}
 	}
 
@@ -193,6 +204,8 @@ public class HelpShotTest {
 			if (rb != null) fail("the robot button is there with the guide off");
 			return;
 		}
+		// v3.032: held sideways with the robot's phone open on the right: both corner buttons are away until it closes
+		if (rb == null && Companion.of(a) instanceof Companion && ((Companion) Companion.of(a)).isOpen() && Tour.robotSide() && Tour.insetLeft() == 0) return;
 		if (rb == null) {
 			fail("no robot button beside the (?)");
 			return;
@@ -297,7 +310,7 @@ public class HelpShotTest {
 			if (!btn && !txt) continue;
 			Rect z = at(v);
 			for (android.view.ViewParent p = v.getParent(); p instanceof ViewGroup && p != top; p = p.getParent()) if (!z.intersect(at((View) p))) z.setEmpty();
-			if (z.isEmpty() || !Rect.intersects(z, r)) continue;
+			if (z.isEmpty() || !Rect.intersects(z, r) || comesUp(v, r)) continue;
 			if (txt && !btn) {
 				// the text itself, not the box of the line: measured on its width
 				TextView t = (TextView) v;

@@ -171,6 +171,10 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				else if (screen.equals("stats")) showStats(curId);
 				else if (screen.equals("farm3") && farm3 != null) farm3.refresh();
 				else if (screen.equals("pedit") && editor != null) editor.show(root, editor.p);
+				if (!typing) { // the whole windows stay on top of the page that has been built again
+					if (coords != null) coords.attach(root);
+					if (split != null) split.attach(root);
+				}
 				UiKit.turnAll(root);
 			}
 
