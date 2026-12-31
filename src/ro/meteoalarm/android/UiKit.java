@@ -603,7 +603,7 @@ final class UiKit {
 				IconView iv = new IconView(icon, accent);
 				top.addView(iv, new LinearLayout.LayoutParams(px(28), px(28)));
 			}
-			TextView t = line(title, 21, ink, true);
+			FitText t = ((FitText) line(title, 21, ink, true)).title();
 			if (Build.VERSION.SDK_INT >= 28) t.setAccessibilityHeading(true);
 			top.addView(t, weight(icon != null ? 10 : 0));
 			View x = new View(a);

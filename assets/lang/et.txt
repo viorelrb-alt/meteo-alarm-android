@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Väärtused: Open-Meteo prognoos.
 Texts in English.	Tekstid on inglise keeles.
 For Google Drive, tap the menu in that window.	Google Drive’i jaoks puuduta selles aknas menüüd.
 Tap a town to tick it; drag the mark at its right to move it.	Puuduta asulat, et see märkida; lohista paremal olevat märki, et seda liigutada.
+satellite	satelliit
+No records yet.	Kirjeid veel pole.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Hoia kaarti all ja lohista, et see kohe teisaldada; hoia all ja tõsta sõrm lohistamata, et see valida. Valmis lõpetab valimise.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	USA-s tulevad hoiatused National Weather Service'ist (api.weather.gov) ja maavärinad USGS-ist (earthquake.usgs.gov); ka nemad saavad ainult koha koordinaadid.
+Tornadoes	Tornaadod
+Tornado warnings for your town	Tornaadohoiatused sinu kohale
+No tornado notices	Tornaadoteateid pole
+Alerts and reports nearby	Hoiatused ja teated läheduses
+What to do in a tornado	Mida teha tornaado korral
+within 300 miles	300 miili raadiuses
+within 480 km	480 km raadiuses
+Downloading from USGS…	Laadimine USGS-ist…
+No earthquake of magnitude 2.5 or more.	Pole maavärinat magnituudiga 2,5 või rohkem.
+Last 48 hours · United States	Viimased 48 tundi · USA
+Downloading from the National Weather Service…	Laadimine National Weather Service'ist…
+Now · 	Praegu · 
+No tornado watch or warning for 	Pole tornaadovalmisolekut ega -hoiatust: 
+ · tornado watches and warnings now	 · tornaadovalmisolekud ja -hoiatused praegu
+None in the whole state.	Kogu osariigis pole ühtegi.
+Tornado reports · last 2 days · 	Teatatud tornaadod · viimased 2 päeva · 
+Downloading from the Storm Prediction Center…	Laadimine Storm Prediction Centerist…
+No tornado reported nearby.	Läheduses pole tornaadost teatatud.
+In the whole United States: 	Kogu USA-s: 
+ County	 maakond
+United States now	USA praegu
+Tornado warnings: 	Tornaadohoiatused: 
+tornado watches: 	tornaadovalmisolekud: 
+Warnings in: 	Hoiatused: 
+What to do	Mida teha
+Tornado Watch (orange)	Tornaadovalmisolek (oranž)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Ilm võib piirkonnas ja selle lähedal tekitada tornaadosid. Hoia telefon käepärast, tea, kuhu varjuda, ja jälgi taevast.
+Tornado Warning (red)	Tornaadohoiatus (punane)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Tornaadot on nähtud või näitas seda radar. Varju kohe: madalaim korrus, akendeta siseruum, eemal ustest ja välisseintest; kaitse pead. Mine autost või haagiselamust tugevasse hoonesse.
+Imperial units	Inglise mõõtühikud
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, miilid, inHg ja 12-tunnine kell USA kohtadele.
+Weather alerts	Ilmahoiatused
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	National Weather Service'ist: hoiatus punane, valmisolek oranž, soovitus kollane.
+The clock and the hours show the town's local time.	Kell näitab koha kohalikku aega.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Lüliti: teated sinu koha tornaadohoiatustest (NWS). Selle all ümbruse hoiatused ja teated ning mida teha.
+Your state	Sinu osariik
+Allow location to see your state's towns	Luba asukoht, et näha oma osariigi kohti
+Other states	Teised osariigid
+Waiting for the position…	Ootan asukohta…
+you arrive	jõuad kohale
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Jälje ja juhatamise jaoks väljalülitatud ekraaniga luba asukoht kogu aeg (Seaded › Load).
+Tornado and extreme warnings	Tornaado- ja äärmuslikud hoiatused
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	USA: tornaado, tugev äike, äkktulv ja muud National Weather Service'i ohtlikud hoiatused sinu kohale.
+Caution	Ettevaatust
+Choose the county / country ›	Vali maakond / riik ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Puuduta seda, mida märkasid: härmatis, rahe, jäide või seisev vesi.
+gendarmerie	sandarmeeria
+Watch	Valmisolek
+Advisory	Soovitus
+WATCH	VALMISOLEK
+ADVISORY	SOOVITUS
+DROUGHT	PÕUD
+FIRE	TULI
+HAIL	RAHE
+Official forecast (NWS)	Ametlik prognoos (NWS)
+Drought (US Drought Monitor)	Põud (US Drought Monitor)
+Fire danger and lightning	Tuleoht ja välk
+Hail and wind reports	Rahe- ja tuuleteated
+extreme	äärmuslik
+NWS not answering	NWS ei vasta
+ in 12 h	 12 tunniga
+abnormally dry	ebatavaliselt kuiv
+severe	tugev
+exceptional	erakordne
+no drought	põuda pole
+thunder 	äike 
+hail up to 	rahe kuni 
+none in 24–48 h	pole 24–48 h jooksul
+wind reports	tuuleteated
+Wind 20 ft	Tuul 20 ft
+Thunder	Äike
+Rain in 24 h: 	Vihm 24 h: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 ebatavaliselt kuiv, D1 mõõdukas, D2 tugev, D3 äärmuslik, D4 erakordne põud.
+The US Drought Monitor map comes out every Thursday	US Drought Monitori kaart ilmub igal neljapäeval
+Grass fire (12 h): 	Rohupõleng (12 h): 
+Red flag index (24 h): 	Red Flagi indeks (24 h): 
+Lightning (1–6, 24 h): 	Välk (1–6, 24 h): 
+Thunder chance (24 h): 	Äikese tõenäosus (24 h): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning on kehtivuse korral hoiatuste seas.
+Reports today and yesterday, within 50 km	Tänased ja eilsed teated, 50 km raadiuses
+hail 	rahe 
+No hail or damaging wind reported.	Rahest ega kahjulikust tuulest pole teatatud.
+What	Mis
+Dist.	Kaug.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Hinnatud magnituudi ja kolde kauguse järgi (muudetud Mercalli sarnane skaala); inimeste teated: USGS „Did You Feel It?“.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Soovitus: ilm, mis häirib või võib muutuda ohtlikuks, kui pole ettevaatlik.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Valmisolek: ohtlikuks ilmaks on tingimused olemas. Ole valmis tegutsema ja jälgi hoiatusi.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Hoiatus: ohtlik ilm on käes või kohe algamas. Tegutse kohe, et end kaitsta.
+Area: 	Piirkond: 
+Unhealthy for sensitive groups	Kahjulik tundlikele rühmadele
+Unhealthy	Kahjulik
+Very unhealthy	Väga kahjulik
+Hazardous	Ohtlik

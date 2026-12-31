@@ -173,7 +173,7 @@ final class BackupPanel {
 			kl.rightMargin = px(12);
 			head.addView(bk, kl);
 		}
-		FitText t = new FitText(ctx, 1, 0.5f);
+		FitText t = new FitText(ctx, 1, 0.5f).title();
 		t.setTypeface(bold);
 		t.setTextColor(ink());
 		t.setIncludeFontPadding(false);
@@ -716,6 +716,13 @@ final class BackupPanel {
 	 */
 	void log(final String text, final Done done) {
 		frame(Tr.t("Log", "Jurnal"), null, null, null, done, null, null, true);
+		if (!full) {
+			// v3.032.04 (Viorel 31.12): the window is as tall as what it holds, up to the whole screen
+			FrameLayout.LayoutParams small = (FrameLayout.LayoutParams) col.getLayoutParams();
+			small.height = ViewGroup.LayoutParams.WRAP_CONTENT;
+			small.gravity = Gravity.CENTER;
+			col.setLayoutParams(small);
+		}
 		LinearLayout info = new LinearLayout(ctx);
 		info.setOrientation(LinearLayout.VERTICAL);
 		info.setBackground(Glass.cardBg(dark, 18 * dp, dp));
@@ -798,7 +805,7 @@ final class BackupPanel {
 		who.setTypeface(reg);
 		who.setTextColor(ink());
 		who.setIncludeFontPadding(false);
-		who.setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, 12);
+		TextSize.fixed(who, 12);
 		who.setText(Tr.t("The log holds your towns and position. By email it goes to the app's author.",
 				"Jurnalul conține localitățile și poziția ta. Pe email ajunge la autorul aplicației."));
 		who.setGravity(Gravity.CENTER);

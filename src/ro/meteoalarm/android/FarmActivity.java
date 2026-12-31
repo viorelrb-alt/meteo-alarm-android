@@ -419,7 +419,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 						"Butonul hartă de pe pagina Parcele: harta cu casetele parcelelor (în portret un rând jos, în peisaj o coloană la dreapta). Rămân doar în acest telefon."), "map"));
 				l.add(step(Tr.t("Bin", "Coș de gunoi"), Tr.t("The bin keeps deleted parcels 15 days; its red dot counts them.", "Coșul păstrează parcelele șterse 15 zile; bulina roșie le numără."), "bin"));
 				l.add(step(Tr.t("Edit", "Editează"), Tr.t("The move sign, or a long press on a card, opens the editing: tick parcels, drag a card up or down, Edit and Delete at the bottom.",
-						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos.") + " " + Tr.t("Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.", "Cât ții degetul jos, caseta trece peste oricâte locuri vrei; se salvează când ridici degetul, iar „Înapoi” o pune la loc."), "move"));
+						"Semnul de mutare, sau apăsarea lungă pe o casetă, deschide editarea: bifezi parcele, tragi o casetă în sus sau în jos, Editează și Șterge jos.") + " " + Tr.t("Keep your finger down while you drag: the card passes over as many places as you want; it is saved when you lift your finger, and Back puts it where it was.", "Cât ții degetul jos, caseta trece peste oricâte locuri vrei; se salvează când ridici degetul, iar „Înapoi” o pune la loc.") + " " + Tr.t("Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.", "Ții apăsat pe o casetă și o tragi ca s-o muți direct; dacă ridici degetul fără să tragi, o selectezi. „Gata” încheie selecția."), "move"));
 				l.add(step(Tr.t("Backup copy", "Copie de rezervă"), Tr.t("📲: a backup copy of the parcels, by hand or by itself, and Export / Import.",
 						"📲: copie de rezervă a parcelelor, cu mâna sau singură, și Export / Import."), "transfer"));
 			}
@@ -2586,7 +2586,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		int side = (pw - 2 * mg - (per - 1) * gap) / per;
 		// v2.353 (Viorel): the cards a little higher at the bottom, the (?) button under them; the sources' line beside it
 		final int up = px(10);
-		m.attPad = px(46);
+		m.attPad = px(84);
 		if (Parcels.get(this, listOpen) == null) listOpen = -1;
 		if (Parcels.get(this, listPick) == null) listPick = -1;
 		stripSide = side;
@@ -3165,6 +3165,11 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		FrameLayout.LayoutParams rl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.RIGHT);
 		rl.setMargins(0, topIn + mg - px(6), mg - px(6), 0);
 		mapBox.addView(topRow, rl);
+		if (listMap != null) {
+			listMap.floating.clear();
+			listMap.floating.add(back);
+			listMap.floating.add(sheet);
+		}
 		// v2.211 (Viorel): in portrait "＋ Parcel" stays 2 s, then shrinks to a round ＋.
 		if (!land) {
 			final TextView pl = plus;

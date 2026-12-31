@@ -520,6 +520,12 @@ public final class PlacesActivity extends Activity {
 					deleteTicked();
 				}
 			}, ok ? null : allSel ? Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.")), "delete"), new LinearLayout.LayoutParams(-2, -2));
+			// v3.032.04 (Viorel 18.12): a clearer way out than the x at the top
+			bar.addView(Tour.mark(footBtn("check", Tr.t("Done", "Gata"), true, ink, new Runnable() {
+				public void run() {
+					onBackPressed();
+				}
+			}, null), "done"), new LinearLayout.LayoutParams(-2, -2));
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-2, -2);
 			bl.gravity = Gravity.CENTER_HORIZONTAL;
 			bl.setMargins(0, px(8), 0, px(flow ? 18 : HelpButton.ROOM)); // the (?) button stands under it, on a wide screen beside it
@@ -533,7 +539,8 @@ public final class PlacesActivity extends Activity {
 				LinearLayout.LayoutParams br = new LinearLayout.LayoutParams(-2, -2);
 				br.rightMargin = px(16);
 				br.leftMargin = px(8);
-				br.bottomMargin = px(HelpButton.SIZE);
+				// v3.032.04: centred in the room over the (?) (a margin of a half moves the centre so much), so that on a low screen the three buttons stay whole
+				br.bottomMargin = px(HelpButton.SIZE) / 2;
 				side.addView(bar, br);
 				col.addView(side, at, new LinearLayout.LayoutParams(-1, 0, 1));
 			} else col.addView(bar, bl);
@@ -679,15 +686,52 @@ public final class PlacesActivity extends Activity {
 		private boolean dragging, cancelled;
 		private int from0 = -1;
 
+		/** The finger is on the card, its last place; the card lifted by a long press in the list; the finger has gone far enough to move it. */
+		private boolean down, held, moved;
+		private float lastX, lastY, dragX, startX, rawTx;
+
+		private void tick() {
+			mode = "select";
+			ticked.clear();
+			ticked.add(idx);
+			showList();
+		}
+
+		/** v3.032.04: a long press in the list: the card follows the finger, without the ticking. */
+		private void lift() {
+			held = true;
+			moved = false;
+			grab(lastX, lastY);
+		}
+
+		private void grab(float x, float y) {
+			dragging = true;
+			dragRow = this;
+			from0 = idx;
+			dragX = x;
+			dragY = y;
+			startTop = startX = 0;
+			rawTy = rawTx = 0;
+			getParent().requestDisallowInterceptTouchEvent(true);
+			setElevation(px(8));
+			// v3.030.05: no enlarging: the container cut the edge of the outline
+			invalidate();
+		}
+
+		/** The way from this card to its neighbour's place (the neighbour may be of another height). */
+		private float stepTo(int k) {
+			return rows.getChildAt(k).getHeight() + px(12);
+		}
+
 		/** v3.030.04: Back with the finger down: the card returns, nothing is saved, the ticks stay. */
 		void cancelDrag() {
 			if (!dragging) return;
-			dragging = false;
+			dragging = held = false;
 			dragRow = null;
 			dropped();
 			cancelled = true;
 			if (from0 >= 0 && from0 < list.size() && from0 != idx) move(idx, from0);
-			animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
+			animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
 			setElevation(0);
 			invalidate();
 		}
@@ -712,10 +756,9 @@ public final class PlacesActivity extends Activity {
 			setOnLongClickListener(new View.OnLongClickListener() {
 				public boolean onLongClick(View v) {
 					if (!mode.equals("list")) return false;
-					mode = "select";
-					ticked.clear();
-					ticked.add(idx);
-					showList();
+					// v3.032.04 (Viorel 18.12): with the finger down the card is lifted: dragged, it moves at once; let go in place, it is ticked
+					if (down && list.size() > 1) lift();
+					else tick();
 					return true;
 				}
 			});
@@ -816,30 +859,48 @@ public final class PlacesActivity extends Activity {
 				if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) cancelled = false;
 				return true;
 			}
-			if (!mode.equals("sort") && !mode.equals("select")) return super.onTouchEvent(e);
+			lastX = e.getRawX();
+			lastY = e.getRawY();
+			int act0 = e.getActionMasked();
+			if (act0 == MotionEvent.ACTION_DOWN) down = true;
+			else if (act0 == MotionEvent.ACTION_UP || act0 == MotionEvent.ACTION_CANCEL) down = false;
+			if (!mode.equals("sort") && !mode.equals("select") && !held) return super.onTouchEvent(e);
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
 				if (!onHandle(e.getX())) return super.onTouchEvent(e);
-				dragging = true;
-				dragRow = this;
-				from0 = idx;
-				dragY = e.getRawY();
-				startTop = 0;
-				getParent().requestDisallowInterceptTouchEvent(true);
-				setElevation(px(8));
-				// v3.030.05: no enlarging: the container cut the edge of the outline
-				invalidate();
+				grab(e.getRawX(), e.getRawY());
 				return true;
 			case MotionEvent.ACTION_MOVE:
 				if (!dragging) return super.onTouchEvent(e);
+				if (held && !moved) {
+					if (Math.hypot(e.getRawX() - dragX, e.getRawY() - dragY) <= android.view.ViewConfiguration.get(getContext()).getScaledTouchSlop()) return true;
+					moved = true;
+				}
+				if (rows instanceof CardGrid && ((CardGrid) rows).cols > 1) {
+					// v3.032.04: two columns: the card goes to the cell under it, as on the Parcels page
+					int x0 = getLeft(), y0 = getTop();
+					placeX(e.getRawX() - dragX + startX);
+					placeY(e.getRawY() - dragY + startTop);
+					int to = ((CardGrid) rows).cellAt(x0 + getWidth() / 2f + getTranslationX(), y0 + getHeight() / 2f + getTranslationY());
+					if (to >= 0 && to != idx && to < list.size()) {
+						move(idx, to);
+						startX -= getLeft() - x0;
+						startTop -= getTop() - y0;
+					}
+					startTop += edgeScroll(e.getRawY());
+					placeX(e.getRawX() - dragX + startX);
+					placeY(e.getRawY() - dragY + startTop);
+					return true;
+				}
 				float dy = e.getRawY() - dragY + startTop;
-				float step = getHeight() + px(12);
-				while (dy < -step / 2 && idx > 0) {
+				while (idx > 0 && dy < -stepTo(idx - 1) / 2) {
+					float step = stepTo(idx - 1);
 					move(idx, idx - 1);
 					startTop += step;
 					dy = e.getRawY() - dragY + startTop;
 				}
-				while (dy > step / 2 && idx < list.size() - 1) {
+				while (idx < list.size() - 1 && dy > stepTo(idx + 1) / 2) {
+					float step = stepTo(idx + 1);
 					move(idx, idx + 1);
 					startTop -= step;
 					dy = e.getRawY() - dragY + startTop;
@@ -852,15 +913,31 @@ public final class PlacesActivity extends Activity {
 				if (!dragging) return super.onTouchEvent(e);
 				dragging = false;
 				dragRow = null;
+				boolean off = e.getActionMasked() == MotionEvent.ACTION_CANCEL, still = held && !moved;
+				if (held) {
+					held = false;
+					// the press of the list's touch ends too, without a tap
+					MotionEvent end = MotionEvent.obtain(e);
+					end.setAction(MotionEvent.ACTION_CANCEL);
+					super.onTouchEvent(end);
+					end.recycle();
+				}
+				if (still) {
+					setElevation(0);
+					invalidate();
+					if (off) dropped();
+					else tick();
+					return true;
+				}
 				dropped();
-				if (e.getActionMasked() == MotionEvent.ACTION_CANCEL && from0 >= 0 && from0 < list.size() && from0 != idx) {
+				if (off && from0 >= 0 && from0 < list.size()) {
 					move(idx, from0); // a called-off touch: the old place, nothing is saved
-					animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
+					animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
 					setElevation(0);
 					invalidate();
 					return true;
 				}
-				animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(Motion.off(PlacesActivity.this) ? 0 : 150).start();
+				animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(Motion.off(PlacesActivity.this) ? 0 : 150).start();
 				setElevation(0);
 				save();
 				Log.i(PlacesActivity.this, "LOC", "reordonare: " + list.get(idx).name + " pe ecranul " + (idx + 1));
@@ -878,11 +955,19 @@ public final class PlacesActivity extends Activity {
 			setTranslationY(limitY(ty));
 		}
 
+		private void placeX(float tx) {
+			rawTx = tx;
+			setTranslationX(Math.max(-getLeft(), Math.min(rows.getWidth() - getRight(), tx)));
+		}
+
 		/** After a move the row is laid out at its new place: the stop is worked out again from there. */
 		@Override
 		protected void onLayout(boolean changed, int l, int t, int r, int b) {
 			super.onLayout(changed, l, t, r, b);
-			if (dragging) setTranslationY(limitY(rawTy));
+			if (dragging) {
+				setTranslationY(limitY(rawTy));
+				if (rows instanceof CardGrid) placeX(rawTx);
+			}
 		}
 
 		private float limitY(float ty) {
@@ -1492,7 +1577,7 @@ public final class PlacesActivity extends Activity {
 					+ Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "rows"));
 			if (mode.equals("list")) {
 				l.add(step(Tr.t("Search a town on the map", "Caută o localitate pe hartă"), Tr.t("The magnifier opens the map: there you find a town and add it to the list.", "Lupa deschide harta: acolo găsești o localitate și o adaugi în listă."), "search"));
-				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("Tap a town to tick it; drag the mark at its right to move it.", "Atinge o localitate ca s-o bifezi; trage de semnul din dreapta ca s-o muți.") + " " + Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "move"));
+				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("Tap a town to tick it; drag the mark at its right to move it.", "Atinge o localitate ca s-o bifezi; trage de semnul din dreapta ca s-o muți.") + " " + Tr.t("Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.", "Ții apăsat pe o casetă și o tragi ca s-o muți direct; dacă ridici degetul fără să tragi, o selectezi. „Gata” încheie selecția.") + " " + Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "move"));
 			}
 		}
 		return l;
@@ -1587,7 +1672,7 @@ public final class PlacesActivity extends Activity {
 		};
 		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
 		sl.setMargins(0, px(12), px(16), 0);
-		map.attPad = px(46); // the (?) button stands at the end of the map's source line
+		map.attPad = px(84); // the (?) and the robot's button stand at the end of the map's source line
 		root.addView(Tour.mark(tools.layersButton(px(12), px(16)), "layers"), sl);
 		FrameLayout.LayoutParams ml = new FrameLayout.LayoutParams(px(48), px(48), Gravity.TOP | Gravity.RIGHT);
 		ml.setMargins(0, px(12 + 56), px(16), 0);

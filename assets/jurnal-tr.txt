@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.032.03 · 31.12.2026
+Geçerli sürüm: v.3.032.04 · 31.12.2026
 » Kısaca, bu sürümün getirdikleri:
 »+ 3.032 @book Robotun telefonu|Robotun penceresi küçük bir telefona benzer; geniş düğmelerine kolayca dokunulur.
 »+ 3.031 @book Çiftçi rehberi|Robot ne yapmak istediğinizi sorar.
@@ -11,6 +11,7 @@ Geçerli sürüm: v.3.032.03 · 31.12.2026
 »+ 3.012 @mountain Parselin arazi yapısı|Suyun nerede birikebileceğini ve eğimi görün.
 »+ 3.027 @flag Yer simgesi|Evi, işi veya kulübeyi bir bakışta tanıyın.
 »+ 3.029 @info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
+»* 3.032.04 Düzeltmeler ve daha kararlı çalışma
 »* 3.032.03 Arayüz iyileştirmeleri
 »* 3.032.02 Düzeltmeler ve daha kararlı çalışma
 »* 3.032.01 Düzeltmeler ve daha kararlı çalışma

@@ -11,7 +11,6 @@ import android.os.Bundle;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
@@ -30,6 +29,7 @@ public final class LogActivity extends Activity {
 
 	@Override
 	protected void onDestroy() {
+		if (guide != null) guide.release();
 		MainActivity.subs = Math.max(0, MainActivity.subs - 1);
 		super.onDestroy();
 	}
@@ -94,63 +94,66 @@ public final class LogActivity extends Activity {
 
 		LinearLayout row = new LinearLayout(this);
 		row.setGravity(Gravity.CENTER);
-		row.addView(button(Tr.t("Share", "Trimite"), new View.OnClickListener() {
+		row.setPadding(0, (int) (8 * dp), 0, 0);
+		row.addView(button(Tr.t("Share", "Trimite"), true, dark, new View.OnClickListener() {
 			public void onClick(View v) {
 				share();
 			}
-		}), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		row.addView(button(Tr.t("Save", "Salvează"), new View.OnClickListener() {
+		}), lp(dp));
+		row.addView(button(Tr.t("Save", "Salvează"), false, dark, new View.OnClickListener() {
 			public void onClick(View v) {
 				save();
 			}
-		}), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
-		row.addView(button(Tr.t("Close", "Închide"), new View.OnClickListener() {
+		}), lp(dp));
+		row.addView(button(Tr.t("Close", "Închide"), false, dark, new View.OnClickListener() {
 			public void onClick(View v) {
 				finish();
 			}
-		}), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
+		}), lp(dp));
+		// large text on a narrow screen: the three smaller together, none cut
+		float wide = getResources().getDisplayMetrics().widthPixels - col.getPaddingLeft() - col.getPaddingRight() - 24 * dp;
+		for (float f = 0.95f; f >= 0.5f; f -= 0.05f) {
+			row.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+			if (row.getMeasuredWidth() <= wide) break;
+			for (int i = 0; i < row.getChildCount(); i++) {
+				TextView w = (TextView) row.getChildAt(i);
+				w.setTextSize(16 * f);
+				w.setPadding(Math.round(20 * f * dp), 0, Math.round(20 * f * dp), 0);
+			}
+		}
 		col.addView(Tour.mark(row, "lg_share"));
 		// v2.289: the same top zone as on every page; before Android 11 the plain page (Edge.pad).
 		View zone = TopBand.zone(this, col, dark, Region.clk12(this, ro.meteoalarm.android.core.Cities.City.fromKey(Fetcher.prefs(this).getString("city", ""))));
-		setContentView(zone);
+		// v3.032.04: the robot's button stands beside the (?) here too (a guest robot, as on the other weather pages)
+		android.widget.FrameLayout page = new android.widget.FrameLayout(this);
+		page.addView(zone, new android.widget.FrameLayout.LayoutParams(-1, -1));
+		guide = Companion.guest(this, page, dark);
+		setContentView(page);
 		if (zone == col) Edge.pad(col);
-		// Each label on one line in its button (Viorel 2026-11-04, A52s: "Salvează" broke in two):
-		// smaller letters for a long word or large phone fonts.
-		final LinearLayout r = row;
-		r.post(new Runnable() {
-			public void run() {
-				float min = Float.MAX_VALUE;
-				for (int k = 0; k < r.getChildCount(); k++) min = Math.min(min, fit((Button) r.getChildAt(k)));
-				// The same size on all three.
-				for (int k = 0; k < r.getChildCount(); k++) ((Button) r.getChildAt(k)).setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, min);
-			}
-		});
 	}
 
-	private Button button(String t, View.OnClickListener l) {
-		Button b = new Button(this);
+	private Companion guide;
+
+	private static LinearLayout.LayoutParams lp(float dp) {
+		LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, Math.round(48 * dp));
+		l.leftMargin = l.rightMargin = Math.round(5 * dp);
+		return l;
+	}
+
+	/** v3.032.04 (Viorel): a button only as wide as its word, like in the other windows; MAIN is the filled one. */
+	private View button(String t, boolean main, boolean dark, View.OnClickListener l) {
+		float dp = getResources().getDisplayMetrics().density;
+		FitText b = new FitText(this, 1, 0.5f);
 		b.setTypeface(Fonts.bold(this));
+		b.setTextColor(main ? ro.meteoalarm.android.core.Theme.onPastel(dark) : ro.meteoalarm.android.core.Theme.ink(dark));
+		b.setIncludeFontPadding(false);
+		b.setTextSize(16);
 		b.setText(t);
-		b.setAllCaps(false);
-		b.setSingleLine(true);
-		b.setMaxLines(1);
-		int p = (int) (6 * getResources().getDisplayMetrics().density);
-		b.setPadding(p, b.getPaddingTop(), p, b.getPaddingBottom());
+		b.setGravity(Gravity.CENTER);
+		b.setPadding(Math.round(20 * dp), 0, Math.round(20 * dp), 0);
+		b.setBackground(Glass.pill(main ? ro.meteoalarm.android.core.Theme.pastel(dark) : Glass.disc(dark), main ? 0 : Glass.edge(dark), 24 * dp, dp));
 		b.setOnClickListener(l);
 		return b;
-	}
-
-	/** The largest text size (px) at which B's label fits its width on one line. */
-	private static float fit(Button b) {
-		float room = b.getWidth() - b.getCompoundPaddingLeft() - b.getCompoundPaddingRight();
-		float size = b.getTextSize();
-		android.graphics.Paint pt = new android.graphics.Paint(b.getPaint());
-		String t = b.getText().toString();
-		while (size > 8 && room > 0 && pt.measureText(t) > room) {
-			size *= 0.94f;
-			pt.setTextSize(size);
-		}
-		return size;
 	}
 
 	/** The phone's share menu: WhatsApp, Google Drive, e-mail… */

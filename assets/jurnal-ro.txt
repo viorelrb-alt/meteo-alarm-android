@@ -1,4 +1,4 @@
-Versiunea curentă: v.3.032.03 · 31.12.2026
+Versiunea curentă: v.3.032.04 · 31.12.2026
 » Pe scurt, ce aduce această versiune:
 »+ 3.032 @book Telefonul robotului|Fereastra robotului arată ca un telefon mic, cu butoane late, ușor de atins.
 »+ 3.031 @book Ghid pentru fermier|Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită și îți explică ce vezi, în Fermier 2.0 și 3.0.
@@ -11,6 +11,7 @@ Versiunea curentă: v.3.032.03 · 31.12.2026
 »+ 3.012 @mountain Relieful parcelei|Vezi unde se poate aduna apa și cum e panta.
 »+ 3.027 @flag Icon pentru localitate|Recunoști dintr-o privire casa, serviciul sau cabana.
 »+ 3.029 @info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.
+»* 3.032.04 Corecturi și funcționare mai stabilă
 »* 3.032.03 Îmbunătățiri ale interfeței
 »* 3.032.02 Corecturi și funcționare mai stabilă
 »* 3.032.01 Corecturi și funcționare mai stabilă

@@ -958,7 +958,7 @@ final class Fetcher {
 			write(ctx, "warn.xml", r.warn);
 			prefs(ctx).edit().putString("warnCity", c.key()).putLong("warnOk", now).putBoolean("warnDown", false).apply();
 		} else if (r.warnFailed && r.forecast != null && c != null && !c.us()) {
-			prefs(ctx).edit().putBoolean("warnDown", true).apply(); // v2.291: the widgets show the time of the last good warnings
+			prefs(ctx).edit().putBoolean("warnDown", true).apply();
 		}
 		saveQuakes(ctx, c, r);
 	}

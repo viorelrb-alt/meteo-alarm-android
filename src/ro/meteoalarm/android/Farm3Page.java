@@ -703,7 +703,7 @@ final class Farm3Page {
 			});
 			box.addView(row);
 		}
-		if (n == 0) box.addView(k.text(Tr.t("No records yet. Tap Note to write the first.", "Încă nu sunt înregistrări. Atinge Notează ca s-o scrii pe prima."), 14.5f, k.dim, false), k.lp(-1, -2, 12));
+		if (n == 0) box.addView(k.text(Tr.t("No records yet.", "Încă nu sunt înregistrări."), 14.5f, k.dim, false), k.lp(-1, -2, 12));
 		out.add(box);
 		return out;
 	}
@@ -745,10 +745,10 @@ final class Farm3Page {
 		} else if (e.kind.equals(Crops.SOW) || e.kind.equals(Crops.CROP) || e.kind.equals(Crops.HARVEST)) {
 			Agro.Crop c = Agro.crop(e.get("crop"));
 			x = c != null ? c.name() : e.get("crop");
-			if (e.kind.equals(Crops.HARVEST) && e.get("tha").length() > 0) x += " · " + e.get("tha") + " t/ha";
+			if (e.kind.equals(Crops.HARVEST) && e.get("tha").length() > 0) x += " · " + dec(e.get("tha")) + " t/ha";
 			x += e.kind.equals(Crops.SOW) ? Crops.sowExtra(e) : e.kind.equals(Crops.HARVEST) ? Crops.harvestExtra(e) : "";
 		} else if (e.kind.equals(Crops.IRRIG)) {
-			x = e.get("mm").length() > 0 ? e.get("mm") + " mm" : e.get("m3") + " m³";
+			x = e.get("mm").length() > 0 ? dec(e.get("mm")) + " mm" : dec(e.get("m3")) + " m³";
 		} else if (e.kind.equals(Crops.NOTE)) x = e.get("note");
 		else if (e.kind.equals(Crops.OBS)) x = Crops.seenText(e);
 		else if (e.kind.equals(Crops.LOST)) x = Crops.causeName(e.get("cause"));

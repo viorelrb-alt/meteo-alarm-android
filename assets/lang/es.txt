@@ -3876,3 +3876,13 @@ Values: Open-Meteo forecast.	Valores: previsión de Open-Meteo.
 Texts in English.	Textos en inglés.
 For Google Drive, tap the menu in that window.	Para Google Drive, toca el menú en esa ventana.
 Tap a town to tick it; drag the mark at its right to move it.	Toca una localidad para marcarla; arrastra el signo de la derecha para moverla.
+satellite	satélite
+No records yet.	Aún no hay registros.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Mantén pulsada una tarjeta y arrástrala para moverla al momento; si levantas el dedo sin arrastrar, la seleccionas. Hecho termina la selección.
+Waiting for the position…	Esperando la posición…
+you arrive	llegas
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Para el rastro y la guía con la pantalla apagada, permite la ubicación todo el tiempo (Ajustes › Permisos).
+Caution	Precaución
+Choose the county / country ›	Elige la provincia / el país ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Toca lo que notaste: escarcha, granizo, hielo o encharcamiento.
+gendarmerie	gendarmería

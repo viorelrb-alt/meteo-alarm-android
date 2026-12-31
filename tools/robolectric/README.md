@@ -56,3 +56,6 @@ Seasons, backup copy, reminder boxes (v2.360): `tools/robolectric/run-seasons.sh
 "Export all" (phase 11): `tools/robolectric/run-export.sh OUT TEXTSCALE DARK [tablet|small] [language]` checks the tables of the zip and draws the two windows.
 
 Crop lost (v2.364): `tools/robolectric/run-lost.sh OUT TEXTSCALE DARK [tablet|small] [language]` (also draws the PDF pages).
+
+## A long press moves a card (v3.032.04)
+`run-hold.sh <prefix> <text scale> <dark> [short side px] [long side px]` lifts a card of Towns and Parcels with a long press, drags it, lets go in place (it is ticked), ends with "Done", and Back in the middle; also the head of the Settings (whole at every text size) and Back on "Trial date".

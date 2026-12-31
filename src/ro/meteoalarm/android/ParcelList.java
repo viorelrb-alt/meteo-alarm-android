@@ -164,7 +164,22 @@ final class ParcelList {
 		return listSv.getScrollY() - before;
 	}
 
+	private boolean stale;
+
+	/** The card has been let go: what came meanwhile is shown, once the card has slid into its place. */
+	private void dropped() {
+		if (stale) root.postDelayed(new Runnable() {
+			public void run() {
+				if (stale && rows != null && rows.isAttachedToWindow()) show();
+			}
+		}, 200);
+	}
+
 	void show() {
+		// v3.032.04: not under a finger that moves a card (new weather came): the list is built again when it is let go
+		stale = dragRow != null && dragRow.isAttachedToWindow();
+		if (stale) return;
+		dragRow = null;
 		final int keepY = listSv != null && listSv.isAttachedToWindow() ? listSv.getScrollY() : -1;
 		list.clear();
 		list.addAll(Parcels.sorted(act));
@@ -340,14 +355,10 @@ final class ParcelList {
 					host.add();
 				}
 			});
-			// v2.344 (Viorel 25.12): in landscape the button is as wide as its words.
-			android.content.res.Configuration cf = add.getResources().getConfiguration();
-			boolean wide = cf.orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
-			LinearLayout.LayoutParams al = k.lp(wide ? -2 : -1, -2, 12);
-			if (wide) {
-				al.gravity = android.view.Gravity.CENTER_HORIZONTAL;
-				add.setPadding(add.getPaddingLeft() * 2, add.getPaddingTop(), add.getPaddingRight() * 2, add.getPaddingBottom());
-			}
+			// v2.344, v3.032.04 (Viorel): the button is as wide as its words, upright too.
+			LinearLayout.LayoutParams al = k.lp(-2, -2, 12);
+			al.gravity = android.view.Gravity.CENTER_HORIZONTAL;
+			add.setPadding(add.getPaddingLeft() * 2, add.getPaddingTop(), add.getPaddingRight() * 2, add.getPaddingBottom());
 			e.addView(add, al);
 			inner.addView(e);
 		}
@@ -383,10 +394,16 @@ final class ParcelList {
 					host.trash(l);
 				}
 			}, Tr.t("Tick the parcels to delete.", "Bifează parcelele de șters.")), new LinearLayout.LayoutParams(-2, -2));
+			// v3.032.04 (Viorel 18.12): a clearer way out than the x at the top
+			bar.addView(footBtn("check", Tr.t("Done", "Gata"), true, k.ink, new Runnable() {
+				public void run() {
+					back();
+				}
+			}, null), new LinearLayout.LayoutParams(-2, -2));
 			// v3.032.03 (Viorel 31.12): sideways the bar stands at the right of the list, as on the Towns page
 			if (sideways) bar.setOrientation(LinearLayout.VERTICAL);
 			FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(-2, -2, sideways ? Gravity.RIGHT | Gravity.CENTER_VERTICAL : Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
-			bl.bottomMargin = k.px(sideways ? HelpButton.SIZE : 6);
+			bl.bottomMargin = sideways ? k.px(HelpButton.SIZE) / 2 : k.px(6); // centred in the room over the (?): the buttons stay whole on a low screen
 			if (sideways) bl.rightMargin = k.px(16);
 			area.addView(bar, bl);
 			// the end of the list comes up just over the buttons, however tall they are
@@ -656,11 +673,47 @@ final class ParcelList {
 		private boolean dragging;
 		private int from0 = -1;
 		private boolean cancelled;
+		/** The finger is on the card, its last place; the card lifted by a long press in the list; the finger has gone far enough to move it. */
+		private boolean down, held, moved;
+		private float lastX, lastY;
+
+		private void tick() {
+			select = true;
+			ticked.clear();
+			ticked.add(list.get(idx).id);
+			show();
+		}
+
+		/** v3.032.04: a long press in the list: the card follows the finger, without the ticking. */
+		private void lift() {
+			held = true;
+			moved = false;
+			grab(lastX, lastY);
+		}
+
+		private void grab(float x, float y) {
+			dragging = true;
+			dragRow = this;
+			from0 = idx;
+			dragX = x;
+			dragY = y;
+			startTop = startX = 0;
+			rawTy = rawTx = 0;
+			getParent().requestDisallowInterceptTouchEvent(true);
+			if (Build.VERSION.SDK_INT >= 21) setElevation(k.px(8));
+			// v3.030.05: no enlarging: the container cut the edge of the outline
+			invalidate();
+		}
+
+		/** The way from this card to its neighbour's place (the neighbour may be of another height). */
+		private float stepTo(int i) {
+			return rows.getChildAt(i + rows.lead).getHeight() + k.px(12);
+		}
 
 		/** v3.030.04: the drag is called off (Back with the finger down): the card returns, nothing is saved. */
 		void cancelDrag() {
 			if (!dragging) return;
-			dragging = false;
+			dragging = held = false;
 			dragRow = null;
 			cancelled = true;
 			if (from0 >= 0 && from0 < list.size() && from0 != idx) move(idx, from0);
@@ -689,10 +742,9 @@ final class ParcelList {
 			setOnLongClickListener(new View.OnLongClickListener() {
 				public boolean onLongClick(View v) {
 					if (select) return false;
-					select = true;
-					ticked.clear();
-					ticked.add(list.get(idx).id);
-					show();
+					// v3.032.04 (Viorel 18.12): with the finger down the card is lifted: dragged, it moves at once; let go in place, it is ticked
+					if (down && list.size() > 1) lift();
+					else tick();
 					return true;
 				}
 			});
@@ -926,7 +978,12 @@ final class ParcelList {
 
 		@Override
 		public boolean onTouchEvent(MotionEvent e) {
-			if (!select) {
+			lastX = e.getRawX();
+			lastY = e.getRawY();
+			int act0 = e.getActionMasked();
+			if (act0 == MotionEvent.ACTION_DOWN) down = true;
+			else if (act0 == MotionEvent.ACTION_UP || act0 == MotionEvent.ACTION_CANCEL) down = false;
+			if (!select && !held && !cancelled) {
 				if (e.getActionMasked() == MotionEvent.ACTION_UP && o.due >= 0 && duePill.contains(e.getX(), e.getY())) {
 					host.harvest(list.get(idx).id);
 					return true;
@@ -941,20 +998,14 @@ final class ParcelList {
 			switch (e.getActionMasked()) {
 			case MotionEvent.ACTION_DOWN:
 				if (!onHandle(e.getX())) return super.onTouchEvent(e);
-				dragging = true;
-				dragRow = this;
-				from0 = idx;
-				dragY = e.getRawY();
-				dragX = e.getRawX();
-				startTop = 0;
-				startX = 0;
-				getParent().requestDisallowInterceptTouchEvent(true);
-				if (Build.VERSION.SDK_INT >= 21) setElevation(k.px(8));
-				// v3.030.05: no enlarging: the container cut the edge of the outline
-				invalidate();
+				grab(e.getRawX(), e.getRawY());
 				return true;
 			case MotionEvent.ACTION_MOVE:
 				if (!dragging) return super.onTouchEvent(e);
+				if (held && !moved) {
+					if (Math.hypot(e.getRawX() - dragX, e.getRawY() - dragY) <= android.view.ViewConfiguration.get(getContext()).getScaledTouchSlop()) return true;
+					moved = true;
+				}
 				if (rows.cols > 1) {
 					// Two columns: the card goes where the finger is (the cell under it), in reading order.
 					int x0 = getLeft(), y0 = getTop();
@@ -974,14 +1025,15 @@ final class ParcelList {
 				}
 				float dy = e.getRawY() - dragY + startTop;
 				placeY((dy));
-				float step = getHeight() + k.px(12);
 				// v3.030.04 (Viorel 30.12): as long as the finger is down, the card passes over as many places as it goes
-				while (dy < -step / 2 && idx > 0) {
+				while (idx > 0 && dy < -stepTo(idx - 1) / 2) {
+					float step = stepTo(idx - 1);
 					move(idx, idx - 1);
 					startTop += step;
 					dy = e.getRawY() - dragY + startTop;
 				}
-				while (dy > step / 2 && idx < list.size() - 1) {
+				while (idx < list.size() - 1 && dy > stepTo(idx + 1) / 2) {
+					float step = stepTo(idx + 1);
 					move(idx, idx + 1);
 					startTop -= step;
 					dy = e.getRawY() - dragY + startTop;
@@ -995,7 +1047,24 @@ final class ParcelList {
 				if (!dragging) return super.onTouchEvent(e);
 				dragging = false;
 				dragRow = null;
-				if (e.getActionMasked() == MotionEvent.ACTION_CANCEL && from0 >= 0 && from0 < list.size() && from0 != idx) {
+				boolean off = e.getActionMasked() == MotionEvent.ACTION_CANCEL, still = held && !moved;
+				if (held) {
+					held = false;
+					// the press of the list's touch ends too, without a tap
+					MotionEvent end = MotionEvent.obtain(e);
+					end.setAction(MotionEvent.ACTION_CANCEL);
+					super.onTouchEvent(end);
+					end.recycle();
+				}
+				if (still) {
+					if (Build.VERSION.SDK_INT >= 21) setElevation(0);
+					invalidate();
+					if (off) dropped();
+					else tick();
+					return true;
+				}
+				dropped();
+				if (off && from0 >= 0 && from0 < list.size()) {
 					// v3.030.04: a cancelled touch gives the card back its old place, nothing is saved
 					move(idx, from0);
 					animate().translationX(0).translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
@@ -1038,7 +1107,8 @@ final class ParcelList {
 		}
 
 		private float limitY(float ty) {
-			float lo = -getTop(), hi = rows.getHeight() - getBottom();
+			// the map card at the head of the list keeps its place
+			float lo = (rows.cols == 1 ? rows.getChildAt(rows.lead).getTop() : 0) - getTop(), hi = rows.getHeight() - getBottom();
 			return Math.max(lo, Math.min(hi, ty));
 		}
 

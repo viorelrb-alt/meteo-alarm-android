@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Vērtības: Open-Meteo prognoze.
 Texts in English.	Teksti angļu valodā.
 For Google Drive, tap the menu in that window.	Google Drive gadījumā pieskarieties izvēlnei tajā logā.
 Tap a town to tick it; drag the mark at its right to move it.	Pieskarieties apdzīvotai vietai, lai to atzīmētu; velciet zīmi labajā pusē, lai to pārvietotu.
+satellite	satelīts
+No records yet.	Ierakstu vēl nav.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Turi kartīti un velc, lai to uzreiz pārvietotu; turi un pacel pirkstu bez vilkšanas, lai to atlasītu. Gatavs beidz atlasi.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	ASV brīdinājumi nāk no National Weather Service (api.weather.gov), bet zemestrīces no USGS (earthquake.usgs.gov); arī tie saņem tikai vietas koordinātas.
+Tornadoes	Viesuļvētras
+Tornado warnings for your town	Viesuļvētras brīdinājumi tavai vietai
+No tornado notices	Nav viesuļvētras paziņojumu
+Alerts and reports nearby	Brīdinājumi un ziņojumi tuvumā
+What to do in a tornado	Ko darīt viesuļvētrā
+within 300 miles	300 jūdžu rādiusā
+within 480 km	480 km rādiusā
+Downloading from USGS…	Lejupielāde no USGS…
+No earthquake of magnitude 2.5 or more.	Nav zemestrīces ar magnitūdu 2,5 vai vairāk.
+Last 48 hours · United States	Pēdējās 48 stundas · ASV
+Downloading from the National Weather Service…	Lejupielāde no National Weather Service…
+Now · 	Tagad · 
+No tornado watch or warning for 	Nav viesuļvētras gatavības vai brīdinājuma: 
+ · tornado watches and warnings now	 · viesuļvētras gatavība un brīdinājumi tagad
+None in the whole state.	Visā štatā nav neviena.
+Tornado reports · last 2 days · 	Ziņotās viesuļvētras · pēdējās 2 dienas · 
+Downloading from the Storm Prediction Center…	Lejupielāde no Storm Prediction Center…
+No tornado reported nearby.	Tuvumā nav ziņots par viesuļvētru.
+In the whole United States: 	Visās ASV: 
+ County	 (apgabals)
+United States now	ASV tagad
+Tornado warnings: 	Viesuļvētras brīdinājumi: 
+tornado watches: 	gatavība: 
+Warnings in: 	Brīdinājumi: 
+What to do	Ko darīt
+Tornado Watch (orange)	Viesuļvētras gatavība (oranža)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Laikapstākļi var radīt viesuļvētras apgabalā un tā tuvumā. Turi tālruni pie sevis, zini, kur patverties, un vēro debesis.
+Tornado Warning (red)	Viesuļvētras brīdinājums (sarkans)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Viesuļvētra ir redzēta vai uzrādīta radarā. Patveries tūlīt: zemākais stāvs, iekštelpa bez logiem, tālāk no durvīm un ārsienām; sargā galvu. No auto vai dzīvojamā vagona dodies uz izturīgu ēku.
+Imperial units	Britu mērvienības
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, jūdzes, inHg un 12 stundu pulkstenis ASV vietām.
+Weather alerts	Laika brīdinājumi
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	No National Weather Service: brīdinājums sarkans, gatavība oranža, ieteikums dzeltens.
+The clock and the hours show the town's local time.	Pulkstenis rāda vietējo laiku.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Slēdzis: paziņojumi par viesuļvētras brīdinājumiem tavai vietai (NWS). Zem tā apkārtnes brīdinājumi un ziņojumi un ko darīt.
+Your state	Tavs štats
+Allow location to see your state's towns	Atļauj atrašanās vietu, lai redzētu sava štata vietas
+Other states	Citi štati
+Waiting for the position…	Gaidu pozīciju…
+you arrive	tu ierodies
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Pēdām un vadīšanai ar izslēgtu ekrānu atļauj atrašanās vietu vienmēr (Iestatījumi › Atļaujas).
+Tornado and extreme warnings	Viesuļvētras un ārkārtas brīdinājumi
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	ASV: viesuļvētra, stiprs pērkona negaiss, pēkšņi plūdi un citi bīstami National Weather Service brīdinājumi tavai vietai.
+Caution	Uzmanību
+Choose the county / country ›	Izvēlies novadu / valsti ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Pieskaries tam, ko pamanīji: salna, krusa, apledojums vai stāvošs ūdens.
+gendarmerie	žandarmērija
+Watch	Gatavība
+Advisory	Ieteikums
+WATCH	GATAVĪBA
+ADVISORY	IETEIKUMS
+DROUGHT	SAUSUMS
+FIRE	UGUNS
+HAIL	KRUSA
+Official forecast (NWS)	Oficiālā prognoze (NWS)
+Drought (US Drought Monitor)	Sausums (US Drought Monitor)
+Fire danger and lightning	Ugunsbīstamība un zibens
+Hail and wind reports	Ziņojumi par krusu un vēju
+extreme	ārkārtējs
+NWS not answering	NWS neatbild
+ in 12 h	 12 h laikā
+abnormally dry	neparasti sauss
+severe	stiprs
+exceptional	izņēmuma
+no drought	nav sausuma
+thunder 	negaiss 
+hail up to 	krusa līdz 
+none in 24–48 h	nekas 24–48 h
+wind reports	vēja ziņojumi
+Wind 20 ft	Vējš 20 ft
+Thunder	Negaiss
+Rain in 24 h: 	Lietus 24 h: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 neparasti sauss, D1 mērens, D2 stiprs, D3 ārkārtējs, D4 izņēmuma sausums.
+The US Drought Monitor map comes out every Thursday	US Drought Monitor karte iznāk katru ceturtdienu
+Grass fire (12 h): 	Zāles ugunsgrēks (12 h): 
+Red flag index (24 h): 	Red Flag indekss (24 h): 
+Lightning (1–6, 24 h): 	Zibens (1–6, 24 h): 
+Thunder chance (24 h): 	Negaisa iespēja (24 h): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning, ja tāds ir, ir starp brīdinājumiem.
+Reports today and yesterday, within 50 km	Šodienas un vakardienas ziņojumi, 50 km rādiusā
+hail 	krusa 
+No hail or damaging wind reported.	Nav ziņots par krusu vai postošu vēju.
+What	Kas
+Dist.	Attāl.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Aprēķināts no magnitūdas un attāluma līdz perēklim (intensitātes skala, līdzīga modificētajai Merkalli); cilvēku ziņojumus skati USGS “Did You Feel It?”.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Ieteikums: laiks, kas traucē vai var kļūt bīstams, ja neuzmanies.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Gatavība: ir apstākļi bīstamam laikam. Esi gatavs rīkoties un seko brīdinājumiem.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Brīdinājums: bīstams laiks ir klāt vai tūlīt sāksies. Rīkojies tūlīt, lai sevi pasargātu.
+Area: 	Apgabals: 
+Unhealthy for sensitive groups	Neveselīgs jutīgām grupām
+Unhealthy	Neveselīgs
+Very unhealthy	Ļoti neveselīgs
+Hazardous	Bīstams

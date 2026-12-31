@@ -94,6 +94,11 @@ final class ListsPanel {
 		mainD = d;
 		mainBody = body;
 		mainCol = col;
+		// v3.032.04 (Viorel 31.12): the window is as tall as what it holds, up to the whole screen
+		FrameLayout.LayoutParams small = (FrameLayout.LayoutParams) col.getLayoutParams();
+		small.height = ViewGroup.LayoutParams.WRAP_CONTENT;
+		small.gravity = Gravity.CENTER;
+		col.setLayoutParams(small);
 		d.show();
 		draw();
 		// the lists of the countries may be added: the index must be on the phone
@@ -150,7 +155,7 @@ final class ListsPanel {
 		head.setGravity(Gravity.CENTER_VERTICAL);
 		LinearLayout tt = new LinearLayout(ctx);
 		tt.setOrientation(LinearLayout.VERTICAL);
-		FitText t = new FitText(ctx, 1, 0.5f);
+		FitText t = new FitText(ctx, 1, 0.5f).title();
 		t.setTypeface(bold);
 		t.setTextColor(ink());
 		t.setIncludeFontPadding(false);

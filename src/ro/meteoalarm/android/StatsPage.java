@@ -2250,7 +2250,7 @@ final class StatsPage {
 	static final String[] RISK_RO = { "Boli fungice", "Îngheț la sol", "Stres termic", "Vânt · grindină" };
 
 	private void risks(LinearLayout body) {
-		body.addView(section(Tr.t("Risks 72 h", "Riscuri 72 h"), tv(Tr.t("tap a card", "atinge un card"), 12.5f, false, dim)));
+		body.addView(section(Tr.t("Risks 72 h", "Riscuri 72 h"), null));
 		if (cur < 0) return;
 		Object[][] rk = risks();
 		for (int row0 = 0; row0 < 2; row0++) {

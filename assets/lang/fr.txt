@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Valeurs : prévision Open-Meteo.
 Texts in English.	Textes en anglais.
 For Google Drive, tap the menu in that window.	Pour Google Drive, touchez le menu dans cette fenêtre.
 Tap a town to tick it; drag the mark at its right to move it.	Touchez une localité pour la cocher ; faites glisser le repère à droite pour la déplacer.
+satellite	satellite
+No records yet.	Pas encore d'enregistrements.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Garde une carte appuyée et fais-la glisser pour la déplacer directement ; garde-la appuyée et lève le doigt sans glisser pour la sélectionner. Terminé met fin à la sélection.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	Aux États-Unis, les alertes viennent du National Weather Service (api.weather.gov) et les séismes de l'USGS (earthquake.usgs.gov) ; eux aussi ne reçoivent que les coordonnées de la localité.
+Tornadoes	Tornades
+Tornado warnings for your town	Alertes de tornade pour ta localité
+No tornado notices	Pas d'avis de tornade
+Alerts and reports nearby	Alertes et signalements à proximité
+What to do in a tornado	Que faire en cas de tornade
+within 300 miles	dans un rayon de 300 miles
+within 480 km	dans un rayon de 480 km
+Downloading from USGS…	Téléchargement depuis l'USGS…
+No earthquake of magnitude 2.5 or more.	Aucun séisme de magnitude 2,5 ou plus.
+Last 48 hours · United States	Dernières 48 heures · États-Unis
+Downloading from the National Weather Service…	Téléchargement depuis le National Weather Service…
+Now · 	Maintenant · 
+No tornado watch or warning for 	Aucune veille ni alerte de tornade pour 
+ · tornado watches and warnings now	 · veilles et alertes de tornade en cours
+None in the whole state.	Aucune dans tout l'État.
+Tornado reports · last 2 days · 	Tornades signalées · 2 derniers jours · 
+Downloading from the Storm Prediction Center…	Téléchargement depuis le Storm Prediction Center…
+No tornado reported nearby.	Aucune tornade signalée à proximité.
+In the whole United States: 	Dans tous les États-Unis : 
+ County	 (comté)
+United States now	États-Unis maintenant
+Tornado warnings: 	Alertes de tornade : 
+tornado watches: 	veilles de tornade : 
+Warnings in: 	Alertes dans : 
+What to do	Que faire
+Tornado Watch (orange)	Veille de tornade (orange)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Le temps peut produire des tornades dans la zone et autour. Garde le téléphone sur toi, sache où t'abriter et surveille le ciel.
+Tornado Warning (red)	Alerte de tornade (rouge)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Une tornade a été vue ou détectée par radar. Abrite-toi maintenant : étage le plus bas, pièce intérieure sans fenêtre, loin des portes et des murs extérieurs ; protège ta tête. Quitte la voiture ou le mobile home pour un bâtiment solide.
+Imperial units	Unités impériales
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, miles, inHg et l'horloge de 12 heures pour les localités des États-Unis.
+Weather alerts	Alertes météo
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Du National Weather Service : alerte rouge, veille orange, avis jaune.
+The clock and the hours show the town's local time.	L'horloge et les heures montrent l'heure locale de la localité.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	L'interrupteur : notifications des alertes de tornade pour ta localité (NWS). Dessous, les alertes et signalements autour et que faire.
+Your state	Ton État
+Allow location to see your state's towns	Autorise la position pour voir les localités de ton État
+Other states	Autres États
+Waiting for the position…	En attente de la position…
+you arrive	tu arrives
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Pour la trace et le guidage écran éteint, autorise la position en permanence (Réglages › Autorisations).
+Tornado and extreme warnings	Alertes de tornade et extrêmes
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	États-Unis : tornade, orage violent, crue soudaine et autres alertes dangereuses du National Weather Service pour ta localité.
+Caution	Prudence
+Choose the county / country ›	Choisis le département / le pays ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Touche ce que tu as remarqué : gelée blanche, grêle, verglas ou eau stagnante.
+gendarmerie	gendarmerie
+Watch	Veille
+Advisory	Avis
+WATCH	VEILLE
+ADVISORY	AVIS
+DROUGHT	SÉCHERESSE
+FIRE	FEU
+HAIL	GRÊLE
+Official forecast (NWS)	Prévision officielle (NWS)
+Drought (US Drought Monitor)	Sécheresse (US Drought Monitor)
+Fire danger and lightning	Danger d'incendie et foudre
+Hail and wind reports	Signalements de grêle et de vent
+extreme	extrême
+NWS not answering	Le NWS ne répond pas
+ in 12 h	 en 12 h
+abnormally dry	anormalement sec
+severe	sévère
+exceptional	exceptionnelle
+no drought	pas de sécheresse
+thunder 	orage 
+hail up to 	grêle jusqu'à 
+none in 24–48 h	rien en 24–48 h
+wind reports	signalements de vent
+Wind 20 ft	Vent 20 ft
+Thunder	Orage
+Rain in 24 h: 	Pluie en 24 h : 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 anormalement sec, D1 sécheresse modérée, D2 sévère, D3 extrême, D4 exceptionnelle.
+The US Drought Monitor map comes out every Thursday	La carte de l'US Drought Monitor paraît chaque jeudi
+Grass fire (12 h): 	Feu d'herbe (12 h) : 
+Red flag index (24 h): 	Indice Red Flag (24 h) : 
+Lightning (1–6, 24 h): 	Foudre (1–6, 24 h) : 
+Thunder chance (24 h): 	Risque d'orage (24 h) : 
+A Red Flag Warning, when there is one, is among the warnings.	Une Red Flag Warning, s'il y en a une, figure parmi les alertes.
+Reports today and yesterday, within 50 km	Signalements d'aujourd'hui et d'hier, dans un rayon de 50 km
+hail 	grêle 
+No hail or damaging wind reported.	Aucune grêle ni vent destructeur signalé.
+What	Quoi
+Dist.	Dist.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Estimée d'après la magnitude et la distance au foyer (une échelle d'intensité proche de Mercalli modifiée) ; pour les témoignages, voir USGS « Did You Feel It? ».
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Avis : un temps gênant ou qui peut devenir dangereux si tu n'es pas prudent.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Veille : les conditions sont réunies pour un temps dangereux. Sois prêt à agir et suis les alertes.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Alerte : un temps dangereux est en cours ou imminent. Agis maintenant pour te protéger.
+Area: 	Zone : 
+Unhealthy for sensitive groups	Mauvais pour les groupes sensibles
+Unhealthy	Mauvais
+Very unhealthy	Très mauvais
+Hazardous	Dangereux

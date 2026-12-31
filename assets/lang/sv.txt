@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Värden: Open-Meteos prognos.
 Texts in English.	Texterna är på engelska.
 For Google Drive, tap the menu in that window.	För Google Drive: tryck på menyn i det fönstret.
 Tap a town to tick it; drag the mark at its right to move it.	Tryck på en ort för att bocka för den; dra i märket till höger för att flytta den.
+satellite	satellit
+No records yet.	Inga anteckningar ännu.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Håll ned ett kort och dra för att flytta det direkt; håll ned och lyft fingret utan att dra för att markera det. Klar avslutar markeringen.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	I USA kommer varningarna från National Weather Service (api.weather.gov) och jordskalven från USGS (earthquake.usgs.gov); även de får bara ortens koordinater.
+Tornadoes	Tornador
+Tornado warnings for your town	Tornadovarningar för din ort
+No tornado notices	Inga tornadoaviseringar
+Alerts and reports nearby	Varningar och rapporter i närheten
+What to do in a tornado	Vad du gör vid en tornado
+within 300 miles	inom 300 miles
+within 480 km	inom 480 km
+Downloading from USGS…	Hämtar från USGS…
+No earthquake of magnitude 2.5 or more.	Inget jordskalv med magnitud 2,5 eller mer.
+Last 48 hours · United States	Senaste 48 timmarna · USA
+Downloading from the National Weather Service…	Hämtar från National Weather Service…
+Now · 	Nu · 
+No tornado watch or warning for 	Ingen tornadobevakning eller tornadovarning för 
+ · tornado watches and warnings now	 · tornadobevakningar och tornadovarningar nu
+None in the whole state.	Ingen i hela delstaten.
+Tornado reports · last 2 days · 	Rapporterade tornador · senaste 2 dagarna · 
+Downloading from the Storm Prediction Center…	Hämtar från Storm Prediction Center…
+No tornado reported nearby.	Ingen tornado rapporterad i närheten.
+In the whole United States: 	I hela USA: 
+ County	 County
+United States now	USA nu
+Tornado warnings: 	Tornadovarningar: 
+tornado watches: 	tornadobevakningar: 
+Warnings in: 	Varningar i: 
+What to do	Vad du gör
+Tornado Watch (orange)	Tornadobevakning (orange)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Vädret kan ge tornador i och nära området. Ha telefonen med dig, vet var du kan ta skydd och håll koll på himlen.
+Tornado Warning (red)	Tornadovarning (röd)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	En tornado har setts eller visats av radar. Ta skydd nu: lägsta våningen, ett inre rum utan fönster, bort från dörrar och ytterväggar; skydda huvudet. Lämna bil eller husvagn för en stabil byggnad.
+Imperial units	Brittiska enheter
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, miles, inHg och 12-timmarsklocka för orter i USA.
+Weather alerts	Vädervarningar
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Från National Weather Service: varning röd, bevakning orange, råd gul.
+The clock and the hours show the town's local time.	Klockan och timmarna visar ortens lokala tid.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Reglaget: aviseringar om tornadovarningar för din ort (NWS). Under det varningar och rapporter i omgivningen och vad du gör.
+Your state	Din delstat
+Allow location to see your state's towns	Tillåt plats för att se orterna i din delstat
+Other states	Andra delstater
+Waiting for the position…	Väntar på positionen…
+you arrive	du är framme
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	För spåret och vägledningen med släckt skärm, tillåt plats hela tiden (Inställningar › Behörigheter).
+Tornado and extreme warnings	Tornado- och extremvarningar
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	USA: tornado, kraftigt åskväder, störtflod och andra farliga varningar från National Weather Service för din ort.
+Caution	Försiktighet
+Choose the county / country ›	Välj län / land ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Tryck på det du märkte: rimfrost, hagel, isbark eller stående vatten.
+gendarmerie	gendarmeri
+Watch	Bevakning
+Advisory	Råd
+WATCH	BEVAKNING
+ADVISORY	RÅD
+DROUGHT	TORKA
+FIRE	BRAND
+HAIL	HAGEL
+Official forecast (NWS)	Officiell prognos (NWS)
+Drought (US Drought Monitor)	Torka (US Drought Monitor)
+Fire danger and lightning	Brandfara och blixtar
+Hail and wind reports	Rapporter om hagel och vind
+extreme	extrem
+NWS not answering	NWS svarar inte
+ in 12 h	 på 12 h
+abnormally dry	onormalt torrt
+severe	svår
+exceptional	exceptionell
+no drought	ingen torka
+thunder 	åska 
+hail up to 	hagel upp till 
+none in 24–48 h	inget på 24–48 h
+wind reports	vindrapporter
+Wind 20 ft	Vind 20 ft
+Thunder	Åska
+Rain in 24 h: 	Regn på 24 h: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 onormalt torrt, D1 måttlig, D2 svår, D3 extrem, D4 exceptionell torka.
+The US Drought Monitor map comes out every Thursday	Kartan från US Drought Monitor kommer varje torsdag
+Grass fire (12 h): 	Gräsbrand (12 h): 
+Red flag index (24 h): 	Red Flag-index (24 h): 
+Lightning (1–6, 24 h): 	Blixtar (1–6, 24 h): 
+Thunder chance (24 h): 	Risk för åska (24 h): 
+A Red Flag Warning, when there is one, is among the warnings.	En Red Flag Warning finns bland varningarna när den gäller.
+Reports today and yesterday, within 50 km	Rapporter i dag och i går, inom 50 km
+hail 	hagel 
+No hail or damaging wind reported.	Inget hagel eller skadlig vind rapporterad.
+What	Vad
+Dist.	Avst.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Uppskattat från magnituden och avståndet till härden (en intensitetsskala som den modifierade Mercalli); för rapporter från människor, se USGS "Did You Feel It?".
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Råd: väder som är besvärligt eller kan bli farligt om du inte är försiktig.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Bevakning: förutsättningar finns för farligt väder. Var redo att agera och följ varningarna.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Varning: farligt väder pågår eller är nära. Agera nu för att skydda dig.
+Area: 	Område: 
+Unhealthy for sensitive groups	Ohälsosamt för känsliga grupper
+Unhealthy	Ohälsosamt
+Very unhealthy	Mycket ohälsosamt
+Hazardous	Farligt

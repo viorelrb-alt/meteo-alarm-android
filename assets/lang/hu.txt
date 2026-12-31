@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Értékek: az Open-Meteo előrejelzése.
 Texts in English.	A szövegek angol nyelvűek.
 For Google Drive, tap the menu in that window.	Google Drive-hoz koppintson a menüre abban az ablakban.
 Tap a town to tick it; drag the mark at its right to move it.	Koppintson egy településre a kijelöléshez; a jobb oldali jelet húzva áthelyezheti.
+satellite	műhold
+No records yet.	Még nincs bejegyzés.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Tarts lenyomva egy kártyát, és húzd, hogy azonnal áthelyezd; ha húzás nélkül emeled fel az ujjad, kijelölöd. A Kész befejezi a kijelölést.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	Az Egyesült Államokban a riasztások a National Weather Service-től (api.weather.gov), a földrengések az USGS-től (earthquake.usgs.gov) jönnek; ők is csak a település koordinátáit kapják meg.
+Tornadoes	Tornádók
+Tornado warnings for your town	Tornádóriasztások a településedre
+No tornado notices	Nincs tornádóértesítés
+Alerts and reports nearby	Riasztások és jelentések a közelben
+What to do in a tornado	Mit tegyél tornádó esetén
+within 300 miles	300 mérföldön belül
+within 480 km	480 km-en belül
+Downloading from USGS…	Letöltés az USGS-től…
+No earthquake of magnitude 2.5 or more.	Nincs 2,5-ös vagy nagyobb földrengés.
+Last 48 hours · United States	Utolsó 48 óra · Egyesült Államok
+Downloading from the National Weather Service…	Letöltés a National Weather Service-től…
+Now · 	Most · 
+No tornado watch or warning for 	Nincs tornádókészültség vagy -riasztás itt: 
+ · tornado watches and warnings now	 · tornádókészültségek és -riasztások most
+None in the whole state.	Az egész államban nincs.
+Tornado reports · last 2 days · 	Jelentett tornádók · utolsó 2 nap · 
+Downloading from the Storm Prediction Center…	Letöltés a Storm Prediction Centertől…
+No tornado reported nearby.	Nem jelentettek tornádót a közelben.
+In the whole United States: 	Az egész Egyesült Államokban: 
+ County	 megye
+United States now	Egyesült Államok most
+Tornado warnings: 	Tornádóriasztások: 
+tornado watches: 	tornádókészültségek: 
+Warnings in: 	Riasztások itt: 
+What to do	Mit tegyél
+Tornado Watch (orange)	Tornádókészültség (narancs)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Az időjárás tornádót okozhat a területen és közelében. Tartsd magadnál a telefont, tudd, hová húzódsz, és figyeld az eget.
+Tornado Warning (red)	Tornádóriasztás (piros)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Tornádót láttak vagy jelzett a radar. Keress menedéket most: legalsó szint, ablak nélküli belső szoba, távol az ajtóktól és külső falaktól; védd a fejed. Az autóból vagy lakókocsiból menj szilárd épületbe.
+Imperial units	Angolszász mértékegységek
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, mérföld, inHg és 12 órás idő az amerikai településekhez.
+Weather alerts	Időjárási riasztások
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	A National Weather Service-től: riasztás piros, készültség narancs, figyelmeztetés sárga.
+The clock and the hours show the town's local time.	Az óra a település helyi idejét mutatja.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	A kapcsoló: értesítések a településed tornádóriasztásairól (NWS). Alatta a környék riasztásai és jelentései, és hogy mit tegyél.
+Your state	Az államod
+Allow location to see your state's towns	Engedélyezd a helymeghatározást, hogy lásd az államod településeit
+Other states	Más államok
+Waiting for the position…	Várom a pozíciót…
+you arrive	megérkezel
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	A nyomhoz és a kikapcsolt képernyős vezetéshez engedélyezd mindig a helymeghatározást (Beállítások › Engedélyek).
+Tornado and extreme warnings	Tornádó- és szélsőséges riasztások
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	Egyesült Államok: tornádó, heves zivatar, villámárvíz és a National Weather Service más veszélyes riasztásai a településedre.
+Caution	Óvatosan
+Choose the county / country ›	Válaszd ki a megyét / országot ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Koppints arra, amit észrevettél: dér, jégeső, ónos jég vagy pangó víz.
+gendarmerie	csendőrség
+Watch	Készültség
+Advisory	Figyelmeztetés
+WATCH	KÉSZÜLTSÉG
+ADVISORY	FIGYELMEZTETÉS
+DROUGHT	ASZÁLY
+FIRE	TŰZ
+HAIL	JÉGESŐ
+Official forecast (NWS)	Hivatalos előrejelzés (NWS)
+Drought (US Drought Monitor)	Aszály (US Drought Monitor)
+Fire danger and lightning	Tűzveszély és villámlás
+Hail and wind reports	Jégeső- és széljelentések
+extreme	szélsőséges
+NWS not answering	Az NWS nem válaszol
+ in 12 h	 12 óra alatt
+abnormally dry	szokatlanul száraz
+severe	súlyos
+exceptional	kivételes
+no drought	nincs aszály
+thunder 	zivatar 
+hail up to 	jégeső legfeljebb 
+none in 24–48 h	nincs 24–48 órában
+wind reports	széljelentések
+Wind 20 ft	Szél 20 ft
+Thunder	Zivatar
+Rain in 24 h: 	Eső 24 óra alatt: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 szokatlanul száraz, D1 mérsékelt, D2 súlyos, D3 szélsőséges, D4 kivételes aszály.
+The US Drought Monitor map comes out every Thursday	Az US Drought Monitor térképe minden csütörtökön jelenik meg
+Grass fire (12 h): 	Fűtűz (12 ó): 
+Red flag index (24 h): 	Red Flag index (24 ó): 
+Lightning (1–6, 24 h): 	Villámlás (1–6, 24 ó): 
+Thunder chance (24 h): 	Zivatar esélye (24 ó): 
+A Red Flag Warning, when there is one, is among the warnings.	A Red Flag Warning, ha van, a riasztások között látható.
+Reports today and yesterday, within 50 km	Mai és tegnapi jelentések, 50 km-en belül
+hail 	jégeső 
+No hail or damaging wind reported.	Nem jelentettek jégesőt vagy káros szelet.
+What	Mi
+Dist.	Táv.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	A magnitúdóból és a fészek távolságából becsülve (a módosított Mercallihoz hasonló skála); emberek jelentéseit lásd: USGS „Did You Feel It?”.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Figyelmeztetés: kellemetlen idő, amely veszélyes lehet, ha nem vigyázol.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Készültség: adottak a feltételek a veszélyes időhöz. Légy kész cselekedni, és kövesd a riasztásokat.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Riasztás: veszélyes idő van vagy mindjárt lesz. Cselekedj most, hogy megvédd magad.
+Area: 	Terület: 
+Unhealthy for sensitive groups	Egészségtelen az érzékenyeknek
+Unhealthy	Egészségtelen
+Very unhealthy	Nagyon egészségtelen
+Hazardous	Veszélyes

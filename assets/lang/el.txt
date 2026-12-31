@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Τιμές: πρόγνωση Open-Meteo.
 Texts in English.	Κείμενα στα αγγλικά.
 For Google Drive, tap the menu in that window.	Για το Google Drive, πατήστε το μενού σε εκείνο το παράθυρο.
 Tap a town to tick it; drag the mark at its right to move it.	Πατήστε μια τοποθεσία για να την επιλέξετε· σύρετε το σημάδι δεξιά για να τη μετακινήσετε.
+satellite	δορυφόρος
+No records yet.	Δεν υπάρχουν ακόμη εγγραφές.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Κράτησε μια κάρτα και σύρε την για να τη μετακινήσεις αμέσως· κράτησε και σήκωσε το δάχτυλο χωρίς σύρσιμο για να την επιλέξεις. Το Τέλος ολοκληρώνει την επιλογή.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	Στις ΗΠΑ οι προειδοποιήσεις έρχονται από το National Weather Service (api.weather.gov) και οι σεισμοί από το USGS (earthquake.usgs.gov)· κι αυτά λαμβάνουν μόνο τις συντεταγμένες του τόπου.
+Tornadoes	Ανεμοστρόβιλοι
+Tornado warnings for your town	Προειδοποιήσεις ανεμοστρόβιλου για τον τόπο σου
+No tornado notices	Χωρίς ειδοποιήσεις ανεμοστρόβιλου
+Alerts and reports nearby	Προειδοποιήσεις και αναφορές κοντά
+What to do in a tornado	Τι να κάνεις σε ανεμοστρόβιλο
+within 300 miles	σε ακτίνα 300 μιλίων
+within 480 km	σε ακτίνα 480 km
+Downloading from USGS…	Λήψη από το USGS…
+No earthquake of magnitude 2.5 or more.	Κανένας σεισμός μεγέθους 2,5 ή μεγαλύτερος.
+Last 48 hours · United States	Τελευταίες 48 ώρες · ΗΠΑ
+Downloading from the National Weather Service…	Λήψη από το National Weather Service…
+Now · 	Τώρα · 
+No tornado watch or warning for 	Καμία επιφυλακή ή προειδοποίηση ανεμοστρόβιλου για 
+ · tornado watches and warnings now	 · επιφυλακές και προειδοποιήσεις ανεμοστρόβιλου τώρα
+None in the whole state.	Καμία σε όλη την πολιτεία.
+Tornado reports · last 2 days · 	Αναφορές ανεμοστρόβιλων · τελευταίες 2 ημέρες · 
+Downloading from the Storm Prediction Center…	Λήψη από το Storm Prediction Center…
+No tornado reported nearby.	Δεν αναφέρθηκε ανεμοστρόβιλος κοντά.
+In the whole United States: 	Σε όλες τις ΗΠΑ: 
+ County	 (κομητεία)
+United States now	ΗΠΑ τώρα
+Tornado warnings: 	Προειδοποιήσεις ανεμοστρόβιλου: 
+tornado watches: 	επιφυλακές: 
+Warnings in: 	Προειδοποιήσεις σε: 
+What to do	Τι να κάνεις
+Tornado Watch (orange)	Επιφυλακή ανεμοστρόβιλου (πορτοκαλί)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Ο καιρός μπορεί να δημιουργήσει ανεμοστρόβιλους στην περιοχή και κοντά. Έχε το τηλέφωνο μαζί σου, να ξέρεις πού θα προφυλαχθείς και παρακολούθησε τον ουρανό.
+Tornado Warning (red)	Προειδοποίηση ανεμοστρόβιλου (κόκκινο)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Ανεμοστρόβιλος εθεάθη ή εντοπίστηκε από ραντάρ. Προφυλάξου τώρα: χαμηλότερος όροφος, εσωτερικό δωμάτιο χωρίς παράθυρα, μακριά από πόρτες και εξωτερικούς τοίχους· προστάτεψε το κεφάλι. Άφησε το αυτοκίνητο ή το τροχόσπιτο για γερό κτίριο.
+Imperial units	Αγγλοσαξονικές μονάδες
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, μίλια, inHg και 12ωρο ρολόι για τόπους στις ΗΠΑ.
+Weather alerts	Προειδοποιήσεις καιρού
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Από το National Weather Service: προειδοποίηση κόκκινη, επιφυλακή πορτοκαλί, σύσταση κίτρινη.
+The clock and the hours show the town's local time.	Το ρολόι και οι ώρες δείχνουν την τοπική ώρα.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Ο διακόπτης: ειδοποιήσεις ανεμοστρόβιλου για τον τόπο σου (NWS). Από κάτω οι προειδοποιήσεις και αναφορές γύρω και τι να κάνεις.
+Your state	Η πολιτεία σου
+Allow location to see your state's towns	Επίτρεψε την τοποθεσία για να δεις τους τόπους της πολιτείας σου
+Other states	Άλλες πολιτείες
+Waiting for the position…	Αναμονή για τη θέση…
+you arrive	φτάνεις
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Για το ίχνος και την καθοδήγηση με σβηστή οθόνη, επίτρεψε την τοποθεσία πάντα (Ρυθμίσεις › Άδειες).
+Tornado and extreme warnings	Ανεμοστρόβιλοι και ακραίες προειδοποιήσεις
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	ΗΠΑ: ανεμοστρόβιλος, ισχυρή καταιγίδα, αιφνίδια πλημμύρα και άλλες επικίνδυνες προειδοποιήσεις του National Weather Service για τον τόπο σου.
+Caution	Προσοχή
+Choose the county / country ›	Διάλεξε νομό / χώρα ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Άγγιξε ό,τι παρατήρησες: πάχνη, χαλάζι, υαλόπαγος ή στάσιμα νερά.
+gendarmerie	χωροφυλακή
+Watch	Επιφυλακή
+Advisory	Σύσταση
+WATCH	ΕΠΙΦΥΛΑΚΗ
+ADVISORY	ΣΥΣΤΑΣΗ
+DROUGHT	ΞΗΡΑΣΙΑ
+FIRE	ΦΩΤΙΑ
+HAIL	ΧΑΛΑΖΙ
+Official forecast (NWS)	Επίσημη πρόγνωση (NWS)
+Drought (US Drought Monitor)	Ξηρασία (US Drought Monitor)
+Fire danger and lightning	Κίνδυνος πυρκαγιάς και κεραυνοί
+Hail and wind reports	Αναφορές χαλαζιού και ανέμου
+extreme	ακραία
+NWS not answering	Το NWS δεν απαντά
+ in 12 h	 σε 12 ώρες
+abnormally dry	ασυνήθιστα ξηρό
+severe	σοβαρή
+exceptional	εξαιρετική
+no drought	χωρίς ξηρασία
+thunder 	καταιγίδα 
+hail up to 	χαλάζι έως 
+none in 24–48 h	τίποτα σε 24–48 ώρες
+wind reports	αναφορές ανέμου
+Wind 20 ft	Άνεμος 20 ft
+Thunder	Καταιγίδα
+Rain in 24 h: 	Βροχή σε 24 ώρες: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 ασυνήθιστα ξηρό, D1 μέτρια, D2 σοβαρή, D3 ακραία, D4 εξαιρετική ξηρασία.
+The US Drought Monitor map comes out every Thursday	Ο χάρτης του US Drought Monitor βγαίνει κάθε Πέμπτη
+Grass fire (12 h): 	Φωτιά σε χόρτα (12 ώρες): 
+Red flag index (24 h): 	Δείκτης Red Flag (24 ώρες): 
+Lightning (1–6, 24 h): 	Κεραυνοί (1–6, 24 ώρες): 
+Thunder chance (24 h): 	Πιθανότητα καταιγίδας (24 ώρες): 
+A Red Flag Warning, when there is one, is among the warnings.	Ένα Red Flag Warning, όταν ισχύει, είναι ανάμεσα στις προειδοποιήσεις.
+Reports today and yesterday, within 50 km	Αναφορές σήμερα και χθες, σε ακτίνα 50 km
+hail 	χαλάζι 
+No hail or damaging wind reported.	Δεν αναφέρθηκε χαλάζι ή καταστροφικός άνεμος.
+What	Τι
+Dist.	Απόστ.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Εκτίμηση από το μέγεθος και την απόσταση από την εστία (κλίμακα έντασης όπως η τροποποιημένη Μερκάλι)· για αναφορές ανθρώπων δες USGS «Did You Feel It?».
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Σύσταση: καιρός που ενοχλεί ή μπορεί να γίνει επικίνδυνος αν δεν προσέχεις.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Επιφυλακή: υπάρχουν συνθήκες για επικίνδυνο καιρό. Να είσαι σε ετοιμότητα και να παρακολουθείς τις προειδοποιήσεις.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Προειδοποίηση: επικίνδυνος καιρός εκδηλώνεται ή πλησιάζει. Δράσε τώρα για να προστατευτείς.
+Area: 	Περιοχή: 
+Unhealthy for sensitive groups	Ανθυγιεινή για ευαίσθητες ομάδες
+Unhealthy	Ανθυγιεινή
+Very unhealthy	Πολύ ανθυγιεινή
+Hazardous	Επικίνδυνη

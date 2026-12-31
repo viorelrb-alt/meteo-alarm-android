@@ -645,7 +645,6 @@ final class SplitWindow {
 					note("\u26A0 " + Tr.t("Only %1 left for %2. You can go on.", "A rămas doar %1 pentru %2. Poți continua.").replace("%1", ha(rest)).replace("%2", names(filled)), 1);
 				else if (rest > 2 * max)
 					note("\u26A0 " + Tr.t("Part %1 will have %2, much more than the others.", "Partea %1 va avea %2, mult mai mult decât celelalte.").replace("%1", "" + last.sub.code).replace("%2", ha(rest)), 1);
-				else if (bad.isEmpty()) note(Tr.t("Tap a part to move its points or type the coordinates.", "Atinge o parte ca să-i muți punctele sau să scrii coordonatele."), 0);
 			}
 			if (!bad.isEmpty()) note(bad, 2);
 			stop |= !bad.isEmpty() || !complete();

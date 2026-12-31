@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Valuri: tbassir ta’ Open-Meteo.
 Texts in English.	Testi bl-Ingliż.
 For Google Drive, tap the menu in that window.	Għal Google Drive, agħfas il-menu f’dik it-tieqa.
 Tap a town to tick it; drag the mark at its right to move it.	Tektek fuq lokalità biex timmarkaha; kaxkar is-sinjal fuq il-lemin biex iċċaqalqaha.
+satellite	satellita
+No records yet.	Għad m'hemm l-ebda reġistru.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Żomm karta u iġbidha biex iċċaqlaqha mill-ewwel; żommha u erfa' subgħajk mingħajr ma tiġbed biex tagħżilha. Lest itemm l-għażla.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	Fl-Istati Uniti t-twissijiet jiġu min-National Weather Service (api.weather.gov) u t-terremoti mill-USGS (earthquake.usgs.gov); huma wkoll jirċievu biss il-koordinati tal-post.
+Tornadoes	Tornadoes
+Tornado warnings for your town	Twissijiet ta' tornado għall-post tiegħek
+No tornado notices	L-ebda avviż ta' tornado
+Alerts and reports nearby	Twissijiet u rapporti fil-qrib
+What to do in a tornado	X'tagħmel f'tornado
+within 300 miles	fi 300 mil
+within 480 km	fi 480 km
+Downloading from USGS…	Qed jitniżżel mill-USGS…
+No earthquake of magnitude 2.5 or more.	L-ebda terremot ta' manjitudni 2.5 jew aktar.
+Last 48 hours · United States	L-aħħar 48 siegħa · Stati Uniti
+Downloading from the National Weather Service…	Qed jitniżżel min-National Weather Service…
+Now · 	Issa · 
+No tornado watch or warning for 	L-ebda għassa jew twissija ta' tornado għal 
+ · tornado watches and warnings now	 · għassiet u twissijiet ta' tornado issa
+None in the whole state.	Xejn fl-istat kollu.
+Tornado reports · last 2 days · 	Tornadoes irrappurtati · l-aħħar jumejn · 
+Downloading from the Storm Prediction Center…	Qed jitniżżel mill-iStorm Prediction Center…
+No tornado reported nearby.	L-ebda tornado rrappurtat fil-qrib.
+In the whole United States: 	Fl-Istati Uniti kollha: 
+ County	 (kontea)
+United States now	Stati Uniti issa
+Tornado warnings: 	Twissijiet ta' tornado: 
+tornado watches: 	għassiet ta' tornado: 
+Warnings in: 	Twissijiet fi: 
+What to do	X'tagħmel
+Tornado Watch (orange)	Għassa ta' tornado (oranġjo)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	It-temp jista' joħloq tornadoes fiż-żona u fil-qrib. Żomm it-telefon miegħek, kun af fejn tista' tistkenn u għassa s-sema.
+Tornado Warning (red)	Twissija ta' tornado (ħamra)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Tornado deher jew intwera mir-radar. Stkenn issa: l-iktar sular baxx, kamra ta' ġewwa bla twieqi, 'il bogħod mill-bibien u l-ħitan ta' barra; għatti rasek. Itlaq mill-karozza jew mid-dar mobbli lejn bini sod.
+Imperial units	Unitajiet imperjali
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, mili, inHg u l-arloġġ ta' 12-il siegħa għall-postijiet fl-Istati Uniti.
+Weather alerts	Twissijiet tat-temp
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Min-National Weather Service: twissija ħamra, għassa oranġjo, parir isfar.
+The clock and the hours show the town's local time.	L-arloġġ u s-sigħat juru l-ħin lokali tal-post.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Is-swiċċ: avviżi tat-twissijiet ta' tornado għall-post tiegħek (NWS). Taħtu, it-twissijiet u r-rapporti tal-madwar u x'tagħmel.
+Your state	L-istat tiegħek
+Allow location to see your state's towns	Ħalli l-pożizzjoni biex tara l-postijiet tal-istat tiegħek
+Other states	Stati oħra
+Waiting for the position…	Qed nistenna l-pożizzjoni…
+you arrive	tasal
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Għat-traċċa u l-gwida bl-iskrin mitfi, ħalli l-pożizzjoni l-ħin kollu (Settings › Permessi).
+Tornado and extreme warnings	Twissijiet ta' tornado u estremi
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	Stati Uniti: tornado, maltempata qawwija, għargħar f'daqqa u twissijiet perikolużi oħra tan-National Weather Service għall-post tiegħek.
+Caution	Attenzjoni
+Choose the county / country ›	Agħżel ir-reġjun / il-pajjiż ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Aqbad dak li nnotajt: ġlata, silġ, silġ ċar jew ilma miġbur.
+gendarmerie	ġendarmerija
+Watch	Għassa
+Advisory	Parir
+WATCH	GĦASSA
+ADVISORY	PARIR
+DROUGHT	NIXFA
+FIRE	NAR
+HAIL	SILĠ
+Official forecast (NWS)	Tbassir uffiċjali (NWS)
+Drought (US Drought Monitor)	Nixfa (US Drought Monitor)
+Fire danger and lightning	Periklu ta' nar u sajjetti
+Hail and wind reports	Rapporti ta' silġ u riħ
+extreme	estrema
+NWS not answering	L-NWS ma jirrispondix
+ in 12 h	 fi 12-il siegħa
+abnormally dry	niexef mhux tas-soltu
+severe	qawwija
+exceptional	eċċezzjonali
+no drought	l-ebda nixfa
+thunder 	ragħad 
+hail up to 	silġ sa 
+none in 24–48 h	xejn f'24–48 siegħa
+wind reports	rapporti ta' riħ
+Wind 20 ft	Riħ 20 ft
+Thunder	Ragħad
+Rain in 24 h: 	Xita f'24 siegħa: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 niexef mhux tas-soltu, D1 nixfa moderata, D2 qawwija, D3 estrema, D4 eċċezzjonali.
+The US Drought Monitor map comes out every Thursday	Il-mappa tal-US Drought Monitor toħroġ kull nhar ta' Ħamis
+Grass fire (12 h): 	Nar fil-ħaxix (12-il siegħa): 
+Red flag index (24 h): 	Indiċi Red Flag (24 siegħa): 
+Lightning (1–6, 24 h): 	Sajjetti (1–6, 24 siegħa): 
+Thunder chance (24 h): 	Ċans ta' ragħad (24 siegħa): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning, meta jkun hemm, ikun fost it-twissijiet.
+Reports today and yesterday, within 50 km	Rapporti tal-lum u l-bieraħ, fi 50 km
+hail 	silġ 
+No hail or damaging wind reported.	L-ebda silġ jew riħ ta' ħsara rrappurtat.
+What	X'inhu
+Dist.	Dist.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Stmata mill-manjitudni u d-distanza mill-fokus (skala ta' intensità bħal Mercalli modifikata); għar-rapporti tan-nies, ara USGS "Did You Feel It?".
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Parir: temp li jdejqek jew li jista' jsir perikoluż jekk ma toqgħodx attent.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Għassa: hemm il-kundizzjonijiet għal temp perikoluż. Kun lest li taġixxi u segwi t-twissijiet.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Twissija: temp perikoluż għaddej jew wasal biex jibda. Aġixxi issa biex tipproteġi ruħek.
+Area: 	Żona: 
+Unhealthy for sensitive groups	Ħażin għal gruppi sensittivi
+Unhealthy	Ħażin għas-saħħa
+Very unhealthy	Ħażin ħafna għas-saħħa
+Hazardous	Perikoluż

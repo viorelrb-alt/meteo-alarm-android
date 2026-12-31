@@ -1,4 +1,4 @@
-Trenutačna verzija: v.3.032.03 · 31.12.2026
+Trenutačna verzija: v.3.032.04 · 31.12.2026
 » Ukratko, što donosi ova verzija:
 »+ 3.032 @book Robotov telefon|Robotov prozor izgleda kao mali telefon, sa širokim gumbima koje je lako dodirnuti.
 »+ 3.031 @book Vodič za poljoprivrednika|Robot pita što želite učiniti.
@@ -11,6 +11,7 @@ Trenutačna verzija: v.3.032.03 · 31.12.2026
 »+ 3.012 @mountain Reljef parcele|Vidite gdje se može skupljati voda i kolik je nagib.
 »+ 3.027 @flag Ikona za mjesto|Kuću, posao ili vikendicu prepoznajete na prvi pogled.
 »+ 3.029 @info Novosti ukratko|Prvo ono što vam pomaže; potpuni popis je pod „Pojedinosti“.
+»* 3.032.04 Ispravci i stabilniji rad
 »* 3.032.03 Poboljšanja sučelja
 »* 3.032.02 Ispravci i stabilniji rad
 »* 3.032.01 Ispravci i stabilniji rad

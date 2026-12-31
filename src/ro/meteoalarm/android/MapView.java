@@ -1237,10 +1237,11 @@ final class MapView extends View {
 				// The name under the pin, on a white label.
 				String nm = p.name.length() > 18 ? p.name.substring(0, 17) + "…" : p.name;
 				float tw = paint.measureText(nm);
+				RectF lb = clear(new RectF(px - tw / 2 - 5 * dp, py + 3 * dp, px + tw / 2 + 5 * dp, py + 21 * dp));
 				paint.setColor(0xE6FFFFFF);
-				c.drawRoundRect(new RectF(px - tw / 2 - 5 * dp, py + 3 * dp, px + tw / 2 + 5 * dp, py + 21 * dp), 5 * dp, 5 * dp, paint);
+				c.drawRoundRect(lb, 5 * dp, 5 * dp, paint);
 				paint.setColor(0xFF1A1A1A);
-				c.drawText(nm, px - tw / 2, py + 17 * dp, paint);
+				c.drawText(nm, lb.left + 5 * dp, lb.top + 14 * dp, paint);
 			}
 			paint.setFakeBoldText(false);
 		}
@@ -1537,18 +1538,60 @@ final class MapView extends View {
 	}
 
 	/** v6.10: the focused pin's bubble with its name, its tip at X, Y (above the pin's head). */
+	/** v3.032.04 (Viorel 31.12): the round buttons that float over the map (‹, the row with ＋): a parcel's name does not go under them. */
+	final java.util.List<View> floating = new java.util.ArrayList<View>();
+
+	/** The name's label B, moved off the floating buttons (to the nearest free side), inside the map. */
+	private RectF clear(RectF b) {
+		if (floating.isEmpty()) return b;
+		java.util.List<RectF> no = new java.util.ArrayList<RectF>();
+		int[] me = new int[2], at = new int[2];
+		getLocationInWindow(me);
+		float m = 4 * dp;
+		for (View v : floating) {
+			if (!v.isShown() || v.getWidth() == 0) continue;
+			v.getLocationInWindow(at);
+			no.add(new RectF(at[0] - me[0] - m, at[1] - me[1] - m, at[0] - me[0] + v.getWidth() + m, at[1] - me[1] + v.getHeight() + m));
+		}
+		if (free(b, no)) return b;
+		RectF best = b;
+		float far = Float.MAX_VALUE;
+		for (RectF r : no) for (int k = 0; k < 4; k++) {
+			RectF n = new RectF(b);
+			if (k == 0) n.offsetTo(r.right, b.top);
+			else if (k == 1) n.offsetTo(r.left - b.width(), b.top);
+			else if (k == 2) n.offsetTo(b.left, r.bottom);
+			else n.offsetTo(b.left, r.top - b.height());
+			if (n.left < 0 || n.top < 0 || n.right > getWidth() || n.bottom > getHeight() || !free(n, no)) continue;
+			float d = Math.abs(n.left - b.left) + Math.abs(n.top - b.top) * (n.top > b.top ? 4 : 1); // down only as a last resort: the pin is there
+			if (d < far) {
+				far = d;
+				best = n;
+			}
+		}
+		return best;
+	}
+
+	private static boolean free(RectF b, java.util.List<RectF> no) {
+		for (RectF r : no) if (b.left < r.right && r.left < b.right && b.top < r.bottom && r.top < b.bottom) return false;
+		return true;
+	}
+
 	private void drawFocus(Canvas c, String name, float x, float y) {
 		paint.setTextSize(16 * dp);
 		paint.setFakeBoldText(true);
 		String nm = name.length() > 28 ? name.substring(0, 27) + "…" : name;
 		float tw = paint.measureText(nm), h = 34 * dp, r = 14 * dp;
 		float l = Math.max(6 * dp, Math.min(getWidth() - rightPad - tw - 34 * dp, x - tw / 2 - 14 * dp));
-		RectF b = new RectF(l, y - 8 * dp - h, l + tw + 28 * dp, y - 8 * dp);
+		RectF b = clear(new RectF(l, y - 8 * dp - h, l + tw + 28 * dp, y - 8 * dp)); // v3.032.04: not under the floating "‹"
 		Path tip = new Path();
-		tip.moveTo(x - 8 * dp, b.bottom - 1);
-		tip.lineTo(x, y);
-		tip.lineTo(x + 8 * dp, b.bottom - 1);
-		tip.close();
+		if (b.bottom < y) {
+			float at = Math.max(b.left + r + 8 * dp, Math.min(b.right - r - 8 * dp, x));
+			tip.moveTo(at - 8 * dp, b.bottom - 1);
+			tip.lineTo(x, y);
+			tip.lineTo(at + 8 * dp, b.bottom - 1);
+			tip.close();
+		}
 		paint.setStyle(Paint.Style.FILL);
 		paint.setColor(0x33000000);
 		c.drawRoundRect(new RectF(b.left, b.top + 2 * dp, b.right, b.bottom + 2 * dp), r, r, paint);
