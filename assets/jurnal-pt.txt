@@ -24,7 +24,7 @@ Versão atual: v.3.032.03 · 31.12.2026
 »* 3.029.01 Melhorias na interface
 »* 3.029 Melhorias na interface
 »* 3.028.02 Correções e funcionamento mais estável
-»@book O telefone do robô|A janela dele parece um pequeno telefone. Quando muda de lugar, o robô voa até lá e o telefone abre-se de novo. Arraste o robô para o outro lado para mover também o telefone. Com o seu telefone na horizontal, «Editar parcela» tem duas colunas; enquanto o telefone do robô está aberto, a página fica na outra metade do ecrã.
+»@book O telefone do robô|A janela dele parece um pequeno telefone. Quando muda de lugar, o robô voa até lá e o telefone abre-se de novo. Arraste o robô para o outro lado para mover também o telefone. Com o seu telefone na horizontal, «Editar parcela» tem duas colunas; enquanto o telefone do robô está aberto, a página fica na outra metade do ecrã. O seu balão mostra o desenho do botão a tocar.
 »@book Guia do agricultor|Nas páginas do agricultor, um robô pergunta o que quer fazer, leva-o à janela certa e, depois de guardar, pergunta o que mais. Toque nele para perguntar o que significa um número, de onde vem e quando foi atualizado. Mantenha pressionado e arraste para o mover. «Parar o guia» nele, ou ⚙︎ › Guia do agricultor, desliga-o e liga-o. Nunca escreve nada sozinho: só você guarda.
 »@help Um tutorial em cada janela|O (?) no título de uma janela inicia uma visita: as zonas iluminam-se uma a uma e vês o que cada uma faz. Com texto grande, as palavras dos botões já não se partem.
 »@f3 Fermier 3.0 · o diário completo|Na sementeira pode juntar a densidade, as linhas e o adubo; «Nota» tem Observação para infestantes, doenças, pragas e plantas por m²; na colheita pode anotar a humidade e as perdas. A aveia está na lista de culturas.

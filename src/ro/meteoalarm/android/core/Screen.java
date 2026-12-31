@@ -551,6 +551,16 @@ public final class Screen {
 
 	/** A gear of radius R at CX, CY turned by ROT degrees, its hole in HOLE. */
 	private void gear(float cx, float cy, float r, float rot, int ink, int hole) {
+		g.poly(gearLine(cx, cy, r, rot), ink);
+		float rh = r * GEAR_HOLE;
+		g.arc(cx, cy, rh / 2, 0, 360, rh, hole);
+	}
+
+	/** The radius of the gear's hole, as a part of its own. */
+	public static final float GEAR_HOLE = 0.33f;
+
+	/** The outline of the gear (x, y, x, y...), also for the robot's bubble. */
+	public static float[] gearLine(float cx, float cy, float r, float rot) {
 		int n = 8;
 		float[] xy = new float[n * 4 * 2];
 		float ri = r * 0.74f, step = 360f / n;
@@ -565,9 +575,7 @@ public final class Screen {
 				xy[k++] = cy + (float) Math.sin(a) * rs[j];
 			}
 		}
-		g.poly(xy, ink);
-		float rh = r * 0.33f;
-		g.arc(cx, cy, rh / 2, 0, 360, rh, hole);
+		return xy;
 	}
 
 	/** v2.152 (Viorel): the round Localități button (the town icon), opens the towns screen. */

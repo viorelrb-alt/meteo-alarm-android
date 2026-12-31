@@ -125,6 +125,7 @@ final class Companion {
 	private Tour.Watch myWatch;
 	/** v3.031 (Viorel 30.12): the speech bubble beside the robot: greeting, short hints, goodbye. One at a time, never on a card or a ring. */
 	private final TextView bubble;
+	private static final float BUBBLE_DP = 14;
 	private final BubbleBg bubbleBg;
 	private int bubL, bubT;
 	private boolean saying, byeRunning, bubbleTour, bubbleStrict;
@@ -404,7 +405,9 @@ final class Companion {
 		book = new Book(ctx);
 		book.setElevation(px(9)); // over the edge of its phone
 		book.setOutlineProvider(null);
-		bubble = text("", 15, ink, false); // not smaller than the tutorial card (14.5)
+		bubble = text("", BUBBLE_DP, ink, false);
+		// v3.032.03 (Viorel 31.12): one size, whatever the text size of the app or of the phone, so it covers little of the page
+		bubble.setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, BUBBLE_DP);
 		bubble.setLineSpacing(0, 1.1f);
 		bubbleBg = new BubbleBg(card, line, ink);
 		bubble.setBackground(bubbleBg);
@@ -1187,12 +1190,19 @@ final class Companion {
 		// the guest robot on the weather screens, and a tip laid over the page: narrower (about 3 lines), so it covers little
 		int maxW = Math.min((guest || relaxPlace) && !tour ? px(150) + (scale() >= 1.5f ? px(30) : 0) : px(230) + (scale() >= 1.5f ? px(30) : 0), avail);
 		if (maxW < px(130)) return false;
-		bubble.setText(text);
+		bubble.setText(BubbleMarks.of(text, dark, dp, bubble.getCurrentTextColor()));
 		bubbleBg.tail(leftOfRobot, 0);
 		android.graphics.Rect pad = new android.graphics.Rect();
 		bubbleBg.getPadding(pad);
 		bubble.setPadding(pad.left, pad.top, pad.right, pad.bottom);
 		bubble.measure(View.MeasureSpec.makeMeasureSpec(maxW, View.MeasureSpec.AT_MOST), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+		// only as wide as its longest row
+		android.text.Layout rows = bubble.getLayout();
+		if (rows != null && rows.getLineCount() > 1) {
+			float wide = 0;
+			for (int i = 0; i < rows.getLineCount(); i++) wide = Math.max(wide, rows.getLineWidth(i));
+			bubble.measure(View.MeasureSpec.makeMeasureSpec(Math.min(maxW, (int) Math.ceil(wide) + pad.left + pad.right + 1), View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+		}
 		int bw = bubble.getMeasuredWidth(), bh = bubble.getMeasuredHeight();
 		int x = leftOfRobot ? Math.round(ax) - air - bw : Math.round(ax + aw) + air;
 		List<Obs> obs = obstacles();

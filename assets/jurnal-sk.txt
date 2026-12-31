@@ -24,7 +24,7 @@ Súčasná verzia: v.3.032.03 · 31.12.2026
 »* 3.029.01 Vylepšenia rozhrania
 »* 3.029 Vylepšenia rozhrania
 »* 3.028.02 Opravy a stabilnejší chod
-»@book Telefón robota|Jeho okno vyzerá ako malý telefón. Keď sa jeho miesto zmení, robot tam doletí a telefón sa znova otvorí. Potiahnutím robota na druhú stranu presuniete aj telefón. Keď držíte svoj telefón na šírku, „Upraviť pozemok“ má dva stĺpce; kým je telefón robota otvorený, stránka zostáva na druhej polovici obrazovky.
+»@book Telefón robota|Jeho okno vyzerá ako malý telefón. Keď sa jeho miesto zmení, robot tam doletí a telefón sa znova otvorí. Potiahnutím robota na druhú stranu presuniete aj telefón. Keď držíte svoj telefón na šírku, „Upraviť pozemok“ má dva stĺpce; kým je telefón robota otvorený, stránka zostáva na druhej polovici obrazovky. Jeho bublina ukazuje obrázok tlačidla, na ktoré máte ťuknúť.
 »@book Sprievodca pre farmára|Na stránkach farmára sa robot pýta, čo chcete robiť, zavedie vás do správneho okna a po uložení sa opýta, čo ďalej. Ťuknite na neho a opýtajte sa, čo číslo znamená, odkiaľ je a kedy sa aktualizovalo. Podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ v ňom alebo ⚙︎ › Sprievodca pre farmára ho vypne a zapne. Nikdy sám nič nezapisuje: ukladáte len vy.
 »@help Návod v každom okne|(?) v názve okna spustí prehliadku: časti sa postupne rozsvietia a vidíš, čo každá robí. Pri veľkom texte sa slová na tlačidlách už nelámu.
 »@f3 Fermier 3.0 · úplný denník|Pri sejbe môžete pridať hustotu, riadky a hnojivo; „Poznámka“ má Pozorovanie pre buriny, choroby, škodcov a rastliny na m²; pri zbere môžete zapísať vlhkosť a straty. Ovos je v zozname plodín.

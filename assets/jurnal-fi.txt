@@ -24,7 +24,7 @@ Nykyinen versio: v.3.032.03 · 31.12.2026
 »* 3.029.01 Käyttöliittymän parannuksia
 »* 3.029 Käyttöliittymän parannuksia
 »* 3.028.02 Korjauksia ja vakaampi toiminta
-»@book Robotin puhelin|Sen ikkuna näyttää pieneltä puhelimelta. Kun paikka vaihtuu, robotti lentää sinne ja puhelin avautuu uudelleen. Vedä robotti toiselle puolelle, niin puhelinkin siirtyy. Kun pidät puhelintasi vaakasuunnassa, sivulla ”Muokkaa lohkoa” on kaksi palstaa; kun robotin puhelin on auki, sivu pysyy näytön toisella puoliskolla.
+»@book Robotin puhelin|Sen ikkuna näyttää pieneltä puhelimelta. Kun paikka vaihtuu, robotti lentää sinne ja puhelin avautuu uudelleen. Vedä robotti toiselle puolelle, niin puhelinkin siirtyy. Kun pidät puhelintasi vaakasuunnassa, sivulla ”Muokkaa lohkoa” on kaksi palstaa; kun robotin puhelin on auki, sivu pysyy näytön toisella puoliskolla. Sen puhekupla näyttää kuvan painikkeesta, jota napauttaa.
 »@book Viljelijän opas|Viljelijän sivuilla robotti kysyy, mitä haluat tehdä, vie oikeaan ikkunaan ja tallennuksen jälkeen kysyy, mitä vielä. Napauta sitä kysyäksesi, mitä luku tarkoittaa, mistä se tulee ja milloin se päivitettiin. Siirrä pitämällä painettuna ja vetämällä. ”Pysäytä opas” siinä tai ⚙︎ › Viljelijän opas sammuttaa ja kytkee sen. Se ei koskaan kirjoita mitään itse: vain sinä tallennat.
 »@help Opas jokaisessa ikkunassa|Ikkunan otsikon (?) käynnistää kierroksen: osat syttyvät yksi kerrallaan ja näet, mitä kukin tekee. Suurella tekstillä painikkeiden sanoja ei enää katkota.
 »@f3 Fermier 3.0 · täysi päiväkirja|Kylvössä voit lisätä tiheyden, rivit ja lannoitteen; ”Muistiinpano” sisältää Havainnon rikkakasveille, taudeille, tuholaisille ja kasveille per m²; korjuussa voit kirjata kosteuden ja hävikin. Kaura on viljelykasvien luettelossa.

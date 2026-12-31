@@ -24,7 +24,7 @@ Trenutna različica: v.3.032.03 · 31.12.2026
 »* 3.029.01 Izboljšave vmesnika
 »* 3.029 Izboljšave vmesnika
 »* 3.028.02 Popravki in stabilnejše delovanje
-»@book Robotov telefon|Njegovo okno je videti kot majhen telefon. Ko se mesto spremeni, robot poleti tja in telefon se znova odpre. Povlecite robota na drugo stran, da premaknete tudi telefon. Ko svoj telefon držite ležeče, ima »Uredi parcelo« dva stolpca; dokler je robotov telefon odprt, stran ostane na drugi polovici zaslona.
+»@book Robotov telefon|Njegovo okno je videti kot majhen telefon. Ko se mesto spremeni, robot poleti tja in telefon se znova odpre. Povlecite robota na drugo stran, da premaknete tudi telefon. Ko svoj telefon držite ležeče, ima »Uredi parcelo« dva stolpca; dokler je robotov telefon odprt, stran ostane na drugi polovici zaslona. Njegov oblaček kaže sličico gumba, ki se ga dotaknete.
 »@book Vodnik za kmeta|Na straneh kmeta robot vpraša, kaj želite početi, vas pelje do pravega okna in po shranjevanju vpraša, kaj še. Tapnite ga in vprašajte, kaj številka pomeni, od kod je in kdaj je bila posodobljena. Pridržite in povlecite za premik. »Ustavi vodnik« v njem ali ⚙︎ › Vodnik za kmeta ga izklopi in vklopi. Nikoli sam ničesar ne zapiše: shranite le vi.
 »@help Vodič v vsakem oknu|(?) v naslovu okna zažene ogled: deli se zaporedoma osvetlijo in vidiš, kaj kateri počne. Pri velikem besedilu se besede na gumbih ne lomijo več.
 »@f3 Fermier 3.0 · celoten dnevnik|Pri setvi lahko dodate gostoto, vrste in gnojilo; »Opomba« ima Opažanje za plevel, bolezni, škodljivce in rastline na m²; pri žetvi lahko vpišete vlago in izgube. Oves je na seznamu posevkov.

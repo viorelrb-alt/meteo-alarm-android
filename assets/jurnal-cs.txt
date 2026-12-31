@@ -24,7 +24,7 @@ Současná verze: v.3.032.03 · 31.12.2026
 »* 3.029.01 Vylepšení rozhraní
 »* 3.029 Vylepšení rozhraní
 »* 3.028.02 Opravy a stabilnější chod
-»@book Telefon robota|Jeho okno vypadá jako malý telefon. Když se jeho místo změní, robot tam doletí a telefon se znovu otevře. Přetažením robota na druhou stranu přesunete i telefon. Když držíte svůj telefon na šířku, „Upravit pozemek“ má dva sloupce; dokud je telefon robota otevřený, stránka zůstává na druhé polovině obrazovky.
+»@book Telefon robota|Jeho okno vypadá jako malý telefon. Když se jeho místo změní, robot tam doletí a telefon se znovu otevře. Přetažením robota na druhou stranu přesunete i telefon. Když držíte svůj telefon na šířku, „Upravit pozemek“ má dva sloupce; dokud je telefon robota otevřený, stránka zůstává na druhé polovině obrazovky. Jeho bublina ukazuje obrázek tlačítka, na které máte klepnout.
 »@book Průvodce pro zemědělce|Na stránkách zemědělce se robot ptá, co chcete dělat, zavede vás do správného okna a po uložení se zeptá, co dál. Klepněte na něj a zeptejte se, co číslo znamená, odkud je a kdy se aktualizovalo. Podržte a táhněte pro přesun. „Zastavit průvodce“ v něm nebo ⚙︎ › Průvodce pro zemědělce ho vypne a zapne. Nikdy sám nic nezapisuje: ukládáte jen vy.
 »@help Návod v každém okně|(?) v názvu okna spustí prohlídku: části se postupně rozsvítí a vidíš, co každá dělá. Při velkém textu se slova na tlačítkách už nelámou.
 »@f3 Fermier 3.0 · úplný deník|Při setí můžete přidat hustotu, řádky a hnojivo; „Poznámka“ má Pozorování pro plevele, choroby, škůdce a rostliny na m²; při sklizni můžete zapsat vlhkost a ztráty. Oves je v seznamu plodin.

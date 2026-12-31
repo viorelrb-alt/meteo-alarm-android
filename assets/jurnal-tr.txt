@@ -24,7 +24,7 @@ Geçerli sürüm: v.3.032.03 · 31.12.2026
 »* 3.029.01 Arayüz iyileştirmeleri
 »* 3.029 Arayüz iyileştirmeleri
 »* 3.028.02 Düzeltmeler ve daha kararlı çalışma
-»@book Robotun telefonu|Penceresi küçük bir telefona benzer. Yeri değişince robot oraya uçar ve telefon yeniden açılır. Telefonu da taşımak için robotu diğer tarafa sürükleyin. Telefonunuzu yatay tuttuğunuzda “Parseli düzenle” iki sütunludur; robotun telefonu açıkken sayfa ekranın diğer yarısında kalır.
+»@book Robotun telefonu|Penceresi küçük bir telefona benzer. Yeri değişince robot oraya uçar ve telefon yeniden açılır. Telefonu da taşımak için robotu diğer tarafa sürükleyin. Telefonunuzu yatay tuttuğunuzda “Parseli düzenle” iki sütunludur; robotun telefonu açıkken sayfa ekranın diğer yarısında kalır. Baloncuğu, dokunmanız gereken düğmenin resmini gösterir.
 »@book Çiftçi rehberi|Çiftçi sayfalarında bir robot ne yapmak istediğinizi sorar, sizi doğru pencereye götürür ve kaydettikten sonra başka ne istediğinizi sorar. Bir sayının ne anlama geldiğini, nereden geldiğini ve ne zaman güncellendiğini sormak için dokunun. Taşımak için basılı tutup sürükleyin. İçindeki “Rehberi durdur” ya da ⚙︎ › Çiftçi rehberi onu kapatır ve açar. Kendi başına asla bir şey yazmaz: yalnızca siz kaydedersiniz.
 »@help Her pencerede bir rehber|Bir pencerenin başlığındaki (?) bir tur başlatır: bölümler sırayla ışıklanır ve her birinin ne yaptığını görürsün. Büyük metinde düğmelerdeki sözcükler artık bölünmez.
 »@f3 Fermier 3.0 · tam günlük|Ekimde sıklık, sıralar ve gübre ekleyebilirsin; “Not” içinde yabancı ot, hastalık, zararlı ve m² başına bitki için Gözlem var; hasatta nem ve kaybı yazabilirsin. Yulaf ürün listesinde.

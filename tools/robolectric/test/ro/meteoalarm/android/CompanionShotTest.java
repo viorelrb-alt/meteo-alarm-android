@@ -91,7 +91,7 @@ public class CompanionShotTest {
 		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) all(((ViewGroup) v).getChildAt(i), c, to);
 	}
 
-	/** v3.031: the bubble shows TEXT, whole on the screen, off the buttons and the fields, and the text is not smaller than the tutorials' (14.5 sp). */
+	/** v3.031: the bubble shows TEXT, whole on the screen, off the buttons and the fields, and its text is 14 dp at every text size (v3.032.03, Viorel 31.12). */
 	private void bubbleCheck(String where, String text) throws Exception {
 		java.lang.reflect.Field f = Companion.class.getDeclaredField("bubble");
 		f.setAccessible(true);
@@ -107,7 +107,7 @@ public class CompanionShotTest {
 		int[] lr = { 0, 0, layer().getWidth(), layer().getHeight() };
 		check(r[0] >= lr[0] && r[1] >= lr[1] && r[2] <= lr[2] && r[3] <= lr[3], where + ": the bubble is not whole on the screen " + java.util.Arrays.toString(r));
 		check(overlapWith(r, 300) == 0, where + ": the bubble covers a button or a field " + java.util.Arrays.toString(r));
-		check(b.getTextSize() >= 14.5f * a.getResources().getDisplayMetrics().scaledDensity - 1, where + ": the bubble's text is smaller than the tutorials' " + b.getTextSize());
+		check(Math.abs(b.getTextSize() - 14 * a.getResources().getDisplayMetrics().density) < 1, where + ": the bubble's text is not 14 dp " + b.getTextSize());
 		said.add(where + ": \"" + text + "\" " + java.util.Arrays.toString(r) + " textsize " + b.getTextSize());
 	}
 

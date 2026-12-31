@@ -24,7 +24,7 @@ Trenutačna verzija: v.3.032.03 · 31.12.2026
 »* 3.029.01 Poboljšanja sučelja
 »* 3.029 Poboljšanja sučelja
 »* 3.028.02 Ispravci i stabilniji rad
-»@book Robotov telefon|Njegov prozor izgleda kao mali telefon. Kad se mjesto promijeni, robot onamo odleti i telefon se ponovno otvori. Povucite robota na drugu stranu da premjestite i telefon. Kad svoj telefon držite vodoravno, „Uredi parcelu“ ima dva stupca; dok je robotov telefon otvoren, stranica ostaje na drugoj polovici zaslona.
+»@book Robotov telefon|Njegov prozor izgleda kao mali telefon. Kad se mjesto promijeni, robot onamo odleti i telefon se ponovno otvori. Povucite robota na drugu stranu da premjestite i telefon. Kad svoj telefon držite vodoravno, „Uredi parcelu“ ima dva stupca; dok je robotov telefon otvoren, stranica ostaje na drugoj polovici zaslona. Njegov oblačić pokazuje sličicu gumba koji treba dodirnuti.
 »@book Vodič za poljoprivrednika|Na stranicama poljoprivrednika robot pita što želite učiniti, vodi vas do pravog prozora i nakon spremanja pita što još. Dodirnite ga da pitate što broj znači, odakle dolazi i kada je ažuriran. Držite i povucite za pomicanje. „Zaustavi vodič“ u njemu ili ⚙︎ › Vodič za poljoprivrednika isključuje ga i uključuje. Nikad sam ništa ne zapisuje: spremate samo vi.
 »@help Vodič u svakom prozoru|(?) u naslovu prozora pokreće obilazak: dijelovi se redom osvijetle i vidiš što koji radi. Kod velikog teksta riječi na gumbima se više ne lome.
 »@f3 Fermier 3.0 · potpuni dnevnik|Pri sjetvi možete dodati gustoću, redove i gnojivo; „Bilješka“ ima Opažanje za korove, bolesti, štetnike i biljke po m²; pri žetvi možete upisati vlagu i gubitke. Zob je na popisu usjeva.

@@ -375,6 +375,8 @@ final class ParcelList {
 				if (upright) inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), 0); // it ends at the edge
 			}
 		}
+		// v3.032.03: with no explanation after them, the parcels keep room under the last one, so it can be scrolled out from under the (?) and the robot's button
+		if (upright && !select && !list.isEmpty()) inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), k.px(HelpButton.ROOM + 8));
 		// no strip is kept at the bottom sideways, so the cards keep clear of the (?) button at the right (equal sides)
 		if (Tour.robotSide()) inner.setPadding(k.px(10), k.px(4), k.px(10), k.px(16)); // half a screen beside the robot's phone
 		else if (sideways && !select) inner.setPadding(k.px(HelpButton.SIZE + 4), k.px(4), k.px(HelpButton.SIZE + 4), k.px(16));
