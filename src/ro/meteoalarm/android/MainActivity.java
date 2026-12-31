@@ -2126,6 +2126,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					@Override
 					public void onAvailable(android.net.Network n) {
 						again();
+						askRegions();
 					}
 
 					@Override
@@ -2294,6 +2295,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 
 	/** Automatic location on or off; the locate button is gray while it is off. */
 	private void setAutoLoc(boolean on) {
+		if (on != autoLoc()) Follow.reset(this);
 		prefs.edit().putBoolean("autoLoc", on).apply();
 		if (resumed) listenMove(on);
 		s.autoLoc = on;
@@ -3218,13 +3220,23 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 	}
 
 	/**
-	 * Locate button (and ⚙︎ Localizare On / Off): a switch. Off -> automatic location on (the button
-	 * filled) and a look now; on -> off (the button empty).
+	 * Locate button: always looks for the position. v3.032.06 (the Log from Italy: a tap turned automatic location off
+	 * before the trip and the app stayed on the old town): it never turns it off; off -> on (the button filled).
 	 */
 	public void onLocate() {
 		Log.i(this, "BUTON", "localizare");
 		noteTop = false;
-		boolean en = s.T.en;
+		if (!autoLoc()) {
+			switchLocate();
+			return;
+		}
+		if (!Locator.allowed(this)) askLocation();
+		else locate(true);
+	}
+
+	/** ⚙︎ Auto location, On / Off: on -> a look now; the only place that turns it off. */
+	private void switchLocate() {
+		noteTop = false;
 		if (autoLoc()) {
 			setAutoLoc(false);
 			note(Tr.t("Automatic location OFF", "Localizare automată OPRITĂ"), 2000);
@@ -3280,6 +3292,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				// The town shown changes only when the phone is out of its boundary by more than
 				// EDGE_M metres (a more exact name, as a sector of the same town, is taken at once).
 				Cities.City cur = MainActivity.this.town;
+				// v3.032.06: the town shown was found without internet; its region came now, so its warnings are looked for again.
+				boolean regionNow = Kept.noRegion(cur) && !Kept.noRegion(found) && cur.country.equals(country) && Warnings.fold(cur.name).equals(Warnings.fold(name));
+				if (regionNow) cur = town(new Cities.City(country, county, cur.name, cur.lat, cur.lon, match));
 				boolean same = found.same(cur);
 				Area area = cur == null || same ? null : loadArea(cur);
 				boolean keep = area != null && area.holds(lat, lon, EDGE_M);
@@ -3297,7 +3312,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				if (!locator.lastOffline) Places.located(MainActivity.this, here.country, here.county);
 				if (added && say) toast((Tr.t("Added to the list: ", "Adăugată în listă: ")) + here.label());
 				if (!keep) fetchArea(here, town, null, lat, lon);
-				boolean moved = cur == null || !here.same(cur) || distKm(cur.lat, cur.lon, la, lo) > 1;
+				boolean moved = cur == null || regionNow || !here.same(cur) || distKm(cur.lat, cur.lon, la, lo) > 1;
 				// v2.240 (Viorel 2026-11-30, inventar §5): an old fix (> 2 min) never moves the point
 				// of the same town; a fresh one moves it from ~100 m on, without a new download.
 				boolean stale = locator.lastAge > HERE_FRESH;
@@ -3321,6 +3336,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				else if (nudge) Log.i(MainActivity.this, "LOC", "punct actualizat (aceeași localitate, fără descărcare): " + now + tail);
 				else Log.i(MainActivity.this, "LOC", "fără schimbare" + (stale ? " (poziție veche, punctul rămâne)" : "") + ": " + now + tail);
 				Kept.seen(MainActivity.this, here);
+				if (!stale) Follow.fromApp(MainActivity.this, here); // v3.032.06: also when nothing changed here: the background may have been in another town
 				if (cur != null && !here.same(cur)) {
 					// v2.310 (Viorel 24.12): the towns saved and those of a long stay are not lost when the first one changes.
 					Kept.moved(MainActivity.this, cur, here);
@@ -3357,6 +3373,51 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				else toast(Tr.t("The town could not be found (internet?).", "Localitatea nu a putut fi găsită (internet?)."));
 			}
 		});
+	}
+
+	/** The town shown is C (the same place, with its region known now). */
+	private Cities.City town(Cities.City c) {
+		if (s.city == town) s.city = c;
+		return town = c;
+	}
+
+	private volatile boolean regionsBusy;
+
+	/** v3.032.06: with internet again, the region of the towns abroad found without it; then the weather and the warnings again. */
+	private void askRegions() {
+		if (regionsBusy) return;
+		regionsBusy = true;
+		final Context ctx = getApplicationContext();
+		new Thread(new Runnable() {
+			public void run() {
+				boolean came = false;
+				try {
+					came = Kept.regions(ctx);
+				} catch (Exception e) {
+					Log.e(ctx, "LOC", "regiunea localităților găsite fără internet", e);
+				}
+				regionsBusy = false;
+				if (came) handler.post(new Runnable() {
+					public void run() {
+						if (!isFinishing()) regionsCame();
+					}
+				});
+			}
+		}).start();
+	}
+
+	private void regionsCame() {
+		Cities.City shown = pageId < 0 ? s.city : null, c = Cities.City.fromKey(prefs.getString("city", ""));
+		if (c != null && town != null && Kept.noRegion(town) && !Kept.noRegion(c) && c.country.equals(town.country) && Warnings.fold(c.name).equals(Warnings.fold(town.name))) {
+			town(c);
+			learn(c);
+		}
+		// The page of another town of the list: the same town, its id is another one now.
+		if (shown != null) for (Cities.City o : places())
+			if (o.country.equals(shown.country) && Warnings.fold(o.name).equals(Warnings.fold(shown.name)) && Fetcher.placeId(o) != pageId && Kept.noRegion(shown)) pageId = Fetcher.placeId(o);
+		pageState();
+		fetch();
+		view.invalidate();
 	}
 
 	/** Shows D (null or empty: none) after the town, and keeps it for the next start. */
@@ -3813,6 +3874,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 					}
 				});
 				Fetcher.finish(ctx, c, r);
+				if (r.forecast != null) askRegions();
 				// Farmer mode (v2.50): the parcels' alerts and the data promised, while the app is open.
 				if (Parcels.anything(ctx)) Parcels.background(ctx);
 				FarmAlerts.run(ctx);
@@ -4610,7 +4672,8 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				final SettingsPanel.Handle[] h = new SettingsPanel.Handle[1];
 				h[0] = p.toggle("locate", Tr.t("Auto location", "Localizare auto"), Tr.t("Follows your position by GPS", "Actualizează poziția prin GPS"), autoLoc(), new Runnable() {
 					public void run() {
-						onLocate();
+						Log.i(MainActivity.this, "BUTON", "localizare auto (setări)");
+						switchLocate();
 						h[0].set(autoLoc(), null); // v3.030.05: in place, the window is not built again
 					}
 				});
@@ -5926,9 +5989,9 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		help.brief(Tr.t("Slide sideways to go to the next town.", "Glisează în lateral pentru localitatea următoare."), "weather:now").entry(mini("swipe"), Tr.t("Left / right on the weather now", "Stânga / dreapta pe vremea de acum"), Tr.t("The next or the previous town of the list (then the parcels); the dots show where you are. With 2 or more towns their tabs show under the name (in farmer mode also the parcels). On another town, a tap on its name opens the list.",
 				"Localitatea următoare sau anterioară din listă (apoi parcelele); punctele arată unde ești. Cu 2 sau mai multe localități, filele lor apar sub nume (în modul fermier și parcelele). Pe altă localitate, atingerea numelui deschide lista."));
 		help.brief(Tr.t("It looks for your position once.", "Caută o dată poziția ta."), "weather:towns").entry(mini("tap"), Tr.t("Tap on the town's name", "Atingerea numelui localității"), Tr.t("Looks once with the GPS.", "Caută o dată poziția cu GPS-ul."));
-		help.brief(Tr.t("When on, the weather follows you.", "Pornită, vremea te urmează."), "weather:foot").entry(mini("locate"), Tr.t("Location", "Localizare"), Tr.t("Turns automatic location on (filled) or off (empty); it shows the weather where you are; while the app is open it follows you like the compass and changes the town when you get to another one. A village you pass through joins its county's list; it goes after 7 days without passing there and stays if you pass there often (3 days in 2 weeks). The compass shows the villages too. In another country or US state, the small localities are downloaded once, the first time you are there with internet.",
-				"Pornește (plin) sau oprește (gol) localizarea automată; arată vremea unde ești; cât aplicația e deschisă te urmărește ca busola și schimbă localitatea când ajungi în alta. Satul prin care treci intră în lista județului; dispare după 7 zile fără să mai treci pe acolo și rămâne dacă treci des (3 zile în 2 săptămâni). Busola arată și satele. În altă țară sau alt stat din SUA, localitățile mici se descarcă o singură dată, prima dată când ești acolo cu internet."));
-		help.brief(Tr.t("The same switch, in the settings.", "Același comutator, în Setări."), "weather:foot").entry(mini("autoloc"), Tr.t("Auto location", "Localizare auto"), Tr.t("Turns automatic location on or off (the same as the location button).", "Pornește sau oprește localizarea automată (la fel ca butonul de localizare)."));
+		help.brief(Tr.t("When on, the weather follows you.", "Pornită, vremea te urmează."), "weather:foot").entry(mini("locate"), Tr.t("Location", "Localizare"), Tr.t("Each tap looks for where you are and keeps automatic location on (it is turned off only in Settings); it shows the weather where you are; while the app is open it follows you like the compass and changes the town when you get to another one. A village you pass through joins its county's list; it goes after 7 days without passing there and stays if you pass there often (3 days in 2 weeks). The compass shows the villages too. In another country or US state, the small localities are downloaded once, the first time you are there with internet.",
+				"Fiecare atingere caută unde ești și lasă localizarea automată pornită (se oprește doar din Setări); arată vremea unde ești; cât aplicația e deschisă te urmărește ca busola și schimbă localitatea când ajungi în alta. Satul prin care treci intră în lista județului; dispare după 7 zile fără să mai treci pe acolo și rămâne dacă treci des (3 zile în 2 săptămâni). Busola arată și satele. În altă țară sau alt stat din SUA, localitățile mici se descarcă o singură dată, prima dată când ești acolo cu internet."));
+		help.brief(Tr.t("Turned off only from here.", "Se oprește doar de aici."), "weather:foot").entry(mini("autoloc"), Tr.t("Auto location", "Localizare auto"), Tr.t("Turns automatic location on or off. The location button only looks for where you are.", "Pornește sau oprește localizarea automată. Butonul de localizare doar caută unde ești."));
 		help.brief(Tr.t("One tab for your town and one for each parcel.", "O filă pentru localitate și câte una pentru fiecare parcelă."), "weather:now").entry(mini("pages"), Tr.t("Main screens", "Ecrane principale"), Tr.t("Tabs under the name (in landscape at the bottom): the town and one per parcel; a tap or a sideways slide changes the screen, + opens a new parcel's box.",
 				"Tab-urile de sub nume (în peisaj, jos): localitatea și câte unul pentru fiecare parcelă; atingerea sau glisarea în lateral schimbă ecranul, + deschide caseta unei parcele noi.")
 				+ " " + Tr.t("When they do not all fit, the row moves on by one every 3 seconds; a finger on it stops it for a while.", "Când nu încap toate, rândul trece singur la următorul la 3 secunde; un deget pe el îl oprește puțin."));
@@ -5977,6 +6040,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 		// v2.250 (Viorel 30.11): Help by screens: notifications and permissions together; the compass on its own.
 		help.section(Tr.t("Notifications", "Notificări"));
 		help.brief(Tr.t("Rain, snow, warnings and earthquakes, on your phone.", "Ploaie, ninsoare, avertizări și cutremure, direct pe telefon."), "weather:bell").entry(mini("bell"), Tr.t("Notifications", "Notificări"), Tr.t("Rain or snow within the hour, after 8 pm rain or snow tomorrow, new warnings and earthquakes, each only once.", "Ploaie sau ninsoare în următoarea oră, după ora 20 ploaie sau ninsoare mâine, avertizări noi și cutremure, fiecare o singură dată.")
+				+ " " + Tr.t("With Auto location on, they are for the place where you are, also with the app closed (Permissions › Allow all the time).", "Cu Localizare auto pornită, sunt pentru locul unde ești, și cu aplicația închisă (Permisiuni › Permite tot timpul).")
 				+ " " + Tr.t("Also a new version of the app, if there is one (checked every day for 2 weeks after an update, then once in 7 days).", "Și o versiune nouă a aplicației, dacă există (verificată zilnic 2 săptămâni după o actualizare, apoi o dată la 7 zile).")
 				+ " " + Tr.t("Each kind has its own channel in the phone's settings (Weather warnings, Rain, snow and information, Earthquakes, Farmer mode: parcels, App updates), so you can turn one off and keep the others.",
 						"Fiecare fel are canalul lui în setările telefonului (Avertizări meteo, Ploaie, ninsoare și informări, Cutremure, Mod Fermier: parcele, Actualizări aplicație), așa că poți opri unul și le păstrezi pe celelalte."));

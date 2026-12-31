@@ -182,7 +182,7 @@ public class HelpPageTest {
 			}
 			settle(3);
 			shot("details");
-			((TextView) get(help, "query")).setText("auto blocker");
+			((TextView) get(help, "query")).setText(System.getProperty("find", "auto blocker"));
 			settle(12);
 			System.out.println("DBG " + name + " search: " + ((TextView) get(help, "found")).getText() + " tab " + get(help, "shown"));
 			shot("search");

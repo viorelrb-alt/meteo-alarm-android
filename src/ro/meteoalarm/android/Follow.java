@@ -37,9 +37,31 @@ final class Follow {
 		return false;
 	}
 
-	/** The app found the town by the position: the widgets that follow the position take it too. */
+	/** v3.032.06 (Viorel 31.12): the notices follow the position too, as the widget: automatic location and the notices are on. */
+	private static boolean notices(Context ctx) {
+		return Fetcher.prefs(ctx).getBoolean("autoLoc", true) && Notifier.on(ctx);
+	}
+
+	/**
+	 * v3.032.06: the town of the phone's position when the app, not opened since, still shows another one: the background
+	 * notices are for it. Null: the notices are for the app's town.
+	 */
+	static Cities.City place(Context ctx) {
+		if (!notices(ctx)) return null;
+		SharedPreferences p = Widget.prefs(ctx);
+		Cities.City c = Cities.City.fromKey(p.getString(KEY, "")), app = Cities.City.fromKey(p.getString("city", ""));
+		if (app == null) app = Cities.City.fromKey(p.getString("cacheCity", ""));
+		return c == null || app == null || c.same(app) ? null : c;
+	}
+
+	/** Automatic location turned on or off: without widgets, the town found before is not known to be true any more. */
+	static void reset(Context ctx) {
+		if (!any(ctx)) Widget.prefs(ctx).edit().remove(KEY).remove("wfollowAsked").apply();
+	}
+
+	/** The app found the town by the position: the widgets (and the notices) that follow the position take it too. */
 	static void fromApp(Context ctx, Cities.City c) {
-		if (c == null || !any(ctx)) return;
+		if (c == null || !any(ctx) && !notices(ctx)) return;
 		Cities.City was = Cities.City.fromKey(Widget.prefs(ctx).getString(KEY, ""));
 		if (was != null && was.same(c)) return;
 		set(ctx, was, c);
@@ -58,6 +80,8 @@ final class Follow {
 				new File(ctx.getFilesDir(), f).delete();
 				e.remove(f);
 			}
+			// The weather and warnings kept for its notices, unless it has a screen of its own.
+			if (!("\n" + p.getString("screens", "") + "\n").contains("\n" + was.key() + "\n")) Fetcher.dropPlace(ctx, Fetcher.placeId(was));
 		}
 		e.apply();
 	}
@@ -67,7 +91,7 @@ final class Follow {
 	 * widgets that follow it; the forecast when the town changed. True when the town changed.
 	 */
 	static boolean refresh(Context ctx, String why) {
-		if (!any(ctx)) return false;
+		if (!any(ctx) && !notices(ctx)) return false;
 		if (!Locator.allowed(ctx)) {
 			Log.i(ctx, "WIDGET", "urmează poziția: fără permisiunea de locație, rămâne localitatea de acum");
 			return false;
@@ -125,7 +149,7 @@ final class Follow {
 		set(ctx, Cities.City.fromKey(p.getString(KEY, "")), now);
 		Log.i(ctx, "WIDGET", "urmează poziția: " + (cur == null ? "(niciuna)" : cur.name) + " -> " + now.name + ", " + now.county + " (" + why + "; " + at + ")");
 		Cities.City app = Cities.City.fromKey(p.getString("cacheCity", ""));
-		if ((app == null || !app.same(now)) && NetJob.online(ctx)) Refresher.fetchTown(ctx, now, true);
+		if (any(ctx) && place(ctx) == null && (app == null || !app.same(now)) && NetJob.online(ctx)) Refresher.fetchTown(ctx, now, true);
 		return true;
 	}
 

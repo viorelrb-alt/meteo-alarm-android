@@ -214,7 +214,7 @@ final class Fetcher {
 				r.msWarn = System.currentTimeMillis() - t0;
 				t0 = System.currentTimeMillis();
 				try {
-					r.quake = Weather.get(Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
+					r.quake = quakeTimed(ctx, Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
 					Log.i(ctx, "US", "cutremure USGS OK: " + quakesOf(r.quake, c).size() + " în 24 h");
 				} catch (Exception e) {
 					r.quake = null;
@@ -330,6 +330,33 @@ final class Fetcher {
 	 * again twice, after 1.5 s and 3 s, with the short waits.
 	 */
 	static String quakeGet(Context ctx, String url) throws Exception {
+		long t0 = System.currentTimeMillis();
+		String x = null;
+		try {
+			return x = quakeAsk(ctx, url);
+		} finally {
+			quakeTime(ctx, url, t0, x);
+		}
+	}
+
+	/** One plain request of an earthquake list, with its time in the Log. */
+	static String quakeTimed(Context ctx, String url) throws Exception {
+		long t0 = System.currentTimeMillis();
+		String x = null;
+		try {
+			return x = Weather.get(url);
+		} finally {
+			quakeTime(ctx, url, t0, x);
+		}
+	}
+
+	/** v3.032.06 (the Log from Italy: the lists took 12-54 s and nothing told which): how long each source of earthquakes took, all its tries together. */
+	private static void quakeTime(Context ctx, String url, long t0, String x) {
+		Log.i(ctx, "DATE", "cutremure, timp: " + url.replaceFirst("^https?://(www\\.)?", "").replaceFirst("[/?].*$", "") + " · " + sec(System.currentTimeMillis() - t0)
+				+ " · " + (x == null ? "nu a venit" : x.length() / 1024 + " KB"));
+	}
+
+	private static String quakeAsk(Context ctx, String url) throws Exception {
 		int timeouts = 0;
 		for (int i = 0;; i++) {
 			try {
@@ -392,7 +419,7 @@ final class Fetcher {
 		Result r = new Result();
 		if (c.us()) {
 			try {
-				r.quake = Weather.get(Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
+				r.quake = quakeTimed(ctx, Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
 			} catch (Exception e) {
 				Log.e(ctx, "US", "cutremure USGS a eșuat: " + reason(e, false));
 			}
@@ -546,7 +573,7 @@ final class Fetcher {
 		// EMSC and the country's institute elsewhere), for its boxes and the Earthquake button.
 		if (c.us()) {
 			try {
-				r.quake = Weather.get(Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
+				r.quake = quakeTimed(ctx, Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
 				Log.i(ctx, "LOC", "cutremure USGS pentru ecranul " + c.label() + " OK: " + quakesOf(r.quake, c).size() + " în 24 h");
 			} catch (Exception e) {
 				r.quake = null;
@@ -554,6 +581,51 @@ final class Fetcher {
 			}
 		} else quakesInto(ctx, c, r);
 		return r;
+	}
+
+	/**
+	 * v3.032.06 (Viorel 31.12): in the background, the town C of the phone's position (Follow.place), which the app does not show
+	 * yet: its weather, warnings and earthquakes go to files of its own and the notices are for it; the app's town and
+	 * the lists stay as they are. True when the warnings did not come (they are asked again).
+	 */
+	static boolean followed(Context ctx, Cities.City c) {
+		Result r = downloadPlace(ctx, c);
+		savePlace(ctx, placeId(c), r);
+		if (r.quake != null || r.infp != null) prefs(ctx).edit().putLong("quakeAtFollow", System.currentTimeMillis()).apply();
+		if (r.forecast != null && Follow.any(ctx)) {
+			String f = Widget.townFile(c); // the widgets that follow show the same
+			write(ctx, f, r.forecast);
+			prefs(ctx).edit().putLong(f, System.currentTimeMillis()).apply();
+		}
+		if (!c.us()) zoneLog(ctx, c, r.warn, null, false);
+		if (r.forecast != null || r.warn != null || r.quake != null || r.infp != null) Notifier.check(ctx, c);
+		return r.warn == null && !c.us();
+	}
+
+	/** Only the warnings of that town, again after a failure. True when they came. */
+	static boolean followedWarns(Context ctx, Cities.City c) {
+		String x = warningsFeed(ctx, c.country, true);
+		if (x == null) return false;
+		write(ctx, parcelFile(placeId(c), "warn.xml"), x);
+		Log.i(ctx, "DATE", "avertizări MeteoAlarm pentru " + c.name + " OK la reîncercare " + x.length() / 1024 + " KB");
+		Notifier.check(ctx, c);
+		return true;
+	}
+
+	/** Only the earthquakes of that town (the light check). */
+	static void followedQuakes(Context ctx, Cities.City c) {
+		Result r = new Result();
+		if (c.us()) {
+			try {
+				r.quake = quakeTimed(ctx, Quakes.usgsUrl(c.lat, c.lon, System.currentTimeMillis() - Quakes.WINDOW_MS));
+			} catch (Exception e) {
+				Log.e(ctx, "US", "cutremure USGS a eșuat: " + reason(e, false));
+			}
+		} else quakesInto(ctx, c, r);
+		if (r.quake == null && r.infp == null) return;
+		savePlace(ctx, placeId(c), r);
+		prefs(ctx).edit().putLong("quakeAtFollow", System.currentTimeMillis()).apply();
+		Notifier.checkQuakes(ctx, c);
 	}
 
 	/** v2.150: the id of the screen of town C of the list (negative, the same for the same town). */
@@ -726,6 +798,24 @@ final class Fetcher {
 		return null;
 	}
 
+	/**
+	 * v3.032.06 (the Log from Italy: about 1 MB at each test, twice in a refresh): outside Romania the new API is tested once
+	 * a day for a country. In Romania at every update, as before (Viorel waits for a real code at Călărași).
+	 */
+	static synchronized boolean probeDue(Context ctx, String cc) {
+		if (cc.equals("ro")) return true;
+		SharedPreferences p = prefs(ctx);
+		long at = p.getLong("probed_" + cc, 0), now = System.currentTimeMillis();
+		if (now >= at && now - at < 86400000L) return false;
+		p.edit().putLong("probed_" + cc, now).apply();
+		return true;
+	}
+
+	/** The test had no answer: it may be asked again at the next refresh. */
+	private static void probeFailed(Context ctx, String cc) {
+		prefs(ctx).edit().remove("probed_" + cc).apply();
+	}
+
 	private static final java.util.Map<String, Long> listProbed = new java.util.HashMap<String, Long>();
 
 	/**
@@ -753,7 +843,7 @@ final class Fetcher {
 						listProbed.put(cc, System.currentTimeMillis());
 					}
 					String slug = countries(ctx).slug(cc);
-					if (slug == null) continue;
+					if (slug == null || !probeDue(ctx, cc)) continue;
 					long t0 = System.currentTimeMillis();
 					String body = null, legacy = null, head;
 					try {
@@ -776,6 +866,7 @@ final class Fetcher {
 					} catch (Throwable x) {
 						head = "a eșuat: " + reason(x instanceof Exception ? (Exception) x : new Exception(x), false);
 					}
+					if (body == null) probeFailed(ctx, cc);
 					legacy = warningsFeed(ctx, cc, true);
 					long now = System.currentTimeMillis();
 					for (Cities.City c : e.getValue()) {
@@ -810,6 +901,10 @@ final class Fetcher {
 	static void probeNewApi(final Context ctx, final Cities.City c, final String legacy) {
 		final String slug = countries(ctx).slug(c.country);
 		if (slug == null) return;
+		if (!probeDue(ctx, c.country)) {
+			zoneLog(ctx, c, legacy, null, false); // no request: the conclusion on the feed of the screen stays in the Log
+			return;
+		}
 		final String[] names = c.warnNames();
 		Thread t = new Thread(new Runnable() {
 			public void run() {
@@ -841,6 +936,7 @@ final class Fetcher {
 					if (code / 100 == 2) answer = body;
 					if (code / 100 != 2) {
 						Log.i(ctx, "TEST", head + " · legacy: " + (legacy == null ? "nu a răspuns" : "OK"));
+						probeFailed(ctx, c.country);
 						zoneLog(ctx, c, legacy, null, true);
 						return;
 					}
@@ -852,6 +948,7 @@ final class Fetcher {
 				} catch (Throwable e) {
 					Log.i(ctx, "TEST", "API nou MeteoAlarm (test) a eșuat după " + (System.currentTimeMillis() - t0) + " ms: " + reason(e instanceof Exception ? (Exception) e : new Exception(e), false) + " · legacy: " + (legacy == null ? "nu a răspuns" : "OK"));
 				}
+				if (answer == null) probeFailed(ctx, c.country);
 				zoneLog(ctx, c, legacy, answer, true);
 			}
 		});

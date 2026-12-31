@@ -40,10 +40,34 @@ final class Prepared {
 	static String id(Context ctx, Cities.City c) {
 		// Romania: one file per county, ro-<county> (regions.txt has no rows for it).
 		if (c.country.equals("ro")) return "ro-" + Warnings.fold(c.county).replaceAll("[^a-z0-9]+", "_").replaceAll("^_+|_+$", "");
-		return id(ctx, c.country, c.lat, c.lon);
+		return id(ctx, c.country, c.lat, c.lon, c);
 	}
 
+	/** Only a point is known: the region of the saved town near it, else the box. */
 	static String id(Context ctx, String cc, double la, double lo) {
+		Cities.City c = Kept.near(ctx, la, lo);
+		return id(ctx, cc, la, lo, c != null && c.country.equals(cc) ? c : null);
+	}
+
+	private static String plain(String s) {
+		return Warnings.fold(s).replaceAll("[^\\p{L}\\p{N}]+", "");
+	}
+
+	/**
+	 * v3.032.06 (the Log from Italy: Florence got the streets of Emilia-Romagna, whose box is smaller and holds it too):
+	 * among the regions whose box holds the point, the one TOWN names as its own; the smallest box only when none is named.
+	 */
+	private static String id(Context ctx, String cc, double la, double lo, Cities.City town) {
+		java.util.Set<String> own = new java.util.HashSet<String>();
+		if (town != null) {
+			for (String s : (town.county + "/" + town.match).split("/")) if (s.trim().length() > 0) own.add(plain(s));
+			if (cc.equals("it")) {
+				String r = ro.meteoalarm.android.core.ItZones.region(town.county, town.match);
+				own.clear(); // a province or a town never stands for the region
+				if (r != null) own.add(plain(r.replace("Emilia e Romagna", "Emilia-Romagna")));
+			}
+		}
+		boolean named = false;
 		String best = null;
 		double bestA = 1e18;
 		try {
@@ -56,7 +80,10 @@ final class Prepared {
 				double s = Double.parseDouble(p[2]), w = Double.parseDouble(p[3]), n = Double.parseDouble(p[4]), e = Double.parseDouble(p[5]);
 				if (la < s || la > n || lo < w || lo > e) continue;
 				double a = (n - s) * (e - w);
-				if (a < bestA) {
+				boolean mine = own.contains(plain(p[1]));
+				if (named && !mine) continue;
+				if (a < bestA || mine && !named) {
+					named = mine;
 					bestA = a;
 					best = p[0] + "-" + Warnings.fold(p[1]).replaceAll("[^a-z0-9]+", "_").replaceAll("^_+|_+$", "");
 				}

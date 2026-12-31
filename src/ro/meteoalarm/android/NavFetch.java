@@ -139,6 +139,7 @@ final class NavFetch {
 
 	/** The file of the streets of a prepared map that holds LA, LO, null when none is on the phone. */
 	private static synchronized File preparedFile(Context c, double la, double lo) {
+		File first = null;
 		for (File f : streetFiles(c)) {
 			String k = f.getName() + f.length();
 			OffMap h = heads.get(k);
@@ -147,12 +148,32 @@ final class NavFetch {
 					h = OffMaps.readMap(new FileInputStream(f), true);
 					heads.put(k, h);
 				}
-				if (h.covers(la, lo)) return f;
+				if (!h.covers(la, lo)) continue;
+				if (first == null) first = f;
+				else {
+					// v3.032.06: two regions' maps hold the point: the one of the town's own region.
+					String own = ownFile(c, la, lo);
+					if (own != null && own.equals(f.getName())) return f;
+				}
 			} catch (IOException e) {
 				// unreadable: not used
 			}
 		}
-		return null;
+		return first;
+	}
+
+	private static String ownKey = "", ownName;
+
+	/** Abroad: the file of the streets of the region of the saved town near LA, LO; null when not known. */
+	private static synchronized String ownFile(Context c, double la, double lo) {
+		Cities.City t = Kept.near(c, la, lo);
+		if (t == null) return null;
+		if (!t.key().equals(ownKey)) {
+			String id = Prepared.id(c, t);
+			ownName = id == null ? null : "s-" + id + ".map";
+			ownKey = t.key();
+		}
+		return ownName;
 	}
 
 	static boolean hasPrepared(Context c, double la, double lo) {
@@ -195,7 +216,15 @@ final class NavFetch {
 	static void warm(final Context ctx, final Cities cities, final double la, final double lo, final boolean force, final Runnable orElse) {
 		if (pBusy || warming || Double.isNaN(la)) return;
 		final Context app = ctx.getApplicationContext();
-		if (preparedFile(app, la, lo) != null) return;
+		final File have = preparedFile(app, la, lo);
+		if (have != null) {
+			// v3.032.06: the map of a neighbouring region holds the point too: the town's own region is still asked.
+			String own = ownFile(app, la, lo);
+			if (own == null || own.equals(have.getName())) return;
+			synchronized (asked) {
+				if (!force && asked.contains(own.substring(2, own.length() - 4))) return;
+			}
+		}
 		if (!NetJob.online(app)) return;
 		warming = true;
 		new Thread(new Runnable() {
@@ -245,7 +274,7 @@ final class NavFetch {
 					Prepared.pct = -1;
 				}
 				if (got) changed();
-				else if (orElse != null) orElse.run();
+				else if (orElse != null && have == null) orElse.run();
 			}
 		}, "nav-prepared").start();
 	}
