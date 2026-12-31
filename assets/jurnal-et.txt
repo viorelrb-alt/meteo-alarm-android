@@ -1,5 +1,6 @@
-Praegune versioon: v.3.031 · 30.12.2026
+Praegune versioon: v.3.032 · 31.12.2026
 » Lühidalt, mida see versioon toob:
+»+ 3.032 @book Roboti telefon|Roboti aken näeb välja nagu väike telefon, laiade nuppudega, mida on lihtne puudutada.
 »+ 3.031 @book Põllumehe juhend|Robot küsib, mida soovite teha.
 »+ 3.030.06 @help Juhend akendes|Puuduta (?) ja akna osad süttivad ükshaaval selgitustega.
 »+ 3.030 @f3 Põhjalikum päevik|Kirjuta külvil ja koristusel rohkem ning märgi, mida põllul näed (Fermier 3.0).
@@ -10,6 +11,7 @@ Praegune versioon: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Põllu reljeef|Näete, kuhu võib vesi koguneda ja kui järsk on kalle.
 »+ 3.027 @flag Koha ikoon|Tunnete kodu, töö või suvila ühe pilguga ära.
 »+ 3.029 @info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
+»* 3.032 Kasutajaliidese täiustused
 »* 3.030.06 Kasutajaliidese täiustused
 »* 3.030.05 Parandused ja stabiilsem töö
 »* 3.030.04 Parandused ja stabiilsem töö
@@ -19,6 +21,7 @@ Praegune versioon: v.3.031 · 30.12.2026
 »* 3.029.01 Kasutajaliidese täiustused
 »* 3.029 Kasutajaliidese täiustused
 »* 3.028.02 Parandused ja stabiilsem töö
+»@book Roboti telefon|Selle aken näeb välja nagu väike telefon. Kui koht muutub, lendab robot sinna ja telefon avaneb uuesti. Lohistage robot teisele poole, et ka telefoni liigutada. Kui hoiate oma telefoni külili, on lehel „Muuda põldu“ kaks veergu; kuni roboti telefon on avatud, jääb leht ekraani teisele poolele.
 »@book Põllumehe juhend|Põllumehe lehtedel küsib robot, mida soovite teha, viib õigesse aknasse ja pärast salvestamist küsib, mida veel. Puudutage seda, et küsida, mida number tähendab, kust see tuleb ja millal uuendati. Hoidke ja lohistage liigutamiseks. „Peata juhend“ selles või ⚙︎ › Põllumehe juhend lülitab selle välja ja sisse. See ei kirjuta kunagi ise midagi: salvestate ainult teie.
 »@help Juhend igas aknas|Akna pealkirja (?) käivitab ringkäigu: osad süttivad ükshaaval ja näed, mida iga teeb. Suure teksti korral ei katkestata nuppude sõnu enam.
 »@f3 Fermier 3.0 · täielik päevik|Külvil saad lisada tiheduse, read ja väetise; „Märkus“ all on Vaatlus umbrohtude, haiguste, kahjurite ja taimede jaoks m² kohta; koristusel saad kirja panna niiskuse ja kaod. Kaer on kultuuride loendis.

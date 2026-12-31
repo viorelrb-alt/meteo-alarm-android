@@ -1,5 +1,6 @@
-Súčasná verzia: v.3.031 · 30.12.2026
+Súčasná verzia: v.3.032 · 31.12.2026
 » Stručne, čo prináša táto verzia:
+»+ 3.032 @book Telefón robota|Okno robota vyzerá ako malý telefón so širokými tlačidlami, na ktoré sa ľahko ťuká.
 »+ 3.031 @book Sprievodca pre farmára|Robot sa pýta, čo chcete robiť.
 »+ 3.030.06 @help Návod v oknách|Ťukni na (?) a časti okna sa postupne rozsvietia s vysvetlením.
 »+ 3.030 @f3 Úplnejší denník|Pri sejbe a zbere zapíšete viac a poznačíte, čo vidíte na poli (Fermier 3.0).
@@ -10,6 +11,7 @@ Súčasná verzia: v.3.031 · 30.12.2026
 »+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde sa môže držať voda a aký je sklon.
 »+ 3.027 @flag Ikona miesta|Domov, prácu alebo chatu spoznáte na prvý pohľad.
 »+ 3.029 @info Novinky stručne|Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
+»* 3.032 Vylepšenia rozhrania
 »* 3.030.06 Vylepšenia rozhrania
 »* 3.030.05 Opravy a stabilnejší chod
 »* 3.030.04 Opravy a stabilnejší chod
@@ -19,6 +21,7 @@ Súčasná verzia: v.3.031 · 30.12.2026
 »* 3.029.01 Vylepšenia rozhrania
 »* 3.029 Vylepšenia rozhrania
 »* 3.028.02 Opravy a stabilnejší chod
+»@book Telefón robota|Jeho okno vyzerá ako malý telefón. Keď sa jeho miesto zmení, robot tam doletí a telefón sa znova otvorí. Potiahnutím robota na druhú stranu presuniete aj telefón. Keď držíte svoj telefón na šírku, „Upraviť pozemok“ má dva stĺpce; kým je telefón robota otvorený, stránka zostáva na druhej polovici obrazovky.
 »@book Sprievodca pre farmára|Na stránkach farmára sa robot pýta, čo chcete robiť, zavedie vás do správneho okna a po uložení sa opýta, čo ďalej. Ťuknite na neho a opýtajte sa, čo číslo znamená, odkiaľ je a kedy sa aktualizovalo. Podržte a ťahajte na presunutie. „Zastaviť sprievodcu“ v ňom alebo ⚙︎ › Sprievodca pre farmára ho vypne a zapne. Nikdy sám nič nezapisuje: ukladáte len vy.
 »@help Návod v každom okne|(?) v názve okna spustí prehliadku: časti sa postupne rozsvietia a vidíš, čo každá robí. Pri veľkom texte sa slová na tlačidlách už nelámu.
 »@f3 Fermier 3.0 · úplný denník|Pri sejbe môžete pridať hustotu, riadky a hnojivo; „Poznámka“ má Pozorovanie pre buriny, choroby, škodcov a rastliny na m²; pri zbere môžete zapísať vlhkosť a straty. Ovos je v zozname plodín.

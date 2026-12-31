@@ -409,7 +409,9 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			// v3.031: the robot (the farmer's guide)
 			if (!plist.selecting() && companion != null && companion.visible()) l.add(step(Tr.t("The guide (farmer robot)", "Ghidul (robotul fermier)"),
 					Tr.t("The robot asks what you want to do and takes you to the right window. Touch it for its panel; hold and drag to move it. “Stop the guide” turns it off; ⚙︎ › Guide for the farmer brings it back.",
-							"Robotul te întreabă ce vrei să faci și te duce la fereastra potrivită. Atinge-l pentru panoul lui; ține-l apăsat și trage ca să-l muți. „Oprește ghidul” îl oprește; ⚙︎ › Ghid pentru fermier îl aduce înapoi."), "book"));
+							"Robotul te întreabă ce vrei să faci și te duce la fereastra potrivită. Atinge-l pentru panoul lui; ține-l apăsat și trage ca să-l muți. „Oprește ghidul” îl oprește; ⚙︎ › Ghid pentru fermier îl aduce înapoi.")
+							+ " " + Tr.t("Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.",
+							"Fereastra lui arată ca un telefon mic. Când își schimbă locul, robotul zboară acolo și telefonul se deschide din nou. Trage robotul pe partea cealaltă ca să muți și telefonul."), "book"));
 			if (!Parcels.all(this).isEmpty()) l.add(step(parcels, Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), "row"));
 			if (!plist.selecting()) {
 				l.add(step(Tr.t("New parcel", "Parcelă nouă"), Tr.t("＋ adds a parcel on the map.", "＋ adaugă o parcelă pe hartă."), "plus"));
