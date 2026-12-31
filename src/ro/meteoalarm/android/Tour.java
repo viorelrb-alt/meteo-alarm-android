@@ -800,7 +800,8 @@ final class Tour {
 				if (over > 0 && over <= ch * 0.3f) {
 					int all = ch;
 					ch = fit(cw, (int) (ch - over));
-					if (bodyScroll.getMeasuredHeight() < body.getMeasuredHeight() * 0.6f) ch = fit(cw, all); // the text matters more
+					// the text matters more, unless the part is one small row: that one is always whole in its ring (v3.032.05), the text scrolls
+					if (bodyScroll.getMeasuredHeight() < body.getMeasuredHeight() * 0.6f && hole.height() > px(80)) ch = fit(cw, all);
 				}
 			}
 			y = top ? T : B - ch;

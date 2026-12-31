@@ -925,7 +925,7 @@ final class Companion {
 	/** The height of the phone at width W follows what it holds (Viorel 31.12): short texts get a lower phone, a list the tall one. */
 	private int wanted(int w) {
 		int need = heightFor(w, 4), all = panel.getMeasuredHeight();
-		return all > w * 1.7f ? Math.max(need, 2 * w) : Math.max(all, Math.round(w * 1.5f));
+		return all > w * 1.7f ? Math.max(need, 2 * w) : Math.max(all, Math.round(w * (w >= px(280) ? 1.1f : 1.5f))); // the wide phone of a tablet is lower, so a short text leaves no large gap
 	}
 
 	private int wholeHeight(int k) {
@@ -1001,7 +1001,17 @@ final class Companion {
 			s.w = sideWidth(W - layer.getPaddingLeft() - layer.getPaddingRight());
 			s.y = Math.max(layer.getPaddingTop() + px(6), hb + px(4));
 			s.h = H - layer.getPaddingBottom() - px(8) - s.y;
+			flatFoot(false);
 			heightFor(s.w, 4);
+			if (!rows && panel.getMeasuredHeight() > s.h) {
+				// the text does not fit: its two buttons side by side leave it more rows
+				flatFoot(true);
+				heightFor(s.w, 4);
+				if (!oneLineButtons(foot)) {
+					flatFoot(false);
+					heightFor(s.w, 4);
+				}
+			}
 			int low = Math.min(s.h, Math.max(panel.getMeasuredHeight(), s.w / 2)); // a short text: a lower phone, in the middle
 			s.y += (s.h - low) / 2;
 			s.h = low;
