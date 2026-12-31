@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Luachanna: réamhaisnéis Open-Meteo.
 Texts in English.	Téacsanna i mBéarla.
 For Google Drive, tap the menu in that window.	Le haghaidh Google Drive, tapáil an roghchlár san fhuinneog sin.
 Tap a town to tick it; drag the mark at its right to move it.	Tapáil baile chun tic a chur leis; tarraing an marc ar dheis chun é a bhogadh.
+satellite	satailít
+No records yet.	Níl aon taifead ann fós.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Coinnigh cárta agus tarraing é chun é a bhogadh láithreach; coinnigh é agus tóg do mhéar gan tarraingt chun é a roghnú. Críochnaíonn Déanta an roghnú.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	Sna Stáit Aontaithe tagann na rabhaidh ón National Weather Service (api.weather.gov) agus na creathanna talún ó USGS (earthquake.usgs.gov); ní fhaigheann siadsan ach comhordanáidí na háite.
+Tornadoes	Tornádónna
+Tornado warnings for your town	Rabhaidh tornádó do d'áit
+No tornado notices	Gan fógraí tornádó
+Alerts and reports nearby	Rabhaidh agus tuairiscí in aice láimhe
+What to do in a tornado	Cad ba chóir a dhéanamh i dtornádó
+within 300 miles	laistigh de 300 míle
+within 480 km	laistigh de 480 km
+Downloading from USGS…	Á íoslódáil ó USGS…
+No earthquake of magnitude 2.5 or more.	Gan crith talún de mhéid 2.5 nó níos mó.
+Last 48 hours · United States	48 uair an chloig is déanaí · Stáit Aontaithe
+Downloading from the National Weather Service…	Á íoslódáil ón National Weather Service…
+Now · 	Anois · 
+No tornado watch or warning for 	Gan faire ná rabhadh tornádó do 
+ · tornado watches and warnings now	 · faire agus rabhaidh tornádó anois
+None in the whole state.	Gan aon cheann sa stát ar fad.
+Tornado reports · last 2 days · 	Tuairiscí tornádó · 2 lá is déanaí · 
+Downloading from the Storm Prediction Center…	Á íoslódáil ón Storm Prediction Center…
+No tornado reported nearby.	Níor tuairiscíodh tornádó in aice láimhe.
+In the whole United States: 	Sna Stáit Aontaithe ar fad: 
+ County	 (contae)
+United States now	Stáit Aontaithe anois
+Tornado warnings: 	Rabhaidh tornádó: 
+tornado watches: 	faire tornádó: 
+Warnings in: 	Rabhaidh i: 
+What to do	Cad ba chóir a dhéanamh
+Tornado Watch (orange)	Faire tornádó (oráiste)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	D'fhéadfadh an aimsir tornádónna a chruthú sa cheantar agus in aice leis. Coinnigh an fón leat, bíodh a fhios agat cá bhfaighidh tú foscadh agus féach ar an spéir.
+Tornado Warning (red)	Rabhadh tornádó (dearg)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Chonacthas tornádó nó thaispeáin radar é. Téigh ar foscadh anois: an t-urlár is ísle, seomra istigh gan fuinneoga, amach ó dhoirse agus ballaí seachtracha; clúdaigh do cheann. Fág carr nó teach soghluaiste agus téigh go foirgneamh daingean.
+Imperial units	Aonaid impiriúla
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, mílte, inHg agus clog 12 uair do bhailte SAM.
+Weather alerts	Rabhaidh aimsire
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Ón National Weather Service: rabhadh dearg, faire oráiste, comhairle bhuí.
+The clock and the hours show the town's local time.	Taispeánann an clog am áitiúil na háite.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	An lasc: fógraí faoi rabhaidh tornádó do d'áit (NWS). Faoi, na rabhaidh agus na tuairiscí thart timpeall agus cad ba chóir a dhéanamh.
+Your state	Do stát
+Allow location to see your state's towns	Ceadaigh suíomh chun bailte do stáit a fheiceáil
+Other states	Stáit eile
+Waiting for the position…	Ag fanacht leis an suíomh…
+you arrive	sroicheann tú
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Don rian agus don treorú agus an scáileán múchta, ceadaigh an suíomh i gcónaí (Socruithe › Ceadanna).
+Tornado and extreme warnings	Rabhaidh tornádó agus antoisceacha
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	Stáit Aontaithe: tornádó, stoirm thréan, tuile thobann agus rabhaidh chontúirteacha eile ón National Weather Service do d'áit.
+Caution	Aire
+Choose the county / country ›	Roghnaigh an contae / an tír ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Tapáil an rud a thug tú faoi deara: sioc liath, clocha sneachta, oighear nó uisce ina luí.
+gendarmerie	gendarmerie
+Watch	Faire
+Advisory	Comhairle
+WATCH	FAIRE
+ADVISORY	COMHAIRLE
+DROUGHT	TRIOMACH
+FIRE	TINE
+HAIL	CLOCHA SNEACHTA
+Official forecast (NWS)	Réamhaisnéis oifigiúil (NWS)
+Drought (US Drought Monitor)	Triomach (US Drought Monitor)
+Fire danger and lightning	Contúirt tine agus tintreach
+Hail and wind reports	Tuairiscí ar chlocha sneachta agus gaoth
+extreme	antoisceach
+NWS not answering	Níl NWS ag freagairt
+ in 12 h	 in 12 uair
+abnormally dry	tirim go neamhghnách
+severe	dian
+exceptional	eisceachtúil
+no drought	gan triomach
+thunder 	toirneach 
+hail up to 	clocha sneachta suas le 
+none in 24–48 h	faic in 24–48 uair
+wind reports	tuairiscí gaoithe
+Wind 20 ft	Gaoth 20 ft
+Thunder	Toirneach
+Rain in 24 h: 	Báisteach in 24 uair: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 tirim go neamhghnách, D1 triomach measartha, D2 dian, D3 antoisceach, D4 eisceachtúil.
+The US Drought Monitor map comes out every Thursday	Foilsítear léarscáil an US Drought Monitor gach Déardaoin
+Grass fire (12 h): 	Tine féir (12 uair): 
+Red flag index (24 h): 	Innéacs Red Flag (24 uair): 
+Lightning (1–6, 24 h): 	Tintreach (1–6, 24 uair): 
+Thunder chance (24 h): 	Seans toirní (24 uair): 
+A Red Flag Warning, when there is one, is among the warnings.	Bíonn Red Flag Warning, nuair atá ceann ann, i measc na rabhadh.
+Reports today and yesterday, within 50 km	Tuairiscí inniu agus inné, laistigh de 50 km
+hail 	clocha sneachta 
+No hail or damaging wind reported.	Níor tuairiscíodh clocha sneachta ná gaoth dhamáisteach.
+What	Cad
+Dist.	Fad
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Measta ón méid agus ón bhfad go dtí an fócas (scála déine cosúil le Mercalli modhnaithe); le haghaidh tuairiscí ó dhaoine, féach USGS "Did You Feel It?".
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Comhairle: aimsir a chuireann isteach ort nó a d'fhéadfadh a bheith contúirteach mura mbíonn tú cúramach.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Faire: tá na coinníollacha ann d'aimsir chontúirteach. Bí réidh le gníomhú agus lean na rabhaidh.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Rabhadh: tá aimsir chontúirteach ann nó ar tí tarlú. Gníomhaigh anois chun tú féin a chosaint.
+Area: 	Ceantar: 
+Unhealthy for sensitive groups	Míshláintiúil do ghrúpaí íogaire
+Unhealthy	Míshláintiúil
+Very unhealthy	An-mhíshláintiúil
+Hazardous	Guaiseach

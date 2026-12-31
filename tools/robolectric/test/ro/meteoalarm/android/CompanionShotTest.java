@@ -374,7 +374,10 @@ public class CompanionShotTest {
 			if (!t.isShown() || t.getText().length() == 0) continue;
 			least = Math.min(least, t.getTextSize() / sp);
 			if (t.hasOnClickListeners()) {
-				check(t.getWidth() >= pn.getWidth() - 24 * dp, where + ": a button narrower than the phone: " + t.getText());
+				// v3.032.04: over a tall window the two buttons stand side by side: together they are as wide as the phone
+				boolean beside = t.getParent() instanceof android.widget.LinearLayout && ((android.widget.LinearLayout) t.getParent()).getOrientation() == android.widget.LinearLayout.HORIZONTAL && ((ViewGroup) t.getParent()).getChildCount() == 2;
+				int bw = beside ? ((ViewGroup) t.getParent()).getChildAt(1).getRight() - ((ViewGroup) t.getParent()).getChildAt(0).getLeft() : t.getWidth();
+				check(bw >= pn.getWidth() - 24 * dp, where + ": a button narrower than the phone: " + t.getText());
 				check(t.getHeight() >= 48 * dp - 1, where + ": a button lower than 48 dp: " + t.getText());
 				if (t.getLineCount() > 1) wrapped++;
 			} else if (isIn(t, sv)) {

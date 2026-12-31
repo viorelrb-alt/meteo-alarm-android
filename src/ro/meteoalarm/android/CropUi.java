@@ -660,7 +660,7 @@ final class CropUi {
 		final LinearLayout dBox = dateBox(date, Tr.t("Date", "Data"));
 		LinearLayout amt = k.col();
 		final EditText q = k.field(null, Tr.t("Amount", "Cantitate"), old != null ? Crops.num(old.num("mm")).replace('.', ',') : "", "25", true);
-		final TextView conv = k.text("", 13, k.dim, false);
+		final TextView conv = TextSize.fixed(k.text("", 13, k.dim, false), 13);
 		LinearLayout qr = k.row();
 		qr.addView(boxOf(q), new LinearLayout.LayoutParams(0, -2, 1));
 		final View unit = k.chips(new String[] { "mm", "m³" }, 0, new UiKit.Pick() {
@@ -1537,10 +1537,6 @@ final class CropUi {
 			TextView none = k.text(Tr.t("Comparison appears after the second harvest.", "Compararea apare după a doua recoltă."), 15, k.ink, false);
 			none.setTag(Columns.KEEP);
 			c.addView(Tour.mark(none, "se_empty"), k.lp(-1, -2, 4));
-		} else {
-			TextView how = k.text(Tr.t("Tick two seasons, then Compare.", "Bifează două sezoane, apoi Compară."), 14, k.dim, false);
-			how.setTag(Columns.KEEP);
-			c.addView(Tour.mark(how, "se_hint"), k.lp(-1, -2, 4));
 		}
 		final List<LinearLayout> cards = new ArrayList<LinearLayout>();
 		final List<TextView> ticks = new ArrayList<TextView>();
@@ -1605,7 +1601,7 @@ final class CropUi {
 					}
 				});
 			}
-			if (i == 0) Tour.mark(card, "se_card");
+			if (i < 2) Tour.mark(card, i == 0 ? "se_card" : "se_hint");
 			c.addView(card, k.lp(-1, -2, 8));
 		}
 		if (list.size() > 1) {

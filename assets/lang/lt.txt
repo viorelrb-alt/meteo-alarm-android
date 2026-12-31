@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Reikšmės: Open-Meteo prognozė.
 Texts in English.	Tekstai anglų kalba.
 For Google Drive, tap the menu in that window.	Jei reikia „Google Drive“, tame lange palieskite meniu.
 Tap a town to tick it; drag the mark at its right to move it.	Palieskite vietovę, kad ją pažymėtumėte; vilkite dešinėje esantį ženklą, kad perkeltumėte.
+satellite	palydovas
+No records yet.	Įrašų dar nėra.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Palaikyk kortelę ir tempk, kad iškart perkeltum; palaikyk ir pakelk pirštą netempdamas, kad pažymėtum. Atlikta baigia žymėjimą.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	JAV įspėjimai gaunami iš National Weather Service (api.weather.gov), o žemės drebėjimai iš USGS (earthquake.usgs.gov); jie taip pat gauna tik vietovės koordinates.
+Tornadoes	Tornadai
+Tornado warnings for your town	Tornado įspėjimai tavo vietovei
+No tornado notices	Nėra pranešimų apie tornadus
+Alerts and reports nearby	Įspėjimai ir pranešimai netoliese
+What to do in a tornado	Ką daryti per tornadą
+within 300 miles	300 mylių spinduliu
+within 480 km	480 km spinduliu
+Downloading from USGS…	Atsiunčiama iš USGS…
+No earthquake of magnitude 2.5 or more.	Nėra 2,5 ar didesnės magnitudės drebėjimo.
+Last 48 hours · United States	Paskutinės 48 valandos · JAV
+Downloading from the National Weather Service…	Atsiunčiama iš National Weather Service…
+Now · 	Dabar · 
+No tornado watch or warning for 	Nėra tornado parengties ar įspėjimo: 
+ · tornado watches and warnings now	 · tornadų parengtys ir įspėjimai dabar
+None in the whole state.	Visoje valstijoje nėra.
+Tornado reports · last 2 days · 	Pranešti tornadai · paskutinės 2 dienos · 
+Downloading from the Storm Prediction Center…	Atsiunčiama iš Storm Prediction Center…
+No tornado reported nearby.	Netoliese apie tornadą nepranešta.
+In the whole United States: 	Visose JAV: 
+ County	 (apygarda)
+United States now	JAV dabar
+Tornado warnings: 	Tornado įspėjimai: 
+tornado watches: 	parengtys: 
+Warnings in: 	Įspėjimai: 
+What to do	Ką daryti
+Tornado Watch (orange)	Tornado parengtis (oranžinė)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Orai gali sukelti tornadus rajone ir netoli jo. Turėk telefoną su savimi, žinok, kur slėpsiesi, ir stebėk dangų.
+Tornado Warning (red)	Tornado įspėjimas (raudonas)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Tornadas pastebėtas arba jį rodo radaras. Slėpkis dabar: žemiausias aukštas, vidinis kambarys be langų, toliau nuo durų ir išorinių sienų; saugok galvą. Iš automobilio ar namelio eik į tvirtą pastatą.
+Imperial units	Imperiniai vienetai
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, mylios, inHg ir 12 valandų laikrodis JAV vietovėms.
+Weather alerts	Orų įspėjimai
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Iš National Weather Service: įspėjimas raudonas, parengtis oranžinė, patarimas geltonas.
+The clock and the hours show the town's local time.	Laikrodis rodo vietos laiką.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Jungiklis: pranešimai apie tornado įspėjimus tavo vietovei (NWS). Po juo aplinkos įspėjimai ir pranešimai bei ką daryti.
+Your state	Tavo valstija
+Allow location to see your state's towns	Leisk vietos nustatymą, kad matytum savo valstijos vietoves
+Other states	Kitos valstijos
+Waiting for the position…	Laukiu padėties…
+you arrive	atvyksti
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Pėdsakui ir vedimui išjungus ekraną leisk vietos nustatymą visada (Nustatymai › Leidimai).
+Tornado and extreme warnings	Tornado ir ekstremalūs įspėjimai
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	JAV: tornadas, stipri perkūnija, staigus potvynis ir kiti pavojingi National Weather Service įspėjimai tavo vietovei.
+Caution	Atsargiai
+Choose the county / country ›	Pasirink rajoną / šalį ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Paliesk, ką pastebėjai: šerkšnas, kruša, lijundra ar stovintis vanduo.
+gendarmerie	žandarmerija
+Watch	Parengtis
+Advisory	Patarimas
+WATCH	PARENGTIS
+ADVISORY	PATARIMAS
+DROUGHT	SAUSRA
+FIRE	GAISRAS
+HAIL	KRUŠA
+Official forecast (NWS)	Oficiali prognozė (NWS)
+Drought (US Drought Monitor)	Sausra (US Drought Monitor)
+Fire danger and lightning	Gaisro pavojus ir žaibai
+Hail and wind reports	Pranešimai apie krušą ir vėją
+extreme	ekstremali
+NWS not answering	NWS neatsako
+ in 12 h	 per 12 val.
+abnormally dry	neįprastai sausa
+severe	stipri
+exceptional	išskirtinė
+no drought	nėra sausros
+thunder 	perkūnija 
+hail up to 	kruša iki 
+none in 24–48 h	nieko per 24–48 val.
+wind reports	vėjo pranešimai
+Wind 20 ft	Vėjas 20 ft
+Thunder	Perkūnija
+Rain in 24 h: 	Lietus per 24 val.: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 neįprastai sausa, D1 vidutinė, D2 stipri, D3 ekstremali, D4 išskirtinė sausra.
+The US Drought Monitor map comes out every Thursday	US Drought Monitor žemėlapis išeina kiekvieną ketvirtadienį
+Grass fire (12 h): 	Žolės gaisras (12 val.): 
+Red flag index (24 h): 	Red Flag indeksas (24 val.): 
+Lightning (1–6, 24 h): 	Žaibai (1–6, 24 val.): 
+Thunder chance (24 h): 	Perkūnijos tikimybė (24 val.): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning, jei galioja, yra tarp įspėjimų.
+Reports today and yesterday, within 50 km	Šiandienos ir vakarykščiai pranešimai, 50 km spinduliu
+hail 	kruša 
+No hail or damaging wind reported.	Nepranešta apie krušą ar žalingą vėją.
+What	Kas
+Dist.	Atst.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Įvertinta pagal magnitudę ir atstumą iki židinio (intensyvumo skalė, panaši į modifikuotą Merkalio); žmonių pranešimai: USGS „Did You Feel It?“.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Patarimas: orai, kurie trukdo ar gali tapti pavojingi, jei nesisaugai.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Parengtis: yra sąlygos pavojingiems orams. Būk pasirengęs veikti ir sek įspėjimus.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Įspėjimas: pavojingi orai jau yra arba tuoj prasidės. Veik dabar, kad apsisaugotum.
+Area: 	Rajonas: 
+Unhealthy for sensitive groups	Nesveika jautrioms grupėms
+Unhealthy	Nesveika
+Very unhealthy	Labai nesveika
+Hazardous	Pavojinga

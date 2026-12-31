@@ -899,6 +899,17 @@ final class Companion {
 		return 0;
 	}
 
+	/** The buttons under the text side by side (ON) or one under the other. */
+	private void flatFoot(boolean on) {
+		if ((foot.getOrientation() == LinearLayout.HORIZONTAL) == on) return;
+		foot.setOrientation(on ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
+		for (int i = 0; i < foot.getChildCount(); i++) {
+			LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(on ? 0 : -1, -2, on ? 1 : 0);
+			if (on && i > 0) l.leftMargin = px(6);
+			foot.getChildAt(i).setLayoutParams(l);
+		}
+	}
+
 	/** The best place at the present size of the text. */
 	private Spot spot() {
 		int W = layer.getWidth(), H = layer.getHeight(), bp = layer.bookPx(), pd = px(PAD_DP);
@@ -917,6 +928,7 @@ final class Companion {
 			s.heavy = heightFor(s.w, rows ? 3 : 4) > s.h ? 1 : 0;
 			return s;
 		}
+		flatFoot(false);
 		if (windowTop() > 0) {
 			int ww = px(Math.min(W, H) >= px(600) ? 280 : 204), dr = bp - 2 * pd, ov = Math.round(dr * 0.78f), wt = windowTop();
 			int min = layer.getPaddingTop() + px(8) + ov, hh = Math.max(heightFor(ww, 4), Math.min(heightFor(ww, 9), wt - px(8) - min));
@@ -931,7 +943,23 @@ final class Companion {
 			if (wt - px(8) - min < heightFor(ww, 4)) {
 				// no room for the robot on top of the phone: it stands beside it, at the top of the screen
 				s.y = top;
-				s.h = Math.max(heightFor(ww, 4), Math.min(room, heightFor(ww, 9)));
+				int least = heightFor(ww, 4);
+				if (least > room) {
+					// v3.032.04: a wider, lower phone, its two buttons side by side, so the title of the window stays free
+					int wide = Math.max(ww, Math.min(px(330), W - layer.getPaddingLeft() - layer.getPaddingRight() - px(20) - dr));
+					pick: for (int f = 0; f < 2; f++) {
+						flatFoot(f == 1);
+						for (int k = 4; k >= 2; k--) if (heightFor(wide, k) <= room && oneLineButtons(foot)) {
+							ww = wide;
+							least = heightFor(wide, k);
+							break pick;
+						}
+						if (f == 1) flatFoot(false);
+					}
+				}
+				s.w = ww;
+				s.x = right ? W - layer.getPaddingRight() - px(8) - ww : layer.getPaddingLeft() + px(8);
+				s.h = Math.max(least, Math.min(room, heightFor(ww, 9)));
 				if (s.y + s.h > wt) {
 					// a tall window: the phone comes a little over it, at the left, where only the title is; the ✕ and the (?) stay free
 					right = false;
@@ -1705,7 +1733,9 @@ final class Companion {
 		String sc = host.screen();
 		java.util.ArrayList<String> l = new java.util.ArrayList<String>();
 		l.add(Tr.t("Don't know what to do? Touch (?)", "Nu știi ce să faci? Apasă (?)"));
-		if ("main".equals(sc)) {
+		if (windowOver()) {
+			// an open window: nothing about the page under it (v3.032.04)
+		} else if ("main".equals(sc)) {
 			l.add(Tr.t("Touch (?) to find out what you can do here.", "Atinge (?) ca să afli ce poți face aici."));
 			l.add(Tr.t("You can turn the guide off in Settings › Guide for the farmer.", "Poți opri ghidul din Setări › Ghid pentru fermier."));
 		} else if ("farm3".equals(sc) && host.tab() == 0) {
@@ -1817,7 +1847,7 @@ final class Companion {
 		if (Fetcher.prefs(ctx).getBoolean("cmpHint_" + id, false)) return;
 		layer.postDelayed(new Runnable() {
 			public void run() {
-				if (!visible() || tourOn() || isOpen() || saying || byeRunning || book.getVisibility() != View.VISIBLE) return;
+				if (!visible() || tourOn() || isOpen() || saying || byeRunning || windowOver() || book.getVisibility() != View.VISIBLE) return;
 				if (say(text, false, 4500, false)) Fetcher.prefs(ctx).edit().putBoolean("cmpHint_" + id, true).apply();
 			}
 		}, delay);
@@ -1853,6 +1883,22 @@ final class Companion {
 	 */
 	void windowOpened() {
 		if (open) close();
+		// a hint about the page (the tabs) does not stay over the window
+		if (saying && !byeRunning && !tourOn()) hideBubbleNow();
+	}
+
+	/** A window is open over the page: the hints about the page wait. */
+	private boolean windowOver() {
+		return layer.getParent() instanceof ViewGroup && hasSheet((ViewGroup) layer.getParent());
+	}
+
+	private static boolean hasSheet(ViewGroup g) {
+		for (int i = 0; i < g.getChildCount(); i++) {
+			View v = g.getChildAt(i);
+			if (v.getVisibility() != View.VISIBLE || !(v instanceof ViewGroup)) continue;
+			if (v.getTag() instanceof UiKit.Sheet || hasSheet((ViewGroup) v)) return true;
+		}
+		return false;
 	}
 
 	/** Back closes the panel first. */
@@ -1938,6 +1984,7 @@ final class Companion {
 	/** The buttons that follow stand under the text, always in view, one under the other. */
 	private void startFoot() {
 		foot.removeAllViews();
+		foot.setOrientation(LinearLayout.VERTICAL);
 		footUsed = true;
 		into = foot;
 	}

@@ -73,7 +73,7 @@ final class Ask {
 		col.setBackground(pb);
 		LinearLayout head = new LinearLayout(ctx);
 		head.setGravity(Gravity.CENTER_VERTICAL);
-		FitText t = new FitText(ctx, 1, 0.5f);
+		FitText t = new FitText(ctx, 1, 0.5f).title();
 		t.setTypeface(bold);
 		t.setTextColor(ink);
 		t.setIncludeFontPadding(false);
@@ -132,7 +132,7 @@ final class Ask {
 		}
 		LinearLayout bs = new LinearLayout(ctx);
 		bs.setPadding(0, Math.round(18 * dp), 0, 0);
-		if (narrow) bs.setGravity(Gravity.RIGHT);
+		bs.setGravity(Gravity.RIGHT);
 		for (int i = 0; i < 2; i++) {
 			final int k = i == 0 ? 2 : 1;
 			String s = k == 1 ? b1 : b2;
@@ -144,7 +144,7 @@ final class Ask {
 			TextSize.size(b, 17, ts);
 			b.setText(s);
 			b.setGravity(Gravity.CENTER);
-			b.setPadding(Math.round(8 * dp), 0, Math.round(8 * dp), 0);
+			b.setPadding(Math.round(22 * dp), 0, Math.round(22 * dp), 0);
 			b.setBackground(Glass.pill(k == 1 ? Theme.pastel(dark) : Glass.disc(dark), k == 1 ? 0 : Glass.edge(dark), 24 * dp, dp));
 			b.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
@@ -152,14 +152,22 @@ final class Ask {
 					if (p != null) p.pick(k);
 				}
 			});
-			LinearLayout.LayoutParams bl = narrow ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, Math.round(48 * dp)) : new LinearLayout.LayoutParams(0, Math.round(48 * dp), 1);
-			if (narrow) b.setPadding(Math.round(22 * dp), 0, Math.round(22 * dp), 0);
+			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, Math.round(48 * dp)); // v3.032.04 (Viorel): only as wide as the words, always
 			if (bs.getChildCount() > 0) bl.leftMargin = Math.round(12 * dp);
 			bs.addView(b, bl);
 		}
 		col.addView(bs);
 		android.util.DisplayMetrics dm = ctx.getResources().getDisplayMetrics();
-		FrameLayout.LayoutParams cl = new FrameLayout.LayoutParams(Math.min(dm.widthPixels - Math.round(32 * dp), Math.round(460 * dp)), ViewGroup.LayoutParams.WRAP_CONTENT,
+		int cw = Math.min(dm.widthPixels - Math.round(32 * dp), Math.round(460 * dp));
+		bs.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+		if (bs.getChildCount() > 1 && bs.getMeasuredWidth() > cw - 2 * pad) {
+			// long words: one under the other
+			bs.setOrientation(LinearLayout.VERTICAL);
+			LinearLayout.LayoutParams sl = (LinearLayout.LayoutParams) bs.getChildAt(1).getLayoutParams();
+			sl.leftMargin = 0;
+			sl.topMargin = Math.round(10 * dp);
+		}
+		FrameLayout.LayoutParams cl = new FrameLayout.LayoutParams(cw, ViewGroup.LayoutParams.WRAP_CONTENT,
 				Gravity.CENTER);
 		root.addView(col, cl);
 		d.setContentView(root);

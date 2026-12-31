@@ -767,6 +767,7 @@ final class NavPanel extends View {
 			bGuide.set(x, yy, x + bw, yy + btnH);
 			bStopG.set(x + bw + 18 * u, yy, x + w, yy + btnH);
 			boolean on = NavService.running();
+			hug(bGuide, on ? Tr.t("My trail", "Urma mea") : Tr.t("Start the navigation", "Pornește navigarea"), bStopG, Tr.t("Stop the guidance", "Oprește ghidarea"), u);
 			pillButton(c, bGuide, on ? Tr.t("My trail", "Urma mea") : Tr.t("Start the navigation", "Pornește navigarea"), u, on ? ink : accent, Glass.card(dark), on ? (dark ? 0xFF4FD1C5 : 0xFF0E8C8C) : accent, 0);
 			pillButton(c, bStopG, Tr.t("Stop the guidance", "Oprește ghidarea"), u, on ? red : dim, 0, on ? red : Glass.edge(dark), 0);
 		} else if (getBtn) {
@@ -1888,15 +1889,20 @@ final class NavPanel extends View {
 		float ug = Math.min(u, Math.min(W, H) / 1080f * 1.7f); // the geometry (buttons, rows) stops growing with the text; the text goes on, and is fitted
 		float m = 28 * ug, top = 52 * ug, bot = H - Math.max(24 * ug, HelpButton.ROOM * dp); // v2.354: the (?) button stands under the sheet
 		float r = 44 * ug;
-		float shWanted = (scr == S_POS ? 694 : scr == S_TRAIL ? 450 : scr == S_RET ? 500 : 640) * u;
-		boolean small = sheetMin; // small sheet: only the main line of the screen
-		if (small) shWanted = (scr == S_POS ? 214 : scr == S_RET ? 270 : scr == S_STOP ? 270 : 160) * u;
-		float sh = shWanted;
 		float sw = land ? Math.min(W * 0.46f, 700 * u) : W - 2 * m;
+		// v3.032.04 (Viorel 31.12): the note under the buttons is a small note (one size, 3 rows at most) and has its own room: it is not cut any more
+		String mapNote = Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie.");
+		float ns = TextSize.NOTE * dp;
+		float noteH = scr == S_POS && !sheetMin ? Math.min(TextSize.NOTE_ROWS, wrap(mapNote, ns, false, sw - 56 * u).size()) * ns * 1.28f + 16 * dp : 0;
+		// (20 more than what the lines need: the first line stands under the line to pull, not on it)
+		float shWanted = (scr == S_POS ? 634 : scr == S_TRAIL ? 470 : scr == S_RET ? 520 : 660) * u + noteH;
+		boolean small = sheetMin; // small sheet: only the main line of the screen
+		if (small) shWanted = (scr == S_POS ? 234 : scr == S_RET ? 290 : scr == S_STOP ? 290 : 180) * u;
+		float sh = shWanted;
 		float sx = land ? W - m - sw : m;
 		if (land) sh = Math.min(sh, bot - top);
 		else sh = Math.min(sh, (scr == S_RET ? 0.47f : 0.52f) * H);
-		float su = u * Math.min(1f, sh / shWanted);
+		float su = u * Math.min(1f, (sh - noteH) / (shWanted - noteH));
 		float sTop = bot - sh;
 		box.set(sx, sTop, sx + sw, bot);
 		bGrab.set(box.left, box.top, box.right, box.top + 64 * ug);
@@ -2055,7 +2061,7 @@ final class NavPanel extends View {
 		float gw = 84 * ug, gy = box.top + 14 * ug; // the line to pull: small sheet / large sheet
 		fill(Glass.alpha(dim, 0.75f));
 		c.drawRoundRect(new RectF(box.centerX() - gw / 2, gy, box.centerX() + gw / 2, gy + 8 * ug), 4 * ug, 4 * ug, p);
-		float x = box.left + 28 * u, w = box.width() - 56 * u, y = box.top + 26 * su;
+		float x = box.left + 28 * u, w = box.width() - 56 * u, y = box.top + 46 * su;
 		float bh = 92 * su, gapB = 16 * su;
 		bPos.set(box.left + 14 * u, box.top + 24 * ug, box.right - 14 * u, box.bottom);
 		if (scr == S_POS) {
@@ -2082,11 +2088,15 @@ final class NavPanel extends View {
 			bPos.bottom = gb.bottom + 6 * su;
 			y = gb.bottom + gapB;
 			bGoNav.set(x, y, x + w, y + 104 * su);
-			pillButton(c, bGoNav, NavService.running() ? Tr.t("Back to the navigation", "Înapoi la navigare") : Tr.t("Navigation to the nearest town", "Navigare spre cea mai apropiată localitate"), su, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);
+			String gn = NavService.running() ? Tr.t("Back to the navigation", "Înapoi la navigare") : Tr.t("Navigation to the nearest town", "Navigare spre cea mai apropiată localitate");
+			hug(bGoNav, gn, su);
+			pillButton(c, bGoNav, gn, su, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);
 			y += 104 * su + gapB;
 			bTrailBtn.set(x, y, x + w, y + bh);
 			boolean have = npts > 0;
-			pillButton(c, bTrailBtn, npts == 1 ? Tr.t("My trail · 1 point", "Urma mea · 1 punct") : have ? fmt("My trail · %s points", "Urma mea · %s puncte", many(npts)) : Tr.t("My trail · none yet", "Urma mea · nicio urmă încă"), su, have ? ink : dim, Glass.card(dark), Glass.edge(dark), 0);
+			String tn = npts == 1 ? Tr.t("My trail · 1 point", "Urma mea · 1 punct") : have ? fmt("My trail · %s points", "Urma mea · %s puncte", many(npts)) : Tr.t("My trail · none yet", "Urma mea · nicio urmă încă");
+			hug(bTrailBtn, tn, su);
+			pillButton(c, bTrailBtn, tn, su, have ? ink : dim, Glass.card(dark), Glass.edge(dark), 0);
 			y += bh + gapB;
 			bZone.set(x, y, x + w, y + bh);
 			boolean cov = !Double.isNaN(lat) && Relief.covers(ctx, lat, lon);
@@ -2101,12 +2111,14 @@ final class NavPanel extends View {
 				zt = Double.isNaN(lat) ? Tr.t("Save the zone (offline)", "Salvează zona (fără internet)") : fmt("Save the zone · about %s", "Salvează zona · circa %s", mb(Relief.tiles(lat, lon, Relief.PLAIN_KM).size() * 122000L));
 				zc = ink;
 			}
+			hug(bZone, zt, su);
 			pillButton(c, bZone, zt, su, zc, Glass.card(dark), cov ? okc : Glass.edge(dark), 0);
-			if (box.bottom - y - bh > 46 * su) paragraph(c, Tr.t("For addresses and streets use Google Maps. This is only an emergency help.", "Pentru adrese și străzi folosește Google Maps. Aici e doar ajutor de avarie."), x, y + bh + 36 * su, 25 * su, w, Math.max(1, 1 + (int) ((box.bottom - 30 * su - (y + bh + 36 * su)) / (25 * su * 1.28f))), dim);
+			paragraph(c, mapNote, x, y + bh + 6 * dp + ns * 0.64f, ns, w, TextSize.NOTE_ROWS, dim);
 			}
 		} else if (scr == S_TRAIL || scr == S_STOP) {
-			text(c, scr == S_TRAIL ? Tr.t("YOUR TRAIL · SAVED ON THE PHONE", "URMA TA · SALVATĂ ÎN TELEFON") : Tr.t("YOUR TRAIL", "URMA TA"), x, y + 12 * su, 26 * su, dim, true, Paint.Align.LEFT);
-			String km = tl == null ? "0" : dist(tl.meters());
+			String cap = scr == S_TRAIL ? Tr.t("YOUR TRAIL · SAVED ON THE PHONE", "URMA TA · SALVATĂ ÎN TELEFON") : Tr.t("YOUR TRAIL", "URMA TA");
+			text(c, cap, x, y + 12 * su, fit(cap, 26 * su, true, w), dim, true, Paint.Align.LEFT);
+			String km = dist(tl == null ? 0 : tl.meters());
 			String big = npts == 1 ? fmt("1 point · %s", "1 punct · %s", km) : fmt("%s points · %s", "%s puncte · %s", many(npts), km);
 			text(c, big, x, y + 74 * su, fit(big, 60 * su, true, w), ink, true, Paint.Align.LEFT);
 			y += 132 * su;
@@ -2115,6 +2127,7 @@ final class NavPanel extends View {
 				if (scr == S_STOP) {
 					float cb = 96 * su;
 					bCont.set(x, box.bottom - 24 * su - cb, x + w, box.bottom - 24 * su);
+					hug(bCont, Tr.t("Continue", "Continuă"), su);
 					pillButton(c, bCont, Tr.t("Continue", "Continuă"), su, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);
 				}
 			} else if (scr == S_TRAIL) {
@@ -2138,6 +2151,7 @@ final class NavPanel extends View {
 				float bw2 = (w - 18 * su) / 2;
 				bTrailClose.set(x, y, x + bw2, y + bh);
 				bTrailDel.set(x + bw2 + 18 * su, y, x + w, y + bh);
+				hug(bTrailClose, Tr.t("Close", "Închide"), bTrailDel, Tr.t("Delete the trail", "Șterge urma"), su);
 				pillButton(c, bTrailClose, Tr.t("Close", "Închide"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 				pillButton(c, bTrailDel, Tr.t("Delete the trail", "Șterge urma"), su, red, 0, red, 0);
 			} else {
@@ -2146,15 +2160,17 @@ final class NavPanel extends View {
 				for (int i = 0; i < l2.size() && i < 3; i++) text(c, l2.get(i), x, y + i * 36 * su, 28 * su, dim, false, Paint.Align.LEFT);
 				y = box.bottom - 26 * su - 3 * bh - 2 * gapB - 44 * su;
 				bCont.set(x, y, x + w, y + 104 * su);
+				hug(bCont, Tr.t("Continue", "Continuă"), su);
 				pillButton(c, bCont, Tr.t("Continue", "Continuă"), su, dark ? 0xFF14181F : 0xFFFFFFFF, accent, accent, 0);
 				y += 104 * su + gapB;
 				float bw2 = (w - 18 * su) / 2;
 				bNew.set(x, y, x + bw2, y + bh);
 				bTrailBtn.set(x + bw2 + 18 * su, y, x + w, y + bh);
+				hug(bNew, Tr.t("Start a new one", "Începe una nouă"), bTrailBtn, Tr.t("My trail", "Urma mea"), su);
 				pillButton(c, bNew, Tr.t("Start a new one", "Începe una nouă"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 				pillButton(c, bTrailBtn, Tr.t("My trail", "Urma mea"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 				String nt = Tr.t("\"Start a new one\" keeps the old trail. Only you can delete it.", "„Începe una nouă” păstrează urma veche. Doar tu o poți șterge.");
-				paragraph(c, nt, x, y + bh + 40 * su, 25 * su, w, 2, dim);
+				paragraph(c, nt, x, y + bh + 6 * dp + ns * 0.64f, ns, w, TextSize.NOTE_ROWS, dim);
 			}
 		} else {
 			// the way back
@@ -2202,10 +2218,29 @@ final class NavPanel extends View {
 			float bw2 = (w - 18 * su) / 2;
 			bQuiet.set(x, y, x + bw2, y + bh);
 			bStop.set(x + bw2 + 18 * su, y, x + w, y + bh);
+			hug(bQuiet, Tr.t("Screen off", "Ecran stins"), bStop, Tr.t("Stop going back", "Oprește întoarcerea"), su);
 			pillButton(c, bQuiet, Tr.t("Screen off", "Ecran stins"), su, ink, Glass.card(dark), Glass.edge(dark), 0);
 			pillButton(c, bStop, Tr.t("Stop going back", "Oprește întoarcerea"), su, red, 0, red, 0);
 			}
 		}
+	}
+
+	/** v3.032.04 (Viorel 31.12): a button only as wide as its words: R keeps its row and its middle; a long label keeps the whole row. */
+	private void hug(RectF r, String label, float u) {
+		float half = Math.min(r.width(), width(label, 34 * u, true) + 88 * u) / 2, m = r.centerX();
+		r.left = m - half;
+		r.right = m + half;
+	}
+
+	/** Two buttons of one row, each as wide as its words, side by side in the middle. */
+	private void hug(RectF a, String la, RectF b, String lb, float u) {
+		float x0 = a.left, x1 = b.right, gap = 18 * u, wa = width(la, 34 * u, true) + 88 * u, wb = width(lb, 34 * u, true) + 88 * u;
+		if (wa + wb + gap > x1 - x0) return; // the words need the whole row
+		float s = (x0 + x1 - wa - wb - gap) / 2;
+		a.left = s;
+		a.right = s + wa;
+		b.left = a.right + gap;
+		b.right = b.left + wb;
 	}
 
 	/** A rounded button: FILL (0: none) with an edge of EDGE and the label in LABEL; ink for the text of the strokes is TEXT. */

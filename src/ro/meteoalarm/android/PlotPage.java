@@ -590,14 +590,12 @@ final class PlotPage {
 		head.addView(Tour.mark(seg, "plotmode"));
 		panelBody.addView(head, k.lp(-1, -2, 0));
 		UiKit.Strip chips = new UiKit.Strip(act, k.px(8));
-		TextView hint;
 		LinearLayout r = k.row();
 		haText = k.text(ha(hectares(corners)), 24, k.ink, true);
 		r.addView(haText, k.weight(0));
 		countText = k.text(Tr.t("%n corners", "%n colțuri").replace("%n", "" + n()), 14, k.dim, false);
 		r.addView(countText);
 		panelBody.addView(r, k.lp(-1, -2, 6));
-		hint = TextSize.fixed(k.text(Tr.t("Drag a corner. Tap + on a side to add one; hold a corner to delete it.", "Trage de un colț. Atinge + pe latură ca să adaugi unul; ține apăsat pe un colț ca să-l ștergi."), 14, k.dim, false), 13);
 		chips.add(chip(Tr.t("Find the edges", "Găsește marginile"), new Runnable() {
 			public void run() {
 				findEdges();
@@ -620,10 +618,8 @@ final class PlotPage {
 			panelBody.addView(gpsBox, k.lp(-1, -2, 2));
 			gpsFill();
 		}
-		if (!sideways && gpsBox == null) panelBody.addView(hint, k.lp(-1, -2, 4));
 		panelBody.addView(chips, k.lp(-1, -2, 8));
 		if (TerrainLayer.on(act)) panelBody.addView(ScaleBar.legendRow(act, k), k.lp(-1, -2, 8));
-		if (sideways && gpsBox == null) panelBody.addView(hint, k.lp(-1, -2, 8));
 		if (note.length() > 0) panelBody.addView(k.text(note, 14, k.warnO, true), k.lp(-1, -2, 8));
 	}
 

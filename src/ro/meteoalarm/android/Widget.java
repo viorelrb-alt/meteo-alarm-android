@@ -730,13 +730,6 @@ public class Widget extends AppWidgetProvider {
 		String icon = w == null ? null : d.T.describe(w.code, w.isDay)[0];
 		String town = d.c != null ? d.c.name : "";
 		String sun = w == null ? (Tr.t("Open the app", "Deschide aplicația")) : sunLine(w, d.en);
-		// v2.291 (Viorel 12.12): while the warnings feed does not answer, the time of the last good ones, small, on the widget.
-		if (w != null && prefs(ctx).getBoolean("warnDown", false) && Fetcher.warnOkAt(ctx) > 0) {
-			Calendar wc = Calendar.getInstance();
-			wc.setTimeInMillis(Fetcher.warnOkAt(ctx));
-			String wm = Tr.t("Warnings as of", "Avertizări la") + " " + String.format("%02d:%02d", wc.get(Calendar.HOUR_OF_DAY), wc.get(Calendar.MINUTE));
-			sun = sun.length() == 0 ? wm : sun + " · " + wm;
-		}
 		String desc = w == null ? "" : d.T.describe(w.code, w.isDay)[1];
 		if (kind == 6) {
 			listLayout(pen, d, st, icon, temp, desc, town);

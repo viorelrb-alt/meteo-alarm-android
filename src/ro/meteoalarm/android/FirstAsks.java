@@ -163,7 +163,7 @@ final class FirstAsks {
 		android.graphics.drawable.GradientDrawable pb = Glass.panelBg(dark, 24 * dp, dp);
 		pb.setColor(Glass.alpha(Theme.page(dark), land ? 1f : dark ? 0.94f : 0.96f));
 		col.setBackground(pb);
-		FitText t = new FitText(a, 1, 0.5f);
+		FitText t = new FitText(a, 1, 0.5f).title();
 		t.setTypeface(bold);
 		t.setTextColor(ink);
 		t.setIncludeFontPadding(false);

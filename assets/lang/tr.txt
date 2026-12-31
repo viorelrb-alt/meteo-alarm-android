@@ -3695,3 +3695,100 @@ Values: Open-Meteo forecast.	Değerler: Open-Meteo tahmini.
 Texts in English.	Metinler İngilizce.
 For Google Drive, tap the menu in that window.	Google Drive için o pencerede menüye dokunun.
 Tap a town to tick it; drag the mark at its right to move it.	İşaretlemek için bir yere dokunun; taşımak için sağındaki işareti sürükleyin.
+satellite	uydu
+No records yet.	Henüz kayıt yok.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Bir kartı basılı tutup sürükleyerek hemen taşı; basılı tutup sürüklemeden parmağını kaldırırsan seçilir. Tamam seçimi sonlandırır.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	ABD'de uyarılar National Weather Service'ten (api.weather.gov), depremler USGS'ten (earthquake.usgs.gov) gelir; onlar da yalnızca yerin koordinatlarını alır.
+Tornadoes	Hortumlar
+Tornado warnings for your town	Yerin için hortum uyarıları
+No tornado notices	Hortum bildirimi yok
+Alerts and reports nearby	Yakındaki uyarılar ve raporlar
+What to do in a tornado	Hortumda ne yapmalı
+within 300 miles	300 mil içinde
+within 480 km	480 km içinde
+Downloading from USGS…	USGS'ten indiriliyor…
+No earthquake of magnitude 2.5 or more.	2,5 veya daha büyük deprem yok.
+Last 48 hours · United States	Son 48 saat · ABD
+Downloading from the National Weather Service…	National Weather Service'ten indiriliyor…
+Now · 	Şimdi · 
+No tornado watch or warning for 	Hortum gözetimi veya uyarısı yok: 
+ · tornado watches and warnings now	 · şu anki hortum gözetimleri ve uyarıları
+None in the whole state.	Eyalet genelinde yok.
+Tornado reports · last 2 days · 	Bildirilen hortumlar · son 2 gün · 
+Downloading from the Storm Prediction Center…	Storm Prediction Center'dan indiriliyor…
+No tornado reported nearby.	Yakında bildirilen hortum yok.
+In the whole United States: 	ABD genelinde: 
+ County	 (ilçe)
+United States now	ABD şimdi
+Tornado warnings: 	Hortum uyarıları: 
+tornado watches: 	hortum gözetimleri: 
+Warnings in: 	Uyarı olan yerler: 
+What to do	Ne yapmalı
+Tornado Watch (orange)	Hortum gözetimi (turuncu)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Hava, bölgede ve yakınında hortum oluşturabilir. Telefonu yanında tut, nereye sığınacağını bil ve gökyüzünü izle.
+Tornado Warning (red)	Hortum uyarısı (kırmızı)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Bir hortum görüldü veya radar gösterdi. Hemen sığın: en alt kat, penceresiz iç oda, kapılardan ve dış duvarlardan uzak; başını koru. Araçtan veya karavandan çıkıp sağlam bir binaya git.
+Imperial units	İngiliz birimleri
+°F, mph, miles, inHg and the 12-hour clock for US towns.	ABD yerleri için °F, mph, mil, inHg ve 12 saatlik saat.
+Weather alerts	Hava uyarıları
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	National Weather Service'ten: uyarı kırmızı, gözetim turuncu, tavsiye sarı.
+The clock and the hours show the town's local time.	Saat ve saatler yerin yerel saatini gösterir.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Anahtar: yerin için hortum uyarısı bildirimleri (NWS). Altında çevredeki uyarılar ve raporlar ile ne yapılacağı.
+Your state	Eyaletin
+Allow location to see your state's towns	Eyaletindeki yerleri görmek için konuma izin ver
+Other states	Diğer eyaletler
+Waiting for the position…	Konum bekleniyor…
+you arrive	varıyorsun
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	İz ve ekran kapalıyken yönlendirme için konuma her zaman izin ver (Ayarlar › İzinler).
+Tornado and extreme warnings	Hortum ve aşırı hava uyarıları
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	ABD: yerin için hortum, şiddetli fırtına, ani sel ve National Weather Service'in diğer tehlikeli uyarıları.
+Caution	Dikkat
+Choose the county / country ›	İl / ülke seç ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Fark ettiğine dokun: kırağı, dolu, buzlanma veya su birikintisi.
+gendarmerie	jandarma
+Watch	Gözetim
+Advisory	Tavsiye
+WATCH	GÖZETİM
+ADVISORY	TAVSİYE
+DROUGHT	KURAKLIK
+FIRE	YANGIN
+HAIL	DOLU
+Official forecast (NWS)	Resmî tahmin (NWS)
+Drought (US Drought Monitor)	Kuraklık (US Drought Monitor)
+Fire danger and lightning	Yangın tehlikesi ve yıldırım
+Hail and wind reports	Dolu ve rüzgâr raporları
+extreme	aşırı
+NWS not answering	NWS yanıt vermiyor
+ in 12 h	 12 saatte
+abnormally dry	olağandışı kuru
+severe	şiddetli
+exceptional	olağanüstü
+no drought	kuraklık yok
+thunder 	fırtına 
+hail up to 	dolu en çok 
+none in 24–48 h	24–48 saatte yok
+wind reports	rüzgâr raporları
+Wind 20 ft	Rüzgâr 20 ft
+Thunder	Fırtına
+Rain in 24 h: 	24 saatte yağmur: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 olağandışı kuru, D1 orta, D2 şiddetli, D3 aşırı, D4 olağanüstü kuraklık.
+The US Drought Monitor map comes out every Thursday	US Drought Monitor haritası her perşembe çıkar
+Grass fire (12 h): 	Ot yangını (12 sa): 
+Red flag index (24 h): 	Red Flag endeksi (24 sa): 
+Lightning (1–6, 24 h): 	Yıldırım (1–6, 24 sa): 
+Thunder chance (24 h): 	Fırtına olasılığı (24 sa): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning varsa uyarılar arasındadır.
+Reports today and yesterday, within 50 km	Bugünün ve dünün raporları, 50 km içinde
+hail 	dolu 
+No hail or damaging wind reported.	Bildirilen dolu veya zararlı rüzgâr yok.
+What	Ne
+Dist.	Uzak.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Büyüklükten ve odağa uzaklıktan tahmin edildi (değiştirilmiş Mercalli'ye benzer bir şiddet ölçeği); insanların bildirimleri için USGS "Did You Feel It?" sayfasına bak.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Tavsiye: rahatsız eden ya da dikkat etmezsen tehlikeli olabilecek hava.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Gözetim: tehlikeli hava için koşullar uygun. Harekete geçmeye hazır ol ve uyarıları izle.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Uyarı: tehlikeli hava sürüyor veya başlamak üzere. Korunmak için hemen harekete geç.
+Area: 	Bölge: 
+Unhealthy for sensitive groups	Hassas gruplar için sağlıksız
+Unhealthy	Sağlıksız
+Very unhealthy	Çok sağlıksız
+Hazardous	Tehlikeli

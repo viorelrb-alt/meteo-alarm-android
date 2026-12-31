@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Стойности: прогноза на Open-Mete
 Texts in English.	Текстовете са на английски.
 For Google Drive, tap the menu in that window.	За Google Drive докоснете менюто в този прозорец.
 Tap a town to tick it; drag the mark at its right to move it.	Докоснете населено място, за да го отбележите; плъзнете знака вдясно, за да го преместите.
+satellite	сателит
+No records yet.	Още няма записи.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Задръжте карта и я плъзнете, за да я преместите веднага; задръжте и вдигнете пръста без плъзгане, за да я изберете. Готово завършва избора.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	В САЩ предупрежденията идват от National Weather Service (api.weather.gov), а земетресенията от USGS (earthquake.usgs.gov); и те получават само координатите на мястото.
+Tornadoes	Торнада
+Tornado warnings for your town	Предупреждения за торнадо за вашето място
+No tornado notices	Няма известия за торнадо
+Alerts and reports nearby	Предупреждения и съобщения наблизо
+What to do in a tornado	Какво да правите при торнадо
+within 300 miles	в радиус 300 мили
+within 480 km	в радиус 480 km
+Downloading from USGS…	Изтегляне от USGS…
+No earthquake of magnitude 2.5 or more.	Няма земетресение с магнитуд 2,5 или повече.
+Last 48 hours · United States	Последните 48 часа · САЩ
+Downloading from the National Weather Service…	Изтегляне от National Weather Service…
+Now · 	Сега · 
+No tornado watch or warning for 	Няма готовност или предупреждение за торнадо за 
+ · tornado watches and warnings now	 · готовности и предупреждения за торнадо сега
+None in the whole state.	Няма в целия щат.
+Tornado reports · last 2 days · 	Съобщени торнада · последните 2 дни · 
+Downloading from the Storm Prediction Center…	Изтегляне от Storm Prediction Center…
+No tornado reported nearby.	Няма съобщено торнадо наблизо.
+In the whole United States: 	В целите САЩ: 
+ County	 (окръг)
+United States now	САЩ сега
+Tornado warnings: 	Предупреждения за торнадо: 
+tornado watches: 	готовности: 
+Warnings in: 	Предупреждения в: 
+What to do	Какво да правите
+Tornado Watch (orange)	Готовност за торнадо (оранжево)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Времето може да образува торнада в района и близо до него. Дръжте телефона у себе си, знайте къде ще се скриете и наблюдавайте небето.
+Tornado Warning (red)	Предупреждение за торнадо (червено)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Торнадо е видяно или засечено от радар. Скрийте се сега: най-ниският етаж, вътрешна стая без прозорци, далеч от врати и външни стени; пазете главата си. Напуснете колата или караваната и влезте в здрава сграда.
+Imperial units	Имперски единици
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, мили, inHg и 12-часов формат за места в САЩ.
+Weather alerts	Предупреждения за времето
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	От National Weather Service: предупреждение червено, готовност оранжево, съвет жълто.
+The clock and the hours show the town's local time.	Часовникът и часовете показват местното време.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Превключвателят: известия за торнадо за вашето място (NWS). Под него са предупрежденията и съобщенията наоколо и какво да правите.
+Your state	Вашият щат
+Allow location to see your state's towns	Разрешете местоположението, за да видите местата във вашия щат
+Other states	Други щати
+Waiting for the position…	Изчаква се позицията…
+you arrive	пристигате
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	За следата и воденето при изключен екран разрешете местоположението постоянно (Настройки › Разрешения).
+Tornado and extreme warnings	Предупреждения за торнадо и екстремни
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	САЩ: торнадо, силна буря, внезапно наводнение и други опасни предупреждения на National Weather Service за вашето място.
+Caution	Внимание
+Choose the county / country ›	Изберете област / държава ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Докоснете това, което забелязахте: слана, градушка, поледица или застояла вода.
+gendarmerie	жандармерия
+Watch	Готовност
+Advisory	Съвет
+WATCH	ГОТОВНОСТ
+ADVISORY	СЪВЕТ
+DROUGHT	СУША
+FIRE	ПОЖАР
+HAIL	ГРАДУШКА
+Official forecast (NWS)	Официална прогноза (NWS)
+Drought (US Drought Monitor)	Суша (US Drought Monitor)
+Fire danger and lightning	Опасност от пожар и мълнии
+Hail and wind reports	Съобщения за градушка и вятър
+extreme	екстремна
+NWS not answering	NWS не отговаря
+ in 12 h	 за 12 ч
+abnormally dry	необичайно сухо
+severe	силна
+exceptional	изключителна
+no drought	няма суша
+thunder 	гръмотевици 
+hail up to 	градушка до 
+none in 24–48 h	няма за 24–48 ч
+wind reports	съобщения за вятър
+Wind 20 ft	Вятър 20 ft
+Thunder	Гръмотевици
+Rain in 24 h: 	Дъжд за 24 ч: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 необичайно сухо, D1 умерена, D2 силна, D3 екстремна, D4 изключителна суша.
+The US Drought Monitor map comes out every Thursday	Картата на US Drought Monitor излиза всеки четвъртък
+Grass fire (12 h): 	Тревен пожар (12 ч): 
+Red flag index (24 h): 	Индекс Red Flag (24 ч): 
+Lightning (1–6, 24 h): 	Мълнии (1–6, 24 ч): 
+Thunder chance (24 h): 	Вероятност за гръмотевици (24 ч): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning, ако има, е сред предупрежденията.
+Reports today and yesterday, within 50 km	Съобщения днес и вчера, в радиус 50 km
+hail 	градушка 
+No hail or damaging wind reported.	Няма съобщена градушка или вреден вятър.
+What	Какво
+Dist.	Разст.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Изчислено по магнитуда и разстоянието до огнището (скала за интензивност като модифицираната на Меркали); за съобщения от хора вижте USGS „Did You Feel It?“.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Съвет: време, което пречи или може да стане опасно, ако не внимавате.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Готовност: има условия за опасно време. Бъдете готови да действате и следете предупрежденията.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Предупреждение: опасно време има сега или предстои. Действайте веднага, за да се предпазите.
+Area: 	Район: 
+Unhealthy for sensitive groups	Нездравословно за чувствителни групи
+Unhealthy	Нездравословно
+Very unhealthy	Много нездравословно
+Hazardous	Опасно

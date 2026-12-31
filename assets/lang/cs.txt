@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Hodnoty: předpověď Open-Meteo.
 Texts in English.	Texty jsou v angličtině.
 For Google Drive, tap the menu in that window.	Pro Google Drive klepněte v tom okně na nabídku.
 Tap a town to tick it; drag the mark at its right to move it.	Klepnutím na obec ji zaškrtnete; tažením za značku vpravo ji přesunete.
+satellite	satelit
+No records yet.	Zatím žádné záznamy.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Podržte kartu a táhněte, tím ji hned přesunete; podržte a zvedněte prst bez tažení, tím ji vyberete. Hotovo výběr ukončí.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	V USA pocházejí výstrahy z National Weather Service (api.weather.gov) a zemětřesení z USGS (earthquake.usgs.gov); i ty dostávají jen souřadnice místa.
+Tornadoes	Tornáda
+Tornado warnings for your town	Výstrahy před tornády pro vaše místo
+No tornado notices	Žádná oznámení o tornádech
+Alerts and reports nearby	Výstrahy a hlášení v okolí
+What to do in a tornado	Co dělat při tornádu
+within 300 miles	do 300 mil
+within 480 km	do 480 km
+Downloading from USGS…	Stahuje se z USGS…
+No earthquake of magnitude 2.5 or more.	Žádné zemětřesení o magnitudu 2,5 a více.
+Last 48 hours · United States	Posledních 48 hodin · USA
+Downloading from the National Weather Service…	Stahuje se z National Weather Service…
+Now · 	Teď · 
+No tornado watch or warning for 	Žádná pohotovost ani výstraha před tornádem pro 
+ · tornado watches and warnings now	 · pohotovosti a výstrahy před tornády teď
+None in the whole state.	Žádná v celém státě.
+Tornado reports · last 2 days · 	Hlášená tornáda · poslední 2 dny · 
+Downloading from the Storm Prediction Center…	Stahuje se ze Storm Prediction Center…
+No tornado reported nearby.	V okolí nebylo hlášeno tornádo.
+In the whole United States: 	V celých USA: 
+ County	 (okres)
+United States now	USA teď
+Tornado warnings: 	Výstrahy před tornády: 
+tornado watches: 	pohotovosti: 
+Warnings in: 	Výstrahy v: 
+What to do	Co dělat
+Tornado Watch (orange)	Pohotovost před tornádem (oranžová)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Počasí může v oblasti a okolí vytvořit tornáda. Mějte telefon u sebe, vězte, kam se ukryjete, a sledujte oblohu.
+Tornado Warning (red)	Výstraha před tornádem (červená)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Tornádo bylo viděno nebo zachyceno radarem. Ukryjte se hned: nejnižší podlaží, vnitřní místnost bez oken, dál od dveří a vnějších zdí; chraňte si hlavu. Z auta nebo mobilního domu přejděte do pevné budovy.
+Imperial units	Imperiální jednotky
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, míle, inHg a 12hodinový čas pro místa v USA.
+Weather alerts	Výstrahy počasí
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Z National Weather Service: výstraha červená, pohotovost oranžová, upozornění žluté.
+The clock and the hours show the town's local time.	Hodiny ukazují místní čas daného místa.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Přepínač: oznámení výstrah před tornády pro vaše místo (NWS). Pod ním výstrahy a hlášení z okolí a co dělat.
+Your state	Váš stát
+Allow location to see your state's towns	Povolte polohu, abyste viděli místa svého státu
+Other states	Jiné státy
+Waiting for the position…	Čekám na polohu…
+you arrive	dorazíte
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Pro stopu a navádění se zhasnutou obrazovkou povolte polohu vždy (Nastavení › Oprávnění).
+Tornado and extreme warnings	Výstrahy před tornády a extrémy
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	USA: tornádo, silná bouřka, přívalová povodeň a další nebezpečné výstrahy National Weather Service pro vaše místo.
+Caution	Opatrně
+Choose the county / country ›	Vyberte okres / zemi ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Klepněte na to, čeho jste si všimli: jinovatka, kroupy, náledí nebo stojící voda.
+gendarmerie	četnictvo
+Watch	Pohotovost
+Advisory	Upozornění
+WATCH	POHOTOVOST
+ADVISORY	UPOZORNĚNÍ
+DROUGHT	SUCHO
+FIRE	POŽÁR
+HAIL	KROUPY
+Official forecast (NWS)	Oficiální předpověď (NWS)
+Drought (US Drought Monitor)	Sucho (US Drought Monitor)
+Fire danger and lightning	Nebezpečí požáru a blesky
+Hail and wind reports	Hlášení krup a větru
+extreme	extrémní
+NWS not answering	NWS neodpovídá
+ in 12 h	 za 12 h
+abnormally dry	neobvykle sucho
+severe	silné
+exceptional	výjimečné
+no drought	bez sucha
+thunder 	bouřka 
+hail up to 	kroupy až 
+none in 24–48 h	nic za 24–48 h
+wind reports	hlášení větru
+Wind 20 ft	Vítr 20 ft
+Thunder	Bouřka
+Rain in 24 h: 	Déšť za 24 h: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 neobvykle sucho, D1 mírné, D2 silné, D3 extrémní, D4 výjimečné sucho.
+The US Drought Monitor map comes out every Thursday	Mapa US Drought Monitor vychází každý čtvrtek
+Grass fire (12 h): 	Požár trávy (12 h): 
+Red flag index (24 h): 	Index Red Flag (24 h): 
+Lightning (1–6, 24 h): 	Blesky (1–6, 24 h): 
+Thunder chance (24 h): 	Pravděpodobnost bouřky (24 h): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning, pokud platí, je mezi výstrahami.
+Reports today and yesterday, within 50 km	Hlášení z dneška a včerejška, do 50 km
+hail 	kroupy 
+No hail or damaging wind reported.	Nebyly hlášeny kroupy ani ničivý vítr.
+What	Co
+Dist.	Vzd.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Odhad z magnituda a vzdálenosti od ohniska (stupnice intenzity podobná upravené Mercalliho); hlášení lidí viz USGS „Did You Feel It?“.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Upozornění: počasí, které obtěžuje nebo může být nebezpečné, když nedáte pozor.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Pohotovost: jsou podmínky pro nebezpečné počasí. Buďte připraveni jednat a sledujte výstrahy.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Výstraha: nebezpečné počasí probíhá nebo brzy přijde. Jednejte hned a chraňte se.
+Area: 	Oblast: 
+Unhealthy for sensitive groups	Nezdravé pro citlivé skupiny
+Unhealthy	Nezdravé
+Very unhealthy	Velmi nezdravé
+Hazardous	Nebezpečné

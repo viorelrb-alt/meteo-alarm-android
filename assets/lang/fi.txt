@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Arvot: Open-Meteon ennuste.
 Texts in English.	Tekstit englanniksi.
 For Google Drive, tap the menu in that window.	Google Drivea varten napauta valikkoa siinä ikkunassa.
 Tap a town to tick it; drag the mark at its right to move it.	Merkitse paikkakunta napauttamalla; siirrä sitä vetämällä oikealla olevasta merkistä.
+satellite	satelliitti
+No records yet.	Ei vielä merkintöjä.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Pidä korttia painettuna ja vedä, niin se siirtyy heti; jos nostat sormen vetämättä, kortti valitaan. Valmis lopettaa valinnan.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	Yhdysvalloissa varoitukset tulevat National Weather Servicestä (api.weather.gov) ja maanjäristykset USGS:ltä (earthquake.usgs.gov); nekin saavat vain paikan koordinaatit.
+Tornadoes	Tornadot
+Tornado warnings for your town	Tornadovaroitukset paikkakunnallesi
+No tornado notices	Ei tornadoilmoituksia
+Alerts and reports nearby	Varoitukset ja havainnot lähellä
+What to do in a tornado	Mitä tehdä tornadon tullessa
+within 300 miles	300 mailin säteellä
+within 480 km	480 km:n säteellä
+Downloading from USGS…	Ladataan USGS:ltä…
+No earthquake of magnitude 2.5 or more.	Ei vähintään 2,5 magnitudin järistystä.
+Last 48 hours · United States	Viimeiset 48 tuntia · Yhdysvallat
+Downloading from the National Weather Service…	Ladataan National Weather Servicestä…
+Now · 	Nyt · 
+No tornado watch or warning for 	Ei tornadovalmiutta tai -varoitusta: 
+ · tornado watches and warnings now	 · tornadovalmiudet ja -varoitukset nyt
+None in the whole state.	Ei koko osavaltiossa.
+Tornado reports · last 2 days · 	Tornadohavainnot · viimeiset 2 päivää · 
+Downloading from the Storm Prediction Center…	Ladataan Storm Prediction Centeristä…
+No tornado reported nearby.	Lähellä ei ole havaittu tornadoa.
+In the whole United States: 	Koko Yhdysvalloissa: 
+ County	 (piirikunta)
+United States now	Yhdysvallat nyt
+Tornado warnings: 	Tornadovaroitukset: 
+tornado watches: 	tornadovalmiudet: 
+Warnings in: 	Varoituksia: 
+What to do	Mitä tehdä
+Tornado Watch (orange)	Tornadovalmius (oranssi)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Sää voi synnyttää tornadoja alueella ja sen lähellä. Pidä puhelin mukana, tiedä mihin suojaudut ja tarkkaile taivasta.
+Tornado Warning (red)	Tornadovaroitus (punainen)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Tornado on nähty tai havaittu tutkalla. Suojaudu nyt: alin kerros, ikkunaton sisähuone, kaukana ovista ja ulkoseinistä; suojaa pää. Siirry autosta tai asuntovaunusta tukevaan rakennukseen.
+Imperial units	Brittiläiset yksiköt
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, mailit, inHg ja 12 tunnin kello Yhdysvaltain paikoille.
+Weather alerts	Säävaroitukset
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	National Weather Servicestä: varoitus punainen, valmius oranssi, tiedote keltainen.
+The clock and the hours show the town's local time.	Kello näyttää paikkakunnan paikallisen ajan.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Kytkin: ilmoitukset paikkakuntasi tornadovaroituksista (NWS). Sen alla lähialueen varoitukset ja havainnot sekä mitä tehdä.
+Your state	Osavaltiosi
+Allow location to see your state's towns	Salli sijainti, niin näet osavaltiosi paikat
+Other states	Muut osavaltiot
+Waiting for the position…	Odotetaan sijaintia…
+you arrive	saavut perille
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Salli sijainti aina, jotta jälki ja opastus toimivat näytön ollessa pois päältä (Asetukset › Luvat).
+Tornado and extreme warnings	Tornado- ja äärivaroitukset
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	Yhdysvallat: tornado, raju ukonilma, äkkitulva ja muut National Weather Servicen vaaralliset varoitukset paikkakunnallesi.
+Caution	Varovasti
+Choose the county / country ›	Valitse piirikunta / maa ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Napauta havaintoasi: kuura, rakeet, jääkerros tai seisova vesi.
+gendarmerie	santarmi
+Watch	Valmius
+Advisory	Tiedote
+WATCH	VALMIUS
+ADVISORY	TIEDOTE
+DROUGHT	KUIVUUS
+FIRE	PALO
+HAIL	RAKEET
+Official forecast (NWS)	Virallinen ennuste (NWS)
+Drought (US Drought Monitor)	Kuivuus (US Drought Monitor)
+Fire danger and lightning	Palovaara ja salamat
+Hail and wind reports	Rae- ja tuulihavainnot
+extreme	äärimmäinen
+NWS not answering	NWS ei vastaa
+ in 12 h	 12 tunnissa
+abnormally dry	epätavallisen kuiva
+severe	ankara
+exceptional	poikkeuksellinen
+no drought	ei kuivuutta
+thunder 	ukkonen 
+hail up to 	rakeita enintään 
+none in 24–48 h	ei mitään 24–48 h
+wind reports	tuulihavainnot
+Wind 20 ft	Tuuli 20 ft
+Thunder	Ukkonen
+Rain in 24 h: 	Sade 24 h: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 epätavallisen kuiva, D1 kohtalainen, D2 ankara, D3 äärimmäinen, D4 poikkeuksellinen kuivuus.
+The US Drought Monitor map comes out every Thursday	US Drought Monitorin kartta ilmestyy joka torstai
+Grass fire (12 h): 	Ruohikkopalo (12 h): 
+Red flag index (24 h): 	Red Flag -indeksi (24 h): 
+Lightning (1–6, 24 h): 	Salamat (1–6, 24 h): 
+Thunder chance (24 h): 	Ukkosen todennäköisyys (24 h): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning näkyy varoitusten joukossa, kun se on voimassa.
+Reports today and yesterday, within 50 km	Havainnot tänään ja eilen, 50 km:n säteellä
+hail 	rakeet 
+No hail or damaging wind reported.	Ei havaintoja rakeista tai vahingollisesta tuulesta.
+What	Mitä
+Dist.	Etäis.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Arvioitu magnitudista ja etäisyydestä järistyspesäkkeeseen (muunnellun Mercallin kaltainen asteikko); ihmisten havainnot: USGS ”Did You Feel It?”.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Tiedote: sää, joka haittaa tai voi muuttua vaaralliseksi, jos et ole varovainen.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Valmius: vaaralliselle säälle on edellytykset. Ole valmis toimimaan ja seuraa varoituksia.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Varoitus: vaarallinen sää on käynnissä tai alkamassa. Suojaudu nyt.
+Area: 	Alue: 
+Unhealthy for sensitive groups	Haitallinen herkille ryhmille
+Unhealthy	Haitallinen
+Very unhealthy	Erittäin haitallinen
+Hazardous	Vaarallinen

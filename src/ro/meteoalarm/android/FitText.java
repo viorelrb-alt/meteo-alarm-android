@@ -61,6 +61,20 @@ class FitText extends TextView {
 		return this;
 	}
 
+	/** The title of a window (v3.032.04): one row while that keeps 80% of its size, else two rows, instead of tiny letters. */
+	private float oneRow;
+
+	FitText title() {
+		if (kept) return this;
+		lines = 2;
+		oneRow = 0.8f;
+		setSingleLine(false);
+		setMaxLines(2);
+		setEllipsize(null);
+		requestLayout();
+		return this;
+	}
+
 	/** At most N rows. */
 	FitText rows(int n) {
 		lines = n;
@@ -111,6 +125,11 @@ class FitText extends TextView {
 			float f = readable;
 			while (f > base * floor && !fits(f, avail, 1)) f *= 0.95f;
 			return Math.max(f, base * floor);
+		}
+		if (oneRow > 0) {
+			float one = sz;
+			while (one > sz * oneRow && !fits(one, avail, 1)) one *= 0.95f;
+			if (one > sz * oneRow || fits(one, avail, 1)) return one;
 		}
 		while (sz > base * floor && !fits(sz, avail)) sz *= 0.95f;
 		return Math.max(sz, base * floor);

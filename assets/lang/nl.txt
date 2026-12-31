@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Waarden: verwachting van Open-Meteo.
 Texts in English.	Teksten in het Engels.
 For Google Drive, tap the menu in that window.	Voor Google Drive tik je in dat venster op het menu.
 Tap a town to tick it; drag the mark at its right to move it.	Tik op een plaats om haar aan te vinken; sleep het teken rechts om haar te verplaatsen.
+satellite	satelliet
+No records yet.	Nog geen registraties.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Houd een kaart vast en sleep om hem meteen te verplaatsen; houd vast en laat los zonder te slepen om te selecteren. Klaar beëindigt de selectie.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	In de Verenigde Staten komen de waarschuwingen van de National Weather Service (api.weather.gov) en de aardbevingen van de USGS (earthquake.usgs.gov); ook zij krijgen alleen de coördinaten van de plaats.
+Tornadoes	Tornado's
+Tornado warnings for your town	Tornadowaarschuwingen voor je plaats
+No tornado notices	Geen tornadomeldingen
+Alerts and reports nearby	Waarschuwingen en meldingen in de buurt
+What to do in a tornado	Wat te doen bij een tornado
+within 300 miles	binnen 300 mijl
+within 480 km	binnen 480 km
+Downloading from USGS…	Downloaden van USGS…
+No earthquake of magnitude 2.5 or more.	Geen aardbeving van magnitude 2,5 of meer.
+Last 48 hours · United States	Laatste 48 uur · Verenigde Staten
+Downloading from the National Weather Service…	Downloaden van de National Weather Service…
+Now · 	Nu · 
+No tornado watch or warning for 	Geen tornadovoorwaarschuwing of -waarschuwing voor 
+ · tornado watches and warnings now	 · tornadovoorwaarschuwingen en -waarschuwingen nu
+None in the whole state.	Geen in de hele staat.
+Tornado reports · last 2 days · 	Gemelde tornado's · laatste 2 dagen · 
+Downloading from the Storm Prediction Center…	Downloaden van het Storm Prediction Center…
+No tornado reported nearby.	Geen tornado in de buurt gemeld.
+In the whole United States: 	In de hele Verenigde Staten: 
+ County	 County
+United States now	Verenigde Staten nu
+Tornado warnings: 	Tornadowaarschuwingen: 
+tornado watches: 	tornadovoorwaarschuwingen: 
+Warnings in: 	Waarschuwingen in: 
+What to do	Wat te doen
+Tornado Watch (orange)	Tornadovoorwaarschuwing (oranje)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Het weer kan tornado's geven in en bij het gebied. Houd je telefoon bij je, weet waar je kunt schuilen en let op de lucht.
+Tornado Warning (red)	Tornadowaarschuwing (rood)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Er is een tornado gezien of door radar getoond. Schuil nu: laagste verdieping, binnenkamer zonder ramen, weg van deuren en buitenmuren; bescherm je hoofd. Verlaat auto of stacaravan voor een stevig gebouw.
+Imperial units	Imperiale eenheden
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, mijl, inHg en de 12-uursklok voor plaatsen in de VS.
+Weather alerts	Weerwaarschuwingen
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Van de National Weather Service: waarschuwing rood, voorwaarschuwing oranje, advies geel.
+The clock and the hours show the town's local time.	De klok en de uren tonen de plaatselijke tijd.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	De schakelaar: meldingen van tornadowaarschuwingen voor je plaats (NWS). Daaronder de waarschuwingen en meldingen in de omgeving en wat te doen.
+Your state	Jouw staat
+Allow location to see your state's towns	Sta locatie toe om de plaatsen van je staat te zien
+Other states	Andere staten
+Waiting for the position…	Wachten op de positie…
+you arrive	je komt aan
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Sta voor het spoor en de begeleiding met het scherm uit de locatie altijd toe (Instellingen › Machtigingen).
+Tornado and extreme warnings	Tornado- en extreme waarschuwingen
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	Verenigde Staten: tornado, zwaar onweer, plotselinge overstroming en andere gevaarlijke waarschuwingen van de National Weather Service voor je plaats.
+Caution	Voorzichtig
+Choose the county / country ›	Kies de provincie / het land ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Tik op wat je zag: rijp, hagel, ijzel of plassen.
+gendarmerie	gendarmerie
+Watch	Voorwaarschuwing
+Advisory	Advies
+WATCH	VOORWAARSCHUWING
+ADVISORY	ADVIES
+DROUGHT	DROOGTE
+FIRE	BRAND
+HAIL	HAGEL
+Official forecast (NWS)	Officiële verwachting (NWS)
+Drought (US Drought Monitor)	Droogte (US Drought Monitor)
+Fire danger and lightning	Brandgevaar en bliksem
+Hail and wind reports	Hagel- en windmeldingen
+extreme	extreem
+NWS not answering	NWS antwoordt niet
+ in 12 h	 in 12 u
+abnormally dry	abnormaal droog
+severe	ernstig
+exceptional	uitzonderlijk
+no drought	geen droogte
+thunder 	onweer 
+hail up to 	hagel tot 
+none in 24–48 h	niets in 24–48 u
+wind reports	windmeldingen
+Wind 20 ft	Wind 20 ft
+Thunder	Onweer
+Rain in 24 h: 	Regen in 24 u: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 abnormaal droog, D1 matige, D2 ernstige, D3 extreme, D4 uitzonderlijke droogte.
+The US Drought Monitor map comes out every Thursday	De kaart van de US Drought Monitor verschijnt elke donderdag
+Grass fire (12 h): 	Grasbrand (12 u): 
+Red flag index (24 h): 	Red Flag-index (24 u): 
+Lightning (1–6, 24 h): 	Bliksem (1–6, 24 u): 
+Thunder chance (24 h): 	Kans op onweer (24 u): 
+A Red Flag Warning, when there is one, is among the warnings.	Een Red Flag Warning staat, als die er is, bij de waarschuwingen.
+Reports today and yesterday, within 50 km	Meldingen van vandaag en gisteren, binnen 50 km
+hail 	hagel 
+No hail or damaging wind reported.	Geen hagel of schadelijke wind gemeld.
+What	Wat
+Dist.	Afst.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Geschat uit de magnitude en de afstand tot de haard (een intensiteitsschaal zoals de aangepaste Mercalli); voor meldingen van mensen, zie USGS "Did You Feel It?".
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Advies: weer dat hinderlijk is of gevaarlijk kan worden als je niet oplet.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Voorwaarschuwing: de omstandigheden zijn er voor gevaarlijk weer. Wees klaar om te handelen en volg de waarschuwingen.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Waarschuwing: gevaarlijk weer is er of komt eraan. Handel nu om jezelf te beschermen.
+Area: 	Gebied: 
+Unhealthy for sensitive groups	Ongezond voor gevoelige groepen
+Unhealthy	Ongezond
+Very unhealthy	Zeer ongezond
+Hazardous	Gevaarlijk

@@ -187,7 +187,7 @@ final class EditPage {
 		});
 		top.addView(x, new LinearLayout.LayoutParams(px(40), px(40)));
 		FitText t = tv(Tr.t("Edit parcel", "Editează parcela"), 21, true, ink);
-		t.one(0.6f);
+		t.title();
 		LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
 		tl.leftMargin = px(12);
 		top.addView(t, tl);
@@ -533,7 +533,7 @@ final class EditPage {
 			}
 		});
 		f.addView(m, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
-		TextView tag = tv(Tr.t("satellite · tap to change", "satelit · atinge pentru modificare"), 12, true, 0xFFFFFFFF);
+		TextView tag = tv(Tr.t("satellite", "satelit"), 12, true, 0xFFFFFFFF);
 		tag.setPadding(px(10), px(5), px(10), px(5));
 		tag.setBackground(Glass.pill(0xB0101418, 0, px(12), dp));
 		FrameLayout.LayoutParams tl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.LEFT);

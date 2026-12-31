@@ -112,10 +112,13 @@ final class SettingsPanel extends FrameLayout {
 		LinearLayout tt = new LinearLayout(c);
 		headText = tt;
 		tt.setOrientation(LinearLayout.VERTICAL);
-		title = text(c, 20, true);
-		title.setSingleLine(true);
-		subtitle = text(c, 13.5f, false);
-		subtitle.setSingleLine(true);
+		// v3.032.04 (Viorel 31.12): the title on two rows at most, it measures itself (the robot's button comes into the row later);
+		// the small text has the whole width of the window, under the title and the buttons.
+		FitText big = new FitText(c, 2, 0.6f).title();
+		big.setTypeface(bold);
+		big.setIncludeFontPadding(true);
+		title = big;
+		subtitle = TextSize.fixed(text(c, TextSize.NOTE, false), TextSize.NOTE);
 		tt.addView(title);
 		tt.addView(subtitle);
 		head.addView(tt, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
@@ -260,7 +263,7 @@ final class SettingsPanel extends FrameLayout {
 				float need = p.measureText(t.getText().toString()) + 2;
 				if (need > room) f = Math.min(f, room / need);
 			}
-			f = Math.max(0.55f, f);
+			f = Math.max(0.5f, f);
 			for (TextView t : l) {
 				float want = (Float) t.getTag() * f;
 				if (Math.abs(t.getTextSize() - want) > 0.5f) {
@@ -388,12 +391,9 @@ final class SettingsPanel extends FrameLayout {
 		fitPending = true;
 		title.setText(head);
 		title.setTextSize(20 * zk);
-		role("title", title);
 		title.setTextColor(ink());
 		title.setLetterSpacing(0.04f);
 		subtitle.setText(sub);
-		subtitle.setTextSize(13.5f * zk);
-		role("subtitle", subtitle);
 		subtitle.setTextColor(dim());
 		closeX.setBackground(Glass.closeIcon(dark, dp));
 		// v3.023.03: the (?) of the window, before the buttons of the title row
@@ -414,14 +414,23 @@ final class SettingsPanel extends FrameLayout {
 		card = null;
 		// v2.200 (Viorel): in landscape the head on one row (title · subtitle), lower.
 		boolean tab = TextSize.tablet(getContext());
-		headText.setOrientation(land ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
-		headText.setGravity(land ? Gravity.CENTER_VERTICAL : Gravity.NO_GRAVITY);
-		LinearLayout.LayoutParams sl = (LinearLayout.LayoutParams) subtitle.getLayoutParams();
-		sl.leftMargin = land ? px(14) : 0;
-		sl.width = land ? 0 : ViewGroup.LayoutParams.WRAP_CONTENT;
-		sl.weight = land ? 1 : 0;
+		// v3.032.04: only when both have room beside the three buttons; else the small text goes under them, as upright.
+		float headW = Math.min(getResources().getDisplayMetrics().widthPixels - px(54), (two ? 760 : 400) * dp * zk);
+		boolean one = land && title.getPaint().measureText(head) + subtitle.getPaint().measureText(sub) + px(24 + 14 + 18 + 170) <= headW;
+		headText.setOrientation(one ? LinearLayout.HORIZONTAL : LinearLayout.VERTICAL);
+		headText.setGravity(one ? Gravity.CENTER_VERTICAL : Gravity.NO_GRAVITY);
+		ViewGroup sp = one ? headText : panel;
+		if (subtitle.getParent() != sp) {
+			((ViewGroup) subtitle.getParent()).removeView(subtitle);
+			if (one) headText.addView(subtitle);
+			else panel.addView(subtitle, panel.indexOfChild(headLine));
+		}
+		title.setLayoutParams(new LinearLayout.LayoutParams(one ? ViewGroup.LayoutParams.WRAP_CONTENT : ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+		LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(one ? 0 : ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, one ? 1 : 0);
+		sl.leftMargin = one ? px(14) : 0;
 		subtitle.setLayoutParams(sl);
-		headRow.setPadding(px(24), px(land ? 10 : 20), px(18), px(land ? 8 : 16));
+		subtitle.setPadding(one ? 0 : px(24), 0, one ? 0 : px(18), one ? 0 : px(land ? 8 : 14));
+		headRow.setPadding(px(24), px(land ? 10 : 20), px(18), px(one ? 8 : 4));
 		footMode = land ? (tab ? (two ? 2 : 0) : 1) : 0;
 		oneRow = null;
 		moreBtn = fgrip = null;
@@ -652,10 +661,8 @@ final class SettingsPanel extends FrameLayout {
 		t.setTextColor(ink());
 		tx.addView(t);
 		if (sub != null && sub.length() > 0) {
-			// v2.010 (Viorel): the grey line on 2 rows at most, smaller when it does not fit.
-			FitText s = new FitText(c, 2, 0.75f);
-			s.setTextSize(12.5f * zk);
-			s.setTypeface(reg);
+			// v3.032.04 (Viorel 31.12): the grey line is a small note: one size everywhere, 3 rows at most, no growth with Aa.
+			TextView s = TextSize.fixed(text(c, TextSize.NOTE, false), TextSize.NOTE);
 			s.setIncludeFontPadding(true);
 			s.setText(sub);
 			s.setTextColor(dim());
@@ -790,11 +797,25 @@ final class SettingsPanel extends FrameLayout {
 			}
 		}
 
-		/** The grey line always takes two lines, so that a longer text later moves nothing under it. */
-		Handle twoLines() {
+		/** The grey line has from the start the rows that OTHER (its text after a tap) needs, so that a longer text later moves nothing under it. */
+		Handle room(final String other) {
 			for (int i = 0; i < row.getChildCount(); i++) {
 				View v = row.getChildAt(i);
-				if (v instanceof ViewGroup && ((ViewGroup) v).getChildCount() > 1 && ((ViewGroup) v).getChildAt(1) instanceof TextView) ((TextView) ((ViewGroup) v).getChildAt(1)).setMinLines(2);
+				if (v instanceof ViewGroup && ((ViewGroup) v).getChildCount() > 1 && ((ViewGroup) v).getChildAt(1) instanceof TextView) {
+					((TextView) ((ViewGroup) v).getChildAt(1)).addOnLayoutChangeListener(new OnLayoutChangeListener() {
+						public void onLayoutChange(View n, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
+							final TextView g = (TextView) n;
+							int w = r - l - g.getPaddingLeft() - g.getPaddingRight();
+							if (w <= 0) return;
+							final int rows = Math.min(TextSize.NOTE_ROWS, new android.text.StaticLayout(other, g.getPaint(), w, android.text.Layout.Alignment.ALIGN_NORMAL, 1, 0, false).getLineCount());
+							if (rows > g.getLineCount() && g.getMinLines() < rows) g.post(new Runnable() {
+								public void run() {
+									g.setMinLines(rows);
+								}
+							});
+						}
+					});
+				}
 			}
 			return this;
 		}

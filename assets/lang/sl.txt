@@ -3761,3 +3761,100 @@ Values: Open-Meteo forecast.	Vrednosti: napoved Open-Meteo.
 Texts in English.	Besedila so v angleščini.
 For Google Drive, tap the menu in that window.	Za Google Drive se v tem oknu dotaknite menija.
 Tap a town to tick it; drag the mark at its right to move it.	Tapnite kraj, da ga označite; povlecite znak na desni, da ga premaknete.
+satellite	satelit
+No records yet.	Zapisov še ni.
+Hold a card and drag it to move it at once; hold it and lift your finger without dragging to select it. Done ends the selection.	Pridržite kartico in jo povlecite, da jo takoj premaknete; pridržite in dvignite prst brez vlečenja, da jo izberete. Končano zaključi izbiro.
+In the United States the warnings come from the National Weather Service (api.weather.gov) and the earthquakes from USGS (earthquake.usgs.gov); they get only the town's coordinates too.	V ZDA opozorila prihajajo iz National Weather Service (api.weather.gov), potresi pa iz USGS (earthquake.usgs.gov); tudi oni dobijo le koordinate kraja.
+Tornadoes	Tornadi
+Tornado warnings for your town	Opozorila pred tornadi za vaš kraj
+No tornado notices	Brez obvestil o tornadih
+Alerts and reports nearby	Opozorila in poročila v bližini
+What to do in a tornado	Kaj storiti ob tornadu
+within 300 miles	v krogu 300 milj
+within 480 km	v krogu 480 km
+Downloading from USGS…	Prenos z USGS…
+No earthquake of magnitude 2.5 or more.	Ni potresa z magnitudo 2,5 ali več.
+Last 48 hours · United States	Zadnjih 48 ur · ZDA
+Downloading from the National Weather Service…	Prenos z National Weather Service…
+Now · 	Zdaj · 
+No tornado watch or warning for 	Ni pripravljenosti ali opozorila pred tornadom za 
+ · tornado watches and warnings now	 · pripravljenosti in opozorila pred tornadi zdaj
+None in the whole state.	Nobenega v vsej zvezni državi.
+Tornado reports · last 2 days · 	Prijavljeni tornadi · zadnja 2 dni · 
+Downloading from the Storm Prediction Center…	Prenos s Storm Prediction Center…
+No tornado reported nearby.	V bližini ni prijavljenega tornada.
+In the whole United States: 	V vseh ZDA: 
+ County	 (okrožje)
+United States now	ZDA zdaj
+Tornado warnings: 	Opozorila pred tornadi: 
+tornado watches: 	pripravljenosti: 
+Warnings in: 	Opozorila v: 
+What to do	Kaj storiti
+Tornado Watch (orange)	Pripravljenost na tornado (oranžna)
+The weather can make tornadoes in and near the area. Keep the phone with you, know where you would take shelter and watch the sky.	Vreme lahko na območju in v bližini ustvari tornade. Telefon imejte pri sebi, vedite, kam se boste zatekli, in opazujte nebo.
+Tornado Warning (red)	Opozorilo pred tornadom (rdeče)
+A tornado has been seen or shown by radar. Take shelter now: the lowest floor, an inside room without windows, away from doors and outside walls; cover your head. Leave a car or a mobile home for a sturdy building.	Tornado je bil opažen ali zaznan z radarjem. Zatecite se takoj: najnižje nadstropje, notranji prostor brez oken, stran od vrat in zunanjih sten; zaščitite glavo. Avto ali mobilno hišo zapustite za trdno stavbo.
+Imperial units	Imperialne enote
+°F, mph, miles, inHg and the 12-hour clock for US towns.	°F, mph, milje, inHg in 12-urni čas za kraje v ZDA.
+Weather alerts	Vremenska opozorila
+From the National Weather Service: Warning red, Watch orange, Advisory yellow.	Iz National Weather Service: opozorilo rdeče, pripravljenost oranžna, obvestilo rumeno.
+The clock and the hours show the town's local time.	Ura kaže krajevni čas kraja.
+The switch: notifications of the tornado warnings for your town (NWS). Under it, the alerts and reports around and what to do.	Stikalo: obvestila o opozorilih pred tornadi za vaš kraj (NWS). Pod njim opozorila in poročila iz okolice ter kaj storiti.
+Your state	Vaša zvezna država
+Allow location to see your state's towns	Dovolite lokacijo, da vidite kraje svoje zvezne države
+Other states	Druge zvezne države
+Waiting for the position…	Čakam na položaj…
+you arrive	prispete
+For the trail and the guidance with the screen off, allow the location all the time (Settings › Permissions).	Za sled in vodenje ob ugasnjenem zaslonu dovolite lokacijo ves čas (Nastavitve › Dovoljenja).
+Tornado and extreme warnings	Opozorila pred tornadi in skrajnim vremenom
+United States: tornado, severe thunderstorm, flash flood and other dangerous warnings of the National Weather Service for your town.	ZDA: tornado, huda nevihta, hudourniška poplava in druga nevarna opozorila National Weather Service za vaš kraj.
+Caution	Previdno
+Choose the county / country ›	Izberite okrožje / državo ›
+Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Dotaknite se tega, kar ste opazili: slana, toča, žled ali zastajanje vode.
+gendarmerie	žandarmerija
+Watch	Pripravljenost
+Advisory	Obvestilo
+WATCH	PRIPRAVLJENOST
+ADVISORY	OBVESTILO
+DROUGHT	SUŠA
+FIRE	POŽAR
+HAIL	TOČA
+Official forecast (NWS)	Uradna napoved (NWS)
+Drought (US Drought Monitor)	Suša (US Drought Monitor)
+Fire danger and lightning	Požarna nevarnost in strele
+Hail and wind reports	Poročila o toči in vetru
+extreme	skrajna
+NWS not answering	NWS se ne odziva
+ in 12 h	 v 12 h
+abnormally dry	neobičajno suho
+severe	huda
+exceptional	izjemna
+no drought	brez suše
+thunder 	nevihta 
+hail up to 	toča do 
+none in 24–48 h	nič v 24–48 h
+wind reports	poročila o vetru
+Wind 20 ft	Veter 20 ft
+Thunder	Nevihta
+Rain in 24 h: 	Dež v 24 h: 
+D0 abnormally dry, D1 moderate, D2 severe, D3 extreme, D4 exceptional drought.	D0 neobičajno suho, D1 zmerna, D2 huda, D3 skrajna, D4 izjemna suša.
+The US Drought Monitor map comes out every Thursday	Zemljevid US Drought Monitor izide vsak četrtek
+Grass fire (12 h): 	Požar trave (12 h): 
+Red flag index (24 h): 	Indeks Red Flag (24 h): 
+Lightning (1–6, 24 h): 	Strele (1–6, 24 h): 
+Thunder chance (24 h): 	Možnost nevihte (24 h): 
+A Red Flag Warning, when there is one, is among the warnings.	Red Flag Warning je, če velja, med opozorili.
+Reports today and yesterday, within 50 km	Poročila danes in včeraj, v krogu 50 km
+hail 	toča 
+No hail or damaging wind reported.	Ni prijavljene toče ali škodljivega vetra.
+What	Kaj
+Dist.	Razd.
+Estimated from the magnitude and the distance to the focus (an intensity scale like the Modified Mercalli one); for reports from people, see USGS "Did You Feel It?".	Ocenjeno iz magnitude in razdalje do žarišča (lestvica jakosti, podobna prilagojeni Mercallijevi); za poročila ljudi glejte USGS »Did You Feel It?«.
+Advisory: weather that is a nuisance or can become dangerous if you are not careful.	Obvestilo: vreme, ki je nadležno ali lahko postane nevarno, če niste previdni.
+Watch: the conditions are right for dangerous weather. Be ready to act, keep up with the warnings.	Pripravljenost: razmere so primerne za nevarno vreme. Bodite pripravljeni ukrepati in spremljajte opozorila.
+Warning: dangerous weather is happening or about to happen. Take action now to protect yourself.	Opozorilo: nevarno vreme je tu ali tik pred tem. Ukrepajte zdaj in se zaščitite.
+Area: 	Območje: 
+Unhealthy for sensitive groups	Nezdravo za občutljive skupine
+Unhealthy	Nezdravo
+Very unhealthy	Zelo nezdravo
+Hazardous	Nevarno
