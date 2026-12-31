@@ -263,8 +263,7 @@ public final class PlacesActivity extends Activity {
 						}
 						ui.post(new Runnable() {
 							public void run() {
-								// not under a running tutorial: the page built again would end it
-								if (found == null && mode != null && !"map".equals(mode) && !isFinishing() && !(tour != null && tour.active())) showList();
+								fresh();
 							}
 						});
 					}
@@ -273,6 +272,25 @@ public final class PlacesActivity extends Activity {
 				}
 			}
 		}, "places-weather").start();
+	}
+
+	private boolean stale;
+
+	/** The weather of a town has come: the list is built again, but not under a running tutorial (it would end it). */
+	private void fresh() {
+		// v3.032.03: nor under a finger that moves a town: the card would fall back. The list is built again when it is let go.
+		stale = dragRow != null;
+		if (stale) return;
+		if (found == null && mode != null && !"map".equals(mode) && !isFinishing() && !(tour != null && tour.active())) showList();
+	}
+
+	/** The card has been let go: what came meanwhile is shown, once the card has slid into its place. */
+	private void dropped() {
+		if (stale) ui.postDelayed(new Runnable() {
+			public void run() {
+				if (stale) fresh();
+			}
+		}, 200);
 	}
 
 	/** v2.313: the download lines of the Localities window, drawn again while the maps come. */
@@ -473,11 +491,7 @@ public final class PlacesActivity extends Activity {
 			inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), 0); // the note ends at the edge
 		}
 		if (mode.equals("list")) {
-			under.addView(note(Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
-					"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta.")), new LinearLayout.LayoutParams(-1, -2));
-		} else if (sel) {
-			under.addView(note(Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
-					"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
+			under.addView(note(Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor.")), new LinearLayout.LayoutParams(-1, -2));
 		}
 		if (sel) {
 			// v2.270 (Viorel 30.11): Label and Delete in a frosted-glass bar in the app's theme, round icons as the main screen's bar.
@@ -491,7 +505,7 @@ public final class PlacesActivity extends Activity {
 			}
 			LinearLayout bar = new LinearLayout(this);
 			bar.setGravity(Gravity.CENTER);
-			bar.setPadding(px(10), px(8), px(10), px(8));
+			bar.setPadding(px(8), px(6), px(8), px(5));
 			bar.setBackground(round(Glass.alpha(cardC, 0.86f), px(32), edge));
 			if (Build.VERSION.SDK_INT >= 21) bar.setElevation(px(6));
 			boolean one = ticked.size() == 1;
@@ -499,17 +513,30 @@ public final class PlacesActivity extends Activity {
 				public void run() {
 					if (ticked.size() == 1) askLabel(ticked.iterator().next());
 				}
-			}, one ? null : Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă.")), "label"), new LinearLayout.LayoutParams(px(132), -2));
+			}, one ? null : Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă.")), "label"), new LinearLayout.LayoutParams(-2, -2));
 			boolean ok = ticked.size() > 0 && !allSel;
-			bar.addView(Tour.mark(footBtn("trash", Tr.t("Delete", "Șterge") + (ticked.size() > 0 ? " (" + ticked.size() + ")" : ""), ok, warnR, new Runnable() {
+			bar.addView(Tour.mark(footBtn("trash", Tr.t("Delete", "Șterge"), ok, warnR, new Runnable() {
 				public void run() {
 					deleteTicked();
 				}
-			}, ok ? null : allSel ? Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.")), "delete"), new LinearLayout.LayoutParams(px(132), -2));
+			}, ok ? null : allSel ? Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge.") : Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.")), "delete"), new LinearLayout.LayoutParams(-2, -2));
 			LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(-2, -2);
 			bl.gravity = Gravity.CENTER_HORIZONTAL;
 			bl.setMargins(0, px(8), 0, px(flow ? 18 : HelpButton.ROOM)); // the (?) button stands under it, on a wide screen beside it
-			col.addView(bar, bl);
+			if (sideways) {
+				bar.setOrientation(LinearLayout.VERTICAL);
+				int at = col.indexOfChild(sv);
+				col.removeView(sv);
+				LinearLayout side = new LinearLayout(this);
+				side.setGravity(Gravity.CENTER_VERTICAL);
+				side.addView(sv, new LinearLayout.LayoutParams(0, -1, 1));
+				LinearLayout.LayoutParams br = new LinearLayout.LayoutParams(-2, -2);
+				br.rightMargin = px(16);
+				br.leftMargin = px(8);
+				br.bottomMargin = px(HelpButton.SIZE);
+				side.addView(bar, br);
+				col.addView(side, at, new LinearLayout.LayoutParams(-1, 0, 1));
+			} else col.addView(bar, bl);
 		}
 		helpButton();
 		if (highlight != null) {
@@ -657,6 +684,7 @@ public final class PlacesActivity extends Activity {
 			if (!dragging) return;
 			dragging = false;
 			dragRow = null;
+			dropped();
 			cancelled = true;
 			if (from0 >= 0 && from0 < list.size() && from0 != idx) move(idx, from0);
 			animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
@@ -824,6 +852,7 @@ public final class PlacesActivity extends Activity {
 				if (!dragging) return super.onTouchEvent(e);
 				dragging = false;
 				dragRow = null;
+				dropped();
 				if (e.getActionMasked() == MotionEvent.ACTION_CANCEL && from0 >= 0 && from0 < list.size() && from0 != idx) {
 					move(idx, from0); // a called-off touch: the old place, nothing is saved
 					animate().translationY(0).scaleX(1f).scaleY(1f).setDuration(0).start();
@@ -1130,7 +1159,7 @@ public final class PlacesActivity extends Activity {
 		LinearLayout b = new LinearLayout(this);
 		b.setOrientation(LinearLayout.VERTICAL);
 		b.setGravity(Gravity.CENTER_HORIZONTAL);
-		b.setPadding(0, px(2), 0, px(2));
+		b.setPadding(px(12), px(2), px(12), px(2));
 		IconView d = new IconView(icon, on ? col : dim);
 		d.setBackground(round(page, px(22), edge));
 		if (Build.VERSION.SDK_INT >= 21) d.setElevation(px(2));
@@ -1138,15 +1167,16 @@ public final class PlacesActivity extends Activity {
 		LinearLayout.LayoutParams dl = new LinearLayout.LayoutParams(px(44), px(44));
 		dl.bottomMargin = px(4);
 		b.addView(d, dl);
-		TextView t = text(name, 13.5f, on ? ink : dim, false);
+		TextView t = text(name, 11.475f, on ? ink : dim, false);
 		t.setGravity(Gravity.CENTER);
 		t.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
-		b.addView(t);
+		t.setSingleLine(true);
+		b.addView(t, new LinearLayout.LayoutParams(-2, -2));
 		b.setMinimumHeight(px(64));
 		b.setClickable(true);
 		b.setFocusable(true);
 		b.setBackground(ripple());
-		b.setContentDescription(name + (on ? "" : ", " + Tr.t("unavailable", "indisponibil")));
+		b.setContentDescription(name + (icon.equals("trash") && ticked.size() > 0 ? " (" + ticked.size() + ")" : "") + (on ? "" : ", " + Tr.t("unavailable", "indisponibil")));
 		b.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				if (on) r.run();
@@ -1454,18 +1484,15 @@ public final class PlacesActivity extends Activity {
 			l.add(step(Tr.t("Map views", "Vederile hărții"), Tr.t("The Parcels, search and earthquake maps show your blue dot too; ⌖ centres the map on you, ≡ chooses Map or Satellite and a weather layer. With a layer on, the legend and ▶ work as on the weather map.",
 					"Hărțile Parcele, căutare și cutremur arată și ele punctul tău albastru; ⌖ centrează harta pe tine, ≡ alege Hartă sau Satelit și un strat meteo. Cu un strat pornit, legenda și ▶ merg ca pe harta meteo."), "layers"));
 		} else if (mode.equals("select")) {
-			l.add(step(Tr.t("Select towns", "Selectează localități"), Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
-					"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor."), "rows"));
+			l.add(step(Tr.t("Select towns", "Selectează localități"), Tr.t("Tap a town to tick it; drag the mark at its right to move it.", "Atinge o localitate ca s-o bifezi; trage de semnul din dreapta ca s-o muți.") + " " + Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "rows"));
 			l.add(step(Tr.t("Label", "Etichetă"), Tr.t("Tick one town to give it a label.", "Bifează o singură localitate ca să-i dai o etichetă."), "label"));
 			l.add(step(Tr.t("Delete", "Șterge"), Tr.t("Tick the towns to delete.", "Bifează localitățile de șters.") + " " + Tr.t("The last town cannot be deleted.", "Ultima localitate nu se poate șterge."), "delete"));
 		} else {
 			l.add(step(Tr.t("Towns", "Localități"), Tr.t("A tap on a town shows its weather on the main screen.", "Atingerea unei localități îi arată vremea pe ecranul principal.") + " "
-					+ Tr.t("The order of the list is the order of the main screens: the first town is the first screen (the widgets and notices follow it). Swipe left or right over the weather now to go from one to another.",
-							"Ordinea din listă este ordinea ecranelor principale: prima localitate e primul ecran (widget-urile și notificările o urmează). Glisează stânga-dreapta peste vremea de acum ca să treci de la una la alta."), "rows"));
+					+ Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "rows"));
 			if (mode.equals("list")) {
 				l.add(step(Tr.t("Search a town on the map", "Caută o localitate pe hartă"), Tr.t("The magnifier opens the map: there you find a town and add it to the list.", "Lupa deschide harta: acolo găsești o localitate și o adaugi în listă."), "search"));
-				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("Tap a town to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the screens.",
-						"Atinge o localitate ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor."), "move"));
+				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("Tap a town to tick it; drag the mark at its right to move it.", "Atinge o localitate ca s-o bifezi; trage de semnul din dreapta ca s-o muți.") + " " + Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "move"));
 			}
 		}
 		return l;
@@ -3314,7 +3341,6 @@ public final class PlacesActivity extends Activity {
 		if (getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) {
 			v.setMaxLines(2);
 			v.setEllipsize(android.text.TextUtils.TruncateAt.END);
-			v.setAutoSizeTextTypeUniformWithConfiguration(8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
 		}
 		// v3.032.01 (Viorel 31.12): upright it takes the whole width at the very bottom, the (?) button and the robot's float over it; sideways they stand at its right
 		boolean side = getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
@@ -3411,6 +3437,17 @@ public final class PlacesActivity extends Activity {
 		@Override
 		protected void onDraw(Canvas c) {
 			icon(c, name, getWidth() / 2f, getHeight() / 2f, Math.min(getWidth(), getHeight()) * (getWidth() > px(40) ? 0.5f : 1f), isEnabled() ? color : dim);
+			if (name.equals("trash") && getWidth() > px(40) && ticked.size() > 0) {
+				Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+				p.setColor(dark ? 0xFFF2B8B5 : 0xFFB3261E);
+				float r = px(9), x = getWidth() - r, y = r;
+				c.drawCircle(x, y, r, p);
+				p.setColor(dark ? 0xFF1A1A1A : 0xFFFFFFFF);
+				p.setTypeface(Fonts.bold(PlacesActivity.this));
+				p.setTextSize(px(ticked.size() > 9 ? 10 : 12));
+				p.setTextAlign(Paint.Align.CENTER);
+				c.drawText("" + ticked.size(), x, y + px(4.2f), p);
+			}
 		}
 	}
 

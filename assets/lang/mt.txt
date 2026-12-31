@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	L-isem, jekk taf, u livell: ftit, medju jew ħafna.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	It-tieqa tiegħu tidher bħal telefon żgħir. Meta postha jinbidel, ir-robot itir hemm u t-telefon jerġa’ jinfetaħ. Kaxkar ir-robot lejn in-naħa l-oħra biex tmexxi t-telefon ukoll.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Bit-telefon tiegħek imqiegħed fuq ġenbu, “Editja l-għalqa” għandha żewġ kolonni; sakemm it-telefon tar-robot ikun miftuħ, il-paġna tibqa’ fuq in-nofs l-ieħor tal-iskrin.
+Choose what goes into the file.	Agħżel x’jidħol fil-fajl.
+Add keeps yours; Replace makes it as in the copy.	„Żid” iżomm tiegħek; „Ibdel” jagħmel kollox bħall-kopja.
+Last 30 days; errors longer, trips 60 days.	L-aħħar 30 jum; żbalji aktar, vjaġġi 60 jum.
+GPS error of this phone: ±%s m.	Żball GPS ta’ dan it-telefown: ±%s m.
+Your values replace the estimate.	Il-valuri tiegħek jieħdu post l-istima.
+The next estimates start from this phase.	L-istimi li jmiss jibdew minn din il-fażi.
+The field rests until the next crop.	L-għalqa tistrieħ sal-wiċċ li jmiss.
+Goes into the parcel's history.	Tidħol fl-istorja tal-biċċa art.
+Weather: from the parcel's centre.	Temp: miċ-ċentru tal-biċċa art.
+Date set by you.	Data ffissata minnek.
+From degree-days and the variety (%m).	Mill-grad-jiem u l-varjetà (%m).
+Yield forecast: in a later phase.	Tbassir tar-rendiment: f’fażi aktar tard.
+No harvested crop yet.	Għad m’hemmx wiċċ maħsud.
+No product written yet.	Għad m’hemmx prodott miktub.
+The pause and the weather are saved too.	Jinżammu wkoll iż-żmien ta’ stennija u t-temp.
+Water may stand here (relief estimate).	Hawn jista’ jieqaf l-ilma (stima mir-riljiev).
+The parcel's corners.	Il-kantunieri tal-biċċa art.
+Corners: in the satellite view.	Kantunieri: fil-veduta satellitari.
+The edges are not clear.	It-truf mhumiex ċari.
+The examples behave as on that day.	L-eżempji jġibu ruħhom bħal dakinhar.
+Last year's weather. Your parcels are not touched.	It-temp tas-sena l-oħra. Il-bċejjeċ tiegħek ma jintmissux.
+Only Fermier 3.0 data.	Dejta ta’ Fermier 3.0 biss.
+The lists on the phone still work.	Il-listi fit-telefown għadhom jaħdmu.
+Internet only; unused lists are deleted after 60 days.	Bl-internet biss; listi mhux użati jitħassru wara 60 jum.
+"Felt" is an estimate.	„Maħsus” hija stima.
+Reports are preliminary.	Ir-rapporti huma preliminari.
+Reminds you if the data changed.	Ifakkrek jekk id-dejta nbidlet.
+Last 4 automatic copies; lost if the app is removed.	L-aħħar 4 kopji awtomatiċi; jintilfu jekk titħassar l-app.
+Trial parcels are not included.	Il-bċejjeċ ta’ prova mhumiex inklużi.
+No soil map yet.	Għad m’hemmx mappa tal-ħamrija.
+Nothing is required.	Xejn mhu obbligatorju.
+Relief points are about 27 m apart: small hollows do not show.	Punti tar-riljiev kull madwar 27 m: ħofor żgħar ma jidhrux.
+Downloaded: %s	Imniżżel: %s
+Downloads in the background.	Jitniżżel fl-isfond.
+List order = screen order.	Ordni tal-lista = ordni tal-iskrins.
+The colours follow the crop type.	Il-kuluri jsegwu t-tip ta’ wiċċ.
+Empty: worked out from the lines.	Vojt: jinħadem mil-linji.
+Goes to the nearest place on the edge.	Jitqiegħed fl-eqreb post fuq it-tarf.
+No points yet.	Għad m’hemmx punti.
+estimates	stimi
+Degree days: warmth above the base temperature.	Grad-jiem: is-sħana ’l fuq mit-temperatura bażi.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: kemm tinxef malajr qatra; l-aħjar 2–8 °C.
+Location not allowed: the app's town is used.	Il-post mhux permess: tintuża l-belt tal-app.
+The town of the phone's last position.	Il-belt tal-aħħar pożizzjoni tat-telefown.
+App closed: needs "Allow all the time".	Bl-app magħluqa jinħtieġ „Ippermetti l-ħin kollu”.
+Soil values are estimates, not measurements.	Il-valuri tal-ħamrija huma stimi, mhux kejl.
+Model estimate, not a rain gauge.	Stima ta’ mudell, mhux kejl tax-xita.
+Estimate, not an official warning.	Stima, mhux twissija uffiċjali.
+Values: Open-Meteo forecast.	Valuri: tbassir ta’ Open-Meteo.
+Texts in English.	Testi bl-Ingliż.
+For Google Drive, tap the menu in that window.	Għal Google Drive, agħfas il-menu f’dik it-tieqa.
+Tap a town to tick it; drag the mark at its right to move it.	Tektek fuq lokalità biex timmarkaha; kaxkar is-sinjal fuq il-lemin biex iċċaqalqaha.

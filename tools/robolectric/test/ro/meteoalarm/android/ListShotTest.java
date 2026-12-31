@@ -198,7 +198,7 @@ public class ListShotTest {
 			ShadowLooper.idleMainLooper();
 			String n = "note-" + what + (pass == 1 ? "-sel" : "");
 			end(n);
-			TownsShotTest.bottomNote(root(), pass == 1 ? "Atinge o parcelă ca s-o bifezi" : "Atinge o parcelă ca s-o deschizi", pw, n);
+			if (pass == 1) TownsShotTest.noNote(root(), "Ordinea listei", n); // v3.032.03: no note while ticking
 		}
 		sel.set(list, false);
 	}

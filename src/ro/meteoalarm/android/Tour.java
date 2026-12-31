@@ -670,6 +670,7 @@ final class Tour {
 		int L = cv[0] + px(12), T = Math.max(cv[1], topRoom) + px(8), R = w - cv[2] - px(12), B = h - cv[3] - px(10);
 		boolean large = large(w, h, dp), two = two(w, h, dp);
 		int cw = large ? px(480) : two ? Math.min(column(w, dp), R - L) : Math.min(px(560), R - L);
+		if (large && fit(cw, B - T) > (B - T) * 0.4f) cw = Math.min(px(960), R - L); // up to twice as wide, so it is lower
 		int ch = fit(cw, large || two ? B - T : Math.round((B - T) * 0.52f));
 		// how far down the part may go: the card waits below it, on a phone upright and on a large screen
 		float limit = two ? B : B - ch - px(12);
@@ -688,6 +689,7 @@ final class Tour {
 		} else {
 			View t = null;
 			for (int i = 0; i < root.getChildCount() && t == null; i++) if (root.getChildAt(i) != ov && root.getChildAt(i).getVisibility() == View.VISIBLE) t = find(root.getChildAt(i), s.mark);
+			if (t != null) UiKit.Strip.reveal(t);
 			if (t == null || t.getWidth() == 0) {
 				if (tries < 40) {
 					later(50);
@@ -743,7 +745,20 @@ final class Tour {
 			if (room > ch) ch = fit(cw, room);
 		}
 		float x, y;
-		if (large) {
+		if (large && cw > px(480)) {
+			// at the edge away from the part; under or over the part when it cannot stand beside it
+			boolean left = hole != null && hole.centerX() > w / 2f;
+			x = left ? L : R - cw;
+			y = (T + B - ch) / 2f;
+			if (hole != null && hole.left < x + cw + px(12) && hole.right > x - px(12)) {
+				if (B - hole.bottom - px(12) >= ch) y = B - ch;
+				else if (hole.top - px(12) - T >= ch) y = T;
+				else {
+					y = B - ch;
+					hole.bottom = Math.min(hole.bottom, y - px(12));
+				}
+			}
+		} else if (large) {
 			// in the middle; moved off the ring: under it, over it, beside it
 			x = (L + R - cw) / 2f;
 			y = (T + B - ch) / 2f;

@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	De naam, als je hem weet, en een niveau: weinig, middel of veel.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Zijn venster lijkt op een kleine telefoon. Als de plaats verandert, vliegt de robot erheen en gaat de telefoon weer open. Sleep de robot naar de andere kant om ook de telefoon te verplaatsen.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Houdt u uw telefoon dwars, dan heeft „Perceel bewerken” twee kolommen; zolang de telefoon van de robot open is, blijft de pagina op de andere helft van het scherm.
+Choose what goes into the file.	Kies wat in het bestand komt.
+Add keeps yours; Replace makes it as in the copy.	‘Toevoegen’ houdt de jouwe; ‘Vervangen’ maakt alles zoals in de kopie.
+Last 30 days; errors longer, trips 60 days.	Laatste 30 dagen; fouten langer, reizen 60 dagen.
+GPS error of this phone: ±%s m.	GPS-fout van deze telefoon: ±%s m.
+Your values replace the estimate.	Jouw waarden vervangen de schatting.
+The next estimates start from this phase.	De volgende schattingen starten vanaf dit stadium.
+The field rests until the next crop.	Het veld rust tot het volgende gewas.
+Goes into the parcel's history.	Komt in de geschiedenis van het perceel.
+Weather: from the parcel's centre.	Weer: van het midden van het perceel.
+Date set by you.	Door jou ingestelde datum.
+From degree-days and the variety (%m).	Uit graaddagen en ras (%m).
+Yield forecast: in a later phase.	Opbrengstprognose: in een latere fase.
+No harvested crop yet.	Nog geen geoogst gewas.
+No product written yet.	Nog geen middel genoteerd.
+The pause and the weather are saved too.	De wachttijd en het weer worden ook bewaard.
+Water may stand here (relief estimate).	Hier kan water blijven staan (schatting uit het reliëf).
+The parcel's corners.	De hoeken van het perceel.
+Corners: in the satellite view.	Hoeken: in de satellietweergave.
+The edges are not clear.	De randen zijn niet duidelijk.
+The examples behave as on that day.	De voorbeelden gedragen zich als op die dag.
+Last year's weather. Your parcels are not touched.	Weer van vorig jaar. Je percelen blijven ongemoeid.
+Only Fermier 3.0 data.	Alleen gegevens van Fermier 3.0.
+The lists on the phone still work.	De lijsten op de telefoon werken nog.
+Internet only; unused lists are deleted after 60 days.	Alleen met internet; ongebruikte lijsten worden na 60 dagen gewist.
+"Felt" is an estimate.	‘Gevoeld’ is een schatting.
+Reports are preliminary.	De meldingen zijn voorlopig.
+Reminds you if the data changed.	Herinnert je als gegevens zijn veranderd.
+Last 4 automatic copies; lost if the app is removed.	Laatste 4 automatische kopieën; weg als je de app verwijdert.
+Trial parcels are not included.	Proefpercelen zijn niet inbegrepen.
+No soil map yet.	Nog geen bodemkaart.
+Nothing is required.	Niets is verplicht.
+Relief points are about 27 m apart: small hollows do not show.	Reliëfpunten om de ca. 27 m: kleine laagtes zie je niet.
+Downloaded: %s	Gedownload: %s
+Downloads in the background.	Downloadt op de achtergrond.
+List order = screen order.	Volgorde van de lijst = volgorde van de schermen.
+The colours follow the crop type.	De kleuren volgen het gewastype.
+Empty: worked out from the lines.	Leeg: berekend uit de lijnen.
+Goes to the nearest place on the edge.	Komt op de dichtstbijzijnde plek van de rand.
+No points yet.	Nog geen punten.
+estimates	schattingen
+Degree days: warmth above the base temperature.	Graaddagen: warmte boven de basistemperatuur.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: hoe snel een druppel droogt; 2–8 °C is het best.
+Location not allowed: the app's town is used.	Locatie niet toegestaan: de plaats van de app geldt.
+The town of the phone's last position.	De plaats van de laatste positie van de telefoon.
+App closed: needs "Allow all the time".	Met gesloten app is ‘Altijd toestaan’ nodig.
+Soil values are estimates, not measurements.	Bodemwaarden zijn schattingen, geen metingen.
+Model estimate, not a rain gauge.	Modelschatting, geen regenmeter.
+Estimate, not an official warning.	Schatting, geen officiële waarschuwing.
+Values: Open-Meteo forecast.	Waarden: verwachting van Open-Meteo.
+Texts in English.	Teksten in het Engels.
+For Google Drive, tap the menu in that window.	Voor Google Drive tik je in dat venster op het menu.
+Tap a town to tick it; drag the mark at its right to move it.	Tik op een plaats om haar aan te vinken; sleep het teken rechts om haar te verplaatsen.

@@ -113,6 +113,7 @@ public class WinShotTest {
 	/** The tallest scrolling part of the top of the screen. */
 	/** v3.030.02: scrolled to the end, the content stands over the (?) and the floating buttons, which do not touch. */
 	private void over(String what, UiKit.Sheet w) throws Exception {
+		if (!w.full) return; // v3.032.03: a small window has no floating buttons to stand under
 		layout();
 		ScrollView s = (ScrollView) get(w, "scroll");
 		s.scrollTo(0, 100000);
@@ -352,7 +353,7 @@ public class WinShotTest {
 		layout();
 		Object pd3 = get(ui, "pd3");
 		UiKit.Sheet sh = (UiKit.Sheet) get(pd3, "sheet");
-		check(sh.full && sh.help != null, "the Terrain window has its tutorial");
+		check(sh.help != null, "the Terrain window has its tutorial");
 		for (boolean l : new boolean[] { false, true }) {
 			ctl = start(ctl, l);
 			ui = (CropUi) get(a, "crops");
@@ -401,6 +402,7 @@ public class WinShotTest {
 		}
 
 		// every window with buttons: they float, the (?) above them
+		java.util.Map<String, Boolean> fresh = new java.util.HashMap<String, Boolean>();
 		for (boolean l : new boolean[] { false, true }) {
 			ctl = start(ctl, l);
 			ui = (CropUi) get(a, "crops");
@@ -420,7 +422,8 @@ public class WinShotTest {
 				}
 				layout();
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("which") ? staticOf(ParcelCopy.class, "sheet") : get(ui, "sheet"));
-				check(w != null && w.open() && w.full, n + " is a whole window");
+				check(w != null && w.open(), n + " is open"); // v3.032.03: whole only when the content needs it
+				fresh.put(n + o, w.full);
 				narrow(n + o, w.scrim);
 				shot("btn-" + n + o);
 				over(n + o, w);
@@ -428,6 +431,83 @@ public class WinShotTest {
 				if (n.equals("which")) ((FrameLayout) root()).removeView(w.scrim);
 				else ui.closeSheet();
 			}
+		}
+		// v3.032.03: turned while open, a window has the size it would have if opened there; what was written stays
+		for (boolean l : new boolean[] { false, true }) {
+			ctl = start(ctl, l);
+			ui = (CropUi) get(a, "crops");
+			for (String n : new String[] { "irrigation", "measure", "treatment", "note", "phase", "harvest", "lost" }) {
+				turn(l);
+				Parcels.Parcel x = Parcels.get(a, 7);
+				if (n.equals("irrigation")) ui.irrigation(x, null);
+				else if (n.equals("measure")) ui.measurement(x, null);
+				else if (n.equals("treatment")) ui.treatment(x, null);
+				else if (n.equals("note")) ui.note(x, null);
+				else if (n.equals("phase")) ui.phase(x, 0);
+				else if (n.equals("harvest")) ui.harvest(x, 0);
+				else ui.lost(x, 0);
+				layout();
+				UiKit.Sheet w = (UiKit.Sheet) get(ui, "sheet");
+				List<android.widget.EditText> in = new ArrayList<android.widget.EditText>();
+				all(w.scrim, android.widget.EditText.class, in);
+				if (!in.isEmpty()) in.get(in.size() - 1).setText("12");
+				for (int k = 0; k < 3; k++) {
+					boolean now = (k % 2 == 0) != l;
+					turn(now);
+					layout();
+					String o = n + (now ? "-l" : "");
+					check(w.open(), o + " stays open when turned");
+					System.out.println("ROT " + (l ? "from land " : "from port ") + o + " full=" + w.full);
+					check(w.full == fresh.get(o), o + " turned: whole=" + w.full + ", opened there: " + fresh.get(o));
+					check(in.isEmpty() || (in.get(in.size() - 1).isShown() && in.get(in.size() - 1).getText().toString().equals("12")), o + " turned: what was written stays");
+					TextView sv = w.saveButton();
+					check(sv.isShown() && sv.getHeight() > 0, o + " turned: Save is there");
+					narrow(o, w.scrim);
+					if (k < 2) shot("rot-" + (l ? "from-l-" : "from-p-") + o);
+				}
+				ui.closeSheet();
+			}
+		}
+		// the keyboard takes half of the screen: Cancel and Save stay over it; a form that grows past the screen takes all of it
+		ctl = start(ctl, false);
+		ui = (CropUi) get(a, "crops");
+		for (String n : new String[] { "irrigation", "measure", "treatment", "note", "phase", "harvest", "lost" }) {
+			Parcels.Parcel x = Parcels.get(a, 7);
+			if (n.equals("irrigation")) ui.irrigation(x, null);
+			else if (n.equals("measure")) ui.measurement(x, null);
+			else if (n.equals("treatment")) ui.treatment(x, null);
+			else if (n.equals("note")) ui.note(x, null);
+			else if (n.equals("phase")) ui.phase(x, 0);
+			else if (n.equals("harvest")) ui.harvest(x, 0);
+			else ui.lost(x, 0);
+			layout();
+			UiKit.Sheet w = (UiKit.Sheet) get(ui, "sheet");
+			boolean was = w.full;
+			FrameLayout rt = (FrameLayout) root();
+			int pb = rt.getPaddingBottom(), kb = Math.round(a.getResources().getDisplayMetrics().heightPixels * 0.42f);
+			rt.setPadding(rt.getPaddingLeft(), rt.getPaddingTop(), rt.getPaddingRight(), kb);
+			layout();
+			android.graphics.Rect g = new android.graphics.Rect();
+			TextView sv = w.saveButton();
+			boolean seen = sv.getGlobalVisibleRect(g);
+			System.out.println("KEYS " + n + " full=" + was + "->" + w.full + " save " + g.height() + "/" + sv.getHeight());
+			shot("keys-" + n);
+			check(seen && g.height() == sv.getHeight(), n + ": Save is in sight over the keyboard");
+			rt.setPadding(rt.getPaddingLeft(), rt.getPaddingTop(), rt.getPaddingRight(), pb);
+			layout();
+			if (!was) {
+				View tall = new View(a);
+				((ViewGroup) w.body).addView(tall, new android.widget.LinearLayout.LayoutParams(-1, 1));
+				ViewGroup form = (ViewGroup) get(w, "inside");
+				w.body.removeView(tall);
+				form.addView(tall, new android.widget.LinearLayout.LayoutParams(-1, a.getResources().getDisplayMetrics().heightPixels));
+				layout();
+				layout();
+				System.out.println("GROWN " + n + " full=" + w.full);
+				check(w.full, n + ": a form that no longer fits takes the whole screen");
+				check(sv.getGlobalVisibleRect(g) && g.height() == sv.getHeight(), n + ": Save is in sight after that");
+			}
+			ui.closeSheet();
 		}
 		ctl = start(ctl, false);
 		ui = (CropUi) get(a, "crops");
@@ -464,7 +544,7 @@ public class WinShotTest {
 				layout();
 				boolean mine = !n.equals("copy") && !n.equals("restore");
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("terrain") ? get(get(ui, "pd3"), "sheet") : mine ? get(ui, "sheet") : staticOf(ParcelCopy.class, "sheet"));
-				check(w != null && w.open() && w.full, n + " is a whole window");
+				check(w != null && w.open(), n + " is open"); // v3.032.03: whole only when the content needs it
 				narrow(n + o, w.scrim);
 				shot("all-" + n + o);
 				ScrollView sv = (ScrollView) get(w, "scroll");
@@ -488,14 +568,14 @@ public class WinShotTest {
 			ui.parcelData(Parcels.get(a, 7), (FrameLayout) root());
 			layout();
 			UiKit.Sheet w = (UiKit.Sheet) get(get(ui, "pd3"), "sheet");
-			check(w.full, "Parcel data is a whole window");
+			boolean page = w.full; // v3.032.03: a sheet where all of it fits (a tablet)
 			narrow("data" + o, w.scrim);
 			shot("win-data" + o);
 			scroll().scrollTo(0, 100000);
 			shot("win-data-end" + o);
 			over("data" + o, w);
 			TextView save = find(root(), Tr.t("Save", "Salvează"));
-			View q = (View) get(w, "about");
+			View q = (View) get(w, page ? "about" : "question");
 			int[] sa = new int[2], qa = new int[2];
 			save.getLocationInWindow(sa);
 			q.getLocationInWindow(qa);
@@ -598,15 +678,7 @@ public class WinShotTest {
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);
 				s.scrollTo(0, 100000); // the picture lays the page out again at another size, which drops a short scroll
-				TextView note = find(root(), Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
-						"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor."));
-				View bar = (View) find(root(), Tr.t("Edit", "Editează")).getParent().getParent();
-				int[] at = new int[2], bt = new int[2];
-				note.getLocationInWindow(at);
-				bar.getLocationInWindow(bt);
-				int gap = bt[1] - (at[1] + note.getHeight() - note.getPaddingBottom());
-				System.out.println("GAP" + o + " " + gap + " px, bar " + bar.getWidth() + "x" + bar.getHeight() + ", scroll " + s.getScrollY());
-				check(gap >= 0 && (s.getScrollY() == 0 || gap < 60), "the text ends just above the buttons: " + gap);
+				TownsShotTest.noNote(root(), Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "select" + o); // v3.032.03: no note while ticking
 			}
 		}
 		turn(false);

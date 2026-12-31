@@ -433,7 +433,7 @@ final class StatsPage {
 			else risks(body);
 		}
 		if (d == null) cropBlock(body, root);
-		TextView src = TextSize.fixed(tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
+		TextView src = TextSize.fixed(tv(Tr.t("Source: ", "Sursă: ") + "Open-Meteo.com, " + Tr.t("estimates", "estimări") + ". "
 				+ (status != null ? status : ""), 11.5f, false, dim), 11.5f);
 		body.addView(src, wide(16));
 		if (wide) columns(body);
@@ -507,7 +507,7 @@ final class StatsPage {
 			else risks(body);
 		}
 		if (d == null) cropBlock(body, root);
-		body.addView(TextSize.fixed(tv(Tr.t("Source: Open-Meteo (models; the soil and the risks are estimates). ", "Sursa: Open-Meteo (modele; solul și riscurile sunt estimări). ")
+		body.addView(TextSize.fixed(tv(Tr.t("Source: ", "Sursă: ") + "Open-Meteo.com, " + Tr.t("estimates", "estimări") + ". "
 				+ (status != null ? status : ""), 11.5f, false, dim), 11.5f), wide(16));
 		if (embedW >= px(600)) columns(body);
 		all.addView(body);
@@ -1054,27 +1054,33 @@ final class StatsPage {
 
 			@Override
 			protected void onMeasure(int ws, int hs2) {
-				setMeasuredDimension(Math.round(n * cell() + px(4)), px(hours > 24 ? 88 : 72));
+				// v3.032.03 (Viorel 31.12): the same height for 24 and 72 hours, so only the squares change and the page stays where it is
+				setMeasuredDimension(Math.round(n * cell() + px(4)), Math.round(dayRoom()) + px(72));
 			}
 
 			float cell() {
 				return px(42);
 			}
 
+			/** The room over the squares for "Today" and the day's name, whole at any text size. */
+			float dayRoom() {
+				return Math.max(px(16), Math.min(11 * dp * fs, 15 * dp) + px(5));
+			}
+
 			@Override
 			protected void onDraw(Canvas cv) {
-				float top = hours > 24 ? px(16) : px(2), h = px(64), w = px(36);
+				float top = dayRoom(), h = px(64), w = px(36);
 				pt.setTextAlign(Paint.Align.CENTER);
 				for (int k = 0; k < n; k++) {
 					int i = cur + k;
 					float x = px(2) + k * cell();
-					if (hours > 24 && (k == 0 || d.hourOf(i).startsWith("00"))) {
+					if (k == 0 || d.hourOf(i).startsWith("00")) {
 						pt.setStyle(Paint.Style.FILL);
 						pt.setColor(dim);
 						pt.setTextAlign(Paint.Align.LEFT);
 						pt.setTypeface(Fonts.bold());
-						pt.setTextSize(11 * dp * fs);
-						cv.drawText(d.dateOf(i).equals(today) ? Tr.t("Today", "Azi") : weekday(d.dateOf(i)), x + px(2), px(11), pt);
+						pt.setTextSize(Math.min(11 * dp * fs, 15 * dp));
+						cv.drawText(d.dateOf(i).equals(today) ? Tr.t("Today", "Azi") : weekday(d.dateOf(i)), x + px(2), top - px(5), pt);
 						pt.setTextAlign(Paint.Align.CENTER);
 					}
 					int s = Agro.score(d, i), lv = Agro.level(s), b = Agro.block(d, i);
@@ -1162,10 +1168,6 @@ final class StatsPage {
 		num.one(0.6f);
 		legend.addView(num);
 		c.addView(legend);
-		// v2.010 (Viorel): a tap on an hour opens its bubble.
-		FitText hint = TextSize.fixed(tv(Tr.t("Tap an hour for its explanation.", "Atinge o oră pentru explicație."), 12, false, dim), 12);
-		hint.one(0.6f);
-		c.addView(hint, wide(6));
 		return Tour.mark(c, "spray");
 	}
 
@@ -1335,8 +1337,7 @@ final class StatsPage {
 			String[] nm = Agro.stageNames(crop.type);
 			if (st >= 0 && st < nm.length) box.addView(pair(Tr.t("Stage", "Stadiu"), nm[st], ink), wide(6));
 		}
-		box.addView(TextSize.fixed(tv((q > xt ? Tr.t("Forecast. ", "Prognoză. ") : "") + Tr.t("Degree days add up the warmth above the crop's base temperature; the stages follow them.",
-				"Gradele-zile adună căldura de peste temperatura de bază a culturii; stadiile le urmează."), 12.5f, false, dim), 12.5f), wide(10));
+		box.addView(TextSize.fixed(tv((q > xt ? Tr.t("Forecast. ", "Prognoză. ") : "") + Tr.t("Degree days: warmth above the base temperature.", "Grade-zile: căldura peste temperatura de bază."), 12.5f, false, dim), 12.5f), wide(10));
 		bubble(dayMonth(date), box, null);
 	}
 
@@ -1465,8 +1466,7 @@ final class StatsPage {
 			}
 		};
 		c.addView(g, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, px(48)));
-		c.addView(TextSize.fixed(tv(Tr.t("ΔT = air temperature minus wet-bulb temperature: how fast a drop dries. 2–8 °C optimal. Under 2 °C the drops stay and drift, over 10 °C they dry in the air.",
-				"ΔT = temperatura aerului minus temperatura umedă: cât de repede se usucă o picătură. 2–8 °C optim. Sub 2 °C picăturile rămân și derivă, peste 10 °C se usucă în aer."), 13, false, dim), 13), wide(4));
+		c.addView(TextSize.fixed(tv(Tr.t("ΔT: how fast a drop dries; 2–8 °C is best.", "ΔT: cât de repede se usucă picătura; 2–8 °C optim."), 13, false, dim), 13), wide(4));
 		return c;
 	}
 

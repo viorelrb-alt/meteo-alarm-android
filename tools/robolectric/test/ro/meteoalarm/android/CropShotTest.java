@@ -31,28 +31,34 @@ import java.util.Locale;
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = 33, manifest = Config.NONE)
 public class CropShotTest {
-	/** v3.032.02 (Viorel 31.12): the small notes and the sources keep one size, whatever the app's text size. */
-	static final String[] NOTES = { "Sursa: ", "Valori: prognoza Open-Meteo", "Ordinea din listă", "Atinge o parcelă ca s", "Atinge o localitate ca s", "Completezi doar ce", "Faza observată apare", "După salvare, cultura",
-			"Pierderea intră în istoricul parcelei. ", "O atingere pe o înreg", "Prognoza producției, ca", "Se salvează în Desc", "Timpul de pauză și vremea", "Aici poate bălti", "Parcelele șterse se", "Vremea se ia din aceeași",
-			"Aici se scrie doar", "Se deschide aplicația Google", "La acest interval", "Aplicația păstrează singură", "La import alegi", "Alt fișier: fereastra", "Harta de sol nu e", "Scrii doar ce spune", "Un punct de relief are",
-			"Descărcat ultima oară", "Poți continua să lucrezi", "Tragi punctul pe margine", "Lasă gol ca să se", "Punctul se pune pe marg", "Statisticile folosesc", "Schimbarea culturii sau", "Pe hartă colțurile se",
-			"Cea timpurie se coace", "Atinge o oră pentru", "Estimare a modelului", "ΔT = temperatura", "Calcul: ", "La fiecare reîmprospătare" };
 
+	/** v3.032.03: every small note has the one size, at most three rows; a cut one is printed (a tap shows it whole). */
 	static void smallNotes(View v) {
-		if (v instanceof android.widget.TextView && v.isShown()) {
+		if (v instanceof android.widget.TextView && v.isShown() && v.getTag(R.id.note_watch) != null) {
 			android.widget.TextView t = (android.widget.TextView) v;
-			String s = t.getText().toString();
-			for (String n : NOTES) if (s.startsWith(n)) {
-				float sp = t.getTextSize() / v.getResources().getDisplayMetrics().scaledDensity;
-				System.out.println("NOTE " + sp + " " + n);
-				if (sp > 13.05f) throw new AssertionError("a small note grew with the text: " + sp + " sp: " + s);
-			}
+			float dp = t.getTextSize() / v.getResources().getDisplayMetrics().density;
+			if (Math.abs(dp - TextSize.NOTE) > 0.2f) throw new AssertionError("a small note has " + dp + " dp: " + t.getText());
+			if (t.getMaxLines() > TextSize.NOTE_ROWS) throw new AssertionError("a small note may take " + t.getMaxLines() + " rows: " + t.getText());
+			if (TextSize.cut(t)) System.out.println("NOTE CUT " + t.getWidth() + " px: " + t.getText());
 		}
 		if (v instanceof android.view.ViewGroup) for (int i = 0; i < ((android.view.ViewGroup) v).getChildCount(); i++) smallNotes(((android.view.ViewGroup) v).getChildAt(i));
 	}
 
+	static void stripHeights(View v) {
+		if (v instanceof UiKit.Strip && v.isShown()) {
+			UiKit.Strip st = (UiKit.Strip) v;
+			float min = 47 * v.getResources().getDisplayMetrics().density;
+			for (int i = 0; i < st.row.getChildCount(); i++) {
+				View c = st.row.getChildAt(i);
+				if (c instanceof android.widget.TextView && c.hasOnClickListeners() && c.getHeight() > 0 && c.getHeight() < min)
+					throw new AssertionError("flat button on a row: " + ((android.widget.TextView) c).getText() + " " + c.getHeight() + " px");
+			}
+		}
+		if (v instanceof android.view.ViewGroup) for (int i = 0; i < ((android.view.ViewGroup) v).getChildCount(); i++) stripHeights(((android.view.ViewGroup) v).getChildAt(i));
+	}
+
 	static void shot(View v, int w, int h, boolean dark, String out) throws Exception {
-		smallNotes(v);
+		stripHeights(v); // v3.032.03: a button on a moving row keeps its 48 dp
 		for (int k = 0; k < 2; k++) {
 			v.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
 			v.layout(0, 0, w, h);
@@ -61,6 +67,7 @@ public class CropShotTest {
 		// the test's own window may lay the view out again at its size: the asked size is set last
 		v.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(h, View.MeasureSpec.EXACTLY));
 		v.layout(0, 0, w, h);
+		smallNotes(v);
 		preDraw(v); // centred one-line texts get their place (the window does this on a phone)
 		Bitmap b = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888);
 		Canvas c = new Canvas(b);

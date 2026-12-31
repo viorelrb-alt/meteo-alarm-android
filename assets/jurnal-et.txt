@@ -1,4 +1,4 @@
-Praegune versioon: v.3.032.02 · 31.12.2026
+Praegune versioon: v.3.032.03 · 31.12.2026
 » Lühidalt, mida see versioon toob:
 »+ 3.032 @book Roboti telefon|Roboti aken näeb välja nagu väike telefon, laiade nuppudega, mida on lihtne puudutada.
 »+ 3.031 @book Põllumehe juhend|Robot küsib, mida soovite teha.
@@ -11,6 +11,7 @@ Praegune versioon: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Põllu reljeef|Näete, kuhu võib vesi koguneda ja kui järsk on kalle.
 »+ 3.027 @flag Koha ikoon|Tunnete kodu, töö või suvila ühe pilguga ära.
 »+ 3.029 @info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
+»* 3.032.03 Kasutajaliidese täiustused
 »* 3.032.02 Parandused ja stabiilsem töö
 »* 3.032.01 Parandused ja stabiilsem töö
 »* 3.032 Kasutajaliidese täiustused
@@ -23,7 +24,7 @@ Praegune versioon: v.3.032.02 · 31.12.2026
 »* 3.029.01 Kasutajaliidese täiustused
 »* 3.029 Kasutajaliidese täiustused
 »* 3.028.02 Parandused ja stabiilsem töö
-»@book Roboti telefon|Selle aken näeb välja nagu väike telefon. Kui koht muutub, lendab robot sinna ja telefon avaneb uuesti. Lohistage robot teisele poole, et ka telefoni liigutada. Kui hoiate oma telefoni külili, on lehel „Muuda põldu“ kaks veergu; kuni roboti telefon on avatud, jääb leht ekraani teisele poolele.
+»@book Roboti telefon|Selle aken näeb välja nagu väike telefon. Kui koht muutub, lendab robot sinna ja telefon avaneb uuesti. Lohistage robot teisele poole, et ka telefoni liigutada. Kui hoiate oma telefoni külili, on lehel „Muuda põldu“ kaks veergu; kuni roboti telefon on avatud, jääb leht ekraani teisele poolele. Tema jutumull näitab selle nupu pilti, mida puudutada.
 »@book Põllumehe juhend|Põllumehe lehtedel küsib robot, mida soovite teha, viib õigesse aknasse ja pärast salvestamist küsib, mida veel. Puudutage seda, et küsida, mida number tähendab, kust see tuleb ja millal uuendati. Hoidke ja lohistage liigutamiseks. „Peata juhend“ selles või ⚙︎ › Põllumehe juhend lülitab selle välja ja sisse. See ei kirjuta kunagi ise midagi: salvestate ainult teie.
 »@help Juhend igas aknas|Akna pealkirja (?) käivitab ringkäigu: osad süttivad ükshaaval ja näed, mida iga teeb. Suure teksti korral ei katkestata nuppude sõnu enam.
 »@f3 Fermier 3.0 · täielik päevik|Külvil saad lisada tiheduse, read ja väetise; „Märkus“ all on Vaatlus umbrohtude, haiguste, kahjurite ja taimede jaoks m² kohta; koristusel saad kirja panna niiskuse ja kaod. Kaer on kultuuride loendis.

@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Nimi, jos tiedät, ja taso: vähän, kohtalaisesti tai paljon.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Sen ikkuna näyttää pieneltä puhelimelta. Kun paikka vaihtuu, robotti lentää sinne ja puhelin avautuu uudelleen. Vedä robotti toiselle puolelle, niin puhelinkin siirtyy.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Kun pidät puhelintasi vaakasuunnassa, sivulla ”Muokkaa lohkoa” on kaksi palstaa; kun robotin puhelin on auki, sivu pysyy näytön toisella puoliskolla.
+Choose what goes into the file.	Valitse, mitä tiedostoon tulee.
+Add keeps yours; Replace makes it as in the copy.	”Lisää” säilyttää omasi; ”Korvaa” tekee kaiken kuin kopiossa.
+Last 30 days; errors longer, trips 60 days.	Viimeiset 30 päivää; virheet pidempään, matkat 60 päivää.
+GPS error of this phone: ±%s m.	Tämän puhelimen GPS-virhe: ±%s m.
+Your values replace the estimate.	Omat arvosi korvaavat arvion.
+The next estimates start from this phase.	Seuraavat arviot alkavat tästä vaiheesta.
+The field rests until the next crop.	Pelto lepää seuraavaan kasviin asti.
+Goes into the parcel's history.	Tallentuu lohkon historiaan.
+Weather: from the parcel's centre.	Sää: lohkon keskeltä.
+Date set by you.	Itse asettamasi päivä.
+From degree-days and the variety (%m).	Lämpösumman ja lajikkeen (%m) mukaan.
+Yield forecast: in a later phase.	Satoennuste: myöhemmässä vaiheessa.
+No harvested crop yet.	Ei vielä korjattua satoa.
+No product written yet.	Ei vielä yhtään valmistetta.
+The pause and the weather are saved too.	Myös varoaika ja sää tallentuvat.
+Water may stand here (relief estimate).	Tähän voi jäädä vettä (arvio maastosta).
+The parcel's corners.	Lohkon kulmat.
+Corners: in the satellite view.	Kulmat: satelliittinäkymässä.
+The edges are not clear.	Reunat eivät erotu selvästi.
+The examples behave as on that day.	Esimerkit toimivat kuin sinä päivänä.
+Last year's weather. Your parcels are not touched.	Viime vuoden sää. Lohkoihisi ei kosketa.
+Only Fermier 3.0 data.	Vain Fermier 3.0 -tiedot.
+The lists on the phone still work.	Puhelimen luettelot toimivat yhä.
+Internet only; unused lists are deleted after 60 days.	Vain internetillä; käyttämättömät luettelot poistetaan 60 päivän päästä.
+"Felt" is an estimate.	”Tuntunut” on arvio.
+Reports are preliminary.	Ilmoitukset ovat alustavia.
+Reminds you if the data changed.	Muistuttaa, jos tiedot ovat muuttuneet.
+Last 4 automatic copies; lost if the app is removed.	4 viimeisintä automaattista kopiota; häviävät, jos sovellus poistetaan.
+Trial parcels are not included.	Koelohkot eivät ole mukana.
+No soil map yet.	Maaperäkarttaa ei vielä ole.
+Nothing is required.	Mikään ei ole pakollista.
+Relief points are about 27 m apart: small hollows do not show.	Maastopisteet noin 27 m välein: pienet painanteet eivät näy.
+Downloaded: %s	Ladattu: %s
+Downloads in the background.	Latautuu taustalla.
+List order = screen order.	Luettelon järjestys = näyttöjen järjestys.
+The colours follow the crop type.	Värit kertovat kasvityypin.
+Empty: worked out from the lines.	Tyhjä: lasketaan viivoista.
+Goes to the nearest place on the edge.	Sijoitetaan reunan lähimpään kohtaan.
+No points yet.	Ei vielä pisteitä.
+estimates	arvioita
+Degree days: warmth above the base temperature.	Lämpösumma: lämpö peruslämpötilan yli.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: miten nopeasti pisara kuivuu; paras 2–8 °C.
+Location not allowed: the app's town is used.	Sijaintia ei sallita: käytetään sovelluksen paikkakuntaa.
+The town of the phone's last position.	Puhelimen viimeisimmän sijainnin paikkakunta.
+App closed: needs "Allow all the time".	Suljettu sovellus vaatii asetuksen ”Salli aina”.
+Soil values are estimates, not measurements.	Maaperän arvot ovat arvioita, eivät mittauksia.
+Model estimate, not a rain gauge.	Mallin arvio, ei sademittari.
+Estimate, not an official warning.	Arvio, ei virallinen varoitus.
+Values: Open-Meteo forecast.	Arvot: Open-Meteon ennuste.
+Texts in English.	Tekstit englanniksi.
+For Google Drive, tap the menu in that window.	Google Drivea varten napauta valikkoa siinä ikkunassa.
+Tap a town to tick it; drag the mark at its right to move it.	Merkitse paikkakunta napauttamalla; siirrä sitä vetämällä oikealla olevasta merkistä.

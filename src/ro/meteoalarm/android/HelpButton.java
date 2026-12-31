@@ -96,7 +96,12 @@ final class HelpButton extends View {
 
 	@Override
 	protected void onDraw(Canvas c) {
-		float x = getWidth() - CX * dp, y = getHeight() - CY * dp, r = 26 * u;
+		paint(c, p, getWidth() - CX * dp, getHeight() - CY * dp, u, dark);
+	}
+
+	/** The button's drawing round X, Y, with U = one unit of 52: on the screen, and in the robot's bubble (BubbleMarks). */
+	static void paint(Canvas c, Paint p, float x, float y, float u, boolean dark) {
+		float r = 26 * u;
 		p.setStyle(Paint.Style.FILL);
 		p.setColor(dark ? 0x73000000 : 0x29000000);
 		c.drawCircle(x, y + 3 * u, r, p);

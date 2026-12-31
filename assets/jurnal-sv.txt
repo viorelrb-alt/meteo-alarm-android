@@ -1,4 +1,4 @@
-Nuvarande version: v.3.032.02 · 31.12.2026
+Nuvarande version: v.3.032.03 · 31.12.2026
 » Kort sagt, vad den här versionen ger:
 »+ 3.032 @book Robotens telefon|Robotens fönster ser ut som en liten telefon, med breda knappar som är lätta att trycka på.
 »+ 3.031 @book Guide för lantbrukaren|Roboten frågar vad du vill göra.
@@ -11,6 +11,7 @@ Nuvarande version: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Skiftets terräng|Se var vatten kan samlas och hur brant det är.
 »+ 3.027 @flag Ikon för en ort|Känn igen hemmet, jobbet eller stugan direkt.
 »+ 3.029 @info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
+»* 3.032.03 Förbättringar av gränssnittet
 »* 3.032.02 Rättningar och stabilare drift
 »* 3.032.01 Rättningar och stabilare drift
 »* 3.032 Förbättringar av gränssnittet
@@ -23,7 +24,7 @@ Nuvarande version: v.3.032.02 · 31.12.2026
 »* 3.029.01 Förbättringar av gränssnittet
 »* 3.029 Förbättringar av gränssnittet
 »* 3.028.02 Rättningar och stabilare drift
-»@book Robotens telefon|Dess fönster ser ut som en liten telefon. När platsen ändras flyger roboten dit och telefonen öppnas igen. Dra roboten till andra sidan för att flytta telefonen också. När du håller din telefon på tvären har ”Redigera skifte” två kolumner; medan robotens telefon är öppen håller sig sidan till andra halvan av skärmen.
+»@book Robotens telefon|Dess fönster ser ut som en liten telefon. När platsen ändras flyger roboten dit och telefonen öppnas igen. Dra roboten till andra sidan för att flytta telefonen också. När du håller din telefon på tvären har ”Redigera skifte” två kolumner; medan robotens telefon är öppen håller sig sidan till andra halvan av skärmen. Dess bubbla visar en bild av knappen du ska trycka på.
 »@book Guide för lantbrukaren|På lantbrukarens sidor frågar en robot vad du vill göra, för dig till rätt fönster och frågar efter sparandet vad mer. Tryck på den för att fråga vad en siffra betyder, varifrån den kommer och när den uppdaterades. Håll och dra för att flytta. ”Stoppa guiden” i den eller ⚙︎ › Guide för lantbrukaren stänger av och slår på den. Den skriver aldrig något själv: bara du sparar.
 »@help En guide i varje fönster|(?) i ett fönsters titel startar en rundtur: delarna lyser upp en efter en och du ser vad var och en gör. Vid stor text bryts orden på knapparna inte längre.
 »@f3 Fermier 3.0 · den fullständiga journalen|Vid sådd kan du lägga till täthet, rader och gödsel; ”Anteckning” har Observation för ogräs, sjukdomar, skadedjur och plantor per m²; vid skörd kan du skriva vattenhalt och förluster. Havre finns i grödlistan.

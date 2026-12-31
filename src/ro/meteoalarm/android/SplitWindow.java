@@ -331,10 +331,9 @@ final class SplitWindow {
 	private TextView chip(String s, boolean on, final Runnable run) {
 		TextView t = k.text(s, 15, on ? k.page : k.ink, true);
 		t.setGravity(Gravity.CENTER);
-		t.setMinHeight(k.px(44));
 		t.setMinWidth(k.px(44));
-		t.setPadding(k.px(16), k.px(6), k.px(16), k.px(6));
 		t.setBackground(k.round(on ? k.ink : Glass.disc(k.dark), k.px(22), 0));
+		k.small(t, 12);
 		t.setSelected(on);
 		t.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
@@ -374,10 +373,10 @@ final class SplitWindow {
 				});
 		controls = k.col();
 		controls.addView(k.text(Tr.t("How you split", "Cum împarți"), 13, k.dim, true));
-		UiKit.Wrap way = new UiKit.Wrap(act, k.px(8));
+		UiKit.Strip way = new UiKit.Strip(act, k.px(8));
 		for (int i = 0; i < 2; i++) {
 			final boolean l = i == 0;
-			way.addView(chip(l ? Tr.t("Lengthwise", "Pe lungime") : Tr.t("Widthwise", "Pe lățime"), lengthwise == l, new Runnable() {
+			way.add(chip(l ? Tr.t("Lengthwise", "Pe lungime") : Tr.t("Widthwise", "Pe lățime"), lengthwise == l, new Runnable() {
 				public void run() {
 					lengthwise = l;
 					for (Part p : draft) p.hand = false;
@@ -388,16 +387,16 @@ final class SplitWindow {
 		}
 		controls.addView(way, k.lp(-1, -2, 4));
 		controls.addView(k.text(Tr.t("In how many parts", "În câte părți"), 13, k.dim, true), k.lp(-1, -2, 8));
-		UiKit.Wrap many = new UiKit.Wrap(act, k.px(8));
+		UiKit.Strip many = new UiKit.Strip(act, k.px(8));
 		for (int n = 2; n <= 4; n++) {
 			final int c = n;
-			many.addView(chip("" + n, draft.size() == n, new Runnable() {
+			many.add(chip("" + n, draft.size() == n, new Runnable() {
 				public void run() {
 					count(c);
 				}
 			}));
 		}
-		many.addView(chip(draft.size() > 4 ? "" + draft.size() : Tr.t("Other number", "Alt număr"), draft.size() > 4, new Runnable() {
+		many.add(chip(draft.size() > 4 ? "" + draft.size() : Tr.t("Other number", "Alt număr"), draft.size() > 4, new Runnable() {
 			public void run() {
 				otherNumber();
 			}
@@ -618,15 +617,15 @@ final class SplitWindow {
 				stop = true;
 			} else if (used >= 0) {
 				note(Tr.t("The area is used up. You cannot define part %s any more.", "Suprafața s-a terminat. Nu mai poți defini partea %s.").replace("%s", "" + draft.get(used + 1).sub.code), 2);
-				UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
-				if (used >= 1) w.addView(chip(Tr.t("Split in %s", "Împarte în %s").replace("%s", "" + (used + 1)), false, new Runnable() {
+				UiKit.Strip w = new UiKit.Strip(act, k.px(8));
+				if (used >= 1) w.add(chip(Tr.t("Split in %s", "Împarte în %s").replace("%s", "" + (used + 1)), false, new Runnable() {
 					public void run() {
 						typing = false;
 						k.hideKeys(page.scrim);
 						count(used + 1);
 					}
 				}));
-				w.addView(chip(Tr.t("Make %s smaller", "Micșorează %s").replace("%s", "" + draft.get(used).sub.code), false, new Runnable() {
+				w.add(chip(Tr.t("Make %s smaller", "Micșorează %s").replace("%s", "" + draft.get(used).sub.code), false, new Runnable() {
 					public void run() {
 						EditText e = draft.get(used).field;
 						if (e == null) return;
@@ -742,30 +741,30 @@ final class SplitWindow {
 		page.body.addView(messages, k.lp(-1, -2, 4));
 		if (showFields) fields(p);
 		addSketch();
-		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
-		w.addView(chip("\u2316 " + Tr.t("Coordinates", "Coordonate"), showFields, new Runnable() {
+		UiKit.Strip w = new UiKit.Strip(act, k.px(8));
+		w.add(chip("\u2316 " + Tr.t("Coordinates", "Coordonate"), showFields, new Runnable() {
 			public void run() {
 				showFields = !showFields;
 				k.hideKeys(page.scrim);
 				draw();
 			}
 		}));
-		w.addView(chip("+ " + Tr.t("Point", "Punct"), false, new Runnable() {
+		w.add(chip("+ " + Tr.t("Point", "Punct"), false, new Runnable() {
 			public void run() {
 				addPoint();
 			}
 		}));
-		if (pick >= 0 && points(p) > 3) w.addView(chip("\uD83D\uDDD1 " + Tr.t("Delete point %s", "Șterge punctul %s").replace("%s", "" + (pick + 1)), false, new Runnable() {
+		if (pick >= 0 && points(p) > 3) w.add(chip("\uD83D\uDDD1 " + Tr.t("Delete point %s", "Șterge punctul %s").replace("%s", "" + (pick + 1)), false, new Runnable() {
 			public void run() {
 				removePoint(pick);
 			}
 		}));
-		if (all().size() > 1) w.addView(chip(Tr.t("Take the shared points", "Ia punctele comune"), false, new Runnable() {
+		if (all().size() > 1) w.add(chip(Tr.t("Take the shared points", "Ia punctele comune"), false, new Runnable() {
 			public void run() {
 				shared();
 			}
 		}));
-		if (!gpsWanted) w.addView(chip("\u2316 " + Tr.t("Point here", "Punct aici"), false, new Runnable() {
+		if (!gpsWanted) w.add(chip("\u2316 " + Tr.t("Point here", "Punct aici"), false, new Runnable() {
 			public void run() {
 				gpsWanted = true;
 				if (!ro.meteoalarm.android.Locator.allowed(act)) act.gpsOnMap();
@@ -825,7 +824,7 @@ final class SplitWindow {
 			}
 			page.body.addView(r, k.lp(-1, -2, 6));
 		}
-		if (points(p) == 0) page.body.addView(TextSize.fixed(k.text(Tr.t("Press + Point for each point of the part, or take the shared points.", "Apasă + Punct pentru fiecare punct al părții sau ia punctele comune."), 14, k.dim, false), 13), k.lp(-1, -2, 6));
+		if (points(p) == 0) page.body.addView(TextSize.fixed(k.text(Tr.t("No points yet.", "Niciun punct încă."), 14, k.dim, false), 13), k.lp(-1, -2, 6));
 		View avg = CoordsPage.average(k, p.poly == null ? new double[0] : p.poly, st0.gps);
 		if (avg != null) page.body.addView(avg, k.lp(-1, -2, 8));
 	}
@@ -1030,9 +1029,9 @@ final class SplitWindow {
 		t.setPadding(k.px(12), k.px(9), k.px(12), k.px(9));
 		t.setBackground(k.round(has && fixAcc > 20 ? k.dark ? 0xFF4A3200 : 0xFFFFE7C2 : k.dark ? 0xFF17301F : 0xFFE9F0E6, k.px(12), 0));
 		gpsBox.addView(t);
-		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
-		if (pick >= 0) w.addView(here(Tr.t("Point here (point %s)", "Punct aici (punctul %s)").replace("%s", "" + (pick + 1)), has, pick));
-		w.addView(here(Tr.t("Point here (new)", "Punct aici (nou)"), has, -1));
+		UiKit.Strip w = new UiKit.Strip(act, k.px(8));
+		if (pick >= 0) w.add(here(Tr.t("Point here (point %s)", "Punct aici (punctul %s)").replace("%s", "" + (pick + 1)), has, pick));
+		w.add(here(Tr.t("Point here (new)", "Punct aici (nou)"), has, -1));
 		gpsBox.addView(w, k.lp(-1, -2, 8));
 		View avg = CoordsPage.average(k, open.poly == null ? new double[0] : open.poly, st0.gps);
 		if (avg != null && !showFields) gpsBox.addView(avg, k.lp(-1, -2, 8));
@@ -1045,7 +1044,7 @@ final class SplitWindow {
 			}
 		});
 		t.setTextColor(k.onAcc);
-		t.setBackground(k.round(k.accent, k.px(22), 0));
+		k.skin(t, k.round(k.accent, k.px(22), 0));
 		t.setEnabled(on);
 		t.setAlpha(on ? 1 : 0.45f);
 		return t;
@@ -1180,7 +1179,8 @@ final class SplitWindow {
 		sheet = k.new Sheet(page.scrim, "note", (next ? Tr.t("Next", "Urmează") : Tr.t("Now", "Acum")) + " \u00B7 " + Tr.t("Part %s", "Partea %s").replace("%s", "" + p.sub.code));
 		sheet.compact = true;
 		LinearLayout c = k.col();
-		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
+		// v3.032.03 (Viorel 31.12): 13 crops stay on several rows, only smaller
+		UiKit.Wrap w = new UiKit.Wrap(act, k.px(6));
 		final String now = next ? p.sub.next : p.sub.crop;
 		for (final Agro.Crop crop : Agro.CROPS)
 			if (!crop.noGdd() || Demo3.on(act)) w.addView(chip((now.equals(crop.key) ? "\u2713 " : "") + crop.name(), false, new Runnable() {

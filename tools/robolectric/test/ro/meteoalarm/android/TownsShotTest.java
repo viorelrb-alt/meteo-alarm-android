@@ -34,6 +34,12 @@ public class TownsShotTest {
 	}
 
 	/** v3.032.01 (Viorel 31.12): upright, the small text at the bottom takes the whole width and ends at the bottom edge of the list; the round buttons float over it. */
+	static void noNote(View root, String start, String what) {
+		List<android.widget.TextView> l = new ArrayList<android.widget.TextView>();
+		all(root, l, android.widget.TextView.class);
+		for (android.widget.TextView t : l) if (t.getText().toString().startsWith(start)) throw new AssertionError(what + ": the note is still there");
+	}
+
 	static void bottomNote(View root, String start, int w, String what) {
 		List<android.widget.TextView> l = new ArrayList<android.widget.TextView>();
 		all(root, l, android.widget.TextView.class);
@@ -46,8 +52,8 @@ public class TownsShotTest {
 			v.getLocationInWindow(sv);
 			int left = at[0] + t.getPaddingLeft(), right = w - (at[0] + t.getWidth() - t.getPaddingRight()), under = sv[1] + v.getHeight() - at[1] - t.getHeight();
 			System.out.println("CARDNOTE " + what + " left " + left + " right " + right + " under " + under + " lines " + t.getLineCount() + " list " + v.getHeight());
-			// v3.032.02: always at 12, whatever the app's text size
-			if (Math.abs(t.getTextSize() - 12 * t.getResources().getDisplayMetrics().scaledDensity) > 0.5f) throw new AssertionError(what + ": the note is not at 12: " + t.getTextSize());
+			// v3.032.03: always the one small size, whatever the app's or the phone's text size
+			if (Math.abs(t.getTextSize() - TextSize.NOTE * t.getResources().getDisplayMetrics().density) > 0.5f) throw new AssertionError(what + ": the note is not at the one size: " + t.getTextSize());
 			if (left != right || left > 66) throw new AssertionError(what + ": the note is not on the whole width: " + left + " / " + right);
 			return;
 		}
@@ -85,7 +91,7 @@ public class TownsShotTest {
 		all(root, sv, ScrollView.class);
 		for (ScrollView s : sv) s.scrollTo(0, 100000);
 		CropShotTest.shot(root, w, h, dark, name.replace(".png", "-end.png"));
-		if (!land) bottomNote(root, "Ordinea din listă", w, name);
+		if (!land) bottomNote(root, "Ordinea listei", w, name);
 		ctl.pause().stop().destroy();
 	}
 
@@ -128,7 +134,7 @@ public class TownsShotTest {
 		View root = a.findViewById(android.R.id.content);
 		CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel.png"));
 		if (!land) {
-			bottomNote(root, "Atinge o localitate", w, name + " select");
+			noNote(root, "Ordinea listei", name + " select"); // v3.032.03: no note while ticking
 			CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel-end.png"));
 			List<ScrollView> back = new ArrayList<ScrollView>();
 			all(root, back, ScrollView.class);
@@ -138,7 +144,23 @@ public class TownsShotTest {
 		rf.setAccessible(true);
 		ViewGroup rows = (ViewGroup) rf.get(a);
 		int n = rows.getChildCount();
+		{ // v3.032.03: the weather of a town that comes while a card is dragged does not take the card from under the finger
+			Method fr = PlacesActivity.class.getDeclaredMethod("fresh");
+			fr.setAccessible(true);
+			View r = rows.getChildAt(0);
+			java.lang.reflect.Field dr = r.getClass().getDeclaredField("dragging");
+			dr.setAccessible(true);
+			touch(r, android.view.MotionEvent.ACTION_DOWN, r.getWidth() - 20, 100, 0);
+			touch(r, android.view.MotionEvent.ACTION_MOVE, r.getWidth() - 20, 110, 10);
+			fr.invoke(a);
+			if (rf.get(a) != rows || !dr.getBoolean(r)) throw new AssertionError(name + ": the list was built again under the finger");
+			touch(r, android.view.MotionEvent.ACTION_UP, r.getWidth() - 20, 110, 20);
+			ShadowLooper.idleMainLooper(400, java.util.concurrent.TimeUnit.MILLISECONDS);
+			if (rf.get(a) == rows) throw new AssertionError(name + ": what came during the drag is not shown after it");
+			CropShotTest.shot(root, w, h, dark, name.replace(".png", "-sel-fresh.png"));
+		}
 		for (int pass = 0; pass < 2; pass++) {
+			rows = (ViewGroup) rf.get(a); // the list may have been built again between two drags
 			View r = rows.getChildAt(pass == 0 ? 0 : n - 1);
 			float x = r.getWidth() - 20, y = 100, far = pass == 0 ? 4000 : -4000;
 			touch(r, android.view.MotionEvent.ACTION_DOWN, x, y, 0);

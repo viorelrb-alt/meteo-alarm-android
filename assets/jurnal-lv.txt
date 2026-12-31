@@ -1,4 +1,4 @@
-Pašreizējā versija: v.3.032.02 · 31.12.2026
+Pašreizējā versija: v.3.032.03 · 31.12.2026
 » Īsumā, ko sniedz šī versija:
 »+ 3.032 @book Robota tālrunis|Robota logs izskatās kā mazs tālrunis ar platām, viegli pieskaramām pogām.
 »+ 3.031 @book Lauksaimnieka pavadonis|Robots jautā, ko vēlaties darīt.
@@ -11,6 +11,7 @@ Pašreizējā versija: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Lauka reljefs|Redziet, kur var krāties ūdens un cik stāvs ir slīpums.
 »+ 3.027 @flag Vietas ikona|Mājas, darbu vai vasarnīcu pazīsiet uzreiz.
 »+ 3.029 @info Jaunumi īsumā|Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
+»* 3.032.03 Saskarnes uzlabojumi
 »* 3.032.02 Labojumi un stabilāka darbība
 »* 3.032.01 Labojumi un stabilāka darbība
 »* 3.032 Saskarnes uzlabojumi
@@ -23,7 +24,7 @@ Pašreizējā versija: v.3.032.02 · 31.12.2026
 »* 3.029.01 Saskarnes uzlabojumi
 »* 3.029 Saskarnes uzlabojumi
 »* 3.028.02 Labojumi un stabilāka darbība
-»@book Robota tālrunis|Tā logs izskatās kā mazs tālrunis. Kad vieta mainās, robots aizlido turp un tālrunis atkal atveras. Velciet robotu uz otru pusi, lai pārvietotu arī tālruni. Turot savu tālruni horizontāli, “Rediģēt lauku” ir divas kolonnas; kamēr robota tālrunis ir atvērts, lapa paliek otrā ekrāna pusē.
+»@book Robota tālrunis|Tā logs izskatās kā mazs tālrunis. Kad vieta mainās, robots aizlido turp un tālrunis atkal atveras. Velciet robotu uz otru pusi, lai pārvietotu arī tālruni. Turot savu tālruni horizontāli, “Rediģēt lauku” ir divas kolonnas; kamēr robota tālrunis ir atvērts, lapa paliek otrā ekrāna pusē. Tā burbulis parāda pogas attēlu, kurai jāpieskaras.
 »@book Lauksaimnieka pavadonis|Lauksaimnieka lapās robots jautā, ko vēlaties darīt, aizved uz vajadzīgo logu un pēc saglabāšanas jautā, ko vēl. Pieskarieties tam, lai pajautātu, ko skaitlis nozīmē, no kurienes tas ir un kad atjaunināts. Turiet un velciet, lai pārvietotu. “Apturēt pavadoni” tajā vai ⚙︎ › Lauksaimnieka pavadonis to izslēdz un ieslēdz. Tas nekad pats neko neraksta: saglabājat tikai jūs.
 »@help Pamācība katrā logā|(?) loga virsrakstā sāk apskati: daļas pa vienai iedegas, un redzi, ko katra dara. Lielam tekstam vārdi uz pogām vairs netiek lauzti.
 »@f3 Fermier 3.0 · pilnais žurnāls|Sējot var pievienot biezību, rindas un mēslojumu; „Piezīme” ir Novērojums nezālēm, slimībām, kaitēkļiem un augiem uz m²; ražas novākšanā var pierakstīt mitrumu un zudumus. Auzas ir kultūru sarakstā.

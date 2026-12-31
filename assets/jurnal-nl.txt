@@ -1,4 +1,4 @@
-Huidige versie: v.3.032.02 · 31.12.2026
+Huidige versie: v.3.032.03 · 31.12.2026
 » Kort gezegd, wat deze versie brengt:
 »+ 3.032 @book De telefoon van de robot|Het venster van de robot lijkt op een kleine telefoon, met brede knoppen die makkelijk aan te tikken zijn.
 »+ 3.031 @book Gids voor de boer|De robot vraagt wat u wilt doen.
@@ -11,6 +11,7 @@ Huidige versie: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Reliëf van het perceel|Zie waar water kan blijven staan en hoe steil het is.
 »+ 3.027 @flag Pictogram voor een plaats|Herken huis, werk of huisje in één oogopslag.
 »+ 3.029 @info Nieuws in het kort|Eerst wat je helpt; de volledige lijst staat onder „Details”.
+»* 3.032.03 Verbeteringen aan de interface
 »* 3.032.02 Fouten hersteld en stabielere werking
 »* 3.032.01 Fouten hersteld en stabielere werking
 »* 3.032 Verbeteringen aan de interface
@@ -23,7 +24,7 @@ Huidige versie: v.3.032.02 · 31.12.2026
 »* 3.029.01 Verbeteringen aan de interface
 »* 3.029 Verbeteringen aan de interface
 »* 3.028.02 Fouten hersteld en stabielere werking
-»@book De telefoon van de robot|Zijn venster lijkt op een kleine telefoon. Als de plaats verandert, vliegt de robot erheen en gaat de telefoon weer open. Sleep de robot naar de andere kant om ook de telefoon te verplaatsen. Houdt u uw telefoon dwars, dan heeft „Perceel bewerken” twee kolommen; zolang de telefoon van de robot open is, blijft de pagina op de andere helft van het scherm.
+»@book De telefoon van de robot|Zijn venster lijkt op een kleine telefoon. Als de plaats verandert, vliegt de robot erheen en gaat de telefoon weer open. Sleep de robot naar de andere kant om ook de telefoon te verplaatsen. Houdt u uw telefoon dwars, dan heeft „Perceel bewerken” twee kolommen; zolang de telefoon van de robot open is, blijft de pagina op de andere helft van het scherm. Zijn tekstballon toont de afbeelding van de knop die u moet aantikken.
 »@book Gids voor de boer|Op de boerenpagina's vraagt een robot wat u wilt doen, brengt u naar het juiste venster en vraagt na het opslaan wat nog meer. Tik erop om te vragen wat een getal betekent, waar het vandaan komt en wanneer het is bijgewerkt. Houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” erin, of ⚙︎ › Gids voor de boer, zet hem uit en aan. Hij schrijft nooit zelf iets: alleen u slaat op.
 »@help Uitleg in elk venster|De (?) in de titel van een venster start een rondleiding: de delen lichten een voor een op en je ziet wat elk doet. Bij grote tekst worden woorden op knoppen niet meer afgebroken.
 »@f3 Fermier 3.0 · het volledige logboek|Bij het zaaien voeg je dichtheid, rijen en mest toe; “Notitie” heeft Waarneming voor onkruid, ziekten, plagen en planten per m²; bij de oogst noteer je vocht en verliezen. Haver staat in de gewassenlijst.

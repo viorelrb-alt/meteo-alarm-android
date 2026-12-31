@@ -103,10 +103,9 @@ final class ParcelList {
 		tag.setLetterSpacing(0.06f);
 		b.addView(tag);
 		b.addView(k.text(Tr.t("These are example parcels. Yours are safe and come back when you turn Fermier 3.0 off.", "Vezi parcele de exemplu. Ale tale sunt în siguranță și revin când oprești Fermier 3.0."), 14, k.ink, false), k.lp(-1, -2, 4));
-		android.view.ViewGroup r = new UiKit.Wrap(act, k.px(8));
+		UiKit.Strip r = new UiKit.Strip(act, k.px(8));
 		TextView again = k.button(Tr.t("Start the examples again", "Reia exemplele"), false);
-		again.setMinHeight(k.px(44));
-		again.setPadding(k.px(18), 0, k.px(18), 0);
+		k.small(again, 14);
 		again.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				Ask.show(act, k.dark, Tr.t("Start the examples again?", "Reiei exemplele?"), Tr.t("The 5 example parcels go back to how they were at the start. Your own parcels are not touched.", "Cele 5 parcele de exemplu revin cum au fost la început. Parcelele tale nu se ating."), null,
@@ -121,16 +120,14 @@ final class ParcelList {
 			}
 		});
 		TextView log = k.button(Tr.t("Trial log", "Jurnal de probă"), false);
-		log.setMinHeight(k.px(44));
-		log.setPadding(k.px(18), 0, k.px(18), 0);
+		k.small(log, 14);
 		log.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				act.jurnal3();
 			}
 		});
 		TextView trial = k.button(Tr.t("Trial date", "Data de probă"), false);
-		trial.setMinHeight(k.px(44));
-		trial.setPadding(k.px(18), 0, k.px(18), 0);
+		k.small(trial, 14);
 		trial.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				act.trialDay(new Runnable() {
@@ -140,9 +137,9 @@ final class ParcelList {
 				});
 			}
 		});
-		r.addView(again);
-		r.addView(trial);
-		r.addView(log);
+		r.add(again);
+		r.add(trial);
+		r.add(log);
 		b.addView(r, k.lp(-1, -2, 10));
 		String day = Demo3.day(act);
 		if (day.length() == 10) b.addView(k.text(Tr.t("Trial date: %s", "Dată de probă: %s").replace("%s", Farm3Page.longDay(day)), 14, k.accent, true), k.lp(-1, -2, 8));
@@ -354,30 +351,12 @@ final class ParcelList {
 			e.addView(add, al);
 			inner.addView(e);
 		}
-		TextView note = k.text(select ? Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
-				"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor.")
-				: Tr.t("Tap a parcel to open it; hold it to move, edit or delete parcels.", "Atinge o parcelă ca s-o deschizi; ține apăsat ca să muți, să editezi sau să ștergi parcele."), 12, k.dim, false);
-		TextSize.fixed(note, 12);
-		// v3.032.01 (Viorel 31.12): upright it takes the whole width at the very bottom, the (?) button and the robot's float over it; sideways they stand at its right
 		boolean upright = act.getResources().getConfiguration().orientation != android.content.res.Configuration.ORIENTATION_LANDSCAPE;
-		note.setPadding(k.px(upright ? 4 : 20), k.px(6), k.px(upright ? 4 : HelpButton.SIZE + 4 + 37), k.px(upright ? 4 : 14));
-		if (!select && act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) { // fixed at the bottom edge: two lines at most, the text shrinks to fit
-			note.setMaxLines(2);
-			note.setEllipsize(android.text.TextUtils.TruncateAt.END);
-			note.setAutoSizeTextTypeUniformWithConfiguration(8, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
-		}
 		boolean sideways = act.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE;
-		// v3.027 (Viorel 29.12): upright the explanation is the last row of the list (low on the screen when the parcels are few, after the last one when they scroll);
-		// sideways it stays fixed at the bottom edge, on one or two lines, and does not scroll with the cards.
+		// v3.032.03 (Viorel 31.12): no note under the list while ticking: the robot and (?) say it
 		sv.setFillViewport(true);
-		if (!list.isEmpty()) { // only once there are parcels
-			if (sideways && !select) col.addView(note);
-			else {
-				inner.addView(new View(act), new LinearLayout.LayoutParams(-1, 0, 1));
-				inner.addView(note);
-				if (upright) inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), 0); // it ends at the edge
-			}
-		}
+		// v3.032.03: with no explanation after them, the parcels keep room under the last one, so it can be scrolled out from under the (?) and the robot's button
+		if (upright && !select && !list.isEmpty()) inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), k.px(HelpButton.ROOM + 8));
 		// no strip is kept at the bottom sideways, so the cards keep clear of the (?) button at the right (equal sides)
 		if (Tour.robotSide()) inner.setPadding(k.px(10), k.px(4), k.px(10), k.px(16)); // half a screen beside the robot's phone
 		else if (sideways && !select) inner.setPadding(k.px(HelpButton.SIZE + 4), k.px(4), k.px(HelpButton.SIZE + 4), k.px(16));
@@ -387,6 +366,7 @@ final class ParcelList {
 			bar.setGravity(Gravity.CENTER);
 			bar.setClickable(true);
 			bar.setPadding(k.px(8), k.px(4), k.px(8), k.px(4));
+			bar.setClipChildren(false);
 			bar.setBackground(new LiveFrost(bar, sv));
 			final boolean one = ticked.size() == 1;
 			bar.addView(footBtn("pencil", Tr.t("Edit", "Editează"), one, k.ink, new Runnable() {
@@ -395,7 +375,7 @@ final class ParcelList {
 				}
 			}, Tr.t("Tick one parcel to edit it.", "Bifează o singură parcelă ca s-o editezi.")), new LinearLayout.LayoutParams(-2, -2));
 			final boolean ok = ticked.size() > 0;
-			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge") + (ok ? " (" + ticked.size() + ")" : ""), ok, k.dark ? k.warnR : 0xFFB3261E, new Runnable() {
+			bar.addView(footBtn("trash", Tr.t("Delete", "Șterge"), ok, k.dark ? k.warnR : 0xFFB3261E, new Runnable() {
 				public void run() {
 					List<Long> l = new ArrayList<Long>(ticked);
 					ticked.clear();
@@ -403,13 +383,16 @@ final class ParcelList {
 					host.trash(l);
 				}
 			}, Tr.t("Tick the parcels to delete.", "Bifează parcelele de șters.")), new LinearLayout.LayoutParams(-2, -2));
-			FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
-			bl.bottomMargin = k.px(6);
+			// v3.032.03 (Viorel 31.12): sideways the bar stands at the right of the list, as on the Towns page
+			if (sideways) bar.setOrientation(LinearLayout.VERTICAL);
+			FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(-2, -2, sideways ? Gravity.RIGHT | Gravity.CENTER_VERTICAL : Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
+			bl.bottomMargin = k.px(sideways ? HelpButton.SIZE : 6);
+			if (sideways) bl.rightMargin = k.px(16);
 			area.addView(bar, bl);
 			// the end of the list comes up just over the buttons, however tall they are
 			bar.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
-			note.setPadding(note.getPaddingLeft(), note.getPaddingTop(), note.getPaddingRight(), k.px(2));
-			inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), bar.getMeasuredHeight() + k.px(8));
+			if (sideways) ((FrameLayout.LayoutParams) sv.getLayoutParams()).rightMargin = bar.getMeasuredWidth() + k.px(20);
+			else inner.setPadding(inner.getPaddingLeft(), inner.getPaddingTop(), inner.getPaddingRight(), bar.getMeasuredHeight() + k.px(8));
 		}
 		Tour.put(root, col);
 	}
@@ -507,16 +490,18 @@ final class ParcelList {
 		LinearLayout c = k.col();
 		c.setGravity(Gravity.CENTER_HORIZONTAL);
 		c.setPadding(k.px(6), k.px(2), k.px(6), k.px(2));
-		c.setMinimumWidth(k.px(84));
+		c.setMinimumWidth(k.px(60));
 		c.setMinimumHeight(k.px(48));
 		UiKit.IconView iv = k.new IconView(icon, on ? col : k.dim);
 		iv.disc = true;
+		c.setClipChildren(false);
+		if (icon.equals("trash") && on) iv.badge = ticked.size();
 		c.addView(iv, new LinearLayout.LayoutParams(k.px(36), k.px(36)));
-		TextView t = k.text(name, 13, on ? col : k.dim, true); // v3.030.04: bolder, the colour of its icon
+		TextView t = k.text(name, 11.05f, on ? col : k.dim, true); // v3.030.04: bolder, the colour of its icon
 		t.setGravity(Gravity.CENTER);
 		c.addView(t, k.lp(-2, -2, 2));
 		c.setAlpha(on ? 1f : 0.8f);
-		c.setContentDescription(name);
+		c.setContentDescription(name + (icon.equals("trash") && ticked.size() > 0 ? " (" + ticked.size() + ")" : ""));
 		c.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				if (on) r.run();

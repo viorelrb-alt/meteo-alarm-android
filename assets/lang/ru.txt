@@ -3643,3 +3643,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Название, если знаешь, и степень: мало, средне или много.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Его окно похоже на маленький телефон. Когда место меняется, робот летит туда и телефон снова открывается. Перетащите робота на другую сторону, чтобы переместить и телефон.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Если держать ваш телефон горизонтально, в «Править участок» две колонки; пока телефон робота открыт, страница занимает другую половину экрана.
+Choose what goes into the file.	Выберите, что войдёт в файл.
+Add keeps yours; Replace makes it as in the copy.	«Добавить» сохранит ваши; «Заменить» сделает всё как в копии.
+Last 30 days; errors longer, trips 60 days.	Последние 30 дней; ошибки дольше, поездки 60 дней.
+GPS error of this phone: ±%s m.	Погрешность GPS этого телефона: ±%s м.
+Your values replace the estimate.	Ваши значения заменяют оценку.
+The next estimates start from this phase.	Следующие оценки считаются от этой фазы.
+The field rests until the next crop.	Поле отдыхает до следующей культуры.
+Goes into the parcel's history.	Попадает в историю участка.
+Weather: from the parcel's centre.	Погода: из центра участка.
+Date set by you.	Дата, заданная вами.
+From degree-days and the variety (%m).	По сумме тепла и сорту (%m).
+Yield forecast: in a later phase.	Прогноз урожая: на следующем этапе.
+No harvested crop yet.	Убранной культуры пока нет.
+No product written yet.	Препараты ещё не записаны.
+The pause and the weather are saved too.	Срок ожидания и погода тоже сохраняются.
+Water may stand here (relief estimate).	Здесь может стоять вода (оценка по рельефу).
+The parcel's corners.	Углы участка.
+Corners: in the satellite view.	Углы: в спутниковом виде.
+The edges are not clear.	Границы видны нечётко.
+The examples behave as on that day.	Примеры ведут себя как в этот день.
+Last year's weather. Your parcels are not touched.	Погода прошлого года. Ваши участки не меняются.
+Only Fermier 3.0 data.	Только данные Fermier 3.0.
+The lists on the phone still work.	Списки в телефоне работают и сейчас.
+Internet only; unused lists are deleted after 60 days.	Только с интернетом; неиспользуемые списки удаляются через 60 дней.
+"Felt" is an estimate.	«Ощущалось» — это оценка.
+Reports are preliminary.	Сообщения предварительные.
+Reminds you if the data changed.	Напомнит, если данные изменились.
+Last 4 automatic copies; lost if the app is removed.	4 последние автокопии; пропадут при удалении приложения.
+Trial parcels are not included.	Пробные участки не включены.
+No soil map yet.	Почвенной карты пока нет.
+Nothing is required.	Ничего не обязательно.
+Relief points are about 27 m apart: small hollows do not show.	Точки рельефа примерно через 27 м: мелкие впадины не видны.
+Downloaded: %s	Загружено: %s
+Downloads in the background.	Загружается в фоне.
+List order = screen order.	Порядок списка = порядок экранов.
+The colours follow the crop type.	Цвета показывают тип культуры.
+Empty: worked out from the lines.	Пусто: вычисляется по линиям.
+Goes to the nearest place on the edge.	Ставится в ближайшее место границы.
+No points yet.	Точек пока нет.
+estimates	оценки
+Degree days: warmth above the base temperature.	Сумма тепла: тепло выше базовой температуры.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: как быстро сохнет капля; лучше 2–8 °C.
+Location not allowed: the app's town is used.	Нет доступа к местоположению: берётся город из приложения.
+The town of the phone's last position.	Город последнего положения телефона.
+App closed: needs "Allow all the time".	При закрытом приложении нужно «Разрешить в любом режиме».
+Soil values are estimates, not measurements.	Значения почвы — оценки, а не измерения.
+Model estimate, not a rain gauge.	Оценка модели, а не дождемер.
+Estimate, not an official warning.	Оценка, а не официальное предупреждение.
+Values: Open-Meteo forecast.	Значения: прогноз Open-Meteo.
+Texts in English.	Тексты на английском.
+For Google Drive, tap the menu in that window.	Для Google Диска коснитесь меню в этом окне.
+Tap a town to tick it; drag the mark at its right to move it.	Нажмите на населённый пункт, чтобы отметить его; потяните за значок справа, чтобы переместить.

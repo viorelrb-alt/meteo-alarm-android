@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Името, ако го знаеш, и степен: малко, средно или много.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Прозорецът му прилича на малък телефон. Когато мястото му се смени, роботът лети дотам и телефонът се отваря отново. Плъзнете робота на другата страна, за да преместите и телефона.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Когато държите телефона си хоризонтално, „Редакт. парцел“ има две колони; докато телефонът на робота е отворен, страницата остава в другата половина на екрана.
+Choose what goes into the file.	Изберете какво влиза във файла.
+Add keeps yours; Replace makes it as in the copy.	„Добави“ пази вашите; „Замени“ прави всичко като в копието.
+Last 30 days; errors longer, trips 60 days.	Последните 30 дни; грешките по-дълго, пътуванията 60 дни.
+GPS error of this phone: ±%s m.	GPS грешка на този телефон: ±%s м.
+Your values replace the estimate.	Вашите стойности заменят оценката.
+The next estimates start from this phase.	Следващите оценки тръгват от тази фаза.
+The field rests until the next crop.	Нивата почива до следващата култура.
+Goes into the parcel's history.	Влиза в историята на парцела.
+Weather: from the parcel's centre.	Времето: от центъра на парцела.
+Date set by you.	Дата, зададена от вас.
+From degree-days and the variety (%m).	От градусо-дните и сорта (%m).
+Yield forecast: in a later phase.	Прогноза за добива: в по-късен етап.
+No harvested crop yet.	Още няма прибрана култура.
+No product written yet.	Още няма записан препарат.
+The pause and the weather are saved too.	Записват се и паузата, и времето.
+Water may stand here (relief estimate).	Тук може да се задържа вода (оценка по релефа).
+The parcel's corners.	Ъглите на парцела.
+Corners: in the satellite view.	Ъгли: в сателитен изглед.
+The edges are not clear.	Границите не се виждат ясно.
+The examples behave as on that day.	Примерите се държат като в този ден.
+Last year's weather. Your parcels are not touched.	Времето от миналата година. Вашите парцели не се пипат.
+Only Fermier 3.0 data.	Само данните на Fermier 3.0.
+The lists on the phone still work.	Списъците в телефона още работят.
+Internet only; unused lists are deleted after 60 days.	Само с интернет; неизползваните списъци се трият след 60 дни.
+"Felt" is an estimate.	„Усетено“ е оценка.
+Reports are preliminary.	Докладите са предварителни.
+Reminds you if the data changed.	Напомня, ако данните са се променили.
+Last 4 automatic copies; lost if the app is removed.	Последни 4 автоматични копия; губят се при изтриване на приложението.
+Trial parcels are not included.	Пробните парцели не са включени.
+No soil map yet.	Още няма почвена карта.
+Nothing is required.	Нищо не е задължително.
+Relief points are about 27 m apart: small hollows do not show.	Релефни точки през около 27 м: малките вдлъбнатини не се виждат.
+Downloaded: %s	Изтеглено: %s
+Downloads in the background.	Изтегля се на заден план.
+List order = screen order.	Ред в списъка = ред на екраните.
+The colours follow the crop type.	Цветовете следват вида култура.
+Empty: worked out from the lines.	Празно: изчислява се от линиите.
+Goes to the nearest place on the edge.	Поставя се в най-близкото място по границата.
+No points yet.	Още няма точки.
+estimates	оценки
+Degree days: warmth above the base temperature.	Градусо-дни: топлината над базовата температура.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: колко бързо съхне капката; 2–8 °C е най-добре.
+Location not allowed: the app's town is used.	Няма достъп до местоположение: ползва се градът от приложението.
+The town of the phone's last position.	Градът при последното местоположение на телефона.
+App closed: needs "Allow all the time".	При затворено приложение: нужно е „Разрешаване през цялото време“.
+Soil values are estimates, not measurements.	Почвените стойности са оценки, не измервания.
+Model estimate, not a rain gauge.	Оценка от модел, не дъждомер.
+Estimate, not an official warning.	Оценка, не официално предупреждение.
+Values: Open-Meteo forecast.	Стойности: прогноза на Open-Meteo.
+Texts in English.	Текстовете са на английски.
+For Google Drive, tap the menu in that window.	За Google Drive докоснете менюто в този прозорец.
+Tap a town to tick it; drag the mark at its right to move it.	Докоснете населено място, за да го отбележите; плъзнете знака вдясно, за да го преместите.

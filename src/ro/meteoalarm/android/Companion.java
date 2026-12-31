@@ -125,6 +125,7 @@ final class Companion {
 	private Tour.Watch myWatch;
 	/** v3.031 (Viorel 30.12): the speech bubble beside the robot: greeting, short hints, goodbye. One at a time, never on a card or a ring. */
 	private final TextView bubble;
+	private static final float BUBBLE_DP = 14;
 	private final BubbleBg bubbleBg;
 	private int bubL, bubT;
 	private boolean saying, byeRunning, bubbleTour, bubbleStrict;
@@ -404,7 +405,9 @@ final class Companion {
 		book = new Book(ctx);
 		book.setElevation(px(9)); // over the edge of its phone
 		book.setOutlineProvider(null);
-		bubble = text("", 15, ink, false); // not smaller than the tutorial card (14.5)
+		bubble = text("", BUBBLE_DP, ink, false);
+		// v3.032.03 (Viorel 31.12): one size, whatever the text size of the app or of the phone, so it covers little of the page
+		bubble.setTextSize(android.util.TypedValue.COMPLEX_UNIT_DIP, BUBBLE_DP);
 		bubble.setLineSpacing(0, 1.1f);
 		bubbleBg = new BubbleBg(card, line, ink);
 		bubble.setBackground(bubbleBg);
@@ -875,6 +878,27 @@ final class Companion {
 		return true;
 	}
 
+	/** The top of the open window that does not fill the screen, 0 when there is none. */
+	private int windowTop() {
+		if (!(layer.getParent() instanceof ViewGroup)) return 0;
+		return sheetTop((ViewGroup) layer.getParent());
+	}
+
+	private int sheetTop(ViewGroup g) {
+		for (int i = g.getChildCount() - 1; i >= 0; i--) {
+			View v = g.getChildAt(i);
+			if (v == layer || !(v instanceof ViewGroup)) continue;
+			if (v.getTag() instanceof UiKit.Sheet) {
+				int[] me = new int[2];
+				layer.getLocationInWindow(me);
+				return ((UiKit.Sheet) v.getTag()).full ? 0 : ((UiKit.Sheet) v.getTag()).top() - me[1];
+			}
+			int t = sheetTop((ViewGroup) v);
+			if (t > 0) return t;
+		}
+		return 0;
+	}
+
 	/** The best place at the present size of the text. */
 	private Spot spot() {
 		int W = layer.getWidth(), H = layer.getHeight(), bp = layer.bookPx(), pd = px(PAD_DP);
@@ -891,6 +915,31 @@ final class Companion {
 			s.rx = right ? s.x - bp : s.x + s.w;
 			s.ry = s.y + (s.h - bp) / 2;
 			s.heavy = heightFor(s.w, rows ? 3 : 4) > s.h ? 1 : 0;
+			return s;
+		}
+		if (windowTop() > 0) {
+			int ww = px(Math.min(W, H) >= px(600) ? 280 : 204), dr = bp - 2 * pd, ov = Math.round(dr * 0.78f), wt = windowTop();
+			int min = layer.getPaddingTop() + px(8) + ov, hh = Math.max(heightFor(ww, 4), Math.min(heightFor(ww, 9), wt - px(8) - min));
+			boolean right = fx >= 0.5f;
+			s.w = ww;
+			s.h = hh;
+			s.x = right ? W - layer.getPaddingRight() - px(8) - ww : layer.getPaddingLeft() + px(8);
+			s.y = Math.max(min, wt - px(8) - hh);
+			s.rx = (right ? s.x + ww - dr - px(4) : s.x + px(4)) - pd;
+			s.ry = s.y - ov - pd;
+			int top = layer.getPaddingTop() + px(8), room = wt - px(8) - top;
+			if (wt - px(8) - min < heightFor(ww, 4)) {
+				// no room for the robot on top of the phone: it stands beside it, at the top of the screen
+				s.y = top;
+				s.h = Math.max(heightFor(ww, 4), Math.min(room, heightFor(ww, 9)));
+				if (s.y + s.h > wt) {
+					// a tall window: the phone comes a little over it, at the left, where only the title is; the ✕ and the (?) stay free
+					right = false;
+					s.x = layer.getPaddingLeft() + px(8);
+				}
+				s.rx = (right ? s.x - dr - px(4) : s.x + ww + px(4)) - pd;
+				s.ry = s.y - pd;
+			}
 			return s;
 		}
 		boolean big = Math.min(W, H) >= px(600);
@@ -1187,12 +1236,19 @@ final class Companion {
 		// the guest robot on the weather screens, and a tip laid over the page: narrower (about 3 lines), so it covers little
 		int maxW = Math.min((guest || relaxPlace) && !tour ? px(150) + (scale() >= 1.5f ? px(30) : 0) : px(230) + (scale() >= 1.5f ? px(30) : 0), avail);
 		if (maxW < px(130)) return false;
-		bubble.setText(text);
+		bubble.setText(BubbleMarks.of(text, dark, dp, bubble.getCurrentTextColor()));
 		bubbleBg.tail(leftOfRobot, 0);
 		android.graphics.Rect pad = new android.graphics.Rect();
 		bubbleBg.getPadding(pad);
 		bubble.setPadding(pad.left, pad.top, pad.right, pad.bottom);
 		bubble.measure(View.MeasureSpec.makeMeasureSpec(maxW, View.MeasureSpec.AT_MOST), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+		// only as wide as its longest row
+		android.text.Layout rows = bubble.getLayout();
+		if (rows != null && rows.getLineCount() > 1) {
+			float wide = 0;
+			for (int i = 0; i < rows.getLineCount(); i++) wide = Math.max(wide, rows.getLineWidth(i));
+			bubble.measure(View.MeasureSpec.makeMeasureSpec(Math.min(maxW, (int) Math.ceil(wide) + pad.left + pad.right + 1), View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
+		}
 		int bw = bubble.getMeasuredWidth(), bh = bubble.getMeasuredHeight();
 		int x = leftOfRobot ? Math.round(ax) - air - bw : Math.round(ax + aw) + air;
 		List<Obs> obs = obstacles();
@@ -1789,6 +1845,14 @@ final class Companion {
 
 	boolean isOpen() {
 		return open;
+	}
+
+	/**
+	 * v3.032.03 (Viorel 31.12): a window that opens has the screen to itself: the phone folds into the robot. The hint a
+	 * window gets after the farmer chose its work from the phone comes after it and is shown.
+	 */
+	void windowOpened() {
+		if (open) close();
 	}
 
 	/** Back closes the panel first. */

@@ -1767,16 +1767,15 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		double area = it.zones.isEmpty() ? 0 : it.zones.get(0)[2];
 		c.addView(k.text(Tr.t("about %s ha", "circa %s ha").replace("%s", String.format(java.util.Locale.ROOT, "%.1f", area).replace('.', ',')) + " · "
 				+ Tr.t("slope %s", "pantă %s").replace("%s", it.t.slopeText().split(" · ")[0]) + " · " + Tr.t("falls towards: %s", "coboară spre: %s").replace("%s", it.t.aspectText()), 16, k.ink, true), k.lp(-1, -2, 8));
-		c.addView(TextSize.fixed(k.text(Tr.t("Water may stand here. Estimated from the relief (about %s m a point), so small hollows do not show.", "Aici poate bălti apa. Estimat din relief (circa %s m pe punct), deci denivelările mici nu se văd.").replace("%s", "" + Math.round(it.t.cellM)), 14, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("Water may stand here (relief estimate).", "Aici poate bălti apa (estimare din relief)."), 14, k.dim, false), 13), k.lp(-1, -2, 8));
 		if (Demo3.on(this)) {
-			UiKit.Wrap w = new UiKit.Wrap(this, k.px(8));
+			UiKit.Strip w = new UiKit.Strip(this, k.px(8));
 			String[] say = { Tr.t("Water stands here", "Băltește aici"), Tr.t("No water stands", "Nu băltește") };
 			final int[] value = { 2, 0 };
 			for (int i = 0; i < 2; i++) {
 				final int v = value[i];
 				android.widget.TextView b = k.button(say[i], false);
-				b.setMinHeight(k.px(44));
-				b.setPadding(k.px(18), 0, k.px(18), 0);
+				k.small(b, 12);
 				b.setOnClickListener(new View.OnClickListener() {
 					public void onClick(View x) {
 						ParcelData3.water(FarmActivity.this, it.id, v);
@@ -1784,7 +1783,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 						toast(Tr.t("Saved in the parcel's data", "Salvat în datele parcelei"));
 					}
 				});
-				w.addView(b);
+				w.add(b);
 			}
 			c.addView(Tour.mark(w, "lj_choice"), k.lp(-1, -2, 10));
 		}
@@ -3678,12 +3677,9 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		body.addView(tools, wide(6));
 		final TextView where = text(Tr.t("Looking for the position (GPS)…", "Caut poziția (GPS)…"), 15, true, ink);
 		body.addView(where, wide(10));
-		body.addView(TextSize.fixed(text(Tr.t("Tap the map to move the pin.", "Atinge harta ca să muți acul."), 13, false, dim), 13), wide(2));
 		final TextView cornInfo = TextSize.fixed(text("", 13, false, dim), 13);
 		body.addView(cornInfo, wide(4));
-		final TextView toolHint = TextSize.fixed(text(Tr.t("A long press on a point deletes it (4 to 7 points).", "Apăsarea lungă pe un punct îl șterge (între 4 și 7 puncte)."), 12, false, dim), 12);
-		body.addView(toolHint, wide(4));
-		newTools = new View[] { tools, toolHint };
+		newTools = new View[] { tools };
 		sc.addView(body);
 		box.addView(sc, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 		wrap.addView(box, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
@@ -3717,7 +3713,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				newCircle = true;
 				newCorners = circle(newCorners, Math.max(5, newCorners.length / 2));
 				m.setCorners(newCorners, cornersCb(m, cornInfo));
-				cornInfo.setText(Tr.t("The points stand evenly on a circle; move them with a finger if needed.", "Punctele stau la distanțe egale pe un cerc; mută-le cu degetul dacă e nevoie."));
+				cornInfo.setText(Tr.t("The parcel's corners.", "Colțurile parcelei."));
 				Log.i(FarmActivity.this, "FERMIER", "cerc cu " + newCorners.length / 2 + " puncte");
 			}
 		});
@@ -3764,7 +3760,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			if (kept != null) {
 				newCorners = kept;
 				m.setCorners(kept, cornersCb(m, cornInfo));
-				cornInfo.setText(Tr.t("The parcel's corners: move them with a finger if needed.", "Colțurile parcelei: mută-le cu degetul dacă e nevoie."));
+				cornInfo.setText(Tr.t("The parcel's corners.", "Colțurile parcelei."));
 			} else findCorners(m, at, cornInfo);
 		}
 		else {
@@ -4007,7 +4003,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			newCorners = null;
 			m.setCorners(null, null);
 			toolsShow();
-			info.setText(Tr.t("For the parcel's corners choose the satellite view (the globe button).", "Pentru colțurile parcelei alege vederea din satelit (butonul glob)."));
+			info.setText(Tr.t("Corners: in the satellite view.", "Colțurile: în vederea din satelit."));
 			return;
 		}
 		info.setText(Tr.t("Looking for the parcel's edges…", "Caut marginile parcelei…"));
@@ -4063,7 +4059,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 										c[2 * k] = ll[0];
 										c[2 * k + 1] = ll[1];
 									}
-									info.setText(Tr.t("The parcel's corners: move them with a finger if needed.", "Colțurile parcelei: mută-le cu degetul dacă e nevoie."));
+									info.setText(Tr.t("The parcel's corners.", "Colțurile parcelei."));
 									Log.i(FarmActivity.this, "FERMIER", "colțuri găsite din satelit");
 								} else {
 									// At least 40 m around the pin; v6.10: and at least a sixth of the screen, so
@@ -4078,7 +4074,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 										c[2 * k] = ll[0];
 										c[2 * k + 1] = ll[1];
 									}
-									info.setText(Tr.t("The edges do not stand out: move the corners with a finger.", "Marginile nu se văd clar: mută colțurile cu degetul."));
+									info.setText(Tr.t("The edges are not clear.", "Marginile nu se văd clar."));
 									Log.i(FarmActivity.this, "FERMIER", "colțurile nu s-au găsit; pătrat în jurul acului");
 								}
 								newCorners = c;
@@ -4478,7 +4474,6 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		scr("edit");
 		bandOn(false);
 		LinearLayout col = pageOf(Tr.t("Edit", "Editare"));
-		col.addView(text(Tr.t("Tap the parcel to edit: its name and the pin on the map.", "Atinge parcela de editat: numele și acul pe hartă."), 15, false, dim), wide(8));
 		List<View> cards = new java.util.ArrayList<View>();
 		for (final Parcels.Parcel p : Parcels.sorted(this)) {
 			LinearLayout card = column();
@@ -4706,7 +4701,6 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				}
 			});
 			col.addView(pt, wide(8));
-			col.addView(TextSize.fixed(text(Tr.t("drag a corner to move it; a long press deletes it", "trage un colț ca să-l muți; apăsarea lungă îl șterge"), 14, false, dim), 13), wide(4));
 		}
 		mapFloats(mapBox, map, id < 0 ? Tr.t("New parcel", "Parcelă nouă") : Tr.t("Edit", "Editare"), tab, null);
 		FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.RIGHT);
@@ -5329,7 +5323,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		trialSheet = sh;
 		sh.compact = true;
 		LinearLayout c = k.col();
-		c.addView(k.text(Tr.t("Choose a day and the example parcels behave as if it were that day.", "Alegi o zi, iar parcelele de exemplu se poartă ca și cum ar fi acea zi."), 14, k.ink, false));
+		c.addView(TextSize.fixed(k.text(Tr.t("The examples behave as on that day.", "Exemplele se poartă ca în acea zi."), 14, k.ink, false), 13));
 		final String today = ro.meteoalarm.android.core.Crops.realToday();
 		final String min = ro.meteoalarm.android.core.Agro.plus(today, -365), max = ro.meteoalarm.android.core.Agro.plus(today, 340);
 		final String[] day = { Demo3.day(this).length() == 10 ? Demo3.day(this) : today };
@@ -5362,8 +5356,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 				UiKit.setValue(box, Farm3Page.longDay(iso));
 			}
 		}), "dp_presets"), k.lp(-1, -2, 10));
-		c.addView(TextSize.fixed(k.text(Tr.t("The weather is taken from the same day of the year before. What you note stays in the examples. Your own parcels are not touched.",
-				"Vremea se ia din aceeași zi a anului trecut. Ce notezi rămâne în exemple. Parcelele tale nu se ating."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("Last year's weather. Your parcels are not touched.", "Vremea de anul trecut. Parcelele tale nu se ating."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
 		Runnable go = new Runnable() {
 			public void run() {
 				sh.close();
@@ -5423,7 +5416,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 		tv.setTextIsSelectable(true);
 		card.addView(tv);
 		c.addView(Tour.mark(card, "jp_text"), k.lp(-1, -2, 4));
-		c.addView(TextSize.fixed(k.text(Tr.t("Only what Fermier 3.0 uses is written here. Save it on the phone and add it to the chat to be read.", "Aici se scrie doar ce folosește Fermier 3.0. Îl salvezi în telefon și îl atașezi în chat ca să fie citit."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("Only Fermier 3.0 data.", "Doar datele Fermier 3.0."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		android.widget.TextView save = k.button(Tr.t("Save on the phone", "Salvează în telefon"), true);
 		save.setMinHeight(k.px(44));
 		save.setPadding(k.px(22), 0, k.px(22), 0);
@@ -5449,6 +5442,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 			}
 		});
 		android.view.ViewGroup row = new UiKit.Wrap(this, k.px(8));
+		k.small(clear, 14);
 		row.addView(Tour.mark(save, "jp_save"));
 		row.addView(Tour.mark(clear, "jp_delete"));
 		c.addView(row, k.lp(-1, -2, 12));

@@ -257,7 +257,17 @@ public class HelpShotTest {
 				Rect br = new Rect(bq[0] - tq[0], bq[1] - tq[1], bq[0] - tq[0] + bub.getWidth(), bq[1] - tq[1] + bub.getHeight());
 				if (br.left < barL || br.top < 0 || br.right > w - barR || br.bottom > h - barB) fail("the tip is off the screen " + br);
 				if (Rect.intersects(br, q)) fail("the tip " + br + " over the (?) " + q);
-				if (k == 0) shot("tap");
+				// v3.032.03 (Viorel 31.12): one size at any text size, the small round buttons drawn, the bubble no wider than its text
+				float den = a.getResources().getDisplayMetrics().density;
+				if (Math.abs(bub.getTextSize() - 14 * den) > 0.5f) fail("the tip's text is " + bub.getTextSize() / den + " dp, not 14");
+				int marks = ((android.text.Spanned) bub.getText()).getSpans(0, bub.length(), BubbleMarks.class).length;
+				if (marks != (t.contains("(?)") || t.contains(" \u203a") ? 1 : 0)) fail("the tip has " + marks + " drawn buttons: " + t);
+				float wide = 0;
+				for (int i = 0; i < bub.getLayout().getLineCount(); i++) wide = Math.max(wide, bub.getLayout().getLineWidth(i));
+				if (bub.getWidth() - bub.getPaddingLeft() - bub.getPaddingRight() > wide + 3 * den) fail("the tip is wider than its text");
+				if (bub.getHeight() < bub.getLayout().getHeight() + bub.getPaddingTop() + bub.getPaddingBottom() - 1) fail("the tip's text is cut");
+				tr("ROBOTBUBBLE " + name + " " + k + " rows " + bub.getLayout().getLineCount() + " dp " + Math.round(bub.getWidth() / den) + "x" + Math.round(bub.getHeight() / den));
+				shot("tap" + (k == 0 ? "" : "" + k));
 			} else if (k == 0) {
 				boolean smallLand = w > h && h < 420 * 3;
 				tr("ROBOTTAP " + name + " no bubble (small phone on its side, big text: " + smallLand + ")");
@@ -925,10 +935,14 @@ public class HelpShotTest {
 			fail("no (?) in " + which);
 			return;
 		}
+		Tour.current = null;
 		q.performClick();
 		settle(2);
 		android.app.AlertDialog d = org.robolectric.shadows.ShadowAlertDialog.getLatestAlertDialog();
-		if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
+		if (Tour.current != null && Tour.current.active()) { // v3.030.06: the (?) starts its tutorial
+			Tour.current.end();
+			settle(2);
+		} else if (d == null || !d.isShowing()) fail("(?) of " + which + " opened nothing");
 		else {
 			System.out.println("DBG window " + which + ": " + org.robolectric.Shadows.shadowOf(d).getTitle() + " | " + org.robolectric.Shadows.shadowOf(d).getMessage().toString().length() + " chars");
 			d.dismiss();

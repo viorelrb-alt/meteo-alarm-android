@@ -209,7 +209,7 @@ final class WinTours {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("Automatic copies", "Copii automate"), Tr.t("The ones the app made by itself.", "Cele făcute de aplicație singură."), "im_auto");
 		add(l, Tr.t("Your copies", "Copiile tale"), Tr.t("The ones you saved, in the folder you chose, with the date. Tap one to import it.", "Cele salvate de tine, din folderul ales, cu data. Atingi una ca s-o imporți."), "im_mine");
-		add(l, Tr.t("From elsewhere", "Din altă parte"), Tr.t("“Choose a file” opens where you saved the last copy.", "„Alege un fișier” se deschide unde ai salvat ultima copie."), "im_file");
+		add(l, Tr.t("From elsewhere", "Din altă parte"), Tr.t("“Choose a file” opens where you saved the last copy.", "„Alege un fișier” se deschide unde ai salvat ultima copie.") + " " + Tr.t("For Google Drive, tap the menu in that window.", "Pentru Google Drive, atinge meniul din fereastra aceea."), "im_file");
 		return l;
 	}
 

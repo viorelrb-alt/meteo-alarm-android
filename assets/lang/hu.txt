@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	A neve, ha tudod, és egy fokozat: kevés, közepes vagy sok.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Az ablaka kis telefonra hasonlít. Ha a helye megváltozik, a robot odarepül, és a telefon újra kinyílik. Húzza a robotot a másik oldalra, hogy a telefon is átkerüljön.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Ha a telefonját fekvő helyzetben tartja, a „Parcella szerk.” oldalnak két oszlopa van; amíg a robot telefonja nyitva van, az oldal a képernyő másik felén marad.
+Choose what goes into the file.	Válassza ki, mi kerüljön a fájlba.
+Add keeps yours; Replace makes it as in the copy.	A „Hozzáadás” megtartja az önét; a „Csere” a másolat szerint állít be mindent.
+Last 30 days; errors longer, trips 60 days.	Utolsó 30 nap; hibák tovább, utak 60 napig.
+GPS error of this phone: ±%s m.	A telefon GPS-hibája: ±%s m.
+Your values replace the estimate.	Az ön értékei felváltják a becslést.
+The next estimates start from this phase.	A következő becslések ebből a fázisból indulnak.
+The field rests until the next crop.	A tábla a következő kultúráig pihen.
+Goes into the parcel's history.	Bekerül a parcella előzményeibe.
+Weather: from the parcel's centre.	Időjárás: a parcella közepéről.
+Date set by you.	Ön által megadott dátum.
+From degree-days and the variety (%m).	Hőösszegből és fajtából (%m).
+Yield forecast: in a later phase.	Termésbecslés: egy későbbi szakaszban.
+No harvested crop yet.	Még nincs betakarított kultúra.
+No product written yet.	Még nincs bejegyzett szer.
+The pause and the weather are saved too.	A várakozási idő és az időjárás is mentődik.
+Water may stand here (relief estimate).	Itt megállhat a víz (domborzat alapján becsülve).
+The parcel's corners.	A parcella sarkai.
+Corners: in the satellite view.	Sarkok: műholdnézetben.
+The edges are not clear.	A szélek nem látszanak tisztán.
+The examples behave as on that day.	A példák úgy viselkednek, mint azon a napon.
+Last year's weather. Your parcels are not touched.	Tavalyi időjárás. A saját parcellái nem változnak.
+Only Fermier 3.0 data.	Csak Fermier 3.0 adatok.
+The lists on the phone still work.	A telefonon lévő listák továbbra is működnek.
+Internet only; unused lists are deleted after 60 days.	Csak internettel; a nem használt lista 60 nap után törlődik.
+"Felt" is an estimate.	Az „érezhető” csak becslés.
+Reports are preliminary.	A jelentések előzetesek.
+Reminds you if the data changed.	Emlékeztet, ha változtak az adatok.
+Last 4 automatic copies; lost if the app is removed.	Az utolsó 4 automatikus másolat; az app törlésével elvesznek.
+Trial parcels are not included.	A próbaparcellák nincsenek benne.
+No soil map yet.	Talajtérkép még nincs.
+Nothing is required.	Semmi sem kötelező.
+Relief points are about 27 m apart: small hollows do not show.	Domborzati pontok kb. 27 méterenként: a kis mélyedések nem látszanak.
+Downloaded: %s	Letöltve: %s
+Downloads in the background.	Letöltés a háttérben.
+List order = screen order.	A lista sorrendje = a képernyők sorrendje.
+The colours follow the crop type.	A színek a kultúra típusát mutatják.
+Empty: worked out from the lines.	Üres: a vonalakból számolódik.
+Goes to the nearest place on the edge.	A szél legközelebbi pontjára kerül.
+No points yet.	Még nincs pont.
+estimates	becslések
+Degree days: warmth above the base temperature.	Hőösszeg: a bázishőmérséklet feletti meleg.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: milyen gyorsan szárad a csepp; 2–8 °C a legjobb.
+Location not allowed: the app's town is used.	A helyhozzáférés tiltva: az app települése érvényes.
+The town of the phone's last position.	A telefon utolsó helyzetének települése.
+App closed: needs "Allow all the time".	Bezárt appnál kell: „Mindig engedélyezett”.
+Soil values are estimates, not measurements.	A talajértékek becslések, nem mérések.
+Model estimate, not a rain gauge.	Modellbecslés, nem esőmérő.
+Estimate, not an official warning.	Becslés, nem hivatalos riasztás.
+Values: Open-Meteo forecast.	Értékek: az Open-Meteo előrejelzése.
+Texts in English.	A szövegek angol nyelvűek.
+For Google Drive, tap the menu in that window.	Google Drive-hoz koppintson a menüre abban az ablakban.
+Tap a town to tick it; drag the mark at its right to move it.	Koppintson egy településre a kijelöléshez; a jobb oldali jelet húzva áthelyezheti.

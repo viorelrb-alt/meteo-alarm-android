@@ -131,26 +131,24 @@ final class CropUi {
 	/** v3.010: "Parcel data" and "Terrain" (Fermier 3.0, faza 1.b and 1.c). */
 	private View f3Row(final Parcels.Parcel p, final FrameLayout rt) {
 		if (pd3 == null) pd3 = new ParcelData3(a, k);
-		android.view.ViewGroup r = new UiKit.Wrap(a, k.px(8));
+		UiKit.Strip r = new UiKit.Strip(a, k.px(8));
 		TextView d = k.button(Tr.t("Parcel data", "Datele parcelei"), false);
-		d.setMinHeight(k.px(44));
-		d.setPadding(k.px(18), 0, k.px(18), 0);
+		k.small(d, 14);
 		d.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				pd3.data(p, rt);
 			}
 		});
 		TextView t = k.button(Tr.t("Terrain", "Terenul"), false);
-		t.setMinHeight(k.px(44));
-		t.setPadding(k.px(18), 0, k.px(18), 0);
+		k.small(t, 14);
 		t.setOnClickListener(new View.OnClickListener() {
 			public void onClick(View v) {
 				pd3.terrain(p, rt);
 			}
 		});
 		// v3.012: "Terrain" is in Fermier 2.0 too; "Parcel data" stays with 3.0.
-		if (Demo3.on(a)) r.addView(d);
-		r.addView(t);
+		if (Demo3.on(a)) r.add(d);
+		r.add(t);
 		// v3.013 (Viorel 27.12): straight to the map, on this parcel.
 		if (onMap != null) {
 			TextView om = k.button(Tr.t("On the map", "Pe hartă"), false);
@@ -158,14 +156,13 @@ final class CropUi {
 			ic.setBounds(0, 0, k.px(20), k.px(20));
 			om.setCompoundDrawables(ic, null, null, null);
 			om.setCompoundDrawablePadding(k.px(8));
-			om.setMinHeight(k.px(44));
-			om.setPadding(k.px(16), 0, k.px(18), 0);
+			k.small(om, 14);
 			om.setOnClickListener(new View.OnClickListener() {
 				public void onClick(View v) {
 					onMap.show(p);
 				}
 			});
-			r.addView(om);
+			r.add(om);
 		}
 		return r;
 	}
@@ -799,8 +796,7 @@ final class CropUi {
 			int t = d.dayIndex(today());
 			if (t >= 0) c.addView(Tour.mark(TextSize.fixed(k.text(Tr.t("The estimate for today: rain ", "Estimarea pentru azi: ploaie ") + n1(d.dRain[t]) + " mm, " + Tr.t("low ", "minima ") + n1(d.dMin[t]) + " °C.", 13, k.dim, false), 13), "m_est"), k.lp(-1, -2, 8));
 		}
-		c.addView(TextSize.fixed(k.text(Tr.t("Fill in only what you measured. Your values replace the estimate of that day in the statistics and show as \"measured\".",
-				"Completezi doar ce ai măsurat. Valorile tale înlocuiesc estimarea zilei în statistici și apar marcate „măsurat”."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
+		c.addView(TextSize.fixed(k.text(Tr.t("Your values replace the estimate.", "Valorile tale înlocuiesc estimarea."), 13, k.dim, false), 13), k.lp(-1, -2, 6));
 		deleteButton(c, p, old);
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
@@ -850,14 +846,15 @@ final class CropUi {
 			final String[] us = used.toArray(new String[0]);
 			TextView ub = k.text(Tr.t("Used before:", "Folosite:"), 12.5f, k.dim, false);
 			// v2.348: the word and the products on one row (sideways the types no longer fall under the edge)
-			ViewGroup products = (ViewGroup) k.chipsWrap(us, null, false, new UiKit.Pick() {
+			final UiKit.Strip products = k.chipsWrap(us, null, false, new UiKit.Pick() {
 				public void pick(int i) {
 					if (i >= 0) prod.setText(us[i]);
 				}
 			});
 			ub.setGravity(Gravity.CENTER_VERTICAL);
 			ub.setMinHeight(k.px(44));
-			products.addView(ub, 0);
+			ub.setPadding(0, 0, k.px(8), 0);
+			products.row.addView(ub, 0);
 			c.addView(products, k.lp(-1, -2, 8));
 		}
 		// v2.360: the active substance, from the label; the treatment register of the PDF prints it after the product
@@ -1076,8 +1073,7 @@ final class CropUi {
 		}), "ph_seen"));
 		final String[] date = { s.seenOn.length() == 10 ? s.seenOn : today() };
 		c.addView(Tour.mark(dateBox(date, Tr.t("Date seen", "Data observării")), "date"), k.lp(-1, -2, 10));
-		c.addView(TextSize.fixed(k.text(Tr.t("The phase you saw shows with a blue dot and goes into the history; the next estimates start from it.",
-				"Faza observată apare cu punct albastru și intră în istoric; estimările următoare pornesc de la ea."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("The next estimates start from this phase.", "Estimările pornesc de la această fază."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				if (pick[0] < 0) {
@@ -1140,8 +1136,7 @@ final class CropUi {
 		final EditText note = mk(k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", full ? Tr.t("crop lodged at the edge", "lan culcat pe margine") : Tr.t("moisture 14%", "umiditate 14%"), false), "note");
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
 		String others = st.split() && st.subs.size() > 1 ? Tr.t(" The other subparcels keep their crops.", " Celelalte subparcele își continuă cultura.") : "";
-		c.addView(TextSize.fixed(k.text(Tr.t("After saving, the crop goes into the parcel's history and the field rests until the next crop.",
-				"După salvare, cultura intră în istoricul parcelei, iar terenul rămâne în pauză până la cultura următoare.") + others, 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("The field rests until the next crop.", "Terenul stă în pauză până la cultura următoare.") + others, 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		LinearLayout into = c;
 		android.util.DisplayMetrics dm = a.getResources().getDisplayMetrics();
 		if (full && dm.widthPixels < k.px(600) && (dm.heightPixels < k.px(700) || TextSize.get(a) * a.getResources().getConfiguration().fontScale > 1))
@@ -1249,9 +1244,7 @@ final class CropUi {
 		});
 		final EditText note = mk(k.field(c, Tr.t("Note (optional)", "Notă (opțional)"), "", "", false), "note");
 		note.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
-		c.addView(TextSize.fixed(k.text(stays ? Tr.t("The loss goes into the parcel's history. The orchard or vineyard stays on the parcel.", "Pierderea intră în istoricul parcelei. Livada sau via rămâne pe parcelă.")
-				: Tr.t("The loss goes into the parcel's history. If all was lost, you can sow again or leave the field free; if only a part, the crop goes on.",
-						"Pierderea intră în istoricul parcelei. Dacă s-a pierdut tot, poți reînsămânța sau lași terenul liber; dacă doar o parte, cultura continuă."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
+		c.addView(TextSize.fixed(k.text(Tr.t("Goes into the parcel's history.", "Intră în istoricul parcelei."), 13, k.dim, false), 13), k.lp(-1, -2, 8));
 		sheet.buttons(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				if (cause[0] < 0) {
@@ -1484,7 +1477,6 @@ final class CropUi {
 			}
 			c.addView(Tour.mark(bb, "hi_deleted"));
 		}
-		c.addView(TextSize.fixed(k.text(Tr.t("A tap on a record changes its date or values, or deletes it.", "O atingere pe o înregistrare îi schimbă data sau valorile, sau o șterge."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 10));
 		Log.i(a, "FERMIER", "istoricul parcelei " + p.name + " (" + evs.size() + " fapte)");
 		sheet.tour(WinTours.history());
 		sheet.show(c);

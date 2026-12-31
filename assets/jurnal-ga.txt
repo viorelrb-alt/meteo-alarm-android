@@ -1,4 +1,4 @@
-Leagan reatha: v.3.032.02 · 31.12.2026
+Leagan reatha: v.3.032.03 · 31.12.2026
 » Go hachomair, cad a thugann an leagan seo:
 »+ 3.032 @book Fón an róbait|Tá cuma fóin bhig ar fhuinneog an róbait, le cnaipí leathana atá éasca le tadhall.
 »+ 3.031 @book Treoir don fheirmeoir|Fiafraíonn an róbat cad ba mhaith leat a dhéanamh.
@@ -11,6 +11,7 @@ Leagan reatha: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Rilíf na páirce|Feic cá bhféadfadh uisce bailiú agus cé chomh géar is atá an fhána.
 »+ 3.027 @flag Deilbhín do bhaile|Aithin an teach, an obair nó an cábán le súil amháin.
 »+ 3.029 @info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
+»* 3.032.03 Feabhsuithe ar an gcomhéadan
 »* 3.032.02 Ceartúcháin agus oibriú níos cobhsaí
 »* 3.032.01 Ceartúcháin agus oibriú níos cobhsaí
 »* 3.032 Feabhsuithe ar an gcomhéadan
@@ -23,7 +24,7 @@ Leagan reatha: v.3.032.02 · 31.12.2026
 »* 3.029.01 Feabhsuithe ar an gcomhéadan
 »* 3.029 Feabhsuithe ar an gcomhéadan
 »* 3.028.02 Ceartúcháin agus oibriú níos cobhsaí
-»@book Fón an róbait|Tá cuma fóin bhig ar a fhuinneog. Nuair a athraíonn a háit, eitlíonn an róbat ansin agus osclaíonn an fón arís. Tarraing an róbat go dtí an taobh eile chun an fón a bhogadh freisin. Agus d'fhón féin ar a thaobh, tá dhá cholún ag “Cuir páirc in eagar”; fad is atá fón an róbait oscailte, fanann an leathanach ar an leath eile den scáileán.
+»@book Fón an róbait|Tá cuma fóin bhig ar a fhuinneog. Nuair a athraíonn a háit, eitlíonn an róbat ansin agus osclaíonn an fón arís. Tarraing an róbat go dtí an taobh eile chun an fón a bhogadh freisin. Agus d'fhón féin ar a thaobh, tá dhá cholún ag “Cuir páirc in eagar”; fad is atá fón an róbait oscailte, fanann an leathanach ar an leath eile den scáileán. Taispeánann a bholgán pictiúr den chnaipe atá le tadhall.
 »@book Treoir don fheirmeoir|Ar leathanaigh an fheirmeora fiafraíonn róbat cad ba mhaith leat a dhéanamh, tugann sé go dtí an fhuinneog cheart thú agus tar éis sábhála fiafraíonn sé cad eile. Tadhaill é chun a fhiafraí cad is brí le huimhir, cá as a dtagann sí agus cathain a nuashonraíodh í. Coinnigh agus tarraing chun é a bhogadh. Cuireann “Stop an treoir” ann nó ⚙︎ › Treoir don fheirmeoir as agus air é. Ní scríobhann sé aon ní leis féin: ní shábhálann ach tusa.
 »@help Teagaisc i ngach fuinneog|Cuireann an (?) i dteideal fuinneoige turas ar siúl: soilsíonn na codanna ceann i ndiaidh a chéile agus feiceann tú cad a dhéanann gach ceann. Le téacs mór ní bhristear focail ar chnaipí a thuilleadh.
 »@f3 Fermier 3.0 · an dialann iomlán|Agus tú ag cur, cuir an dlús, na sraitheanna agus an leasachán leis; tá Breathnú faoi “Nóta” le haghaidh fiailí, galair, lotnaidí agus plandaí in aghaidh an m²; ag an mbaint, scríobh an taise agus na caillteanais. Tá coirce ar liosta na mbarr.

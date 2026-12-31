@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	O nome, se o souberes, e um nível: pouco, médio ou muito.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	A janela dele parece um pequeno telefone. Quando muda de lugar, o robô voa até lá e o telefone abre-se de novo. Arraste o robô para o outro lado para mover também o telefone.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Com o seu telefone na horizontal, «Editar parcela» tem duas colunas; enquanto o telefone do robô está aberto, a página fica na outra metade do ecrã.
+Choose what goes into the file.	Escolha o que vai para o ficheiro.
+Add keeps yours; Replace makes it as in the copy.	«Adicionar» mantém os seus; «Substituir» deixa tudo como na cópia.
+Last 30 days; errors longer, trips 60 days.	Últimos 30 dias; erros mais tempo, viagens 60 dias.
+GPS error of this phone: ±%s m.	Erro GPS deste telefone: ±%s m.
+Your values replace the estimate.	Os seus valores substituem a estimativa.
+The next estimates start from this phase.	As próximas estimativas partem desta fase.
+The field rests until the next crop.	O campo descansa até à próxima cultura.
+Goes into the parcel's history.	Fica no histórico da parcela.
+Weather: from the parcel's centre.	Tempo: do centro da parcela.
+Date set by you.	Data definida por si.
+From degree-days and the variety (%m).	A partir de graus-dia e variedade (%m).
+Yield forecast: in a later phase.	Previsão de produção: numa fase posterior.
+No harvested crop yet.	Ainda sem cultura colhida.
+No product written yet.	Ainda nenhum produto anotado.
+The pause and the weather are saved too.	O intervalo de segurança e o tempo também ficam guardados.
+Water may stand here (relief estimate).	Aqui pode acumular água (estimativa pelo relevo).
+The parcel's corners.	Os cantos da parcela.
+Corners: in the satellite view.	Cantos: na vista de satélite.
+The edges are not clear.	Os limites não estão nítidos.
+The examples behave as on that day.	Os exemplos comportam-se como nesse dia.
+Last year's weather. Your parcels are not touched.	Tempo do ano passado. As suas parcelas não mudam.
+Only Fermier 3.0 data.	Só dados do Fermier 3.0.
+The lists on the phone still work.	As listas no telefone continuam a funcionar.
+Internet only; unused lists are deleted after 60 days.	Só com internet; listas sem uso são apagadas após 60 dias.
+"Felt" is an estimate.	«Sentido» é uma estimativa.
+Reports are preliminary.	Os relatos são preliminares.
+Reminds you if the data changed.	Avisa se os dados mudaram.
+Last 4 automatic copies; lost if the app is removed.	Últimas 4 cópias automáticas; perdem-se se apagar a app.
+Trial parcels are not included.	As parcelas de teste não estão incluídas.
+No soil map yet.	Ainda não há carta de solos.
+Nothing is required.	Nada é obrigatório.
+Relief points are about 27 m apart: small hollows do not show.	Pontos de relevo a cada 27 m: pequenas covas não se veem.
+Downloaded: %s	Descarregado: %s
+Downloads in the background.	Descarrega em segundo plano.
+List order = screen order.	Ordem da lista = ordem dos ecrãs.
+The colours follow the crop type.	As cores seguem o tipo de cultura.
+Empty: worked out from the lines.	Vazio: calculado a partir das linhas.
+Goes to the nearest place on the edge.	Fica no ponto mais próximo do limite.
+No points yet.	Ainda sem pontos.
+estimates	estimativas
+Degree days: warmth above the base temperature.	Graus-dia: calor acima da temperatura base.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: rapidez com que seca uma gota; ideal 2–8 °C.
+Location not allowed: the app's town is used.	Localização não permitida: usa-se a localidade da app.
+The town of the phone's last position.	A localidade da última posição do telefone.
+App closed: needs "Allow all the time".	Com a app fechada é preciso «Permitir o tempo todo».
+Soil values are estimates, not measurements.	Os valores do solo são estimativas, não medições.
+Model estimate, not a rain gauge.	Estimativa do modelo, não um pluviómetro.
+Estimate, not an official warning.	Estimativa, não um aviso oficial.
+Values: Open-Meteo forecast.	Valores: previsão Open-Meteo.
+Texts in English.	Textos em inglês.
+For Google Drive, tap the menu in that window.	Para o Google Drive, toque no menu nessa janela.
+Tap a town to tick it; drag the mark at its right to move it.	Toque numa localidade para a assinalar; arraste o sinal à direita para a mover.

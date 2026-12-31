@@ -735,10 +735,9 @@ public final class WidgetConfig extends Activity {
 	/** Following the position: where the town comes from, and "Allow all the time" when it is missing. */
 	private void followInfo(LinearLayout parent) {
 		boolean fg = Locator.allowed(this), bg = Locator.background(this);
-		TextView t = TextSize.fixed(text(!fg ? Tr.t("Location is not allowed: the widget stays on the app's town.", "Locația nu e permisă: widgetul rămâne pe localitatea aplicației.")
-				: bg ? Tr.t("At each refresh, the town of the phone's last position, as the compass names it. The list of towns is not changed.",
-						"La fiecare reîmprospătare, localitatea ultimei poziții a telefonului, ca la busolă. Lista de localități nu se schimbă.")
-						: Tr.t("With the app closed, Android gives the position only with \"Allow all the time\".", "Cu aplicația închisă, Android dă poziția doar cu „Permite tot timpul”."),
+		TextView t = TextSize.fixed(text(!fg ? Tr.t("Location not allowed: the app's town is used.", "Locația nu e permisă: se folosește localitatea aplicației.")
+				: bg ? Tr.t("The town of the phone's last position.", "Localitatea ultimei poziții a telefonului.")
+						: Tr.t("App closed: needs \"Allow all the time\".", "Aplicația închisă: cere „Permite tot timpul”."),
 				14, dim, false), 13);
 		t.setPadding((int) (20 * dp), 0, (int) (20 * dp), (int) (10 * dp));
 		parent.addView(t);

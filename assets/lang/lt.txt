@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Pavadinimas, jei žinai, ir lygis: mažai, vidutiniškai arba daug.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Jo langas atrodo kaip mažas telefonas. Kai vieta pasikeičia, robotas ten nuskrenda ir telefonas vėl atsidaro. Nutempkite robotą į kitą pusę, kad persikeltų ir telefonas.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Kai savo telefoną laikote horizontaliai, „Redaguoti lauką“ turi du stulpelius; kol roboto telefonas atidarytas, puslapis lieka kitoje ekrano pusėje.
+Choose what goes into the file.	Pasirinkite, kas pateks į failą.
+Add keeps yours; Replace makes it as in the copy.	„Pridėti“ palieka jūsų; „Pakeisti“ padaro kaip kopijoje.
+Last 30 days; errors longer, trips 60 days.	Pastarosios 30 dienų; klaidos ilgiau, kelionės 60 dienų.
+GPS error of this phone: ±%s m.	Šio telefono GPS paklaida: ±%s m.
+Your values replace the estimate.	Jūsų reikšmės pakeičia įvertį.
+The next estimates start from this phase.	Kiti įverčiai skaičiuojami nuo šio tarpsnio.
+The field rests until the next crop.	Laukas ilsisi iki kito augalo.
+Goes into the parcel's history.	Įrašoma į sklypo istoriją.
+Weather: from the parcel's centre.	Orai: iš sklypo centro.
+Date set by you.	Jūsų nustatyta data.
+From degree-days and the variety (%m).	Pagal šilumos sumą ir veislę (%m).
+Yield forecast: in a later phase.	Derliaus prognozė: vėlesniame etape.
+No harvested crop yet.	Nuimto derliaus dar nėra.
+No product written yet.	Produktų dar neįrašyta.
+The pause and the weather are saved too.	Įrašomas ir laukimo laikas bei orai.
+Water may stand here (relief estimate).	Čia gali telkšoti vanduo (įvertis pagal reljefą).
+The parcel's corners.	Sklypo kampai.
+Corners: in the satellite view.	Kampai: palydoviniame vaizde.
+The edges are not clear.	Ribos matomos neaiškiai.
+The examples behave as on that day.	Pavyzdžiai elgiasi kaip tą dieną.
+Last year's weather. Your parcels are not touched.	Pernykščiai orai. Jūsų sklypai nekeičiami.
+Only Fermier 3.0 data.	Tik Fermier 3.0 duomenys.
+The lists on the phone still work.	Telefone esantys sąrašai veikia toliau.
+Internet only; unused lists are deleted after 60 days.	Tik su internetu; nenaudojami sąrašai ištrinami po 60 dienų.
+"Felt" is an estimate.	„Juntama“ yra įvertis.
+Reports are preliminary.	Pranešimai yra preliminarūs.
+Reminds you if the data changed.	Primena, jei duomenys pasikeitė.
+Last 4 automatic copies; lost if the app is removed.	4 paskutinės automatinės kopijos; dingsta ištrynus programėlę.
+Trial parcels are not included.	Bandomieji sklypai neįtraukti.
+No soil map yet.	Dirvožemio žemėlapio dar nėra.
+Nothing is required.	Nieko neprivaloma.
+Relief points are about 27 m apart: small hollows do not show.	Reljefo taškai kas maždaug 27 m: mažų įdubų nematyti.
+Downloaded: %s	Atsisiųsta: %s
+Downloads in the background.	Atsisiunčiama fone.
+List order = screen order.	Sąrašo tvarka = ekranų tvarka.
+The colours follow the crop type.	Spalvos rodo augalo tipą.
+Empty: worked out from the lines.	Tuščia: apskaičiuojama iš linijų.
+Goes to the nearest place on the edge.	Dedama į artimiausią ribos vietą.
+No points yet.	Taškų dar nėra.
+estimates	įverčiai
+Degree days: warmth above the base temperature.	Šilumos suma: šiluma virš bazinės temperatūros.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: kaip greitai džiūsta lašas; geriausia 2–8 °C.
+Location not allowed: the app's town is used.	Vieta neleista: naudojama programėlės vietovė.
+The town of the phone's last position.	Paskutinės telefono padėties vietovė.
+App closed: needs "Allow all the time".	Uždarius programėlę reikia „Leisti visada“.
+Soil values are estimates, not measurements.	Dirvožemio reikšmės yra įverčiai, ne matavimai.
+Model estimate, not a rain gauge.	Modelio įvertis, ne lietmatis.
+Estimate, not an official warning.	Įvertis, ne oficialus perspėjimas.
+Values: Open-Meteo forecast.	Reikšmės: Open-Meteo prognozė.
+Texts in English.	Tekstai anglų kalba.
+For Google Drive, tap the menu in that window.	Jei reikia „Google Drive“, tame lange palieskite meniu.
+Tap a town to tick it; drag the mark at its right to move it.	Palieskite vietovę, kad ją pažymėtumėte; vilkite dešinėje esantį ženklą, kad perkeltumėte.

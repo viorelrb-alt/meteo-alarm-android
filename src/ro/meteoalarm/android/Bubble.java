@@ -370,7 +370,7 @@ final class Bubble extends FrameLayout implements Glass.Local {
 				t.setTag("text");
 				t.setText(nb(r.text));
 				if (r.kind == Row.VALUE) values.add(t);
-				if (src) srcs.add(t);
+				if (src) srcs.add(TextSize.fixed(t, SRC));
 				t.setTextColor(src ? ro.meteoalarm.android.core.Theme.dim(dark) : ink);
 				t.setLineSpacing(2 * dp, 1);
 				t.setPadding((int) (16 * dp), (int) (2.5f * dp), (int) (16 * dp), (int) (2.5f * dp)); // v3.51: half the gap
@@ -641,7 +641,7 @@ final class Bubble extends FrameLayout implements Glass.Local {
 	 */
 	private void small(List<TextView> srcs, List<TextView> values, List<Grid> grids, float text) {
 		// v5.24 (Viorel): the same size in every bubble (it followed the bubble's smallest text).
-		for (TextView t : srcs) t.setTextSize(SRC); // v3.032.02 (Viorel 31.12): always small, whatever the app's text size
+		for (TextView t : srcs) TextSize.fixed(t, SRC); // v3.032.02 (Viorel 31.12): always small, whatever the app's text size
 	}
 
 	/** The height of the title's line and the place under it, at WIDTH. */

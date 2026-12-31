@@ -1,4 +1,4 @@
-Version actuelle : v.3.032.02 · 31.12.2026
+Version actuelle : v.3.032.03 · 31.12.2026
 » En bref, ce qu’apporte cette version :
 »+ 3.032 @book Le téléphone du robot|La fenêtre du robot ressemble à un petit téléphone, avec de larges boutons faciles à toucher.
 »+ 3.031 @book Guide de l'agriculteur|Le robot demande ce que vous voulez faire.
@@ -11,6 +11,7 @@ Version actuelle : v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Relief de la parcelle|Voyez où l’eau peut s’accumuler et la pente.
 »+ 3.027 @flag Icône pour une ville|Reconnaissez d’un coup d’œil maison, travail ou chalet.
 »+ 3.029 @info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».
+»* 3.032.03 Améliorations de l’interface
 »* 3.032.02 Corrections et fonctionnement plus stable
 »* 3.032.01 Corrections et fonctionnement plus stable
 »* 3.032 Améliorations de l’interface
@@ -23,7 +24,7 @@ Version actuelle : v.3.032.02 · 31.12.2026
 »* 3.029.01 Améliorations de l’interface
 »* 3.029 Améliorations de l’interface
 »* 3.028.02 Corrections et fonctionnement plus stable
-»@book Le téléphone du robot|Sa fenêtre ressemble à un petit téléphone. Quand sa place change, le robot y vole et le téléphone s'ouvre de nouveau. Glissez le robot de l'autre côté pour déplacer aussi le téléphone. Avec votre téléphone à l'horizontale, « Modifier parcelle » a deux colonnes ; tant que le téléphone du robot est ouvert, la page reste sur l'autre moitié de l'écran.
+»@book Le téléphone du robot|Sa fenêtre ressemble à un petit téléphone. Quand sa place change, le robot y vole et le téléphone s'ouvre de nouveau. Glissez le robot de l'autre côté pour déplacer aussi le téléphone. Avec votre téléphone à l'horizontale, « Modifier parcelle » a deux colonnes ; tant que le téléphone du robot est ouvert, la page reste sur l'autre moitié de l'écran. Sa bulle montre le dessin du bouton à toucher.
 »@book Guide de l'agriculteur|Sur les pages Agriculteur, un robot demande ce que vous voulez faire, vous emmène à la bonne fenêtre et, après l'enregistrement, demande quoi d'autre. Touchez-le pour demander ce que signifie un chiffre, d'où il vient et quand il a été mis à jour. Maintenez et glissez pour le déplacer. « Arrêter le guide » dans celui-ci, ou ⚙︎ › Guide de l'agriculteur, l'éteint et l'allume. Il n'écrit jamais rien lui-même : vous seul enregistrez.
 »@help Un tutoriel dans chaque fenêtre|Le (?) du titre d’une fenêtre lance une visite : les zones s’éclairent une à une et tu vois ce que fait chacune. Avec un grand texte, les mots des boutons ne sont plus coupés.
 »@f3 Fermier 3.0 · le journal complet|Au semis, ajoutez la densité, les rangs et l’engrais ; « Note » propose Observation pour les adventices, maladies, ravageurs et plantes par m² ; à la récolte, notez l’humidité et les pertes. L’avoine est dans la liste des cultures.

@@ -1,4 +1,4 @@
-Dabartinė versija: v.3.032.02 · 31.12.2026
+Dabartinė versija: v.3.032.03 · 31.12.2026
 » Trumpai, ką atneša ši versija:
 »+ 3.032 @book Roboto telefonas|Roboto langas atrodo kaip mažas telefonas su plačiais, lengvai paliečiamais mygtukais.
 »+ 3.031 @book Ūkininko gidas|Robotas klausia, ką norite daryti.
@@ -11,6 +11,7 @@ Dabartinė versija: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Sklypo reljefas|Matykite, kur gali kauptis vanduo ir koks nuolydis.
 »+ 3.027 @flag Vietovės piktograma|Namus, darbą ar sodybą atpažinsite iš pirmo žvilgsnio.
 »+ 3.029 @info Naujienos trumpai|Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
+»* 3.032.03 Sąsajos patobulinimai
 »* 3.032.02 Pataisymai ir stabilesnis veikimas
 »* 3.032.01 Pataisymai ir stabilesnis veikimas
 »* 3.032 Sąsajos patobulinimai
@@ -23,7 +24,7 @@ Dabartinė versija: v.3.032.02 · 31.12.2026
 »* 3.029.01 Sąsajos patobulinimai
 »* 3.029 Sąsajos patobulinimai
 »* 3.028.02 Pataisymai ir stabilesnis veikimas
-»@book Roboto telefonas|Jo langas atrodo kaip mažas telefonas. Kai vieta pasikeičia, robotas ten nuskrenda ir telefonas vėl atsidaro. Nutempkite robotą į kitą pusę, kad persikeltų ir telefonas. Kai savo telefoną laikote horizontaliai, „Redaguoti lauką“ turi du stulpelius; kol roboto telefonas atidarytas, puslapis lieka kitoje ekrano pusėje.
+»@book Roboto telefonas|Jo langas atrodo kaip mažas telefonas. Kai vieta pasikeičia, robotas ten nuskrenda ir telefonas vėl atsidaro. Nutempkite robotą į kitą pusę, kad persikeltų ir telefonas. Kai savo telefoną laikote horizontaliai, „Redaguoti lauką“ turi du stulpelius; kol roboto telefonas atidarytas, puslapis lieka kitoje ekrano pusėje. Jo debesėlis rodo mygtuko, kurį reikia paliesti, paveikslėlį.
 »@book Ūkininko gidas|Ūkininko puslapiuose robotas klausia, ką norite daryti, nuveda į reikiamą langą ir po išsaugojimo klausia, ko dar. Palieskite jį, kad paklaustumėte, ką skaičius reiškia, iš kur jis ir kada atnaujintas. Palaikykite ir tempkite perkelti. „Sustabdyti gidą“ jame arba ⚙︎ › Ūkininko gidas jį išjungia ir įjungia. Jis niekada pats nieko neįrašo: išsaugote tik jūs.
 »@help Pamoka kiekviename lange|(?) lango pavadinime paleidžia apžvalgą: dalys po vieną sušvinta ir matai, ką kiekviena daro. Esant dideliam tekstui žodžiai ant mygtukų nebelaužomi.
 »@f3 Fermier 3.0 · visas žurnalas|Sėjant galima pridėti tankį, eiles ir trąšas; „Pastaba“ turi Stebėjimą piktžolėms, ligoms, kenkėjams ir augalams m²; nuimant derlių galima įrašyti drėgmę ir nuostolius. Avižos yra kultūrų sąraše.

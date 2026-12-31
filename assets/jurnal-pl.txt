@@ -1,4 +1,4 @@
-Obecna wersja: v.3.032.02 · 31.12.2026
+Obecna wersja: v.3.032.03 · 31.12.2026
 » W skrócie, co przynosi ta wersja:
 »+ 3.032 @book Telefon robota|Okno robota wygląda jak mały telefon z szerokimi przyciskami, które łatwo dotknąć.
 »+ 3.031 @book Przewodnik dla rolnika|Robot pyta, co chcesz zrobić.
@@ -11,6 +11,7 @@ Obecna wersja: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Rzeźba działki|Zobacz, gdzie może stać woda i jaki jest spadek.
 »+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
 »+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+»* 3.032.03 Ulepszenia interfejsu
 »* 3.032.02 Poprawki i stabilniejsze działanie
 »* 3.032.01 Poprawki i stabilniejsze działanie
 »* 3.032 Ulepszenia interfejsu
@@ -23,7 +24,7 @@ Obecna wersja: v.3.032.02 · 31.12.2026
 »* 3.029.01 Ulepszenia interfejsu
 »* 3.029 Ulepszenia interfejsu
 »* 3.028.02 Poprawki i stabilniejsze działanie
-»@book Telefon robota|Jego okno wygląda jak mały telefon. Gdy zmienia miejsce, robot tam leci i telefon otwiera się ponownie. Przeciągnij robota na drugą stronę, aby przenieść też telefon. Gdy trzymasz swój telefon poziomo, „Edytuj działkę” ma dwie kolumny; dopóki telefon robota jest otwarty, strona zajmuje drugą połowę ekranu.
+»@book Telefon robota|Jego okno wygląda jak mały telefon. Gdy zmienia miejsce, robot tam leci i telefon otwiera się ponownie. Przeciągnij robota na drugą stronę, aby przenieść też telefon. Gdy trzymasz swój telefon poziomo, „Edytuj działkę” ma dwie kolumny; dopóki telefon robota jest otwarty, strona zajmuje drugą połowę ekranu. Jego dymek pokazuje obrazek przycisku, którego należy dotknąć.
 »@book Przewodnik dla rolnika|Na stronach rolnika robot pyta, co chcesz zrobić, prowadzi do właściwego okna, a po zapisaniu pyta, co jeszcze. Dotknij go, aby zapytać, co znaczy liczba, skąd pochodzi i kiedy ją zaktualizowano. Przytrzymaj i przeciągnij, aby przesunąć. „Zatrzymaj przewodnik” w nim lub ⚙︎ › Przewodnik dla rolnika wyłącza go i włącza. Nigdy nie zapisuje niczego sam: zapisujesz tylko Ty.
 »@help Samouczek w każdym oknie|(?) w tytule okna uruchamia przewodnik: części rozjaśniają się po kolei i widzisz, co każda robi. Przy dużym tekście słowa na przyciskach nie są już łamane.
 »@f3 Fermier 3.0 · pełny dziennik|Przy siewie możesz dodać obsadę, rzędy i nawóz; „Notatka” ma Obserwację dla chwastów, chorób, szkodników i roślin na m²; przy zbiorze możesz zapisać wilgotność i straty. Owies jest na liście upraw.

@@ -346,14 +346,15 @@ final class Farm3Page {
 	private LinearLayout word(String icon, String label, boolean filled, final Runnable run) {
 		LinearLayout b = k.row();
 		b.setGravity(Gravity.CENTER);
-		b.setMinimumHeight(k.px(44));
-		b.setPadding(k.px(14), 0, k.px(16), 0);
-		b.setBackground(filled ? k.round(k.accent, k.px(22), 0) : k.round(Glass.disc(k.dark), k.px(22), k.edge));
+		b.setMinimumHeight(k.px(filled ? 44 : 48));
+		if (filled) b.setBackground(k.round(k.accent, k.px(22), 0));
+		else b.setBackground(k.inset(k.round(Glass.disc(k.dark), k.px(22), k.edge)));
+		b.setPadding(k.px(filled ? 14 : 11), 0, k.px(filled ? 16 : 12), 0);
 		int col = filled ? k.onAcc : k.ink;
 		if (icon != null) {
-			b.addView(k.new IconView(icon, col), new LinearLayout.LayoutParams(k.px(22), k.px(22)));
+			b.addView(k.new IconView(icon, col), new LinearLayout.LayoutParams(k.px(filled ? 22 : 18), k.px(filled ? 22 : 18)));
 		}
-		TextView t = k.line(label, 15, col, true); // v3.030.06: smaller instead of cut
+		TextView t = k.line(label, filled ? 15 : UiKit.SMALL_SP, col, true); // v3.030.06: smaller instead of cut
 		LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(-2, -2);
 		tl.leftMargin = icon != null ? k.px(6) : 0;
 		b.addView(t, tl);
@@ -368,8 +369,8 @@ final class Farm3Page {
 	}
 
 	private ViewGroup buttons(View... bs) {
-		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
-		for (View b : bs) w.addView(b);
+		UiKit.Strip w = new UiKit.Strip(act, k.px(8));
+		for (View b : bs) w.add(b);
 		return w;
 	}
 
@@ -604,8 +605,8 @@ final class Farm3Page {
 		b.setBackground(k.round(Glass.alpha(k.accent, 0.12f), k.px(18), k.accent));
 		b.addView(k.text(Tr.t("Trial date: %s", "Dată de probă: %s").replace("%s", longDay(day)), 16, k.ink, true));
 		b.addView(TextSize.fixed(k.text(Tr.t("The weather is that of %s.", "Vremea este cea din %s.").replace("%s", longDay(Demo3.lastYear(day))), 13, k.dim, false), 13), k.lp(-1, -2, 2));
-		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
-		w.addView(word(null, Tr.t("Another day", "Altă dată"), false, new Runnable() {
+		UiKit.Strip w = new UiKit.Strip(act, k.px(8));
+		w.add(word(null, Tr.t("Another day", "Altă dată"), false, new Runnable() {
 			public void run() {
 				act.trialDay(new Runnable() {
 					public void run() {
@@ -614,7 +615,7 @@ final class Farm3Page {
 				});
 			}
 		}));
-		w.addView(word(null, Tr.t("Back to today", "Înapoi la azi"), false, new Runnable() {
+		w.add(word(null, Tr.t("Back to today", "Înapoi la azi"), false, new Runnable() {
 			public void run() {
 				Demo3.setDay(act, "");
 				show(focus, tab);
@@ -782,14 +783,10 @@ final class Farm3Page {
 				ViewGroup tags = new UiKit.Wrap(act, k.px(6));
 				tags.addView(chip(set.length() > 0 ? Tr.t("set by you", "stabilită de tine") : Tr.t("estimated", "estimat"), k.dark ? k.warnY : 0xFF9A5B00));
 				c.addView(tags, k.lp(-2, -2, 4));
-				int known = days == null ? 0 : days.date.size();
-				String made = set.length() > 0 ? Tr.t("The date you set; the app does not change it.", "Data pusă de tine; aplicația nu o schimbă.")
-						: (known > 0 ? Tr.t("Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and %n days kept for this parcel.",
-								"Din căldura adunată (grade-zile) de la semănat, maturitatea soiului (%m) și %n zile păstrate pentru parcelă.")
-								: Tr.t("Made from the warmth (degree-days) since sowing, the variety's maturity (%m) and the monthly means of the area.",
-										"Din căldura adunată (grade-zile) de la semănat, maturitatea soiului (%m) și mediile lunare ale zonei."))
-										.replace("%m", s.mat == 0 ? Tr.t("early", "timpurie") : s.mat == 2 ? Tr.t("late", "târzie") : Tr.t("medium", "medie")).replace("%n", "" + known);
-				c.addView(k.text(made, 13, k.dim, false), k.lp(-1, -2, 4));
+				String made = set.length() > 0 ? Tr.t("Date set by you.", "Data pusă de tine.")
+						: Tr.t("From degree-days and the variety (%m).", "Din grade-zile și soi (%m).")
+								.replace("%m", s.mat == 0 ? Tr.t("early", "timpurie") : s.mat == 2 ? Tr.t("late", "târzie") : Tr.t("medium", "medie"));
+				c.addView(TextSize.fixed(k.text(made, 13, k.dim, false), 13), k.lp(-1, -2, 4));
 				break;
 			}
 			if (!any) c.addView(k.text(Tr.t("No sowing date yet: the harvest cannot be estimated.", "Încă nu are dată de semănat: recolta nu se poate estima."), 14, k.dim, false), k.lp(-1, -2, 10));
@@ -811,8 +808,7 @@ final class Farm3Page {
 				String t = Double.isNaN(s.tha) ? Tr.t("no yield written", "fără producție scrisă") : Crops.num(s.tha) + " t/ha";
 				c.addView(k.text(Tr.t("Last harvest: %s", "Ultima recoltă: %s").replace("%s", (s.agro() != null ? s.agro().name() : s.crop) + " · " + dm(s.harvest) + " · " + t), 13.5f, k.ink, false), k.lp(-1, -2, 8));
 			}
-			c.addView(TextSize.fixed(k.text(Tr.t("A yield forecast, as a range, comes in a later phase. Until then the app shows only what it can calculate.",
-					"Prognoza producției, ca interval, vine într-o fază următoare. Până atunci aplicația arată doar ce poate calcula."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
+			c.addView(TextSize.fixed(k.text(Tr.t("Yield forecast: in a later phase.", "Prognoza producției: într-o fază următoare."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
 			c.addView(buttons(word(null, Tr.t("Parcel data", "Datele parcelei"), false, new Runnable() {
 				public void run() {
 					host.data(p);
@@ -851,7 +847,7 @@ final class Farm3Page {
 		if (ss.isEmpty()) {
 			LinearLayout c = k.cardBox();
 			c.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
-			c.addView(k.text(Tr.t("No harvested crop yet. Each harvest becomes a season here.", "Încă nu e nicio cultură recoltată. Fiecare recoltă devine aici un sezon."), 15, k.ink, false));
+			c.addView(k.text(Tr.t("No harvested crop yet.", "Nicio cultură recoltată încă."), 15, k.ink, false));
 			out.add(c);
 		}
 		for (Crops.Season s : ss) {
@@ -895,29 +891,29 @@ final class Farm3Page {
 		sheet.compact = true;
 		LinearLayout c = k.col();
 		c.addView(TextSize.fixed(k.text(Tr.t("Saved in Downloads.", "Se salvează în Descărcări."), 13, k.dim, false), 13));
-		ViewGroup w = new UiKit.Wrap(act, k.px(8));
-		w.addView(word(null, "PDF", false, new Runnable() {
+		UiKit.Strip w = new UiKit.Strip(act, k.px(8));
+		w.add(word(null, "PDF", false, new Runnable() {
 			public void run() {
 				closeSheet();
 				host.export(p, 0);
 			}
 		}));
-		w.addView(word(null, "Excel (CSV)", false, new Runnable() {
+		w.add(word(null, "Excel (CSV)", false, new Runnable() {
 			public void run() {
 				closeSheet();
 				host.export(p, 1);
 			}
 		}));
-		w.addView(word(null, Tr.t("Everything (ZIP)", "Tot (ZIP)"), false, new Runnable() {
+		w.add(word(null, Tr.t("Everything (ZIP)", "Tot (ZIP)"), false, new Runnable() {
 			public void run() {
 				closeSheet();
 				host.export(p, 2);
 			}
 		}));
 		c.addView(w, k.lp(-1, -2, 10));
-		Tour.mark(w.getChildAt(0), "ex_pdf");
-		Tour.mark(w.getChildAt(1), "ex_csv");
-		Tour.mark(w.getChildAt(2), "ex_all");
+		Tour.mark(w.item(0), "ex_pdf");
+		Tour.mark(w.item(1), "ex_csv");
+		Tour.mark(w.item(2), "ex_all");
 		sheet.tour(WinTours.export());
 		sheet.show(c);
 	}
@@ -952,10 +948,10 @@ final class Farm3Page {
 		final Runnable[] runs = new Runnable[7];
 		String[][] opts = { { "spray", Tr.t("Sprayed", "Stropit") }, { "sprout", Tr.t("Sown", "Semănat") }, { "wheat", Tr.t("Harvested", "Recoltat") },
 				{ "drop", Tr.t("Irrigation", "Irigare") }, { "gauge", Tr.t("Measurement", "Măsurătoare") }, { "eye", Tr.t("Observation", "Observație") }, { "note", Tr.t("Note", "Notă") } };
-		UiKit.Wrap w = new UiKit.Wrap(act, k.px(8));
+		UiKit.Strip w = new UiKit.Strip(act, k.px(8));
 		for (int i = 0; i < opts.length; i++) {
 			final int which = i;
-			w.addView(word(opts[i][0], opts[i][1], false, new Runnable() {
+			w.add(word(opts[i][0], opts[i][1], false, new Runnable() {
 				public void run() {
 					Parcels.Parcel p = cur[0];
 					closeSheet();
@@ -1055,7 +1051,7 @@ final class Farm3Page {
 			}
 		};
 		if (used.isEmpty()) {
-			c.addView(k.text(Tr.t("No product written yet. Write the first one in the full form.", "Încă nu ai scris niciun produs. Scrie-l pe primul în formularul complet."), 14.5f, k.ink, false));
+			c.addView(k.text(Tr.t("No product written yet.", "Niciun produs scris încă."), 14.5f, k.ink, false));
 		} else {
 			c.addView(k.text(Tr.t("Product", "Produs"), 13, k.dim, false));
 			final String[] names = new String[Math.min(3, used.size())];
@@ -1076,7 +1072,7 @@ final class Farm3Page {
 			box.addView(need, k.lp(-1, -2, 4));
 			box.addView(k.text(Tr.t("When: now · all the parcel", "Când: acum · toată parcela"), 13.5f, k.ink, false), k.lp(-1, -2, 6));
 			c.addView(Tour.mark(box, "sp_dose"), k.lp(-1, -2, 10));
-			c.addView(TextSize.fixed(k.text(Tr.t("The pre-harvest pause and the weather of the hour are written with it.", "Timpul de pauză și vremea orei se scriu odată cu ea."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
+			c.addView(TextSize.fixed(k.text(Tr.t("The pause and the weather are saved too.", "Se scriu și pauza și vremea."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
 			fill.run();
 		}
 		ViewGroup more = new UiKit.Wrap(act, k.px(8));
@@ -1165,7 +1161,7 @@ sheet.tour(WinTours.spray());
 		manure.setVisibility(View.GONE);
 		c.addView(Tour.mark(rows, "sw_density"));
 		c.addView(Tour.mark(manure, "sw_fert"));
-		ViewGroup add = new UiKit.Wrap(act, k.px(8));
+		UiKit.Strip add = new UiKit.Strip(act, k.px(8));
 		final View[] plus = new View[2];
 		plus[0] = word("plus", unit.length() > 0 ? Tr.t("Density and rows", "Densitate și rând") : Tr.t("Between rows", "Între rânduri"), false, new Runnable() {
 			public void run() {
@@ -1179,8 +1175,8 @@ sheet.tour(WinTours.spray());
 				plus[1].setVisibility(View.GONE);
 			}
 		});
-		add.addView(plus[0]);
-		add.addView(plus[1]);
+		add.add(plus[0]);
+		add.add(plus[1]);
 		c.addView(Tour.mark(add, "sw_more"), k.lp(-1, -2, 10));
 		LinearLayout more = word(null, Tr.t("Another crop or date", "Altă cultură sau dată") + "\u00a0›", false, new Runnable() {
 			public void run() {
@@ -1188,12 +1184,7 @@ sheet.tour(WinTours.spray());
 				host.edit(p);
 			}
 		});
-		// v3.030: a long translation goes on two rows on a small phone, not past the edge
-		TextView other = (TextView) more.getChildAt(0);
-		other.setSingleLine(false);
-		other.setMaxLines(2);
-		more.setPadding(k.px(14), k.px(6), k.px(16), k.px(6));
-		c.addView(Tour.mark(more, "sw_other"), k.lp(-2, -2, 10));
+		add.add(Tour.mark(more, "sw_other"));
 		pin(c, Tr.t("Save", "Salvează"), new Runnable() {
 			public void run() {
 				java.util.Map<String, String> x = new java.util.LinkedHashMap<String, String>();

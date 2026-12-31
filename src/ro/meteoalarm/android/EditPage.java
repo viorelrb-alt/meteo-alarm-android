@@ -301,8 +301,7 @@ final class EditPage {
 		// v2.280: the crop of each subparcel: the crop, the variety, the sowing date, the harvest estimated from the degree-days.
 		varieties.clear();
 		for (int k = 0; k < st.subs.size(); k++) cropSection(crops, k);
-		crops.addView(TextSize.fixed(tv(Tr.t("Changing a crop or a sowing date is written in the parcel's history; the earlier facts stay there.",
-				"Schimbarea culturii sau a datei semănatului se scrie în istoricul parcelei; faptele de dinainte rămân acolo."), 12.5f, false, dim), 12.5f), wide(8));
+		crops.addView(TextSize.fixed(tv(Tr.t("Goes into the parcel's history.", "Intră în istoricul parcelei."), 12.5f, false, dim), 12.5f), wide(8));
 
 		// v2.020 (Viorel): the parcel's coordinates: the outline, each point's GPS, the satellite view.
 		body.addView(section(Tr.t("Parcel coordinates", "Coordonatele parcelei"), null));
@@ -310,8 +309,7 @@ final class EditPage {
 		int n = p.corners == null ? 0 : p.corners.length / 2;
 		outlineT = tv(outline(), 15, true, ink);
 		oc.addView(outlineT);
-		oc.addView(TextSize.fixed(tv(Tr.t("On the map the corners move with a finger; + Point, Circle and the long press work there too. The weather comes from the parcel's centre.",
-				"Pe hartă colțurile se mută cu degetul; + Punct, Cerc și apăsarea lungă merg tot acolo. Vremea vine din centrul parcelei."), 13, false, dim), 13), wide(4));
+		oc.addView(TextSize.fixed(tv(Tr.t("Weather: from the parcel's centre.", "Vremea: din centrul parcelei."), 13, false, dim), 13), wide(4));
 		// v2.022 (Viorel): no "Change on the map" button: a tap on the satellite view does it.
 		body.addView(Tour.mark(oc, "coords"));
 		if (n > 0) body.addView(points(), wide(12));
@@ -380,7 +378,6 @@ final class EditPage {
 	/** v2.020 (Viorel): the GPS of each point, typed in; the area, the outline and the map follow. */
 	private View points() {
 		LinearLayout box = card();
-		box.addView(TextSize.fixed(tv(Tr.t("Tap a value and type another; the map follows.", "Atinge o valoare și scrie alta; harta se actualizează."), 13, false, dim), 13));
 		LinearLayout head = row();
 		head.addView(new View(a), new LinearLayout.LayoutParams(px(58), 1));
 		TextView la = caps(Tr.t("Latitude", "Latitudine"), dim);
@@ -750,7 +747,7 @@ final class EditPage {
 	private View maturityCard(final ro.meteoalarm.android.core.Crops.Sub u, String code) {
 		LinearLayout mc = card();
 		mc.addView(caps(Tr.t("Maturity", "Maturitate"), dim));
-		UiKit.Wrap w = new UiKit.Wrap(a, px(8));
+		UiKit.Strip w = new UiKit.Strip(a, px(8));
 		String[] names = { Tr.t("Early", "Timpurie"), Tr.t("Mid-season", "Semitimpurie"), Tr.t("Late", "Tardivă") };
 		for (int i = 0; i < names.length; i++) {
 			final int m = i;
@@ -767,7 +764,7 @@ final class EditPage {
 					draw();
 				}
 			});
-			w.addView(ch);
+			w.add(ch);
 		}
 		mc.addView(w, wide(8));
 		mc.addView(TextSize.fixed(tv(Tr.t("Early ripens sooner, late later (an estimate).", "Cea timpurie se coace mai devreme, cea tardivă mai târziu (estimare)."), 13, false, dim), 13), wide(6));
@@ -962,7 +959,7 @@ final class EditPage {
 		}
 		sh.addView(list, wide(6));
 		sh.addView(caps(Tr.t("Other crops · in another season", "Alte culturi · în alt sezon"), dim), wide(16));
-		Flow chips = new Flow(a, px(8));
+		Flow chips = new Flow(a, px(6));
 		for (final Agro.Crop c : other) {
 			TextView ch = chip(c.name(), fmt.season(c), c.key.equals(cs.crop));
 			ch.setOnClickListener(new View.OnClickListener() {
@@ -996,7 +993,7 @@ final class EditPage {
 		et.setPadding(px(12), px(10), px(12), px(10));
 		own.addView(et);
 		own.addView(caps(Tr.t("Crop type · for the thresholds", "Tipul culturii · pentru praguri"), dim), wide(10));
-		Flow types = new Flow(a, px(8));
+		Flow types = new Flow(a, px(6));
 		for (int k = 0; k <= Agro.FORAGE; k++) {
 			final int type = k;
 			boolean on = Agro.crop(cs.crop) == null && cs.crop.length() > 0 && cs.ctype == k;
@@ -1054,10 +1051,12 @@ final class EditPage {
 			sp.setSpan(new android.text.style.RelativeSizeSpan(0.82f), name.length(), s.length(), 0);
 		}
 		t.setText(sp);
-		t.setTextSize(14.5f * fs);
+		t.setTextSize(UiKit.SMALL_SP * fs);
 		t.setTextColor(on ? accent : ink);
-		t.setPadding(px(12), px(8), px(12), px(8));
-		t.setBackground(Glass.pill(on ? Glass.alpha(accent, 0.18f) : Glass.disc(dark), on ? accent : Glass.edge(dark), px(18), dp));
+		t.setGravity(Gravity.CENTER);
+		t.setMinHeight(px(48));
+		t.setBackground(new android.graphics.drawable.InsetDrawable(Glass.pill(on ? Glass.alpha(accent, 0.18f) : Glass.disc(dark), on ? accent : Glass.edge(dark), px(18), dp), 0, px(4), 0, px(4)));
+		t.setPadding(px(11), px(6), px(11), px(6));
 		return t;
 	}
 
@@ -1151,8 +1150,6 @@ final class EditPage {
 			}
 		}), kl);
 		box.addView(btns, wide(14));
-		box.addView(TextSize.fixed(tv(Tr.t("\"Keep\" is useful for greenhouse crops or a wrong date you will correct later.",
-				"„Păstrează” e util pentru culturi în seră sau o dată greșită pe care o corectezi apoi."), 12, false, dim), 12), wide(8));
 		int w = a.getResources().getDisplayMetrics().widthPixels;
 		FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(Math.min(w - px(32), px(520)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER);
 		ScrollView sv = new ScrollView(a);

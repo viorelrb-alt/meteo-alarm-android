@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Název, pokud ho znáš, a stupeň: málo, středně nebo hodně.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Jeho okno vypadá jako malý telefon. Když se jeho místo změní, robot tam doletí a telefon se znovu otevře. Přetažením robota na druhou stranu přesunete i telefon.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Když držíte svůj telefon na šířku, „Upravit pozemek“ má dva sloupce; dokud je telefon robota otevřený, stránka zůstává na druhé polovině obrazovky.
+Choose what goes into the file.	Vyberte, co bude v souboru.
+Add keeps yours; Replace makes it as in the copy.	„Přidat“ ponechá vaše; „Nahradit“ udělá vše jako v kopii.
+Last 30 days; errors longer, trips 60 days.	Posledních 30 dní; chyby déle, cesty 60 dní.
+GPS error of this phone: ±%s m.	Chyba GPS tohoto telefonu: ±%s m.
+Your values replace the estimate.	Vaše hodnoty nahradí odhad.
+The next estimates start from this phase.	Další odhady vycházejí z této fáze.
+The field rests until the next crop.	Pole odpočívá do další plodiny.
+Goes into the parcel's history.	Zapíše se do historie pozemku.
+Weather: from the parcel's centre.	Počasí: ze středu pozemku.
+Date set by you.	Datum zadané vámi.
+From degree-days and the variety (%m).	Z teplotních sum a odrůdy (%m).
+Yield forecast: in a later phase.	Prognóza výnosu: v pozdější fázi.
+No harvested crop yet.	Zatím žádná sklizená plodina.
+No product written yet.	Zatím žádný zapsaný přípravek.
+The pause and the weather are saved too.	Uloží se i ochranná lhůta a počasí.
+Water may stand here (relief estimate).	Může tu stát voda (odhad z reliéfu).
+The parcel's corners.	Rohy pozemku.
+Corners: in the satellite view.	Rohy: v satelitním zobrazení.
+The edges are not clear.	Okraje nejsou zřetelné.
+The examples behave as on that day.	Příklady se chovají jako v ten den.
+Last year's weather. Your parcels are not touched.	Loňské počasí. Vaše pozemky se nemění.
+Only Fermier 3.0 data.	Jen data Fermier 3.0.
+The lists on the phone still work.	Seznamy v telefonu stále fungují.
+Internet only; unused lists are deleted after 60 days.	Jen s internetem; nepoužívané seznamy se po 60 dnech smažou.
+"Felt" is an estimate.	„Pocítěno“ je odhad.
+Reports are preliminary.	Hlášení jsou předběžná.
+Reminds you if the data changed.	Připomene, když se data změnila.
+Last 4 automatic copies; lost if the app is removed.	Poslední 4 automatické kopie; smazáním aplikace se ztratí.
+Trial parcels are not included.	Zkušební pozemky nejsou zahrnuty.
+No soil map yet.	Půdní mapa zatím chybí.
+Nothing is required.	Nic není povinné.
+Relief points are about 27 m apart: small hollows do not show.	Body reliéfu po asi 27 m: malé prohlubně nejsou vidět.
+Downloaded: %s	Staženo: %s
+Downloads in the background.	Stahuje se na pozadí.
+List order = screen order.	Pořadí v seznamu = pořadí obrazovek.
+The colours follow the crop type.	Barvy odpovídají typu plodiny.
+Empty: worked out from the lines.	Prázdné: spočítá se z čar.
+Goes to the nearest place on the edge.	Umístí se na nejbližší místo na okraji.
+No points yet.	Zatím žádné body.
+estimates	odhady
+Degree days: warmth above the base temperature.	Teplotní sumy: teplo nad základní teplotou.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: jak rychle schne kapka; nejlepší 2–8 °C.
+Location not allowed: the app's town is used.	Poloha není povolena: použije se město z aplikace.
+The town of the phone's last position.	Město poslední polohy telefonu.
+App closed: needs "Allow all the time".	Se zavřenou aplikací je třeba „Povolit vždy“.
+Soil values are estimates, not measurements.	Hodnoty půdy jsou odhady, ne měření.
+Model estimate, not a rain gauge.	Odhad modelu, ne srážkoměr.
+Estimate, not an official warning.	Odhad, ne oficiální výstraha.
+Values: Open-Meteo forecast.	Hodnoty: předpověď Open-Meteo.
+Texts in English.	Texty jsou v angličtině.
+For Google Drive, tap the menu in that window.	Pro Google Drive klepněte v tom okně na nabídku.
+Tap a town to tick it; drag the mark at its right to move it.	Klepnutím na obec ji zaškrtnete; tažením za značku vpravo ji přesunete.

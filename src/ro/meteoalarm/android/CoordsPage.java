@@ -330,8 +330,7 @@ final class CoordsPage {
 			}
 		}
 		if (n == 0) return null;
-		TextView t = k.text("\uD83D\uDCCD " + Tr.t("The GPS error of this phone: on average ±%s m. For more precision, measure with specialised equipment and type the coordinates.",
-				"Eroarea GPS a acestui telefon: în medie ±%s m. Pentru o precizie mai mare, măsoară cu un echipament specializat și scrie coordonatele.").replace("%s", metres(sum / n)), 14, k.ink, false);
+		TextView t = k.text("\uD83D\uDCCD " + Tr.t("GPS error of this phone: ±%s m.", "Eroarea GPS a telefonului: ±%s m.").replace("%s", metres(sum / n)), 14, k.ink, false);
 		t.setPadding(k.px(12), k.px(10), k.px(12), k.px(10));
 		t.setBackground(k.round(k.dark ? 0xFF15233F : 0xFFEDF3FE, k.px(12), 0xFF2F6FE4));
 		return t;

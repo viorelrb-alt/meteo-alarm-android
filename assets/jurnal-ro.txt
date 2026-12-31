@@ -1,4 +1,4 @@
-Versiunea curentă: v.3.032.02 · 31.12.2026
+Versiunea curentă: v.3.032.03 · 31.12.2026
 » Pe scurt, ce aduce această versiune:
 »+ 3.032 @book Telefonul robotului|Fereastra robotului arată ca un telefon mic, cu butoane late, ușor de atins.
 »+ 3.031 @book Ghid pentru fermier|Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită și îți explică ce vezi, în Fermier 2.0 și 3.0.
@@ -11,6 +11,7 @@ Versiunea curentă: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Relieful parcelei|Vezi unde se poate aduna apa și cum e panta.
 »+ 3.027 @flag Icon pentru localitate|Recunoști dintr-o privire casa, serviciul sau cabana.
 »+ 3.029 @info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.
+»* 3.032.03 Îmbunătățiri ale interfeței
 »* 3.032.02 Corecturi și funcționare mai stabilă
 »* 3.032.01 Corecturi și funcționare mai stabilă
 »* 3.032 Îmbunătățiri ale interfeței
@@ -23,7 +24,7 @@ Versiunea curentă: v.3.032.02 · 31.12.2026
 »* 3.029.01 Îmbunătățiri ale interfeței
 »* 3.029 Îmbunătățiri ale interfeței
 »* 3.028.02 Corecturi și funcționare mai stabilă
-»@book Telefonul robotului|Fereastra lui arată ca un telefon mic. Când își schimbă locul, robotul zboară acolo și telefonul se deschide din nou. Trage robotul pe partea cealaltă ca să muți și telefonul. Cu telefonul tău ținut orizontal, „Editează parcela” are două coloane; cât e deschis telefonul robotului, pagina stă pe cealaltă jumătate a ecranului.
+»@book Telefonul robotului|Fereastra lui arată ca un telefon mic. Când își schimbă locul, robotul zboară acolo și telefonul se deschide din nou. Trage robotul pe partea cealaltă ca să muți și telefonul. Cu telefonul tău ținut orizontal, „Editează parcela” are două coloane; cât e deschis telefonul robotului, pagina stă pe cealaltă jumătate a ecranului. Bula lui îți arată desenul butonului pe care să-l apeși.
 »@book Ghid pentru fermier|Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită, îți arată ce poți completa acolo și îți explică ce înseamnă o cifră, de unde vine și când s-a actualizat. Îl muți cu degetul, iar panoul rămâne mereu în ecran. Îl oprești din panou sau din Setări › Ghid pentru fermier.
 »@help Tutorial în fiecare fereastră|(?) din titlul ferestrelor pornește un tur: zonele se luminează pe rând și vezi ce face fiecare. La text mare, cuvintele din butoane nu se mai rup.
 »@f3 Fermier 3.0 · jurnalul complet|La semănat poți adăuga densitatea, rândurile și îngrășământul; „Notează” are Observație, pentru buruieni, boli, dăunători și plante pe m²; la recoltare poți scrie umiditatea și pierderile. Ovăzul e în lista de culturi.

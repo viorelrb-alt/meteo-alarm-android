@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Navnet, hvis du kender det, og et niveau: lidt, middel eller meget.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Dens vindue ligner en lille telefon. Når pladsen skifter, flyver robotten derhen, og telefonen åbner igen. Træk robotten til den anden side for også at flytte telefonen.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Når du holder din telefon på tværs, har »Rediger mark« to kolonner; mens robottens telefon er åben, holder siden sig til den anden halvdel af skærmen.
+Choose what goes into the file.	Vælg, hvad der skal i filen.
+Add keeps yours; Replace makes it as in the copy.	„Tilføj“ beholder dine; „Erstat“ gør alt som i kopien.
+Last 30 days; errors longer, trips 60 days.	Seneste 30 dage; fejl længere, rejser 60 dage.
+GPS error of this phone: ±%s m.	GPS-fejl på denne telefon: ±%s m.
+Your values replace the estimate.	Dine værdier erstatter skønnet.
+The next estimates start from this phase.	De næste skøn starter fra dette stadie.
+The field rests until the next crop.	Marken hviler til næste afgrøde.
+Goes into the parcel's history.	Gemmes i parcellens historik.
+Weather: from the parcel's centre.	Vejret: fra parcellens midte.
+Date set by you.	Dato sat af dig.
+From degree-days and the variety (%m).	Ud fra graddage og sorten (%m).
+Yield forecast: in a later phase.	Udbytteprognose: i en senere fase.
+No harvested crop yet.	Ingen høstet afgrøde endnu.
+No product written yet.	Intet middel skrevet endnu.
+The pause and the weather are saved too.	Sprøjtefristen og vejret gemmes også.
+Water may stand here (relief estimate).	Her kan der stå vand (skøn ud fra terrænet).
+The parcel's corners.	Parcellens hjørner.
+Corners: in the satellite view.	Hjørner: i satellitvisningen.
+The edges are not clear.	Kanterne er ikke tydelige.
+The examples behave as on that day.	Eksemplerne opfører sig som den dag.
+Last year's weather. Your parcels are not touched.	Sidste års vejr. Dine parceller røres ikke.
+Only Fermier 3.0 data.	Kun data fra Fermier 3.0.
+The lists on the phone still work.	Listerne på telefonen virker stadig.
+Internet only; unused lists are deleted after 60 days.	Kun med internet; ubrugte lister slettes efter 60 dage.
+"Felt" is an estimate.	„Mærket“ er et skøn.
+Reports are preliminary.	Rapporterne er foreløbige.
+Reminds you if the data changed.	Minder dig om det, hvis data er ændret.
+Last 4 automatic copies; lost if the app is removed.	De 4 seneste automatiske kopier; mistes, hvis appen slettes.
+Trial parcels are not included.	Prøveparceller er ikke med.
+No soil map yet.	Intet jordbundskort endnu.
+Nothing is required.	Intet er påkrævet.
+Relief points are about 27 m apart: small hollows do not show.	Terrænpunkter med ca. 27 m: små lavninger ses ikke.
+Downloaded: %s	Hentet: %s
+Downloads in the background.	Hentes i baggrunden.
+List order = screen order.	Listens rækkefølge = skærmenes rækkefølge.
+The colours follow the crop type.	Farverne følger afgrødetypen.
+Empty: worked out from the lines.	Tomt: beregnes ud fra linjerne.
+Goes to the nearest place on the edge.	Sættes på det nærmeste sted på kanten.
+No points yet.	Ingen punkter endnu.
+estimates	skøn
+Degree days: warmth above the base temperature.	Graddage: varmen over basistemperaturen.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: hvor hurtigt en dråbe tørrer; 2–8 °C er bedst.
+Location not allowed: the app's town is used.	Placering ikke tilladt: appens by bruges.
+The town of the phone's last position.	Byen for telefonens seneste position.
+App closed: needs "Allow all the time".	Med lukket app kræves „Tillad altid“.
+Soil values are estimates, not measurements.	Jordværdierne er skøn, ikke målinger.
+Model estimate, not a rain gauge.	Modelskøn, ikke en regnmåler.
+Estimate, not an official warning.	Skøn, ikke et officielt varsel.
+Values: Open-Meteo forecast.	Værdier: prognosen fra Open-Meteo.
+Texts in English.	Teksterne er på engelsk.
+For Google Drive, tap the menu in that window.	Til Google Drive: tryk på menuen i det vindue.
+Tap a town to tick it; drag the mark at its right to move it.	Tryk på en by for at markere den; træk i mærket til højre for at flytte den.

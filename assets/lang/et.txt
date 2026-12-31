@@ -3709,3 +3709,55 @@ The area of the lower place, its slope and where it falls, and the note that wat
 The name, if you know it, and a level: little, medium or a lot.	Nimi, kui tead, ja tase: vähe, keskmiselt või palju.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Selle aken näeb välja nagu väike telefon. Kui koht muutub, lendab robot sinna ja telefon avaneb uuesti. Lohistage robot teisele poole, et ka telefoni liigutada.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Kui hoiate oma telefoni külili, on lehel „Muuda põldu“ kaks veergu; kuni roboti telefon on avatud, jääb leht ekraani teisele poolele.
+Choose what goes into the file.	Vali, mis faili läheb.
+Add keeps yours; Replace makes it as in the copy.	„Lisa“ jätab sinu omad; „Asenda“ teeb kõik nagu koopias.
+Last 30 days; errors longer, trips 60 days.	Viimased 30 päeva; vead kauem, reisid 60 päeva.
+GPS error of this phone: ±%s m.	Selle telefoni GPS-viga: ±%s m.
+Your values replace the estimate.	Sinu väärtused asendavad hinnangu.
+The next estimates start from this phase.	Järgmised hinnangud algavad sellest faasist.
+The field rests until the next crop.	Põld puhkab järgmise kultuurini.
+Goes into the parcel's history.	Läheb maatüki ajalukku.
+Weather: from the parcel's centre.	Ilm: maatüki keskelt.
+Date set by you.	Sinu määratud kuupäev.
+From degree-days and the variety (%m).	Kraadpäevade ja sordi järgi (%m).
+Yield forecast: in a later phase.	Saagiprognoos: hilisemas etapis.
+No harvested crop yet.	Koristatud kultuuri veel pole.
+No product written yet.	Ühtegi preparaati veel pole.
+The pause and the weather are saved too.	Ooteaeg ja ilm salvestatakse ka.
+Water may stand here (relief estimate).	Siia võib vesi koguneda (hinnang reljeefi järgi).
+The parcel's corners.	Maatüki nurgad.
+Corners: in the satellite view.	Nurgad: satelliitvaates.
+The edges are not clear.	Servad pole selgelt näha.
+The examples behave as on that day.	Näited käituvad nagu sel päeval.
+Last year's weather. Your parcels are not touched.	Eelmise aasta ilm. Sinu maatükke ei muudeta.
+Only Fermier 3.0 data.	Ainult Fermier 3.0 andmed.
+The lists on the phone still work.	Telefonis olevad loendid töötavad edasi.
+Internet only; unused lists are deleted after 60 days.	Ainult internetiga; kasutamata loend kustub 60 päeva pärast.
+"Felt" is an estimate.	„Tunda“ on hinnang.
+Reports are preliminary.	Teated on esialgsed.
+Reminds you if the data changed.	Meenutab, kui andmed on muutunud.
+Last 4 automatic copies; lost if the app is removed.	4 viimast automaatkoopiat; rakenduse kustutamisel kaovad.
+Trial parcels are not included.	Proovimaatükke ei lisata.
+No soil map yet.	Mullakaarti veel pole.
+Nothing is required.	Midagi pole kohustuslik.
+Relief points are about 27 m apart: small hollows do not show.	Reljeefipunktid umbes 27 m tagant: väikesi lohke pole näha.
+Downloaded: %s	Alla laaditud: %s
+Downloads in the background.	Laaditakse taustal.
+List order = screen order.	Loendi järjekord = ekraanide järjekord.
+The colours follow the crop type.	Värvid näitavad kultuuri tüüpi.
+Empty: worked out from the lines.	Tühi: arvutatakse joontest.
+Goes to the nearest place on the edge.	Pannakse serva lähimasse kohta.
+No points yet.	Punkte veel pole.
+estimates	hinnangud
+Degree days: warmth above the base temperature.	Kraadpäevad: soojus üle baastemperatuuri.
+ΔT: how fast a drop dries; 2–8 °C is best.	ΔT: kui kiiresti tilk kuivab; parim 2–8 °C.
+Location not allowed: the app's town is used.	Asukoht pole lubatud: kasutatakse rakenduse asulat.
+The town of the phone's last position.	Telefoni viimase asukoha asula.
+App closed: needs "Allow all the time".	Suletud rakenduse puhul on vaja „Luba alati“.
+Soil values are estimates, not measurements.	Mulla väärtused on hinnangud, mitte mõõtmised.
+Model estimate, not a rain gauge.	Mudeli hinnang, mitte vihmamõõtja.
+Estimate, not an official warning.	Hinnang, mitte ametlik hoiatus.
+Values: Open-Meteo forecast.	Väärtused: Open-Meteo prognoos.
+Texts in English.	Tekstid on inglise keeles.
+For Google Drive, tap the menu in that window.	Google Drive’i jaoks puuduta selles aknas menüüd.
+Tap a town to tick it; drag the mark at its right to move it.	Puuduta asulat, et see märkida; lohista paremal olevat märki, et seda liigutada.

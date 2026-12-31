@@ -533,7 +533,7 @@ final class BackupPanel {
 	/** The Export window; DONE gets button 1 = Save, 2 = Share. */
 	void export(final Done done) {
 		final Backup.Sel sel = Backup.Sel.load(ctx);
-		frame(Tr.t("Export", "Export"), Tr.t("Choose what goes into the file · ▾ opens the list", "Alege ce intră în fișier · ▾ deschide lista"),
+		frame(Tr.t("Export", "Export"), Tr.t("Choose what goes into the file.", "Alege ce intră în fișier."),
 				Tr.t("Save", "Salvează"), Tr.t("Share", "Trimite"), new Done() {
 					public void run(Backup.Sel s, int b) {
 						s.save(ctx);
@@ -626,8 +626,7 @@ final class BackupPanel {
 		for (int k : Backup.ORDER) if (k != Backup.LOG && n[k] > 0) any = true;
 		// Viorel 30.12: with nothing to import, Add and Replace have nothing to do: only the words and the ✕
 		frame(Tr.t("Import", "Import"), line, any ? Tr.t("Add", "Adaugă") : null, any ? Tr.t("Replace", "Înlocuiește") : null, done, sel,
-				any ? Tr.t("Add keeps what you have; Replace makes it as in the file, only for the rows switched on.",
-						"Adaugă păstrează ce ai pe telefon; Înlocuiește face totul ca în fișier, doar pentru rândurile pornite.") : null, false);
+				any ? Tr.t("Add keeps yours; Replace makes it as in the copy.", "„Adaugă” păstrează ce ai; „Înlocuiește” face ca în copie.") : null, false);
 		String[] ti = titles(), su = subs();
 		String in = Tr.t("in the file: ", "în fișier: ");
 		int shown = 0;
@@ -725,16 +724,10 @@ final class BackupPanel {
 		h.setText(Tr.t("What the log is", "Ce este jurnalul"));
 		info.addView(h);
 		TextView a = text(13, false, dim());
-		a.setText(Tr.t("Everything the app does, with the time: the weather, warnings and earthquake downloads, the notifications, the taps and gestures, the sensors, the widgets and the errors, with their reason.",
-				"Tot ce face aplicația, cu ora: descărcările de vreme, avertizări și cutremure, notificările, atingerile și gesturile, senzorii, widget-urile și erorile, cu motivul lor.")
-				+ " " + Tr.t("It keeps the last 30 days; errors stay longer.", "Păstrează ultimele 30 de zile; erorile rămân mai mult.") + " " + Tr.t("The trip diary (country, internet, maps) stays 60 days.", "Jurnalul călătoriei (țara, internetul, hărțile) rămâne 60 de zile."));
+		a.setText(Tr.t("Last 30 days; errors longer, trips 60 days.", "30 de zile; erorile mai mult, călătoriile 60."));
+		TextSize.fixed(a, 13);
 		a.setPadding(0, px(6), 0, 0);
 		info.addView(a);
-		TextView b = text(13, false, dim());
-		b.setText(Tr.t("When something does not work, tap Share or Save and send it to the author.",
-				"Când ceva nu merge, apasă Trimite sau Salvează și trimite-l autorului."));
-		b.setPadding(0, px(6), 0, 0);
-		info.addView(b);
 		// Size, lines, errors (v2.141: only the real errors not yet fixed; the network's are warnings).
 		int[] n = Log.tally(text);
 		int lines = n[0], errs = n[1], warns = n[2];

@@ -1,4 +1,4 @@
-Current version: v.3.032.02 · 31.12.2026
+Current version: v.3.032.03 · 31.12.2026
 » In short, what this version brings:
 »+ 3.032 @book The robot's phone|The robot's window looks like a small phone, with wide buttons that are easy to touch.
 »+ 3.031 @book Guide for the farmer|The robot asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
@@ -11,6 +11,7 @@ Current version: v.3.032.02 · 31.12.2026
 »+ 3.012 @mountain Parcel relief|See where water can collect and how steep it is.
 »+ 3.027 @flag Icon for a town|Tell your home, work or cabin apart at a glance.
 »+ 3.029 @info News in short|First what helps you; the full list is under “Details”.
+»* 3.032.03 Interface improvements
 »* 3.032.02 Fixes and more stable running
 »* 3.032.01 Fixes and more stable running
 »* 3.032 Interface improvements
@@ -23,7 +24,7 @@ Current version: v.3.032.02 · 31.12.2026
 »* 3.029.01 Interface improvements
 »* 3.029 Interface improvements
 »* 3.028.02 Fixes and more stable running
-»@book The robot's phone|Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too. With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.
+»@book The robot's phone|Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too. With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen. Its bubble shows the picture of the button to touch.
 »@book Guide for the farmer|The robot asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@help A tutorial in every window|The (?) in a window's title starts a tour: the parts light up one by one and you see what each does. At a large text the words on buttons are no longer broken.
 »@f3 Fermier 3.0 · the full journal|At sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.

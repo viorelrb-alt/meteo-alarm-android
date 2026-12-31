@@ -113,6 +113,7 @@ public class DragShotTest {
 	/** The tallest scrolling part of the top of the screen. */
 	/** v3.030.02: scrolled to the end, the content stands over the (?) and the floating buttons, which do not touch. */
 	private void over(String what, UiKit.Sheet w) throws Exception {
+		if (!w.full) return; // v3.032.03: a small window has no floating buttons to stand under
 		layout();
 		ScrollView s = (ScrollView) get(w, "scroll");
 		s.scrollTo(0, 100000);
@@ -309,6 +310,11 @@ public class DragShotTest {
 
 	/** Back with the finger down: the card returns, the ticking stays, the rest of the touch changes nothing. */
 	private void backWhileDragging() throws Exception {
+		java.lang.reflect.Field cf = FarmActivity.class.getDeclaredField("companion");
+		cf.setAccessible(true);
+		Companion robot = (Companion) cf.get(a);
+		if (robot != null && robot.isOpen()) robot.close(); // the robot's open phone takes the first Back
+		layout();
 		String before = order(a);
 		View r = rowAt(2);
 		float x = r.getWidth() - 20, y = 100, step = r.getHeight() + 36;
@@ -1166,7 +1172,7 @@ public class DragShotTest {
 				}
 				layout();
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("which") ? staticOf(ParcelCopy.class, "sheet") : get(ui, "sheet"));
-				check(w != null && w.open() && w.full, n + " is a whole window");
+				check(w != null && w.open(), n + " is open"); // v3.032.03: whole only when the content needs it
 				narrow(n + o, w.scrim);
 				shot("btn-" + n + o);
 				over(n + o, w);
@@ -1208,7 +1214,7 @@ public class DragShotTest {
 				layout();
 				boolean mine = !n.equals("copy") && !n.equals("restore");
 				UiKit.Sheet w = (UiKit.Sheet) (n.equals("terrain") ? get(get(ui, "pd3"), "sheet") : mine ? get(ui, "sheet") : staticOf(ParcelCopy.class, "sheet"));
-				check(w != null && w.open() && w.full, n + " is a whole window");
+				check(w != null && w.open(), n + " is open"); // v3.032.03: whole only when the content needs it
 				narrow(n + o, w.scrim);
 				shot("all-" + n + o);
 				ScrollView sv = (ScrollView) get(w, "scroll");
@@ -1367,15 +1373,7 @@ public class DragShotTest {
 				s.scrollTo(0, 100000);
 				shot("select-end" + o);
 				s.scrollTo(0, 100000); // the picture lays the page out again at another size, which drops a short scroll
-				TextView note = find(root(), Tr.t("Tap a parcel to tick it. Hold the move sign at the right and drag up or down: the order of the list is the order of the parcels' screens.",
-						"Atinge o parcelă ca s-o bifezi. Ține apăsat semnul de mutare din dreapta și trage în sus sau în jos: ordinea din listă este ordinea ecranelor parcelelor."));
-				View bar = (View) find(root(), Tr.t("Edit", "Editează")).getParent().getParent();
-				int[] at = new int[2], bt = new int[2];
-				note.getLocationInWindow(at);
-				bar.getLocationInWindow(bt);
-				int gap = bt[1] - (at[1] + note.getHeight() - note.getPaddingBottom());
-				System.out.println("GAP" + o + " " + gap + " px, bar " + bar.getWidth() + "x" + bar.getHeight() + ", scroll " + s.getScrollY());
-				check(gap >= 0 && (s.getScrollY() == 0 || gap < 60), "the text ends just above the buttons: " + gap);
+				TownsShotTest.noNote(root(), Tr.t("Tap a parcel to tick it.", "Atinge o parcelă ca s-o bifezi."), "select" + o); // v3.032.03: no note while ticking
 			}
 		}
 		turn(false);
