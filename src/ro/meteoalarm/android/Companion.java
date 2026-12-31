@@ -1055,9 +1055,9 @@ final class Companion {
 		}
 		boolean big = Math.min(W, H) >= px(600);
 		int w = px(big ? 280 : W < px(350) ? 170 : 204), draw = bp - 2 * pd, m = px(8);
-		int need = heightFor(w, 4), most = Math.round(H * 0.62f);
+		int need = heightFor(w, 4), all = panel.getMeasuredHeight(), most = Math.round(H * 0.62f);
 		// as tall as what it holds asks; lower only where that phone would cover a lit part
-		int[] hs = { Math.min(wanted(w), most), Math.min(need, most) };
+		int[] hs = { Math.min(wanted(w), most), Math.min(Math.max(need, all), most), Math.min(need, most) };
 		List<Obs> obs = obstacles();
 		buttonObs(layer.getParent() instanceof ViewGroup ? (ViewGroup) layer.getParent() : null, obs);
 		int top = layer.getPaddingTop() + m, end = H - layer.getPaddingBottom() - m;
@@ -1624,7 +1624,8 @@ final class Companion {
 				boolean save = tx.endsWith(Tr.t("Save", "Salvează")) && tx.length() < 20;
 				if (tr > tl) out.add(new Obs(tl, ct, tr, cb, save ? 4000 : touch ? 400 : 12));
 			}
-		} else if (!(v instanceof ViewGroup) && touch) out.add(new Obs(cl, ct, cr, cb, 300));
+		} else if (!(v instanceof ViewGroup) && touch) // the ✕ of a window is kept free like Save
+			out.add(new Obs(cl, ct, cr, cb, v.getContentDescription() != null && Tr.t("Close", "Închide").contentEquals(v.getContentDescription()) ? 4000 : 300));
 		if (v instanceof ViewGroup) {
 			ViewGroup g = (ViewGroup) v;
 			int[] nc = { cl, ct, cr, cb };
