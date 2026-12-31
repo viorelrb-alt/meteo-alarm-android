@@ -10,8 +10,8 @@ Funcții noi:
 - Îmbunătățiri ale interfeței
 ### Detalii
 #### v3.032.03
-* fix
-- Corecturi și funcționare mai stabilă
+* ui
+- Îmbunătățiri ale interfeței
 #### v3.032.02
 * fix
 - Corecturi și funcționare mai stabilă
@@ -68,8 +68,8 @@ Improvements:
 - Interface improvements
 ### Details
 #### v3.032.03
-* fix
-- Fixes and more stable running
+* ui
+- Interface improvements
 #### v3.032.02
 * fix
 - Fixes and more stable running
@@ -129,8 +129,8 @@ Improvements:
 - Подобрения в интерфейса
 ### Подробности
 #### v3.032.03
-* fix
-- Корекции и по-стабилна работа
+* ui
+- Подобрения в интерфейса
 #### v3.032.02
 * fix
 - Корекции и по-стабилна работа
@@ -187,8 +187,8 @@ Vylepšení:
 - Vylepšení rozhraní
 ### Podrobnosti
 #### v3.032.03
-* fix
-- Opravy a stabilnější chod
+* ui
+- Vylepšení rozhraní
 #### v3.032.02
 * fix
 - Opravy a stabilnější chod
@@ -245,8 +245,8 @@ Forbedringer:
 - Forbedringer af brugerfladen
 ### Detaljer
 #### v3.032.03
-* fix
-- Rettelser og mere stabil drift
+* ui
+- Forbedringer af brugerfladen
 #### v3.032.02
 * fix
 - Rettelser og mere stabil drift
@@ -303,8 +303,8 @@ Verbesserungen:
 - Verbesserungen der Oberfläche
 ### Details
 #### v3.032.03
-* fix
-- Korrekturen und stabilerer Betrieb
+* ui
+- Verbesserungen der Oberfläche
 #### v3.032.02
 * fix
 - Korrekturen und stabilerer Betrieb
@@ -361,8 +361,8 @@ Verbesserungen:
 - Βελτιώσεις στο περιβάλλον χρήσης
 ### Λεπτομέρειες
 #### v3.032.03
-* fix
-- Διορθώσεις και πιο σταθερή λειτουργία
+* ui
+- Βελτιώσεις στο περιβάλλον χρήσης
 #### v3.032.02
 * fix
 - Διορθώσεις και πιο σταθερή λειτουργία
@@ -419,8 +419,8 @@ Mejoras:
 - Mejoras de la interfaz
 ### Detalles
 #### v3.032.03
-* fix
-- Correcciones y funcionamiento más estable
+* ui
+- Mejoras de la interfaz
 #### v3.032.02
 * fix
 - Correcciones y funcionamiento más estable
@@ -477,8 +477,8 @@ Täiustused:
 - Kasutajaliidese täiustused
 ### Üksikasjad
 #### v3.032.03
-* fix
-- Parandused ja stabiilsem töö
+* ui
+- Kasutajaliidese täiustused
 #### v3.032.02
 * fix
 - Parandused ja stabiilsem töö
@@ -535,8 +535,8 @@ Parannukset:
 - Käyttöliittymän parannuksia
 ### Tiedot
 #### v3.032.03
-* fix
-- Korjauksia ja vakaampi toiminta
+* ui
+- Käyttöliittymän parannuksia
 #### v3.032.02
 * fix
 - Korjauksia ja vakaampi toiminta
@@ -593,8 +593,8 @@ Améliorations:
 - Améliorations de l’interface
 ### Détails
 #### v3.032.03
-* fix
-- Corrections et fonctionnement plus stable
+* ui
+- Améliorations de l’interface
 #### v3.032.02
 * fix
 - Corrections et fonctionnement plus stable
@@ -651,8 +651,8 @@ Feabhsúcháin:
 - Feabhsuithe ar an gcomhéadan
 ### Sonraí
 #### v3.032.03
-* fix
-- Ceartúcháin agus oibriú níos cobhsaí
+* ui
+- Feabhsuithe ar an gcomhéadan
 #### v3.032.02
 * fix
 - Ceartúcháin agus oibriú níos cobhsaí
@@ -709,8 +709,8 @@ Poboljšanja:
 - Poboljšanja sučelja
 ### Pojedinosti
 #### v3.032.03
-* fix
-- Ispravci i stabilniji rad
+* ui
+- Poboljšanja sučelja
 #### v3.032.02
 * fix
 - Ispravci i stabilniji rad
@@ -767,8 +767,8 @@ Fejlesztések:
 - A felület fejlesztései
 ### Részletek
 #### v3.032.03
-* fix
-- Javítások és stabilabb működés
+* ui
+- A felület fejlesztései
 #### v3.032.02
 * fix
 - Javítások és stabilabb működés
@@ -825,8 +825,8 @@ Miglioramenti:
 - Miglioramenti dell’interfaccia
 ### Dettagli
 #### v3.032.03
-* fix
-- Correzioni e funzionamento più stabile
+* ui
+- Miglioramenti dell’interfaccia
 #### v3.032.02
 * fix
 - Correzioni e funzionamento più stabile
@@ -883,8 +883,8 @@ Patobulinimai:
 - Sąsajos patobulinimai
 ### Išsamiau
 #### v3.032.03
-* fix
-- Pataisymai ir stabilesnis veikimas
+* ui
+- Sąsajos patobulinimai
 #### v3.032.02
 * fix
 - Pataisymai ir stabilesnis veikimas
@@ -941,8 +941,8 @@ Uzlabojumi:
 - Saskarnes uzlabojumi
 ### Sīkāk
 #### v3.032.03
-* fix
-- Labojumi un stabilāka darbība
+* ui
+- Saskarnes uzlabojumi
 #### v3.032.02
 * fix
 - Labojumi un stabilāka darbība
@@ -999,8 +999,8 @@ Titjib:
 - Titjib fl-interfaċċja
 ### Dettalji
 #### v3.032.03
-* fix
-- Tiswijiet u tħaddim aktar stabbli
+* ui
+- Titjib fl-interfaċċja
 #### v3.032.02
 * fix
 - Tiswijiet u tħaddim aktar stabbli
@@ -1057,8 +1057,8 @@ Verbeteringen:
 - Verbeteringen aan de interface
 ### Details
 #### v3.032.03
-* fix
-- Fouten hersteld en stabielere werking
+* ui
+- Verbeteringen aan de interface
 #### v3.032.02
 * fix
 - Fouten hersteld en stabielere werking
@@ -1115,8 +1115,8 @@ Ulepszenia:
 - Ulepszenia interfejsu
 ### Szczegóły
 #### v3.032.03
-* fix
-- Poprawki i stabilniejsze działanie
+* ui
+- Ulepszenia interfejsu
 #### v3.032.02
 * fix
 - Poprawki i stabilniejsze działanie
@@ -1173,8 +1173,8 @@ Melhorias:
 - Melhorias na interface
 ### Detalhes
 #### v3.032.03
-* fix
-- Correções e funcionamento mais estável
+* ui
+- Melhorias na interface
 #### v3.032.02
 * fix
 - Correções e funcionamento mais estável
@@ -1231,8 +1231,8 @@ Melhorias:
 - Улучшения интерфейса
 ### Подробнее
 #### v3.032.03
-* fix
-- Исправления и более стабильная работа
+* ui
+- Улучшения интерфейса
 #### v3.032.02
 * fix
 - Исправления и более стабильная работа
@@ -1289,8 +1289,8 @@ Vylepšenia:
 - Vylepšenia rozhrania
 ### Podrobnosti
 #### v3.032.03
-* fix
-- Opravy a stabilnejší chod
+* ui
+- Vylepšenia rozhrania
 #### v3.032.02
 * fix
 - Opravy a stabilnejší chod
@@ -1347,8 +1347,8 @@ Izboljšave:
 - Izboljšave vmesnika
 ### Podrobnosti
 #### v3.032.03
-* fix
-- Popravki in stabilnejše delovanje
+* ui
+- Izboljšave vmesnika
 #### v3.032.02
 * fix
 - Popravki in stabilnejše delovanje
@@ -1405,8 +1405,8 @@ Izboljšave:
 - Побољшања интерфејса
 ### Детаљи
 #### v3.032.03
-* fix
-- Исправке и стабилнији рад
+* ui
+- Побољшања интерфејса
 #### v3.032.02
 * fix
 - Исправке и стабилнији рад
@@ -1463,8 +1463,8 @@ Förbättringar:
 - Förbättringar av gränssnittet
 ### Detaljer
 #### v3.032.03
-* fix
-- Rättningar och stabilare drift
+* ui
+- Förbättringar av gränssnittet
 #### v3.032.02
 * fix
 - Rättningar och stabilare drift
@@ -1521,8 +1521,8 @@ Yeni özellikler:
 - Arayüz iyileştirmeleri
 ### Ayrıntılar
 #### v3.032.03
-* fix
-- Düzeltmeler ve daha kararlı çalışma
+* ui
+- Arayüz iyileştirmeleri
 #### v3.032.02
 * fix
 - Düzeltmeler ve daha kararlı çalışma
@@ -1579,8 +1579,8 @@ Yeni özellikler:
 - Покращення інтерфейсу
 ### Докладніше
 #### v3.032.03
-* fix
-- Виправлення та стабільніша робота
+* ui
+- Покращення інтерфейсу
 #### v3.032.02
 * fix
 - Виправлення та стабільніша робота
