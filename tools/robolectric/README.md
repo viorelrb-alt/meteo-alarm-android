@@ -59,3 +59,6 @@ Crop lost (v2.364): `tools/robolectric/run-lost.sh OUT TEXTSCALE DARK [tablet|sm
 
 ## A long press moves a card (v3.032.04)
 `run-hold.sh <prefix> <text scale> <dark> [short side px] [long side px]` lifts a card of Towns and Parcels with a long press, drags it, lets go in place (it is ticked), ends with "Done", and Back in the middle; also the head of the Settings (whole at every text size) and Back on "Trial date".
+
+## The robot's phone in the six themes (v3.032.05)
+`THEMES=1 tools/robolectric/run-companion.sh <prefix> <text scale> <dark> phone f2` opens the robot's phone in every theme, light and dark: texts at 4.5:1 or more, lines at 3:1 or more, and a short text gives a lower phone than a list.

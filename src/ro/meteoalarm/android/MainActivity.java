@@ -5859,6 +5859,7 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				+ " " + Tr.t("The button with the robot's face beside (?) calls the guide with a short tip.", "Butonul cu fața robotului de lângă (?) cheamă ghidul cu un sfat scurt.")
 				+ " " + Tr.t("Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.",
 						"Fereastra lui arată ca un telefon mic. Când își schimbă locul, robotul zboară acolo și telefonul se deschide din nou. Trage robotul pe partea cealaltă ca să muți și telefonul.")
+				+ " " + Tr.t("It takes the colour of your theme, shows the time and the battery, and is lower when it has little to say.", "Are culoarea temei tale, arată ora și bateria și e mai scundă când are puțin de spus.")
 				+ " " + Tr.t("With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.",
 						"Cu telefonul tău ținut orizontal, „Editează parcela” are două coloane; cât e deschis telefonul robotului, pagina stă pe cealaltă jumătate a ecranului."));
 		help.brief(Tr.t("Open the parcel and choose Treatment.", "Deschide parcela și alege Tratament."), "farmer:record").entry(line("spray"), Tr.t("How do I record a spraying?", "Cum notez un stropit?"),

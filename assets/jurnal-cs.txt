@@ -1,4 +1,4 @@
-Současná verze: v.3.032.04 · 31.12.2026
+Současná verze: v.3.032.05 · 31.12.2026
 » Stručně, co přináší tato verze:
 »+ 3.032 @book Telefon robota|Okno robota vypadá jako malý telefon se širokými tlačítky, na která se snadno klepe.
 »+ 3.031 @book Průvodce pro zemědělce|Robot se ptá, co chcete dělat.
@@ -11,6 +11,7 @@ Současná verze: v.3.032.04 · 31.12.2026
 »+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde se může držet voda a jaký je sklon.
 »+ 3.027 @flag Ikona místa|Domov, práci nebo chatu poznáte na první pohled.
 »+ 3.029 @info Novinky stručně|Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
+»* 3.032.05 Vylepšení rozhraní
 »* 3.032.04 Opravy a stabilnější chod
 »* 3.032.03 Vylepšení rozhraní
 »* 3.032.02 Opravy a stabilnější chod

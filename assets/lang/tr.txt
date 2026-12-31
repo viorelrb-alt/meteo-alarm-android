@@ -3642,6 +3642,7 @@ Shown only while the test mode (USA) is on. Off: the app goes back to Europe and
 The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Alçak yerin alanı, eğimi ve nereye indiği ve orada suyun birikebileceği notu, kabartıdan tahmin edilir.
 The name, if you know it, and a level: little, medium or a lot.	Adı, biliyorsan, ve bir düzey: az, orta veya çok.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Penceresi küçük bir telefona benzer. Yeri değişince robot oraya uçar ve telefon yeniden açılır. Telefonu da taşımak için robotu diğer tarafa sürükleyin.
+It takes the colour of your theme, shows the time and the battery, and is lower when it has little to say.	Temanızın rengini alır, saati ve pili gösterir ve söyleyecek az şey olduğunda daha kısadır.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Telefonunuzu yatay tuttuğunuzda “Parseli düzenle” iki sütunludur; robotun telefonu açıkken sayfa ekranın diğer yarısında kalır.
 Choose what goes into the file.	Dosyaya neyin gireceğini seçin.
 Add keeps yours; Replace makes it as in the copy.	“Ekle” sizinkileri korur; “Değiştir” her şeyi kopyadaki gibi yapar.

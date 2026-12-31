@@ -3708,6 +3708,7 @@ Shown only while the test mode (USA) is on. Off: the app goes back to Europe and
 The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	La superficie del punto basso, la sua pendenza e verso dove scende, e la nota che lì può ristagnare l’acqua, stimate dal rilievo.
 The name, if you know it, and a level: little, medium or a lot.	Il nome, se lo sai, e un livello: poco, medio o molto.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	La sua finestra sembra un piccolo telefono. Quando cambia posto, il robot vola fin lì e il telefono si riapre. Trascina il robot sull'altro lato per spostare anche il telefono.
+It takes the colour of your theme, shows the time and the battery, and is lower when it has little to say.	Ha il colore del tuo tema, mostra l'ora e la batteria ed è più bassa quando c'è poco da dire.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Con il tuo telefono in orizzontale, «Modifica particella» ha due colonne; finché il telefono del robot è aperto, la pagina resta sull'altra metà dello schermo.
 Choose what goes into the file.	Scegli cosa va nel file.
 Add keeps yours; Replace makes it as in the copy.	«Aggiungi» tiene i tuoi; «Sostituisci» rende tutto come nella copia.

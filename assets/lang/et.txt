@@ -3708,6 +3708,7 @@ Shown only while the test mode (USA) is on. Off: the app goes back to Europe and
 The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Madala koha pindala, kalle ja kuhu see langeb, ning märge, et seal võib vesi seista, hinnatud reljeefi järgi.
 The name, if you know it, and a level: little, medium or a lot.	Nimi, kui tead, ja tase: vähe, keskmiselt või palju.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Selle aken näeb välja nagu väike telefon. Kui koht muutub, lendab robot sinna ja telefon avaneb uuesti. Lohistage robot teisele poole, et ka telefoni liigutada.
+It takes the colour of your theme, shows the time and the battery, and is lower when it has little to say.	See on teie teema värvi, näitab kellaaega ja akut ning on madalam, kui öelda on vähe.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Kui hoiate oma telefoni külili, on lehel „Muuda põldu“ kaks veergu; kuni roboti telefon on avatud, jääb leht ekraani teisele poolele.
 Choose what goes into the file.	Vali, mis faili läheb.
 Add keeps yours; Replace makes it as in the copy.	„Lisa“ jätab sinu omad; „Asenda“ teeb kõik nagu koopias.

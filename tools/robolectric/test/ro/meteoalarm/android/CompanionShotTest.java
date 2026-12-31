@@ -377,7 +377,7 @@ public class CompanionShotTest {
 				// v3.032.04: over a tall window the two buttons stand side by side: together they are as wide as the phone
 				boolean beside = t.getParent() instanceof android.widget.LinearLayout && ((android.widget.LinearLayout) t.getParent()).getOrientation() == android.widget.LinearLayout.HORIZONTAL && ((ViewGroup) t.getParent()).getChildCount() == 2;
 				int bw = beside ? ((ViewGroup) t.getParent()).getChildAt(1).getRight() - ((ViewGroup) t.getParent()).getChildAt(0).getLeft() : t.getWidth();
-				check(bw >= pn.getWidth() - 24 * dp, where + ": a button narrower than the phone: " + t.getText());
+				check(bw >= pn.getWidth() - pn.getPaddingLeft() - pn.getPaddingRight() - 16 * dp, where + ": a button narrower than the phone: " + t.getText());
 				check(t.getHeight() >= 48 * dp - 1, where + ": a button lower than 48 dp: " + t.getText());
 				if (t.getLineCount() > 1) wrapped++;
 			} else if (isIn(t, sv)) {
@@ -710,6 +710,46 @@ public class CompanionShotTest {
 		inside("fly closed");
 	}
 
+	private int colour(String name) throws Exception {
+		java.lang.reflect.Field f = Companion.class.getDeclaredField(name);
+		f.setAccessible(true);
+		return f.getInt(comp());
+	}
+
+	/** v3.032.05: the robot's phone in the six themes, light and dark: the texts at 4.5:1, the lines at 3:1; a list and a short text (THEMES=1). */
+	private void themes(android.content.Context app) throws Exception {
+		for (int pal = 0; pal < 6; pal++) for (int d = 0; d < 2; d++) {
+			dark = d == 1;
+			String w = "theme " + pal + (dark ? " dark" : " light");
+			Fetcher.prefs(app).edit().putBoolean("dark", dark).putInt("palette", pal).commit();
+			ActivityController<FarmActivity> c = Robolectric.buildActivity(FarmActivity.class, new Intent().putExtra("dark", dark));
+			a = c.get();
+			size();
+			c.setup();
+			idle();
+			String[][] pairs = { { "pInk", "pHead", "4.5" }, { "pInk", "pBody", "4.5" }, { "pInk", "pPlain", "4.5" }, { "pFillInk", "pFill", "4.5" }, { "pFill", "pBody", "3" } };
+			String line = "";
+			for (String[] p : pairs) {
+				double r = ro.meteoalarm.android.core.Theme.contrast(colour(p[0]), colour(p[1]));
+				line += " " + p[0] + "/" + p[1] + " " + Math.round(r * 10) / 10.0;
+				check(r >= Double.parseDouble(p[2]), w + ": " + p[0] + " on " + p[1] + " only " + r);
+			}
+			said.add(w + ":" + line);
+			comp().close();
+			idle();
+			ask();
+			int tall = panel().getHeight();
+			shot("tema-" + pal + "-" + d + "-lista");
+			tapPanel(Tr.t("Note a work", "Notez o lucrare"));
+			tapPanel(CompanionText.workName(CompanionText.SOW));
+			tapPanel(Parcels.sorted(a).get(0).name);
+			idle();
+			check(comp().isOpen() && panel().getHeight() < tall, w + ": the phone of a short text is not lower than the list's: " + panel().getHeight() + " / " + tall);
+			shot("tema-" + pal + "-" + d + "-text");
+			c.pause().stop().destroy();
+		}
+	}
+
 	@Test
 	public void run() throws Exception {
 		AssetManager am = RuntimeEnvironment.getApplication().getAssets();
@@ -770,6 +810,13 @@ public class CompanionShotTest {
 		ctl.setup();
 		idle();
 
+		if (Boolean.getBoolean("themes")) {
+			ctl.pause().stop().destroy();
+			themes(app);
+			for (String l : said) System.out.println("COMPANION " + l);
+			org.junit.Assert.assertTrue(bad.toString(), bad.isEmpty());
+			return;
+		}
 		if (Boolean.getBoolean("fly")) {
 			flights();
 			for (String l : said) System.out.println("COMPANION " + l);

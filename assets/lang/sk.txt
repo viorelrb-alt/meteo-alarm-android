@@ -3708,6 +3708,7 @@ Shown only while the test mode (USA) is on. Off: the app goes back to Europe and
 The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Plocha nízkeho miesta, jeho sklon a kam klesá, a poznámka, že tam môže stáť voda, odhadnuté z reliéfu.
 The name, if you know it, and a level: little, medium or a lot.	Názov, ak ho poznáš, a stupeň: málo, stredne alebo veľa.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Jeho okno vyzerá ako malý telefón. Keď sa jeho miesto zmení, robot tam doletí a telefón sa znova otvorí. Potiahnutím robota na druhú stranu presuniete aj telefón.
+It takes the colour of your theme, shows the time and the battery, and is lower when it has little to say.	Má farbu vášho motívu, ukazuje čas a batériu a je nižšie, keď je málo čo povedať.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Keď držíte svoj telefón na šírku, „Upraviť pozemok“ má dva stĺpce; kým je telefón robota otvorený, stránka zostáva na druhej polovici obrazovky.
 Choose what goes into the file.	Vyberte, čo bude v súbore.
 Add keeps yours; Replace makes it as in the copy.	„Pridať“ ponechá vaše; „Nahradiť“ urobí všetko ako v kópii.

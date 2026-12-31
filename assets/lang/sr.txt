@@ -3642,6 +3642,7 @@ Shown only while the test mode (USA) is on. Off: the app goes back to Europe and
 The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Површина ниског места, његов нагиб и куда пада, и напомена да ту може стајати вода, процењено из рељефа.
 The name, if you know it, and a level: little, medium or a lot.	Назив, ако га знаш, и ниво: мало, средње или много.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Његов прозор изгледа као мали телефон. Када се место промени, робот тамо одлети и телефон се поново отвори. Превуците робота на другу страну да преместите и телефон.
+It takes the colour of your theme, shows the time and the battery, and is lower when it has little to say.	Има боју ваше теме, показује време и батерију и нижи је кад има мало тога да каже.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Када свој телефон држите водоравно, „Уреди парцелу“ има две колоне; док је телефон робота отворен, страница остаје на другој половини екрана.
 Choose what goes into the file.	Изаберите шта иде у датотеку.
 Add keeps yours; Replace makes it as in the copy.	„Додај“ задржава ваше; „Замени“ чини све као у копији.
