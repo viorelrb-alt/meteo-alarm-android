@@ -718,16 +718,44 @@ final class UiKit {
 		/** The window may take the whole screen when its form needs it (what "full" was before show). */
 		private boolean mayFill;
 
+		private int grown;
+		/** Under the form of a sheet: its footer, or Cancel and Save. */
+		private LinearLayout foot;
+
+		/** Where the window starts, in its Activity's window (px), also while its form is scrolled. */
+		int top() {
+			int[] at = new int[2];
+			(holder != null ? holder : body).getLocationInWindow(at);
+			return at[1];
+		}
+
+		/** The window stays clear of the bars, the camera and the band over the page, and of the keyboard. */
+		private void watch() {
+			if (fit != null) return;
+			fit = new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
+				public void onGlobalLayout() {
+					fit();
+				}
+			};
+			// on the parent: the listener is the same one before and after the window is shown
+			root.getViewTreeObserver().addOnGlobalLayoutListener(fit);
+		}
+
 		/** Puts the form in its frame: the whole screen, or a sheet (with its footer under it). */
 		private void hold() {
 			holder = scroll;
+			foot = null;
+			if (mayFill) watch();
 			if (full) holder = whole(scroll);
-			else if (footer != null) {
-				LinearLayout box = col(), foot = col();
-				foot.setBackgroundColor(page);
+			else if (footer != null || (mayFill && save != null)) {
+				// Cancel and Save stay under the form, in sight also over the keyboard and when the form grows
+				LinearLayout box = col();
+				foot = col();
+				box.setBackground(pane());
+				body.setBackground(null);
 				foot.setPadding(px(18), px(8), px(18), px(14));
 				foot.setClickable(true);
-				foot.addView(footer, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+				if (footer != null) foot.addView(footer, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 				box.addView(scroll, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
 				box.addView(foot, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 				holder = box;
@@ -784,12 +812,9 @@ final class UiKit {
 			scrim.removeView(holder);
 			for (View v : new View[] { cancel, save, bottom, footer, scroll, head }) out(v);
 			if (full) {
-				if (fit != null && scrim.getViewTreeObserver().isAlive()) scrim.getViewTreeObserver().removeOnGlobalLayoutListener(fit);
-				fit = null;
 				about = null;
 				dock = null;
 				area = null;
-				scrim.setPadding(0, 0, 0, 0);
 				scrim.setBackgroundColor(Glass.scrim(dark));
 				body.setBackground(pane());
 				if (question != null && (help != null || aboutText != null)) head.addView(question, head.getChildCount() - 1, new LinearLayout.LayoutParams(px(48), px(44)));
@@ -835,9 +860,10 @@ final class UiKit {
 			dock.setPadding(px(18), px(6), px(18), px(10));
 			if (footer != null) {
 				dock.addView(footer, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
-				solid(footer);
+				if (!backed) solid(footer);
 			}
-			if (cancel != null) solid(cancel);
+			if (cancel != null && !backed) solid(cancel);
+			backed = true;
 			area.addView(dock, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM));
 			if (aboutText != null || help != null) about = HelpButton.add((android.app.Activity) a, area, dark, new View.OnClickListener() {
 				public void onClick(View v) {
@@ -846,13 +872,6 @@ final class UiKit {
 					else SheetHelp.show((android.app.Activity) a, dark, aboutName, aboutText);
 				}
 			});
-			// the window stays clear of the bars, the camera and the band over the page, and the (?) of the keyboard
-			fit = new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
-				public void onGlobalLayout() {
-					fit();
-				}
-			};
-			scrim.getViewTreeObserver().addOnGlobalLayoutListener(fit);
 			return box;
 		}
 
@@ -907,6 +926,15 @@ final class UiKit {
 				}
 			});
 			typing = f;
+			// v3.032.03: the form has grown past the screen: the window takes all of it
+			// (asked once for each height: fits() itself asks for a new layout)
+			boolean other = grown != body.getHeight();
+			grown = body.getHeight();
+			if (other && !full && !keys && scroll.getHeight() > 0 && body.getHeight() > scroll.getHeight() && !(tour != null && tour.active()) && !fits()) scrim.post(new Runnable() {
+				public void run() {
+					if (!full) turned();
+				}
+			});
 		}
 
 		/** v3.030.02: the (?) stands over the floating buttons and the content's end scrolls up over both. Returns the buttons' height. */
@@ -969,7 +997,8 @@ final class UiKit {
 				bottom.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
 				body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), bottom.getMeasuredHeight() + px(4));
 				bottom.bringToFront();
-			}
+			} else if (foot != null && footer == null && !two) body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), px(8));
+			if (foot != null && footer == null) foot.setVisibility(two || pinned() ? View.GONE : View.VISIBLE);
 			FrameLayout.LayoutParams sl = new FrameLayout.LayoutParams(two ? Math.min(dm.widthPixels - px(32), px(1100)) : Math.min(dm.widthPixels, px(600)), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL);
 			sl.topMargin = low ? px(4) : two ? px(8) : px(40);
 			if (Tour.besideW() > 0) {
@@ -1018,6 +1047,7 @@ final class UiKit {
 					fl.leftMargin = Tour.insetLeft();
 					scrim.addView(bottom, fl);
 				} else if (dock != null && bottomIn != footer) dock.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 0));
+				else if (foot != null && bottomIn != footer) foot.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 0));
 				else bottomIn.addView(bottom, lp(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, 16));
 			}
 		}

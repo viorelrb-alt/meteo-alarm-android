@@ -889,10 +889,9 @@ final class Companion {
 			View v = g.getChildAt(i);
 			if (v == layer || !(v instanceof ViewGroup)) continue;
 			if (v.getTag() instanceof UiKit.Sheet) {
-				int[] at = new int[2], me = new int[2];
-				((UiKit.Sheet) v.getTag()).body.getLocationInWindow(at);
+				int[] me = new int[2];
 				layer.getLocationInWindow(me);
-				return ((UiKit.Sheet) v.getTag()).full ? 0 : at[1] - me[1];
+				return ((UiKit.Sheet) v.getTag()).full ? 0 : ((UiKit.Sheet) v.getTag()).top() - me[1];
 			}
 			int t = sheetTop((ViewGroup) v);
 			if (t > 0) return t;

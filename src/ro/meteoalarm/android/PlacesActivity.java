@@ -1492,7 +1492,7 @@ public final class PlacesActivity extends Activity {
 					+ Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "rows"));
 			if (mode.equals("list")) {
 				l.add(step(Tr.t("Search a town on the map", "Caută o localitate pe hartă"), Tr.t("The magnifier opens the map: there you find a town and add it to the list.", "Lupa deschide harta: acolo găsești o localitate și o adaugi în listă."), "search"));
-				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "move"));
+				l.add(step(Tr.t("Edit the towns: move, label, delete", "Editează localitățile: mută, etichetă, șterge"), Tr.t("Tap a town to tick it; drag the mark at its right to move it.", "Atinge o localitate ca s-o bifezi; trage de semnul din dreapta ca s-o muți.") + " " + Tr.t("List order = screen order.", "Ordinea listei = ordinea ecranelor."), "move"));
 			}
 		}
 		return l;
