@@ -2086,6 +2086,8 @@ final class Companion {
 		if (hintMarks.length > 0) {
 			highlight(hintMarks);
 			dodge();
+			// the robot chooses its place only once the page has been scrolled to the lit part, also on a phone that is slow to build the page
+			if (open && !dragged) settleSoon(170);
 			// the page has half a screen: scrolled to the first part, it goes on to the last one if both do not fit
 			if (Tour.robotSide()) layer.postDelayed(new Runnable() {
 				public void run() {

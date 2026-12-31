@@ -351,6 +351,13 @@ public class CompanionShotTest {
 	private void clear(String where, boolean panelOpen) throws Exception {
 		shot("tmp");
 		if (!panelOpen) comp().dodge(); // after the layout of the test's size, as the phone does it
+		// v3.032: the robot's button stands on the same line as the (?), at its left
+		List<HelpButton> hs = new ArrayList<HelpButton>();
+		all(outer(), HelpButton.class, hs);
+		for (HelpButton q : hs) if (q.isShown() && q.getAlpha() > 0 && q.robot != null && q.robot.getVisibility() == View.VISIBLE) {
+			int[] qr = rect(q, outer()), rr = rect(q.robot, outer());
+			check(Math.abs(qr[1] - rr[1]) <= 3 && rr[0] < qr[0], where + ": the robot's button is not beside the (?): " + java.util.Arrays.toString(rr) + " / " + java.util.Arrays.toString(qr));
+		}
 		int[] bb = rect(book(), layer());
 		int pd = Math.round(6 * a.getResources().getDisplayMetrics().density); // the robot's drawing is 6 dp inside its view
 		bb = new int[] { bb[0] + pd, bb[1] + pd, bb[2] - pd, bb[3] - pd };
@@ -520,6 +527,8 @@ public class CompanionShotTest {
 		watch("hint", 1800);
 		check(comp().isOpen() && panel().getVisibility() == View.VISIBLE, "hint: no phone");
 		inside("fly hint");
+		int[] hp = rect(panel(), layer());
+		check(overlapWith(hp, 600) == 0 || !panelFreeSpot(hp[2] - hp[0], hp[3] - hp[1], 600), "fly hint: the phone landed on the lit part " + java.util.Arrays.toString(hp));
 		shot("fly-hint");
 		// a field is touched: the phone folds, the page gets its width back under the keyboard and is not built again
 		List<EditText> ed = new ArrayList<EditText>();

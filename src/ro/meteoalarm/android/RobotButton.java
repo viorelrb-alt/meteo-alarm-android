@@ -114,6 +114,11 @@ final class RobotButton extends View {
 		if (!inRow) {
 			setTranslationX(help.getTranslationX() - (SIDE + GAP) * dp);
 			setTranslationY(help.getTranslationY());
+			// the window has moved the (?) (Cancel and Save went down or up): this one goes with it
+			if (getLayoutParams() instanceof FrameLayout.LayoutParams && help.getLayoutParams() instanceof FrameLayout.LayoutParams) {
+				FrameLayout.LayoutParams l = (FrameLayout.LayoutParams) getLayoutParams(), q = (FrameLayout.LayoutParams) help.getLayoutParams();
+				if (l.bottomMargin != q.bottomMargin || l.rightMargin != q.rightMargin || l.topMargin != q.topMargin || l.gravity != q.gravity) setLayoutParams(new FrameLayout.LayoutParams(q));
+			}
 		}
 		setAlpha(help.getAlpha());
 	}
