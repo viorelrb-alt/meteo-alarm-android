@@ -115,7 +115,7 @@ final class Companion {
 	private boolean flying, flyHome;
 	private android.animation.ValueAnimator flight;
 	/** The colours of the robot's phone (orange, Viorel 31.12). */
-	private final int pBody, pHead, pHeadInk, pEdge, pInk, pFill, pFillInk, pPlain, pBezel, pDim;
+	private final int pBody, pHead, pInk, pFill, pFillInk, pPlain;
 	private final int card, ink, dim, accent, line;
 	private float fx, fy;
 	/** A tutorial is shown: the robot keeps off its card and ring; touched there it goes away until the next tutorial. */
@@ -269,16 +269,14 @@ final class Companion {
 		dim = ro.meteoalarm.android.core.Theme.dim(dark);
 		accent = ro.meteoalarm.android.core.Theme.accent(dark);
 		line = ro.meteoalarm.android.core.Theme.line(dark);
-		pBody = dark ? 0xFF2B1A0C : 0xFFFFF4E5;
-		pHead = dark ? 0xFFB05600 : 0xFFF28C28;
-		pHeadInk = dark ? 0xFFFFF0DC : 0xFF3C1E00;
-		pEdge = dark ? 0xFFFF9A2E : 0xFFE8710A;
-		pInk = dark ? 0xFFFFE9CF : 0xFF3A2A14;
-		pFill = dark ? 0xFFFF9A2E : 0xFFE8710A;
-		pFillInk = dark ? 0xFF1F1206 : 0xFFFFFFFF;
-		pPlain = dark ? 0xFF3B2410 : 0xFFFFFFFF;
-		pBezel = dark ? 0xFF463E38 : 0xFF1E1E22;
-		pDim = dark ? 0xFFD2AA78 : 0xFF785A32;
+		// v3.032.05 (Viorel 31.12): the phone takes the colour of the app's theme, with a pale bar on top; every text at 4.5:1 or more
+		int white = 0xFFFFFFFF, sw = ro.meteoalarm.android.core.Theme.swatch(ro.meteoalarm.android.core.Theme.pal, dark);
+		pBody = dark ? card : ro.meteoalarm.android.core.Theme.mix(white, sw, 0.03f);
+		pHead = dark ? ro.meteoalarm.android.core.Theme.mix(card, sw, 0.22f) : ro.meteoalarm.android.core.Theme.mix(white, sw, 0.16f);
+		pInk = ink;
+		pFill = dark ? sw : ro.meteoalarm.android.core.Theme.atLeast(sw, white, 0xFF000000, 4.6);
+		pFillInk = dark ? ro.meteoalarm.android.core.Theme.onAcc(true) : white;
+		pPlain = dark ? ro.meteoalarm.android.core.Theme.elev(true) : white;
 		SharedPreferences sp = Fetcher.prefs(ctx);
 		fx = sp.getFloat("cmpX", 1f); // the right edge, everywhere, until the farmer moves it
 		fy = sp.getFloat("cmpY", 0.72f);
@@ -360,20 +358,18 @@ final class Companion {
 		};
 		panel.setOrientation(LinearLayout.VERTICAL);
 		panel.setBackground(new PhoneBg());
-		panel.setPadding(px(BEZEL), px(BEZEL), px(BEZEL), px(BEZEL + 9));
 		panel.setClickable(true); // a touch between its buttons does not reach the page under it
 		panel.setElevation(px(8));
 		LinearLayout head = headRow = new LinearLayout(ctx);
 		head.setOrientation(LinearLayout.HORIZONTAL);
 		head.setGravity(Gravity.CENTER_VERTICAL);
-		head.setPadding(px(9), px(6), 0, 0);
-		title = ptext("", 15, pHeadInk, true);
+		title = ptext("", 15, pInk, true);
 		head.addView(title, new LinearLayout.LayoutParams(0, -2, 1f));
 		View min = new View(ctx) {
 			@Override
 			protected void onDraw(Canvas c) {
 				Paint q = new Paint(Paint.ANTI_ALIAS_FLAG);
-				q.setColor(pHeadInk);
+				q.setColor(pInk);
 				q.setStyle(Paint.Style.STROKE);
 				q.setStrokeWidth(px(1.5f));
 				float cx = getWidth() / 2f, cy = getHeight() / 2f, h = px(10);
@@ -390,6 +386,7 @@ final class Companion {
 		});
 		head.addView(min, new LinearLayout.LayoutParams(px(44), px(42)));
 		panel.addView(head);
+		lie(false);
 		body = new LinearLayout(ctx);
 		body.setOrientation(LinearLayout.VERTICAL);
 		body.setPadding(px(7), px(3), px(7), 0);
@@ -457,7 +454,7 @@ final class Companion {
 		return Math.min(1f, MIN_SP / (BTN_SP * scale() * small()));
 	}
 
-	private static final float MIN_SP = 11f, BTN_SP = 14f, BEZEL = 3;
+	private static final float MIN_SP = 11f, BTN_SP = 14f;
 
 	/** A text of the robot's phone; its size follows the phone's scale (resize). */
 	private TextView ptext(String s, float sp, int color, boolean bold) {
@@ -480,48 +477,120 @@ final class Companion {
 		GradientDrawable g = new GradientDrawable();
 		g.setCornerRadius(px(8));
 		g.setColor(primary ? pFill : pPlain);
-		g.setStroke(px(1.5f), pEdge);
+		g.setStroke(px(1.5f), pFill);
 		t.setBackground(new android.graphics.drawable.InsetDrawable(g, 0, px(7), 0, px(7)));
 		t.setPadding(px(8), px(10), px(8), px(10));
 		t.setClickable(true);
 		return t;
 	}
 
-	/** The robot's phone: a dark rim with an orange line, an orange bar on top with the camera, the page, and the line at the bottom. */
+	/** The robot's phone lies on its side (beside the page of a phone held sideways): the camera is at its left, the side buttons on top. */
+	private boolean lying;
+
+	/** The room the frame, the camera and the row of the clock take round the phone's texts. */
+	private void lie(boolean on) {
+		lying = on;
+		if (on) panel.setPadding(px(21), px(8.5f), px(6), px(15));
+		else panel.setPadding(px(8.5f), px(6), px(8.5f), px(16));
+		headRow.setPadding(px(9), px(on ? 5 : 20), 0, 0); // on its side the clock stands over the left of the title, clear of it
+	}
+
+	/** The battery of the farmer's phone, 0..1, read when the robot's phone opens. */
+	private float battery = 1f;
+
+	private boolean clk12;
+
+	private void readBattery() {
+		android.content.Intent i = ctx.registerReceiver(null, new android.content.IntentFilter(android.content.Intent.ACTION_BATTERY_CHANGED));
+		int l = i == null ? -1 : i.getIntExtra(android.os.BatteryManager.EXTRA_LEVEL, -1), n = i == null ? 0 : i.getIntExtra(android.os.BatteryManager.EXTRA_SCALE, 100);
+		battery = l < 0 || n <= 0 ? 1f : Math.min(1f, l / (float) n);
+	}
+
+	/** The clock of the robot's phone goes on while it is open. */
+	private final Runnable tick = new Runnable() {
+		public void run() {
+			if (open) panel.invalidate();
+		}
+	};
+
+	private static final float PHONE_R = 36;
+
+	/** The robot's phone (v3.032.05, chosen by Viorel 31.12): a metal frame with side buttons, black glass, the camera's island, the clock and the battery, the page, and the line at the bottom. */
 	private final class PhoneBg extends android.graphics.drawable.Drawable {
 		private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
 
+		private void pill(Canvas c, float l, float t, float r, float b, float q) {
+			c.drawRoundRect(new RectF(l, t, r, b), q, q, p);
+		}
+
 		@Override
 		public void draw(Canvas c) {
-			RectF b = new RectF(getBounds());
-			float r = px(21), z = px(BEZEL), w = px(1.6f);
+			RectF o = new RectF(getBounds()), b = new RectF(o);
+			float r = PHONE_R * dp, out = 2.5f * dp, k = 2 * dp;
+			b.top += lying ? out : 0;
+			b.left += lying ? 0 : out;
+			b.right -= lying ? 0 : out;
 			p.setStyle(Paint.Style.FILL);
-			p.setColor(pEdge);
+			p.setColor(dark ? 0xFF767B84 : 0xFF858B95);
+			if (lying) {
+				pill(c, b.left + b.width() * 0.24f, o.top, b.left + b.width() * 0.38f, b.top + 2 * k, k);
+				pill(c, b.left + b.width() * 0.43f, o.top, b.left + b.width() * 0.51f, b.top + 2 * k, k);
+			} else {
+				float h = b.height();
+				pill(c, b.right - 2 * k, b.top + h * 0.26f, o.right, b.top + h * 0.40f, k);
+				pill(c, o.left, b.top + h * 0.17f, b.left + 2 * k, b.top + h * 0.215f, k);
+				pill(c, o.left, b.top + h * 0.25f, b.left + 2 * k, b.top + h * 0.33f, k);
+				pill(c, o.left, b.top + h * 0.35f, b.left + 2 * k, b.top + h * 0.43f, k);
+			}
+			int metal = dark ? 0xFF8E939C : 0xFF9AA0AA, shine = dark ? 0xFF5B6068 : 0xFFD9DCE2;
+			p.setColor(metal);
+			p.setShader(new android.graphics.LinearGradient(b.left, b.top, b.right, b.bottom, new int[] { shine, metal, shine, metal }, null, android.graphics.Shader.TileMode.CLAMP));
 			c.drawRoundRect(b, r, r, p);
-			b.inset(w, w);
-			p.setColor(pBezel);
-			c.drawRoundRect(b, r - w, r - w, p);
-			b.set(getBounds());
-			b.inset(z, z);
-			float q = r - z;
+			p.setShader(null);
+			b.inset(2 * dp, 2 * dp);
+			r -= 2 * dp;
+			p.setColor(dark ? 0xFF000000 : 0xFF111318);
+			c.drawRoundRect(b, r, r, p);
+			b.inset(3.2f * dp, 3.2f * dp);
+			r -= 3.2f * dp;
 			p.setColor(pBody);
-			c.drawRoundRect(b, q, q, p);
+			c.drawRoundRect(b, r, r, p);
 			// the bar: round on top, straight at the bottom
-			float hb = getBounds().top + headRow.getBottom();
 			android.graphics.Path bar = new android.graphics.Path();
-			bar.addRoundRect(new RectF(b.left, b.top, b.right, hb), new float[] { q, q, q, q, 0, 0, 0, 0 }, android.graphics.Path.Direction.CW);
+			bar.addRoundRect(new RectF(b.left, b.top, b.right, o.top + headRow.getBottom()), new float[] { r, r, r, r, 0, 0, 0, 0 }, android.graphics.Path.Direction.CW);
 			p.setColor(pHead);
 			c.drawPath(bar, p);
-			float cx = b.centerX();
-			p.setColor(pBezel);
-			c.drawRoundRect(new RectF(cx - px(12), b.top + px(2), cx + px(12), b.top + px(6)), px(2), px(2), p);
-			p.setColor(pDim);
-			c.drawRoundRect(new RectF(cx - px(17), b.bottom - px(5), cx + px(17), b.bottom - px(3)), px(1), px(1), p);
+			// the camera's island
+			float cx = lying ? b.left + 9 * dp : b.centerX(), cy = lying ? b.centerY() : b.top + 10 * dp, a = 19 * dp, e = 5 * dp;
+			p.setColor(0xFF0B0C10);
+			if (lying) pill(c, cx - e, cy - a, cx + e, cy + a, e);
+			else pill(c, cx - a, cy - e, cx + a, cy + e, e);
+			p.setColor(0xFF2C3E63);
+			c.drawCircle(lying ? cx : cx + a - e, lying ? cy + a - e : cy, 1.8f * dp, p);
+			// the clock, the signal, the battery
+			float y = b.top + (lying ? 8 : 10) * dp, right = b.right - 16 * dp;
+			long now = System.currentTimeMillis();
+			p.setColor(pInk);
+			p.setTypeface(Fonts.of(ctx, true));
+			p.setTextSize(9.5f * dp);
+			c.drawText(new java.text.SimpleDateFormat(clk12 ? "h:mm" : "HH:mm", java.util.Locale.US).format(new java.util.Date(now)), b.left + (lying ? 26 : 17) * dp, y + 3.4f * dp, p);
+			for (int i = 0; i < 4; i++) pill(c, right - (28 - i * 2.9f) * dp, y + (1.6f - i * 1.7f) * dp, right - (26 - i * 2.9f) * dp, y + 3.5f * dp, 0.6f * dp);
+			c.drawRect(right - dp, y - 1.3f * dp, right + 0.6f * dp, y + 1.3f * dp, p);
+			pill(c, right - 12.3f * dp, y - 1.9f * dp, right - (12.3f - 9.6f * Math.max(0.1f, battery)) * dp, y + 1.9f * dp, dp);
+			p.setStyle(Paint.Style.STROKE);
+			p.setStrokeWidth(dp);
+			pill(c, right - 14 * dp, y - 3.5f * dp, right - dp, y + 3.5f * dp, 2 * dp);
+			p.setStyle(Paint.Style.FILL);
+			// the line at the bottom
+			float w = (lying ? 34 : 29) * dp;
+			pill(c, b.centerX() - w, b.bottom - 6 * dp, b.centerX() + w, b.bottom - 3.4f * dp, 1.3f * dp);
+			layer.removeCallbacks(tick);
+			layer.postDelayed(tick, 60000 - now % 60000 + 50);
 		}
 
 		@Override
 		public void getOutline(android.graphics.Outline o) {
-			o.setRoundRect(getBounds(), px(21));
+			o.setRoundRect(getBounds(), px(PHONE_R));
 		}
 
 		@Override
@@ -846,17 +915,41 @@ final class Companion {
 		return System.getProperty("companion.nowave") != null || android.provider.Settings.Global.getFloat(c.getContentResolver(), android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f;
 	}
 
+	/** Android remembers the sizes it measured: without this a text measured at another width in between would keep that width's rows. */
+	private static void fresh(View v) {
+		v.forceLayout();
+		if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) fresh(((ViewGroup) v).getChildAt(i));
+	}
+
 	/** The height of the phone when K rows of text or K options show (its texts measured at width W). */
 	private int heightFor(int w, int k) {
+		fresh(panel);
 		panel.measure(View.MeasureSpec.makeMeasureSpec(w, View.MeasureSpec.EXACTLY), View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED));
 		int fixed = panel.getMeasuredHeight() - scroll.getMeasuredHeight();
 		return fixed + (rows ? rowsHeight(Math.min(k, body.getChildCount())) : wholeHeight(k));
 	}
 
+	/** The height of the phone at width W follows what it holds (Viorel 31.12): short texts get a lower phone, a list the tall one. */
+	private int wanted(int w) {
+		int need = heightFor(w, 4), all = panel.getMeasuredHeight();
+		return all > w * 1.7f ? Math.max(need, 2 * w) : Math.max(all, Math.round(w * (w >= px(280) ? 1.1f : 1.5f))); // the wide phone of a tablet is lower, so a short text leaves no large gap
+	}
+
+	/** The height that shows the first K rows of the text, over its paragraphs, as wholeLines counts them. */
 	private int wholeHeight(int k) {
-		View v = body.getChildAt(0);
-		int lh = v instanceof TextView ? ((TextView) v).getLineHeight() : px(16);
-		return body.getPaddingTop() + px(6) + k * lh;
+		int y = body.getPaddingTop(), lh = px(16);
+		for (int i = 0; i < body.getChildCount(); i++) {
+			View v = body.getChildAt(i);
+			LinearLayout.LayoutParams lp = (LinearLayout.LayoutParams) v.getLayoutParams();
+			android.text.Layout l = v instanceof TextView ? ((TextView) v).getLayout() : null;
+			if (l != null) {
+				lh = ((TextView) v).getLineHeight();
+				if (l.getLineCount() >= k) return y + lp.topMargin + v.getPaddingTop() + l.getLineBottom(k - 1) + px(2);
+				k -= l.getLineCount();
+			}
+			y += lp.topMargin + v.getMeasuredHeight() + lp.bottomMargin;
+		}
+		return y + k * lh + px(2);
 	}
 
 	/** Of VH pixels, those that show whole lines of the text. */
@@ -906,15 +999,20 @@ final class Companion {
 		for (int i = 0; i < foot.getChildCount(); i++) {
 			LinearLayout.LayoutParams l = new LinearLayout.LayoutParams(on ? 0 : -1, -2, on ? 1 : 0);
 			if (on && i > 0) l.leftMargin = px(6);
+			foot.getChildAt(i).setPadding(px(on ? 4 : 8), px(10), px(on ? 4 : 8), px(10)); // side by side the words need the room
 			foot.getChildAt(i).setLayoutParams(l);
 		}
 	}
+
+	/** What of the robot stands out of its phone: nearly all of it, so its feet do not cover the clock. */
+	private static final float STANDS = 0.96f;
 
 	/** The best place at the present size of the text. */
 	private Spot spot() {
 		int W = layer.getWidth(), H = layer.getHeight(), bp = layer.bookPx(), pd = px(PAD_DP);
 		Spot s = new Spot();
-		if (layer.band(W, H)) {
+		lie(layer.band(W, H));
+		if (lying) {
 			int[] at = new int[2];
 			layer.getLocationInWindow(at);
 			int hb = Tour.headBottom(ctx) - at[1];
@@ -922,16 +1020,31 @@ final class Companion {
 			s.w = sideWidth(W - layer.getPaddingLeft() - layer.getPaddingRight());
 			s.y = Math.max(layer.getPaddingTop() + px(6), hb + px(4));
 			s.h = H - layer.getPaddingBottom() - px(8) - s.y;
+			flatFoot(false);
+			heightFor(s.w, 4);
+			if (!rows && panel.getMeasuredHeight() > s.h) {
+				// the text does not fit: its two buttons side by side leave it more rows
+				flatFoot(true);
+				heightFor(s.w, 4);
+				if (!oneLineButtons(foot)) {
+					flatFoot(false);
+					heightFor(s.w, 4);
+				}
+			}
+			int low = Math.min(s.h, Math.max(panel.getMeasuredHeight(), s.w / 2)); // a short text: a lower phone, in the middle
+			s.y += (s.h - low) / 2;
+			s.h = low;
 			s.x = right ? W - layer.getPaddingRight() - px(8) - s.w : layer.getPaddingLeft() + px(8);
 			s.rx = right ? s.x - bp : s.x + s.w;
 			s.ry = s.y + (s.h - bp) / 2;
-			s.heavy = heightFor(s.w, rows ? 3 : 4) > s.h ? 1 : 0;
+			int need = heightFor(s.w, rows ? 3 : 4); // a shorter text needs only its own height
+			s.heavy = Math.min(need, panel.getMeasuredHeight()) > s.h ? 1 : 0;
 			return s;
 		}
 		flatFoot(false);
 		if (windowTop() > 0) {
-			int ww = px(Math.min(W, H) >= px(600) ? 280 : 204), dr = bp - 2 * pd, ov = Math.round(dr * 0.78f), wt = windowTop();
-			int min = layer.getPaddingTop() + px(8) + ov, hh = Math.max(heightFor(ww, 4), Math.min(heightFor(ww, 9), wt - px(8) - min));
+			int ww = px(Math.min(W, H) >= px(600) ? 280 : 204), dr = bp - 2 * pd, ov = Math.round(dr * STANDS), wt = windowTop();
+			int min = layer.getPaddingTop() + px(8) + ov, hh = Math.max(heightFor(ww, 4), Math.min(wanted(ww), wt - px(8) - min));
 			boolean right = fx >= 0.5f;
 			s.w = ww;
 			s.h = hh;
@@ -947,19 +1060,20 @@ final class Companion {
 				if (least > room) {
 					// v3.032.04: a wider, lower phone, its two buttons side by side, so the title of the window stays free
 					int wide = Math.max(ww, Math.min(px(330), W - layer.getPaddingLeft() - layer.getPaddingRight() - px(20) - dr));
-					pick: for (int f = 0; f < 2; f++) {
+					boolean found = false;
+					for (int k = 4; k >= 2 && !found; k--) for (int f = 0; f < 2 && !found; f++) { // as many rows of the text as there is room for
 						flatFoot(f == 1);
-						for (int k = 4; k >= 2; k--) if (heightFor(wide, k) <= room && oneLineButtons(foot)) {
+						if (heightFor(wide, k) <= room && oneLineButtons(foot)) {
 							ww = wide;
 							least = heightFor(wide, k);
-							break pick;
+							found = true;
 						}
-						if (f == 1) flatFoot(false);
 					}
+					if (!found) flatFoot(false);
 				}
 				s.w = ww;
 				s.x = right ? W - layer.getPaddingRight() - px(8) - ww : layer.getPaddingLeft() + px(8);
-				s.h = Math.max(least, Math.min(room, heightFor(ww, 9)));
+				s.h = Math.max(least, Math.min(room, wanted(ww)));
 				if (s.y + s.h > wt) {
 					// a tall window: the phone comes a little over it, at the left, where only the title is; the ✕ and the (?) stay free
 					right = false;
@@ -972,15 +1086,15 @@ final class Companion {
 		}
 		boolean big = Math.min(W, H) >= px(600);
 		int w = px(big ? 280 : W < px(350) ? 170 : 204), draw = bp - 2 * pd, m = px(8);
-		int need = heightFor(w, rows ? 4 : 4), most = Math.round(H * 0.62f);
-		// as tall as a phone; lower only where that leaves more of the page free
-		int[] hs = { Math.min(Math.max(need, Math.round(w * 1.7f)), most), Math.min(need, most) };
+		int need = heightFor(w, 4), all = panel.getMeasuredHeight(), most = Math.round(H * 0.62f);
+		// as tall as what it holds asks; lower only where that phone would cover a lit part
+		int[] hs = { Math.min(wanted(w), most), Math.min(Math.max(need, all), most), Math.min(need, most) };
 		List<Obs> obs = obstacles();
 		buttonObs(layer.getParent() instanceof ViewGroup ? (ViewGroup) layer.getParent() : null, obs);
 		int top = layer.getPaddingTop() + m, end = H - layer.getPaddingBottom() - m;
-		int over = Math.round(draw * 0.78f); // what of the robot stands out of the phone
+		int over = Math.round(draw * STANDS); // what of the robot stands out of the phone
 		Spot best = null;
-		for (int h : hs) for (int side = 0; side < 2; side++) for (int under = 0; under < 2; under++) {
+		for (int h : hs) for (int side = 0; side < 2 && (h == hs[0] || best == null || best.heavy > 0); side++) for (int under = 0; under < 2; under++) {
 			boolean right = side == 1;
 			int x = right ? W - layer.getPaddingRight() - m - w : layer.getPaddingLeft() + m;
 			int y0 = top + (under == 0 ? over : 0), y1 = end - h - (under == 1 ? over : 0);
@@ -1046,7 +1160,7 @@ final class Companion {
 		phY = s.y;
 		phW = s.w;
 		phH = s.h;
-		panel.forceLayout();
+		fresh(panel);
 		if (!same) panel.setVisibility(View.INVISIBLE);
 		layer.requestLayout();
 		final boolean says = !shown || !same;
@@ -1541,7 +1655,8 @@ final class Companion {
 				boolean save = tx.endsWith(Tr.t("Save", "Salvează")) && tx.length() < 20;
 				if (tr > tl) out.add(new Obs(tl, ct, tr, cb, save ? 4000 : touch ? 400 : 12));
 			}
-		} else if (!(v instanceof ViewGroup) && touch) out.add(new Obs(cl, ct, cr, cb, 300));
+		} else if (!(v instanceof ViewGroup) && touch) // the ✕ of a window is kept free like Save
+			out.add(new Obs(cl, ct, cr, cb, v.getContentDescription() != null && Tr.t("Close", "Închide").contentEquals(v.getContentDescription()) ? 4000 : 300));
 		if (v instanceof ViewGroup) {
 			ViewGroup g = (ViewGroup) v;
 			int[] nc = { cl, ct, cr, cb };
@@ -1943,6 +2058,8 @@ final class Companion {
 	private void show(String head) {
 		if (!byeRunning) hideBubbleNow(); // v3.031: a hint of the window before does not stay over the options of the panel
 		title.setText(head);
+		readBattery();
+		clk12 = Region.clk12(ctx, ro.meteoalarm.android.core.Cities.City.fromKey(Fetcher.prefs(ctx).getString("city", "")));
 		open = true;
 		foot.setVisibility(footUsed ? View.VISIBLE : View.GONE);
 		boolean footUsed0 = footUsed;

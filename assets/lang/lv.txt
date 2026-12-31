@@ -3708,6 +3708,7 @@ Shown only while the test mode (USA) is on. Off: the app goes back to Europe and
 The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Zemās vietas platība, tās slīpums un kurp tā krītas, un piezīme, ka tur var stāvēt ūdens, novērtēts pēc reljefa.
 The name, if you know it, and a level: little, medium or a lot.	Nosaukums, ja zini, un līmenis: maz, vidēji vai daudz.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Tā logs izskatās kā mazs tālrunis. Kad vieta mainās, robots aizlido turp un tālrunis atkal atveras. Velciet robotu uz otru pusi, lai pārvietotu arī tālruni.
+It takes the colour of your theme, shows the time and the battery, and is lower when it has little to say.	Tas ir jūsu motīva krāsā, rāda laiku un akumulatoru un ir zemāks, kad sakāmā ir maz.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Turot savu tālruni horizontāli, “Rediģēt lauku” ir divas kolonnas; kamēr robota tālrunis ir atvērts, lapa paliek otrā ekrāna pusē.
 Choose what goes into the file.	Izvēlieties, ko iekļaut failā.
 Add keeps yours; Replace makes it as in the copy.	„Pievienot” saglabā jūsējos; „Aizstāt” padara visu kā kopijā.

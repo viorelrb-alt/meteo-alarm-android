@@ -3708,6 +3708,7 @@ Shown only while the test mode (USA) is on. Off: the app goes back to Europe and
 The area of the lower place, its slope and where it falls, and the note that water may stand there, estimated from the relief.	Achar an áite íseal, a fhána agus cá dtéann sé síos, agus an nóta go bhféadfadh uisce seasamh ann, measta ón tailte.
 The name, if you know it, and a level: little, medium or a lot.	An t-ainm, má tá sé ar eolas agat, agus leibhéal: beagán, measartha nó go leor.
 Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too.	Tá cuma fóin bhig ar a fhuinneog. Nuair a athraíonn a háit, eitlíonn an róbat ansin agus osclaíonn an fón arís. Tarraing an róbat go dtí an taobh eile chun an fón a bhogadh freisin.
+It takes the colour of your theme, shows the time and the battery, and is lower when it has little to say.	Tá dath do théama uirthi, taispeánann sí an t-am agus an ceallra, agus bíonn sí níos ísle nuair nach bhfuil mórán le rá.
 With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen.	Agus d'fhón féin ar a thaobh, tá dhá cholún ag “Cuir páirc in eagar”; fad is atá fón an róbait oscailte, fanann an leathanach ar an leath eile den scáileán.
 Choose what goes into the file.	Roghnaigh a rachaidh sa chomhad.
 Add keeps yours; Replace makes it as in the copy.	Coinníonn „Cuir leis” do chuidse; déanann „Ionadaigh” é mar atá sa chóip.
