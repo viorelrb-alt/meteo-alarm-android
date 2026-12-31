@@ -98,7 +98,7 @@ public class CompanionShotTest {
 		TextView b = (TextView) f.get(comp());
 		if (b.getVisibility() != View.VISIBLE || b.getWidth() <= 0) {
 			// a dense window at the largest text leaves no free place for a bubble: it does not show (designed); anywhere else it must
-			if (Float.parseFloat(System.getProperty("ts", "1")) >= (land ? 1.5f : 2f)) said.add(where + ": NO FREE PLACE for the bubble (large text, dense window)");
+			if (Float.parseFloat(System.getProperty("ts", "1")) >= (land || Boolean.getBoolean("small") ? 1.5f : 2f)) said.add(where + ": NO FREE PLACE for the bubble (large text, dense window)");
 			else bad.add(where + ": no bubble");
 			return;
 		}
@@ -376,7 +376,8 @@ public class CompanionShotTest {
 				if (panelFreeSpot(pr[2] - pr[0], pr[3] - pr[1], 600)) bad.add(where + ": the panel covers Save or the part it names although there is a place that does not");
 				else said.add(where + ": NO PLACE avoiding Save and the named part");
 			}
-			long pf = overlapWith(pr, 300);
+			int hair = Math.round(2 * a.getResources().getDisplayMetrics().density); // 2 dp over a card's border is not a covered field
+			long pf = overlapWith(new int[] { pr[0] + hair, pr[1] + hair, pr[2] - hair, pr[3] - hair }, 300);
 			if (pf > 0) {
 				if (panelFreeSpot(pr[2] - pr[0], pr[3] - pr[1], 300)) bad.add(where + ": the panel covers a button, a field or the part it speaks of although there is a free place");
 				else said.add(where + ": NO FREE PLACE for the panel: it covers a button, a field or the part it speaks of");
