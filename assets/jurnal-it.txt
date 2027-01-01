@@ -1,4 +1,4 @@
-Versione attuale: v.3.040 · 01.01.2027
+Versione attuale: v.3.040.01 · 01.01.2027
 » In breve, cosa porta questa versione:
 »+ 3.040 @f3 Conta in campo|Stima la resa prima del raccolto, da campioni contati in campo.
 »+ 3.032 @book Il telefono del robot|La finestra del robot sembra un piccolo telefono, con pulsanti larghi, facili da toccare.
@@ -12,6 +12,7 @@ Versione attuale: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Rilievo dell’appezzamento|Vedi dove può raccogliersi l’acqua e quanta pendenza c’è.
 »+ 3.027 @flag Icona per una località|Riconosci a colpo d’occhio casa, lavoro o baita.
 »+ 3.029 @info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
+»* 3.040.01 Correzioni e funzionamento più stabile
 »* 3.040 Correzioni e funzionamento più stabile
 »* 3.032.06 Correzioni e funzionamento più stabile
 »* 3.032.05 Miglioramenti dell’interfaccia

@@ -1,4 +1,4 @@
-Nuvarande version: v.3.040 · 01.01.2027
+Nuvarande version: v.3.040.01 · 01.01.2027
 » Kort sagt, vad den här versionen ger:
 »+ 3.040 @f3 Räkna i fält|Uppskatta skörden i förväg, från prover räknade i fält.
 »+ 3.032 @book Robotens telefon|Robotens fönster ser ut som en liten telefon, med breda knappar som är lätta att trycka på.
@@ -12,6 +12,7 @@ Nuvarande version: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Skiftets terräng|Se var vatten kan samlas och hur brant det är.
 »+ 3.027 @flag Ikon för en ort|Känn igen hemmet, jobbet eller stugan direkt.
 »+ 3.029 @info Nyheter i korthet|Först det som hjälper dig; hela listan finns under ”Detaljer”.
+»* 3.040.01 Rättningar och stabilare drift
 »* 3.040 Rättningar och stabilare drift
 »* 3.032.06 Rättningar och stabilare drift
 »* 3.032.05 Förbättringar av gränssnittet

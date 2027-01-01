@@ -260,6 +260,23 @@ public final class Crops {
 		return b.toString();
 	}
 
+	/** A measurement in one line: "rain 12.4 mm · min 3° · max 12° · soil 24% · hail" (only what was written). */
+	public static String measText(Ev e) {
+		StringBuilder b = new StringBuilder();
+		meas(b, Tr.t("rain ", "ploaie "), e.num("rain"), " mm");
+		meas(b, "min ", e.num("min"), "°");
+		meas(b, "max ", e.num("max"), "°");
+		meas(b, Tr.t("soil ", "sol "), e.num("soil"), "%");
+		String sn = e.get("seen");
+		String[] keys = { "frost", "hail", "ice", "pool" }, nm = { Tr.t("hoarfrost", "brumă"), Tr.t("hail", "grindină"), Tr.t("glaze ice", "polei"), Tr.t("pooling", "băltire") };
+		for (int j = 0; j < 4; j++) if (sn.contains(keys[j])) b.append(b.length() > 0 ? " · " : "").append(nm[j]);
+		return b.toString();
+	}
+
+	private static void meas(StringBuilder b, String what, double v, String unit) {
+		if (!Double.isNaN(v)) b.append(b.length() > 0 ? " · " : "").append((what + dec(num(v)) + unit).replace(' ', '\u00a0')); // a value stays whole on its line
+	}
+
 	/** The density, row spacing and fertiliser written at sowing ("" none), each after " · ". */
 	public static String sowExtra(Ev e) {
 		StringBuilder b = new StringBuilder();

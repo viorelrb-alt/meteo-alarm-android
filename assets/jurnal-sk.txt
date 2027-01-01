@@ -1,4 +1,4 @@
-Súčasná verzia: v.3.040 · 01.01.2027
+Súčasná verzia: v.3.040.01 · 01.01.2027
 » Stručne, čo prináša táto verzia:
 »+ 3.040 @f3 Počítať na poli|Odhadnite úrodu pred zberom zo vzoriek spočítaných na poli.
 »+ 3.032 @book Telefón robota|Okno robota vyzerá ako malý telefón so širokými tlačidlami, na ktoré sa ľahko ťuká.
@@ -12,6 +12,7 @@ Súčasná verzia: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde sa môže držať voda a aký je sklon.
 »+ 3.027 @flag Ikona miesta|Domov, prácu alebo chatu spoznáte na prvý pohľad.
 »+ 3.029 @info Novinky stručne|Najprv to, čo vám pomôže; úplný zoznam je pod „Podrobnosti“.
+»* 3.040.01 Opravy a stabilnejší chod
 »* 3.040 Opravy a stabilnejší chod
 »* 3.032.06 Opravy a stabilnejší chod
 »* 3.032.05 Vylepšenia rozhrania

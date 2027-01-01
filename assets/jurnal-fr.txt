@@ -1,4 +1,4 @@
-Version actuelle : v.3.040 · 01.01.2027
+Version actuelle : v.3.040.01 · 01.01.2027
 » En bref, ce qu’apporte cette version :
 »+ 3.040 @f3 Compter au champ|Estimez le rendement avant la récolte, à partir d'échantillons comptés au champ.
 »+ 3.032 @book Le téléphone du robot|La fenêtre du robot ressemble à un petit téléphone, avec de larges boutons faciles à toucher.
@@ -12,6 +12,7 @@ Version actuelle : v.3.040 · 01.01.2027
 »+ 3.012 @mountain Relief de la parcelle|Voyez où l’eau peut s’accumuler et la pente.
 »+ 3.027 @flag Icône pour une ville|Reconnaissez d’un coup d’œil maison, travail ou chalet.
 »+ 3.029 @info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».
+»* 3.040.01 Corrections et fonctionnement plus stable
 »* 3.040 Corrections et fonctionnement plus stable
 »* 3.032.06 Corrections et fonctionnement plus stable
 »* 3.032.05 Améliorations de l’interface

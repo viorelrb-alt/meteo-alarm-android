@@ -763,6 +763,7 @@ final class Farm3Page {
 		} else if (e.kind.equals(Crops.IRRIG)) {
 			x = e.get("mm").length() > 0 ? dec(e.get("mm")) + " mm" : dec(e.get("m3")) + " m³";
 		} else if (e.kind.equals(Crops.NOTE)) x = e.get("text");
+		else if (e.kind.equals(Crops.MEAS)) x = Crops.measText(e);
 		else if (e.kind.equals(Crops.OBS)) x = Crops.seenText(e);
 		else if (e.kind.equals(Crops.COUNT)) x = Count.line(e);
 		else if (e.kind.equals(Crops.LOST)) x = Crops.causeName(e.get("cause"));
