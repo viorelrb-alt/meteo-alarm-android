@@ -1,4 +1,4 @@
-Obecna wersja: v.3.040.02 · 01.01.2027
+Obecna wersja: v.3.040.03 · 01.01.2027
 » W skrócie, co przynosi ta wersja:
 »+ 3.040 @f3 Policz w polu|Oszacuj plon przed zbiorem, z próbek policzonych w polu.
 »+ 3.032 @book Telefon robota|Okno robota wygląda jak mały telefon z szerokimi przyciskami, które łatwo dotknąć.
@@ -12,6 +12,7 @@ Obecna wersja: v.3.040.02 · 01.01.2027
 »+ 3.012 @mountain Rzeźba działki|Zobacz, gdzie może stać woda i jaki jest spadek.
 »+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
 »+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+»* 3.040.03 Poprawki i stabilniejsze działanie
 »* 3.040.02 Poprawki i stabilniejsze działanie
 »* 3.040.01 Poprawki i stabilniejsze działanie
 »* 3.040 Poprawki i stabilniejsze działanie

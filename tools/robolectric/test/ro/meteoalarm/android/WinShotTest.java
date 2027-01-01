@@ -128,8 +128,8 @@ public class WinShotTest {
 		List<TextView> words = new ArrayList<TextView>();
 		all(dock, TextView.class, words);
 		for (TextView t : words) check(t.getWidth() <= t.getPaint().measureText(t.getText().toString()) + t.getPaddingLeft() + t.getPaddingRight() + 6, what + ": " + t.getText() + " is as wide as its words, " + t.getWidth());
-		if (q != null) check(end <= h[1] + 1, what + ": the last field stands over the (?)");
-		else check(!buttons || end <= d[1] + dock.getPaddingTop() + 1, what + ": the last row stands over the buttons");
+		// v3.040.03: beside the (?) the last row may stand lower, when nothing of it comes under (run-ends.sh measures that)
+		check(!buttons || end <= d[1] + dock.getPaddingTop() + 1, what + ": the last row stands over the buttons");
 		if (q != null && buttons) check(h[1] + q.getHeight() <= d[1] + dock.getPaddingTop() + 1, what + ": the (?) stands over the buttons");
 	}
 
@@ -621,8 +621,18 @@ public class WinShotTest {
 				words.getLocationInWindow(wa);
 				find(dv, Tr.t("Add", "Adaugă")).getLocationInWindow(ta);
 				hb.get(0).getLocationInWindow(ha);
+				int room = words.getPaddingBottom();
 				System.out.println("END import content " + (wa[1] + words.getHeight()) + " (?) " + ha[1] + " buttons " + ta[1]);
-				check(wa[1] + words.getHeight() <= ha[1] + 1, "the last row of Import stands over the (?)");
+				check(wa[1] + words.getHeight() - room <= ta[1] + 1, "the last row of Import stands over the buttons");
+				List<View> every = new ArrayList<View>();
+				all(words, View.class, every);
+				float dq = a.getResources().getDisplayMetrics().density;
+				int qx = ha[0] + hb.get(0).getWidth() - Math.round(38 * dq), qy = ha[1] + Math.round(14 * dq), qh = Math.round(29 * dq);
+				int[] va = new int[2];
+				for (View v : every) if (!(v instanceof ViewGroup) && v.getClass() != View.class && !(v instanceof TextView) && v.isShown()) {
+					v.getLocationInWindow(va);
+					check(va[0] + v.getWidth() <= qx || va[1] + v.getHeight() <= qy || va[1] >= qy + qh, "a switch of Import is under the (?)");
+				}
 				check(ha[1] + hb.get(0).getHeight() <= ta[1] + 1, "the (?) stands over Add and Replace");
 			}
 			for (String label : new String[] { Tr.t("Add", "Adaugă"), Tr.t("Replace", "Înlocuiește") }) {

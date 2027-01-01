@@ -1,4 +1,4 @@
-Versiunea curentă: v.3.040.02 · 01.01.2027
+Versiunea curentă: v.3.040.03 · 01.01.2027
 » Pe scurt, ce aduce această versiune:
 »+ 3.040 @f3 Numără în câmp|Estimezi producția înainte de recoltare, din probe numărate în câmp.
 »+ 3.032 @book Telefonul robotului|Fereastra robotului arată ca un telefon mic, cu butoane late, ușor de atins.
@@ -12,6 +12,7 @@ Versiunea curentă: v.3.040.02 · 01.01.2027
 »+ 3.012 @mountain Relieful parcelei|Vezi unde se poate aduna apa și cum e panta.
 »+ 3.027 @flag Icon pentru localitate|Recunoști dintr-o privire casa, serviciul sau cabana.
 »+ 3.029 @info Noutăți pe scurt|Vezi întâi ce te ajută; lista completă e la „Detalii”.
+»* 3.040.03 Corecturi și funcționare mai stabilă
 »* 3.040.02 Corecturi și funcționare mai stabilă
 »* 3.040.01 Corecturi și funcționare mai stabilă
 »* 3.040 Corecturi și funcționare mai stabilă

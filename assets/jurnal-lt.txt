@@ -1,4 +1,4 @@
-Dabartinė versija: v.3.040.02 · 01.01.2027
+Dabartinė versija: v.3.040.03 · 01.01.2027
 » Trumpai, ką atneša ši versija:
 »+ 3.040 @f3 Skaičiuoti lauke|Įvertinkite derlių prieš nuėmimą pagal lauke suskaičiuotus mėginius.
 »+ 3.032 @book Roboto telefonas|Roboto langas atrodo kaip mažas telefonas su plačiais, lengvai paliečiamais mygtukais.
@@ -12,6 +12,7 @@ Dabartinė versija: v.3.040.02 · 01.01.2027
 »+ 3.012 @mountain Sklypo reljefas|Matykite, kur gali kauptis vanduo ir koks nuolydis.
 »+ 3.027 @flag Vietovės piktograma|Namus, darbą ar sodybą atpažinsite iš pirmo žvilgsnio.
 »+ 3.029 @info Naujienos trumpai|Pirmiausia tai, kas padeda; visas sąrašas – „Išsamiau“.
+»* 3.040.03 Pataisymai ir stabilesnis veikimas
 »* 3.040.02 Pataisymai ir stabilesnis veikimas
 »* 3.040.01 Pataisymai ir stabilesnis veikimas
 »* 3.040 Pataisymai ir stabilesnis veikimas

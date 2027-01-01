@@ -172,6 +172,7 @@ final class Farm3Page {
 			Tour.put(root, col);
 			inner.setPadding(k.px(12), k.px(8), k.px(12), k.px(HelpButton.ROOM)); // the (?) stands over its end
 		}
+		EndRoom.keep(sv, inner);
 		int availW = Tour.pageW(act) - (land ? k.px(170) : 0);
 		int cols = availW >= k.px(land ? 600 : 760) ? 2 : 1;
 		List<View> items = content();
@@ -702,7 +703,7 @@ final class Farm3Page {
 			row.addView(k.new IconView(kindIcon(e.kind), k.accent), new LinearLayout.LayoutParams(k.px(28), k.px(28)));
 			LinearLayout tx = k.col();
 			tx.addView(k.text(kindName(e.kind) + " · " + p.name, 15, k.ink, true));
-			tx.addView(k.text(detail(e), 12.5f, k.dim, false));
+			tx.addView(k.text(detail(p, e), 12.5f, k.dim, false));
 			LinearLayout.LayoutParams tl = new LinearLayout.LayoutParams(0, -2, 1);
 			tl.leftMargin = k.px(12);
 			row.addView(tx, tl);
@@ -747,28 +748,57 @@ final class Farm3Page {
 		return Tr.t("Note", "Notă");
 	}
 
-	private String detail(Crops.Ev e) {
+	/** What was written in the record E of the parcel P, in one line: as much as the history of Fermier 2.0 says (v3.040.03). */
+	private String detail(Parcels.Parcel p, Crops.Ev e) {
 		StringBuilder b = new StringBuilder();
 		b.append(dm(e.date));
 		if (e.time.length() == 5) b.append(", ").append(e.time);
 		String x = "";
 		if (e.kind.equals(Crops.TREAT)) {
 			x = e.get("product");
-			if (e.get("dose").length() > 0) x += " · " + dec(e.get("dose")) + " " + e.get("unit");
+			if (e.get("dose").length() > 0) x += " · " + whole(dec(e.get("dose")) + " " + e.get("unit"));
+			if (!Double.isNaN(e.num("phi"))) {
+				String w = Tr.t("Pre-harvest interval", "Timp de pauză");
+				x += " · " + (Tr.lang().equals("de") ? w : w.toLowerCase(Locale.ROOT)) + " " + whole(Math.round(e.num("phi")) + " " + Tr.t("d", "z"));
+			}
+			if (e.get("wx").length() > 0) x += " · " + e.get("wx");
 		} else if (e.kind.equals(Crops.SOW) || e.kind.equals(Crops.CROP) || e.kind.equals(Crops.HARVEST)) {
 			Agro.Crop c = Agro.crop(e.get("crop"));
 			x = c != null ? c.name() : e.get("crop");
-			if (e.kind.equals(Crops.HARVEST) && e.get("tha").length() > 0) x += " · " + dec(e.get("tha")) + " t/ha";
-			x += e.kind.equals(Crops.SOW) ? Crops.sowExtra(e) : e.kind.equals(Crops.HARVEST) ? Crops.harvestExtra(e) : "";
+			if (e.kind.equals(Crops.SOW) && e.get("variety").length() > 0) x += " · " + e.get("variety");
+			if (e.kind.equals(Crops.HARVEST) && e.get("tha").length() > 0) x += " · " + whole(dec(e.get("tha")) + " t/ha");
+			if (e.kind.equals(Crops.HARVEST) && !Double.isNaN(e.num("t"))) x += " · " + whole(dec(Crops.num(e.num("t"))) + " t");
+			x += e.kind.equals(Crops.SOW) ? units(Crops.sowExtra(e)) : e.kind.equals(Crops.HARVEST) ? units(Crops.harvestExtra(e)) + more(e.get("note")) : "";
 		} else if (e.kind.equals(Crops.IRRIG)) {
-			x = e.get("mm").length() > 0 ? dec(e.get("mm")) + " mm" : dec(e.get("m3")) + " m³";
+			x = whole(e.get("mm").length() > 0 ? dec(e.get("mm")) + " mm" : dec(e.get("m3")) + " m³") + more(e.get("note"));
 		} else if (e.kind.equals(Crops.NOTE)) x = e.get("text");
 		else if (e.kind.equals(Crops.MEAS)) x = Crops.measText(e);
 		else if (e.kind.equals(Crops.PHASE)) x = e.get("name").toLowerCase(new Locale(Tr.lang().equals("us") ? "en" : Tr.lang()));
 		else if (e.kind.equals(Crops.OBS)) x = Crops.seenText(e);
 		else if (e.kind.equals(Crops.COUNT)) x = Count.line(e);
-		else if (e.kind.equals(Crops.LOST)) x = Crops.causeName(e.get("cause"));
+		else if (e.kind.equals(Crops.LOST)) {
+			Agro.Crop c = Agro.crop(e.get("crop"));
+			double pct = e.num("pct");
+			x = (c != null ? c.name() : e.get("crop")) + more(Double.isNaN(pct) ? "" : pct >= 100 ? Tr.t("all", "tot") : dec(Crops.num(pct)) + "%") + more(Crops.causeName(e.get("cause")))
+					+ more(whole(ha(e.num("ha")))) + more(e.get("note"));
+			if (x.startsWith(" · ")) x = x.substring(3);
+		}
+		if (e.where.length() > 0) x += (x.length() > 0 ? " · " : "") + Crops.code(p.name, e.where.charAt(0), true);
 		return b + (x.length() > 0 ? " · " + x : "");
+	}
+
+	private static String more(String s) {
+		return s.length() > 0 ? " · " + s : "";
+	}
+
+	/** The same for the values inside a longer text. */
+	private static String units(String s) {
+		return s.replaceAll("(\\d) (?=%|kg|cm)", "$1\u00a0");
+	}
+
+	/** A value and its unit stay together on a line. */
+	private static String whole(String s) {
+		return s.replace(' ', '\u00a0').replace("/", "/\u2060"); // the word joiner: no break after "/" either
 	}
 
 	// ---- Production ----

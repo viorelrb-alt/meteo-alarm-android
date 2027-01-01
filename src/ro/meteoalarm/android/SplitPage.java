@@ -140,6 +140,7 @@ final class SplitPage {
 		int w = Math.min(Tour.pageW(act), k.px(600));
 		centre.addView(body, new FrameLayout.LayoutParams(w, -2, Gravity.CENTER_HORIZONTAL));
 		sv.addView(centre);
+		EndRoom.keep(sv, body);
 
 		// The map with the parcel, its pieces, the lines and their points.
 		FrameLayout box = new FrameLayout(act);

@@ -1,4 +1,4 @@
-Pašreizējā versija: v.3.040.02 · 01.01.2027
+Pašreizējā versija: v.3.040.03 · 01.01.2027
 » Īsumā, ko sniedz šī versija:
 »+ 3.040 @f3 Skaitīt uz lauka|Novērtējiet ražu pirms novākšanas pēc uz lauka saskaitītiem paraugiem.
 »+ 3.032 @book Robota tālrunis|Robota logs izskatās kā mazs tālrunis ar platām, viegli pieskaramām pogām.
@@ -12,6 +12,7 @@ Pašreizējā versija: v.3.040.02 · 01.01.2027
 »+ 3.012 @mountain Lauka reljefs|Redziet, kur var krāties ūdens un cik stāvs ir slīpums.
 »+ 3.027 @flag Vietas ikona|Mājas, darbu vai vasarnīcu pazīsiet uzreiz.
 »+ 3.029 @info Jaunumi īsumā|Vispirms tas, kas palīdz; pilnais saraksts ir sadaļā “Sīkāk”.
+»* 3.040.03 Labojumi un stabilāka darbība
 »* 3.040.02 Labojumi un stabilāka darbība
 »* 3.040.01 Labojumi un stabilāka darbība
 »* 3.040 Labojumi un stabilāka darbība

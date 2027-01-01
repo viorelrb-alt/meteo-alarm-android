@@ -265,10 +265,9 @@ final class BackupPanel {
 				words.setOrientation(LinearLayout.VERTICAL);
 				words.addView(rows);
 				sv.addView(words);
-				sv.setClipToPadding(false);
-				sv.setPadding(0, 0, 0, px(HelpButton.SIZE + 8));
+				words.setPadding(0, 0, 0, px(HelpButton.ROOM));
 			} else sv.addView(rows);
-			body.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+			body.addView(sv, full ? new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1) : new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 		}
 		LinearLayout bs = new LinearLayout(ctx);
 		bs.setPadding(side ? px(14) : 0, side || full ? 0 : px(14), 0, 0);
@@ -319,7 +318,7 @@ final class BackupPanel {
 			((FrameLayout.LayoutParams) q.getLayoutParams()).bottomMargin = px(tall + 8);
 			bs.getChildAt(1).setBackground(new android.graphics.drawable.LayerDrawable(new android.graphics.drawable.Drawable[] {
 					Glass.pill(Theme.page(dark), 0, 24 * dp, dp), bs.getChildAt(1).getBackground() }));
-			list.setPadding(0, 0, 0, px(HelpButton.SIZE + 16 + tall));
+			words.setPadding(0, 0, 0, px(HelpButton.ROOM + 8 + tall));
 		} else if (b1 != null) col.addView(bs);
 		if (side && full && q != null) {
 			// sideways the (?) stands under the two buttons, clear of the list's switches
@@ -327,7 +326,7 @@ final class BackupPanel {
 			LinearLayout.LayoutParams ql = new LinearLayout.LayoutParams(px(HelpButton.SIZE), px(HelpButton.SIZE));
 			ql.topMargin = px(12);
 			bs.addView(q, ql);
-			list.setPadding(0, 0, 0, 0);
+			words.setPadding(0, 0, 0, 0);
 		}
 		if (foot != null) {
 			TextView f = text(12, false, dim());
@@ -337,6 +336,7 @@ final class BackupPanel {
 			if (full && !side && list != null) words.addView(f);
 			else col.addView(f);
 		}
+		if (words != null && !(side && q != null)) EndRoom.keep(list, words, full && !side && b1 != null && q != null ? bs : null, null);
 		if (sizer != null) root.addView(sizer, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		d.setContentView(root);
 		w.setLayout(WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.MATCH_PARENT);

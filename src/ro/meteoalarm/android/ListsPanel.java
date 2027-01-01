@@ -947,7 +947,8 @@ final class ListsPanel {
 		// portrait: the button is there only with a tick (it lies over the list); wide: it stays in the title row
 		if (!wide) {
 			dl.setVisibility(ch.isEmpty() ? View.GONE : View.VISIBLE);
-			pickList.setPadding(0, 0, 0, px(ch.isEmpty() ? 14 : 90));
+			dl.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED);
+			pickList.setPadding(0, 0, 0, ch.isEmpty() ? px(14) : px(14 + 8) + dl.getMeasuredHeight()); // v3.040.03: the last country stands just over the button
 		}
 		if (ch.isEmpty()) {
 			dl.setText(Tr.t("Choose the countries", "Alege țările"));

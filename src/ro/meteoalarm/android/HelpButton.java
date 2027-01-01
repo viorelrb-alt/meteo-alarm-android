@@ -17,7 +17,7 @@ final class HelpButton extends View {
 	/** The view's size and the room (dp) the pages keep free at their bottom right for it. */
 	static final int SIZE = 48, ROOM = 38;
 	/** The button's middle (dp) from the view's right and bottom edges. */
-	private static final float CX = 24, CY = 20;
+	static final float CX = 24, CY = 20;
 	/** One unit of the main screen's canvas (52 = the button), in dp. */
 	private static final float UNIT = 29f / 52;
 

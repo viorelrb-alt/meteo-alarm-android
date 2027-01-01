@@ -1,4 +1,4 @@
-Geçerli sürüm: v.3.040.02 · 01.01.2027
+Geçerli sürüm: v.3.040.03 · 01.01.2027
 » Kısaca, bu sürümün getirdikleri:
 »+ 3.040 @f3 Tarlada say|Verimi hasattan önce, tarlada sayılan örneklerden tahmin edin.
 »+ 3.032 @book Robotun telefonu|Robotun penceresi küçük bir telefona benzer; geniş düğmelerine kolayca dokunulur.
@@ -12,6 +12,7 @@ Geçerli sürüm: v.3.040.02 · 01.01.2027
 »+ 3.012 @mountain Parselin arazi yapısı|Suyun nerede birikebileceğini ve eğimi görün.
 »+ 3.027 @flag Yer simgesi|Evi, işi veya kulübeyi bir bakışta tanıyın.
 »+ 3.029 @info Kısaca yenilikler|Önce işinize yarayanlar; tam liste “Ayrıntılar”da.
+»* 3.040.03 Düzeltmeler ve daha kararlı çalışma
 »* 3.040.02 Düzeltmeler ve daha kararlı çalışma
 »* 3.040.01 Düzeltmeler ve daha kararlı çalışma
 »* 3.040 Düzeltmeler ve daha kararlı çalışma
