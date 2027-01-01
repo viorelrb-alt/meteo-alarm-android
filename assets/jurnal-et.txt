@@ -1,4 +1,4 @@
-Praegune versioon: v.3.040 · 01.01.2027
+Praegune versioon: v.3.040.01 · 01.01.2027
 » Lühidalt, mida see versioon toob:
 »+ 3.040 @f3 Loenda põllul|Hinda saaki enne koristust põllul loendatud proovide järgi.
 »+ 3.032 @book Roboti telefon|Roboti aken näeb välja nagu väike telefon, laiade nuppudega, mida on lihtne puudutada.
@@ -12,6 +12,7 @@ Praegune versioon: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Põllu reljeef|Näete, kuhu võib vesi koguneda ja kui järsk on kalle.
 »+ 3.027 @flag Koha ikoon|Tunnete kodu, töö või suvila ühe pilguga ära.
 »+ 3.029 @info Uudised lühidalt|Kõigepealt see, mis aitab; täielik loend on „Üksikasjad“ all.
+»* 3.040.01 Parandused ja stabiilsem töö
 »* 3.040 Parandused ja stabiilsem töö
 »* 3.032.06 Parandused ja stabiilsem töö
 »* 3.032.05 Kasutajaliidese täiustused

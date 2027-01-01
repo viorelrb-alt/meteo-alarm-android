@@ -526,12 +526,29 @@ public class CountShotTest {
 			button(save);
 			close();
 		}
+		// v3.040.01: a measurement too, with all its values, then with the rain alone
+		String dc = lang.equals("en") ? "." : ",", m1 = Tr.t("rain ", "ploaie ") + "12" + dc + "4 mm · min -3° · max 11" + dc + "5° · " + Tr.t("soil ", "sol ") + "24% · " + Tr.t("hail", "grindină"), m2 = Tr.t("rain ", "ploaie ") + "7 mm";
+		for (int i = 0; i < 2; i++) {
+			ui().measurement(Parcels.get(app, id), null);
+			ShadowLooper.idleMainLooper();
+			field(Tr.t("Rain (gauge), mm", "Ploaie (pluviometru), mm")).setText(i == 0 ? "12,4" : "7");
+			if (i == 0) {
+				field(Tr.t("Soil moisture, %", "Umiditate sol, %")).setText("24");
+				field(Tr.t("Low temp., °C", "Temp. minimă, °C")).setText("-3");
+				field(Tr.t("High temp., °C", "Temp. maximă, °C")).setText("11,5");
+				button(Tr.t("Hail", "Grindină"));
+			}
+			button(save);
+			close();
+		}
 		open(id, 1);
 		check(sees(" · " + n1) && sees(" · " + n2), "the notes' text in the journal");
+		check(sees(" · " + m1) && sees(" · " + m2), "the measured values in the journal: " + m1);
 		end("10b-nota");
 		turn(!land);
 		open(id, 1);
 		check(sees(" · " + n1) && sees(" · " + n2), "the notes' text, turned");
+		check(sees(" · " + m1), "the measured values, turned");
 		shot("10c-nota-rotita");
 		turn(!land);
 		String csv = text(FullExport.tables("P", CropStore.events(a, id), null, null));

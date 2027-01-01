@@ -1,4 +1,4 @@
-Nykyinen versio: v.3.040 · 01.01.2027
+Nykyinen versio: v.3.040.01 · 01.01.2027
 » Lyhyesti, mitä tämä versio tuo:
 »+ 3.040 @f3 Laske pellolla|Arvioi sato ennen korjuuta pellolla lasketuista näytteistä.
 »+ 3.032 @book Robotin puhelin|Robotin ikkuna näyttää pieneltä puhelimelta, jossa on leveät, helposti napautettavat painikkeet.
@@ -12,6 +12,7 @@ Nykyinen versio: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Lohkon maasto|Näet, minne vesi voi kertyä ja kuinka jyrkkä rinne on.
 »+ 3.027 @flag Paikkakunnan kuvake|Tunnistat kodin, työn tai mökin yhdellä silmäyksellä.
 »+ 3.029 @info Uutuudet lyhyesti|Ensin se, mistä on apua; koko luettelo on kohdassa ”Tiedot”.
+»* 3.040.01 Korjauksia ja vakaampi toiminta
 »* 3.040 Korjauksia ja vakaampi toiminta
 »* 3.032.06 Korjauksia ja vakaampi toiminta
 »* 3.032.05 Käyttöliittymän parannuksia

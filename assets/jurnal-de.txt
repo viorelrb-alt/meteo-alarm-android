@@ -1,4 +1,4 @@
-Aktuelle Version: v.3.040 · 01.01.2027
+Aktuelle Version: v.3.040.01 · 01.01.2027
 » Kurz gesagt, was diese Version bringt:
 »+ 3.040 @f3 Auf dem Feld zählen|Schätze den Ertrag vor der Ernte, aus auf dem Feld gezählten Proben.
 »+ 3.032 @book Das Telefon des Roboters|Das Fenster des Roboters sieht aus wie ein kleines Telefon, mit breiten, leicht zu tippenden Tasten.
@@ -12,6 +12,7 @@ Aktuelle Version: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Relief des Feldes|Sehen, wo sich Wasser sammeln kann und wie steil es ist.
 »+ 3.027 @flag Symbol für einen Ort|Zuhause, Arbeit oder Hütte auf einen Blick erkennen.
 »+ 3.029 @info Neues in Kürze|Zuerst, was Ihnen hilft; die ganze Liste steht unter „Details“.
+»* 3.040.01 Korrekturen und stabilerer Betrieb
 »* 3.040 Korrekturen und stabilerer Betrieb
 »* 3.032.06 Korrekturen und stabilerer Betrieb
 »* 3.032.05 Verbesserungen der Oberfläche
