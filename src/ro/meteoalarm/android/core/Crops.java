@@ -274,7 +274,7 @@ public final class Crops {
 	}
 
 	private static void meas(StringBuilder b, String what, double v, String unit) {
-		if (!Double.isNaN(v)) b.append(b.length() > 0 ? " · " : "").append(what).append(dec(num(v))).append(unit);
+		if (!Double.isNaN(v)) b.append(b.length() > 0 ? " · " : "").append((what + dec(num(v)) + unit).replace(' ', '\u00a0')); // a value stays whole on its line
 	}
 
 	/** The density, row spacing and fertiliser written at sowing ("" none), each after " · ". */
