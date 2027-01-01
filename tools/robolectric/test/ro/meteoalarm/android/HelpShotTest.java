@@ -496,10 +496,15 @@ public class HelpShotTest {
 	}
 
 	/** v3.030.06: at the end of the page the (?) must not touch the last thing (a text or a button) under it. */
-	/** v3.031: -Dendpage=true: the page is taken to its very end (every tab of the statistics) and the last text is measured against the buttons. */
+	/**
+	 * v3.040.03 (Viorel 01.01: "the screens scroll up too much"), -Dendpage=true: every page and window that scrolls is taken to its very end, with the robot
+	 * closed, open and turned off. There the last row is whole, no text and no button is under the (?) or the robot's button, and there is no
+	 * empty strip: the page could not stop lower without one of them being covered.
+	 */
 	private void endPage(String mode) throws Exception {
 		final String base0 = name;
-		String[] tabs = mode.equals("stats") ? new String[] { "Operațional", "Apă & Sol", "Sezon", "Riscuri" } : new String[] { "" };
+		String[] tabs = mode.equals("stats") || mode.equals("mstats") ? new String[] { "Operațional", "Apă & Sol", "Sezon", "Riscuri" }
+				: mode.equals("f3today") ? new String[] { "Azi", "Jurnal", "Producție", "Istoric" } : new String[] { "" };
 		for (String tb : tabs) {
 			if (tb.length() > 0) {
 				List<TextView> l = new ArrayList<TextView>();
@@ -512,22 +517,175 @@ public class HelpShotTest {
 				}
 				settle(4);
 			}
-			List<android.widget.ScrollView> svs = new ArrayList<android.widget.ScrollView>();
-			all(top, android.widget.ScrollView.class, svs);
-			for (android.widget.ScrollView v : svs) v.scrollTo(0, 1000000);
-			settle(4);
-			name = base0 + (tb.length() > 0 ? "-" + tb : "");
-			endMeasure();
-			List<HelpButton> hbe = new ArrayList<HelpButton>();
-			all(top, HelpButton.class, hbe);
-			for (HelpButton hq : hbe) if (hq.isShown()) {
-				Rect q = at(hq);
-				checkButton(q); // at the end of the page the (?) covers no card or button
-				q.offset(-q.width() - 24, 0);
-				checkButton(q); // nor the robot's button, which stands at its left
-			}
-			shot("pageend");
+			endStates(base0 + (tb.length() > 0 ? "-" + tb.replace(" ", "") : ""));
 		}
+		if (mode.equals("stats") || mode.equals("f3today")) {
+			CropUi ui = (CropUi) get(a, "crops");
+			Parcels.Parcel p = Parcels.get(a, mode.equals("stats") ? 7L : 880001L);
+			for (String n : new String[] { "irrigation", "measure", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "data", "terrain" }) {
+				if (n.equals("irrigation")) ui.irrigation(p, null);
+				else if (n.equals("measure")) ui.measurement(p, null);
+				else if (n.equals("treatment")) ui.treatment(p, null);
+				else if (n.equals("note")) ui.note(p, null);
+				else if (n.equals("phase")) ui.phase(p, 0);
+				else if (n.equals("harvest")) ui.harvest(p, 0);
+				else if (n.equals("lost")) ui.lost(p, 0);
+				else if (n.equals("history")) ui.history(p);
+				else if (n.equals("seasons")) ui.seasons(p, new ArrayList<Integer>());
+				else if (n.equals("data")) ui.parcelData(p, (FrameLayout) get(a, "root"));
+				else ui.terrain(p, (FrameLayout) get(a, "root"));
+				settle(5);
+				name = base0 + "-w-" + n;
+				UiKit.Sheet sh = (UiKit.Sheet) get(n.equals("data") || n.equals("terrain") ? get(ui, "pd3") : ui, "sheet");
+				front = (android.widget.ScrollView) get(sh, "scroll");
+				ends("");
+				front = null;
+				ui.closeSheet();
+				settle(2);
+			}
+		}
+		name = base0;
+	}
+
+	private void endStates(String what) throws Exception {
+		name = what;
+		ends("");
+		if (Companion.of(a) == null) return;
+		Companion.set(a, false);
+		RobotButton.refreshAll();
+		settle(4);
+		ends("-norobot");
+		Companion.set(a, true);
+		RobotButton.refreshAll();
+		settle(4);
+		if (!(a instanceof FarmActivity)) return;
+		call(Companion.of(a), "outline", new Class<?>[0]);
+		settle(6);
+		ends("-open");
+		call(Companion.of(a), "close", new Class<?>[0]);
+		settle(6);
+	}
+
+	private static boolean in(View v, String cls) {
+		for (Object p = v; p instanceof View; p = ((View) p).getParent()) if (p.getClass().getName().contains(cls)) return true;
+		return false;
+	}
+
+	/** The scroll of the window open (null: the page's). */
+	private android.widget.ScrollView front;
+	/** The parts that are touched: they stay clear of the 48 dp of the (?) and of the robot's button. */
+	private final java.util.Set<Rect> touched = new java.util.HashSet<Rect>();
+
+	/** The page in front, at its end: what is covered, and how much lower it could stop (dp). */
+	private void ends(String state) throws Exception {
+		List<android.widget.ScrollView> l = new ArrayList<android.widget.ScrollView>();
+		all(top, android.widget.ScrollView.class, l);
+		android.widget.ScrollView sv = null;
+		for (android.widget.ScrollView v : l) if (v.isShown() && !in(v, "Companion") && v.getHeight() > h * 0.2f && v.getWidth() > w * 0.25f) sv = v; // the last one is in front
+		if (front != null) sv = front;
+		if (sv == null) {
+			System.out.println("DBG ENDS " + name + state + " nothing scrolls");
+			return;
+		}
+		sv.scrollTo(0, 1000000);
+		settle(3);
+		sv.scrollTo(0, 1000000);
+		settle(1);
+		float d = a.getResources().getDisplayMetrics().density;
+		List<RectF> marks = new ArrayList<RectF>();
+		List<HelpButton> hb = new ArrayList<HelpButton>();
+		all(top, HelpButton.class, hb);
+		for (HelpButton q : hb) if (q.isShown() && q.getAlpha() > 0 && !(q.getParent() instanceof android.widget.LinearLayout)) marks.add(square(q, d));
+		List<RobotButton> rb = new ArrayList<RobotButton>();
+		all(top, RobotButton.class, rb);
+		for (RobotButton q : rb) if (q.isShown() && q.getAlpha() > 0 && !q.centered && !(q.getParent() instanceof android.widget.LinearLayout)) marks.add(square(q, d));
+		if (a instanceof MainActivity && ((WeatherView) get(a, "view")).screen.helpArea[2] > 0) {
+			WeatherView v = (WeatherView) get(a, "view");
+			RectF q = v.part(v.screen.helpArea, false, 0);
+			float in = q.width() * 10 / 72;
+			q.inset(in, in);
+			marks.add(q);
+			if (Companion.on(a)) {
+				RectF r = new RectF(q);
+				r.offset(-q.width() * 66.3f / 52, 0);
+				marks.add(r);
+			}
+		}
+		Rect box = at(sv);
+		int floor = box.bottom;
+		// Cancel and Save (or the widget's pill) floating over the end
+		View dock = null;
+		for (Object p = sv.getParent(); p instanceof ViewGroup && dock == null; p = ((View) p).getParent()) {
+			ViewGroup g = (ViewGroup) p;
+			if (g instanceof FrameLayout) for (int i = 0; i < g.getChildCount(); i++) {
+				View c = g.getChildAt(i);
+				if (c instanceof android.widget.LinearLayout && c.isShown() && c.getHeight() > c.getPaddingTop() + c.getPaddingBottom() && c.getHeight() < h * 0.4f && at(c).bottom > box.bottom - 60 * d && at(c).top > box.top + box.height() / 2) {
+					boolean mine = false;
+					for (Object z = sv; z instanceof View; z = ((View) z).getParent()) if (z == c) mine = true;
+					if (!mine) dock = c;
+				}
+			}
+			if (p == top) break;
+		}
+		if (dock != null) floor = Math.min(floor, at(dock).top);
+		List<Rect> parts = new ArrayList<Rect>();
+		touched.clear();
+		parts(sv.getChildAt(0), sv, d, parts);
+		int low = 0;
+		for (Rect r : parts) low = Math.max(low, r.bottom);
+		// the end of the last card under the last text
+		float gap = (floor - low) / d;
+		String covered = "";
+		for (RectF m : marks) for (Rect r : parts) if (RectF.intersects(touched.contains(r) ? new RectF(m.left - 9 * d, m.top - 13 * d, m.right + 9 * d, m.bottom + 5 * d) : m, new RectF(r)) && r.bottom > box.top && r.top < box.bottom) covered += " " + r.toShortString() + " under " + m.toShortString();
+		// how much lower could everything stand: until the last part is 8 dp over the floor, or something comes under a button
+		int spare = 0;
+		for (int s = 1; s <= gap - 8; s++) {
+			boolean ok = true;
+			for (RectF m : marks) for (Rect r : parts) {
+				RectF z = new RectF(r);
+				z.offset(0, s * d);
+				RectF mm = new RectF(m);
+				mm.inset(-4 * d, -4 * d);
+				if (touched.contains(r)) mm = new RectF(m.left - 9.5f * d, m.top - 13.5f * d, m.right + 9.5f * d, m.bottom + 5.5f * d);
+				if (RectF.intersects(mm, z)) ok = false;
+			}
+			if (ok) spare = s;
+		}
+		boolean scrolls = sv.getChildAt(0).getHeight() > sv.getHeight();
+		System.out.println("DBG ENDS " + name + state + (scrolls ? "" : " (fits)") + " gap " + Math.round(gap) + " dp, spare " + spare + " dp" + (covered.length() > 0 ? " COVERED" + covered : ""));
+		shot("end" + state);
+		if (Boolean.getBoolean("endlist")) return;
+		if (covered.length() > 0) fail("at the end something is under a button:" + covered);
+		if (scrolls && spare > 24) fail("an empty strip of " + spare + " dp at the end"); // the last text's own card: its padding and margins
+	}
+
+	private RectF square(View b, float d) {
+		Rect v = at(b);
+		float x = v.right - 24 * d, y = v.bottom - 20 * d, r = 14.5f * d;
+		return new RectF(x - r, y - r, x + r, y + r);
+	}
+
+	/** The lines of text, the small buttons and the drawings of V, on the screen. */
+	private void parts(View v, View sv, float d, List<Rect> to) {
+		if (v.getVisibility() != View.VISIBLE || v.getWidth() == 0 || v.getHeight() == 0) return;
+		boolean button = v.hasOnClickListeners() && (v.getHeight() <= 72 * d && v.getWidth() <= sv.getWidth() * 0.6f || v instanceof TextView && v.getBackground() != null) || v instanceof android.widget.EditText;
+		if (v instanceof TextView && !button) {
+			TextView t = (TextView) v;
+			if (t.getLayout() == null || t.getText().length() == 0) return;
+			Rect b = at(v);
+			for (int i = 0; i < t.getLayout().getLineCount(); i++) {
+				if (t.getLayout().getLineMax(i) <= 0) continue;
+				int base = b.top + t.getTotalPaddingTop() + t.getLayout().getLineBaseline(i), x = b.left + t.getTotalPaddingLeft();
+				to.add(new Rect(x + (int) t.getLayout().getLineLeft(i), base + t.getLayout().getLineAscent(i), x + (int) t.getLayout().getLineRight(i), base + t.getLayout().getLineDescent(i)));
+			}
+			return;
+		}
+		if (button || !(v instanceof ViewGroup)) {
+			if (v.getClass() != View.class) to.add(at(v));
+			if (button) touched.add(to.get(to.size() - 1));
+			return;
+		}
+		for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) parts(((ViewGroup) v).getChildAt(i), sv, d, to);
 	}
 
 	private void endMeasure() {
@@ -727,7 +885,7 @@ public class HelpShotTest {
 		}
 		if (mode.equals("plot")) call(a, "showPlot", new Class<?>[] { Parcels.Parcel.class, int.class }, Parcels.get(a, 7), 0);
 		settle(3);
-		if (Boolean.getBoolean("endpage") && (mode.equals("plist") || mode.equals("stats"))) {
+		if (Boolean.getBoolean("endpage")) {
 			endPage(mode);
 			ctl.pause().stop().destroy();
 			return;
@@ -1061,7 +1219,8 @@ public class HelpShotTest {
 		top = (ViewGroup) ((ViewGroup) a.findViewById(android.R.id.content)).getChildAt(0);
 		settle(6);
 		again = c;
-		if (button()) walk();
+		if (Boolean.getBoolean("endpage")) endPage(mode);
+		else if (button()) walk();
 		c.pause().stop().destroy();
 	}
 
@@ -1107,8 +1266,26 @@ public class HelpShotTest {
 			set(a, "pageId", 7L);
 		}
 		if (mode.equals("mstats")) call(a, "openStats", new Class<?>[0]);
+		if (mode.equals("quake")) { // the earthquake's information in the main screen
+			ro.meteoalarm.android.core.Quakes.Quake q = new ro.meteoalarm.android.core.Quakes.Quake();
+			q.mag = 5.1;
+			q.lat = 45.6;
+			q.lon = 26.5;
+			q.depth = 120;
+			q.dist = 140;
+			q.region = "Vrancea";
+			q.id = "q1";
+			q.time = q.updated = System.currentTimeMillis() - 1800000L;
+			q.felt = 4;
+			s.quakes = new ArrayList<ro.meteoalarm.android.core.Quakes.Quake>(java.util.Arrays.asList(q));
+			call(a, "openQuakeInfo", new Class<?>[0]);
+		}
 		view.invalidate();
 		settle(6);
+		if (Boolean.getBoolean("endpage")) {
+			endPage(mode);
+			return;
+		}
 		if (mode.equals("welcome")) {
 			// v3.031: the farmer mode starts: the robot comes, waves, says the good wish and goes away after a few seconds; not with the guide off
 			Companion.set(a, true);
@@ -1287,7 +1464,7 @@ public class HelpShotTest {
 				name = size + (land == 1 ? "-land-" : "-port-") + mode;
 				bmp = null;
 				try {
-					if (",town,parcel,mstats,meteo,nav,settings,asks,normal,compass,position,guide,trail,welcome,".contains("," + mode + ",")) main(mode);
+					if (",town,parcel,mstats,meteo,nav,settings,asks,normal,compass,position,guide,trail,welcome,quake,".contains("," + mode + ",")) main(mode);
 					else if (",places,select,search,widget,".contains("," + mode + ",")) other(mode);
 					else farm(mode, land == 1);
 				} catch (Throwable t) {

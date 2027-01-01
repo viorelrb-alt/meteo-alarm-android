@@ -878,8 +878,13 @@ final class UiKit {
 					else SheetHelp.show((android.app.Activity) a, dark, aboutName, aboutText);
 				}
 			});
+			roomed = false;
+			EndRoom.keep(sv, body, dock, null);
 			return box;
 		}
+
+		/** The form has its first room at the end; EndRoom keeps it from then on. */
+		private boolean roomed;
 
 		private void fit() {
 			if (scrim.getParent() == null || scrim.getHeight() == 0) return;
@@ -959,6 +964,8 @@ final class UiKit {
 			}
 			int end = h + (aboutText != null || help != null ? px(HelpButton.SIZE + 8) : h > 0 ? 0 : px(18));
 			// v3.031: while a tour (or its lift) has added room under the page, the window does not take it away on the next layout
+			if (roomed && body.getPaddingBottom() > 0) return h; // v3.040.03: EndRoom has measured the end of the form
+			roomed = true;
 			if (body.getPaddingBottom() != end && lifted == null && !Tour.holds(body)) body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), end);
 			return h;
 		}

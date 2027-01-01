@@ -1,4 +1,4 @@
-Verżjoni attwali: v.3.040.02 · 01.01.2027
+Verżjoni attwali: v.3.040.03 · 01.01.2027
 » Fil-qosor, x’iġib din il-verżjoni:
 »+ 3.040 @f3 Għodd fl-għalqa|Stma r-rendiment qabel il-ħsad, minn kampjuni magħduda fl-għalqa.
 »+ 3.032 @book It-telefon tar-robot|It-tieqa tar-robot tidher bħal telefon żgħir, b’buttuni wesgħin li jintmessu faċilment.
@@ -12,6 +12,7 @@ Verżjoni attwali: v.3.040.02 · 01.01.2027
 »+ 3.012 @mountain Ir-riljev tar-raba’|Ara fejn jista’ jinġabar l-ilma u kemm hu wieqaf.
 »+ 3.027 @flag Ikona għal post|Agħraf id-dar, ix-xogħol jew il-kabina f’daqqa t’għajn.
 »+ 3.029 @info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
+»* 3.040.03 Tiswijiet u tħaddim aktar stabbli
 »* 3.040.02 Tiswijiet u tħaddim aktar stabbli
 »* 3.040.01 Tiswijiet u tħaddim aktar stabbli
 »* 3.040 Tiswijiet u tħaddim aktar stabbli

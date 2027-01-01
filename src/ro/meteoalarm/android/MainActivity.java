@@ -1519,6 +1519,20 @@ public final class MainActivity extends Activity implements WeatherView.Taps {
 				}
 			}, s.dark, Region.imperial(this, s.city), s.clk12);
 			stats.embed = true;
+			stats.marks = new EndRoom.Marks() {
+				public List<android.graphics.RectF> marks() {
+					List<android.graphics.RectF> l = new java.util.ArrayList<android.graphics.RectF>();
+					android.graphics.RectF r = s.helpArea[2] > 0 ? view.part(s.helpArea, false, 0) : null;
+					if (r == null) return l;
+					float sc = r.width() / 72f, h = 26 * sc; // as robotMainPlace()
+					l.add(new android.graphics.RectF(r.centerX() - h, r.centerY() - h, r.centerX() + h, r.centerY() + h));
+					if (Companion.on(MainActivity.this)) {
+						float x = r.centerX() - (52 + 14.3f) * sc;
+						l.add(new android.graphics.RectF(x - h, r.centerY() - h, x + h, r.centerY() + h));
+					}
+					return l;
+				}
+			};
 		}
 		stats.spacer = spacer;
 		stats.embedW = width;

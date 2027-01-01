@@ -334,6 +334,7 @@ public final class WidgetConfig extends Activity {
 		bl.bottomMargin = (int) (HelpButton.ROOM * dp); // v2.354: the (?) button stands under it
 		if (land) bl.rightMargin = (int) (40 * dp);
 		root.addView(Tour.mark(bar, "save"), bl);
+		EndRoom.keep(optScroll, opts, bar, null);
 		page0 = root;
 		saveBar = bar;
 		guestBot = Companion.guest(this, root, dark);

@@ -333,6 +333,7 @@ final class EditPage {
 		int most = px(cols ? 1200 : TextSize.tablet(a) ? 720 : 600);
 		f.addView(all, new FrameLayout.LayoutParams(Math.min(w, most), ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.CENTER_HORIZONTAL));
 		sv.addView(f);
+		EndRoom.keep(sv, all);
 		page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		Tour.put(root, page);
 		UiKit.turnAll(root);

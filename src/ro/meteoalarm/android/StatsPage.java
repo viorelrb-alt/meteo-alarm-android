@@ -66,6 +66,8 @@ final class StatsPage {
 
 	private final Activity a;
 	private final Host host;
+	/** v3.040.03: inside the main screen, where its own (?) and the robot's button stand. */
+	EndRoom.Marks marks;
 	private final boolean dark, imp, clk12;
 	private final float dp, fs;
 	/** v2.010: the texts' factor for the page's width (412 dp = 1; smaller phones a little less). */
@@ -438,7 +440,7 @@ final class StatsPage {
 		body.addView(src, wide(16));
 		if (wide) columns(body);
 		// v3.030.02 (Viorel 30.12): no white strip under the page; the room for the (?) is at the end of what scrolls
-		body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), body.getPaddingBottom() + px(HelpButton.SIZE + 4));
+		body.setPadding(body.getPaddingLeft(), body.getPaddingTop(), body.getPaddingRight(), body.getPaddingBottom() + px(HelpButton.ROOM)); // the most it may need: EndRoom takes back what it does not (v3.040.03)
 
 		final ScrollView sv = new ScrollView(a);
 		sv.setFillViewport(true);
@@ -455,6 +457,7 @@ final class StatsPage {
 			sv.addView(centred(body, maxW));
 			page.addView(sv, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1));
 		}
+		EndRoom.keep(sv, body);
 		root.addView(page, 0, Tour.pageLp());
 		UiKit.turnAll(root);
 		if (tour != null) tour.again();
@@ -520,6 +523,7 @@ final class StatsPage {
 				host.scrolled(y);
 			}
 		});
+		if (marks != null) EndRoom.keep(sv, body, null, marks);
 		root.addView(sv, 0, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
 		if (tour != null) tour.again();
 		host.scrolled(y0);

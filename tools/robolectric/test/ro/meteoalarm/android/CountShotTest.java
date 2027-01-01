@@ -344,7 +344,7 @@ public class CountShotTest {
 	private boolean sees(String s) throws Exception {
 		List<TextView> l = new ArrayList<TextView>();
 		all(sheet() != null && sheet().open() ? sheet().scrim : root(), TextView.class, l);
-		for (TextView t : l) if (t.isShown() && t.getText().toString().replace('\u00a0', ' ').contains(s)) return true;
+		for (TextView t : l) if (t.isShown() && t.getText().toString().replace('\u00a0', ' ').replace("\u2060", "").contains(s)) return true;
 		return false;
 	}
 
@@ -653,6 +653,28 @@ public class CountShotTest {
 			check(last(880003, Crops.COUNT).where.equals("A"), "piece A");
 		}
 		page().closeSheet();
+		// v3.040.03: the rest of what was written is in the journal too, as in the history of Fermier 2.0
+		long j = 880003;
+		String d0 = Crops.today(), pn = Parcels.get(app, j).name;
+		String rape = Agro.crop("rapeseed").name();
+		CropShotTest.ev(a, j, Crops.LOST, "A", d0, "crop", "rapeseed", "pct", "40", "cause", "hail", "ha", "12.3", "note", "lan culcat pe margine");
+		CropShotTest.ev(a, j, Crops.HARVEST, "B", d0, "crop", "rapeseed", "tha", "3.2", "t", "39.4", "ha", "12.3", "note", "umiditate 9%");
+		CropShotTest.ev(a, j, Crops.SOW, "", d0, "crop", "rapeseed", "variety", "Soiul Test 7");
+		CropShotTest.ev(a, j, Crops.IRRIG, "", d0, "mm", "25", "note", "picurare, 6 ore");
+		CropShotTest.ev(a, j, Crops.TREAT, "", d0, "product", "Fungicid Proba", "dose", "0.8", "unit", "l/ha", "phi", "35", "wx", "verde 82");
+		CropShotTest.ev(a, j, Crops.LOST, "", d0, "crop", "rapeseed", "pct", "100", "cause", "frost");
+		String phi = Tr.t("Pre-harvest interval", "Timp de pauză");
+		if (!lang.equals("de")) phi = phi.toLowerCase(Locale.ROOT);
+		String[] said = { rape + " · 40% · " + Tr.t("hail", "grindină") + " · 12" + Tr.dot() + "30 ha · lan culcat pe margine · " + Crops.code(pn, 'A', true),
+				" t/ha · 39" + dc + "4 t · umiditate 9% · " + Crops.code(pn, 'B', true), rape + " · Soiul Test 7", "25 mm · picurare, 6 ore",
+				"Fungicid Proba · 0" + dc + "8 l/ha · " + phi + " 35 " + Tr.t("d", "z") + " · verde 82", rape + " · " + Tr.t("all", "tot") + " · " + Tr.t("frost", "îngheț") };
+		for (int i = 0; i < 2; i++) {
+			if (i == 1) turn(!land);
+			open(j, 1);
+			for (String w : said) check(sees(w), "in the journal: " + w);
+			shot("20-detalii" + (i == 1 ? "-rotit" : ""));
+		}
+		turn(!land);
 		// a backup copy of a real parcel holds its count and brings it back (the examples are never in a copy)
 		Crops.Ev mine = last(id, Crops.COUNT);
 		Demo3.set(a, false);
