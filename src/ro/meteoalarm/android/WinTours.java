@@ -184,6 +184,32 @@ final class WinTours {
 		return l;
 	}
 
+	/** v3.040: the samples of a field count. */
+	static List<Tour.Step> samples() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("The subparcel", "Subparcela"), Tr.t("Each subparcel has its own samples and its own estimate.", "Fiecare subparcelă are probele ei și estimarea ei."), "ct_sub");
+		add(l, Tr.t("What you count", "Ce numeri"), Tr.t("For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.", "La o cultură cu nume scris de tine, alegi ce se numără. Se poate schimba până la prima probă."), "ct_unit");
+		add(l, Tr.t("The estimate", "Estimarea"), Tr.t("From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.",
+				"De la 5 probe în sus, aplicația arată media lor, în t/ha și în tone. Punctele sunt probele, linia este media. Probele luate doar din locurile bune dau o estimare prea mare."), "ct_result");
+		add(l, Tr.t("Samples", "Probe"), Tr.t("Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.", "Fiecare probă se salvează imediat, fără internet. O atingi ca s-o corectezi sau s-o ștergi; butonul cu „+” adaugă următoarea."), "ct_list");
+		add(l, Tr.t("The mass of 1000 grains", "Masa a 1000 de boabe"), Tr.t("“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.", "„Estimat” este o valoare orientativă pentru cultură. Cântărește 1000 de boabe și scrie masa lor, pentru o estimare mai bună."), "ct_mass");
+		add(l, Tr.t("Losses, kg/ha (optional)", "Pierderi, kg/ha (opțional)"), Tr.t("What stays in the field at the harvest. It is taken off the estimate.", "Ce rămâne în câmp la recoltare. Se scade din estimare."), "ct_loss");
+		add(l, Tr.t("Moisture (optional)", "Umiditatea (poți sări)"), Tr.t("The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.", "Umiditatea boabelor cântărite de tine. Cu ea, producția se calculează la umiditatea standard și se poate compara cu recolta."), "ct_moist");
+		return l;
+	}
+
+	/** v3.040: one sample of a field count. */
+	static List<Tour.Step> sample() {
+		List<Tour.Step> l = new ArrayList<Tour.Step>();
+		add(l, Tr.t("Between rows", "Între rânduri"), Tr.t("The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.", "Distanța dintre rânduri, în cm. Vine de la semănat; dacă nu ai scris-o acolo, o scrii aici o singură dată."), "cs_row");
+		add(l, Tr.t("What you counted", "Ce ai numărat"), Tr.t("Measure a length of row, count along it and write both numbers.", "Măsori o lungime de rând, numeri pe ea și scrii cele două numere."), "cs_count");
+		add(l, Tr.t("The grains", "Boabele"), Tr.t("Count the grains on a few plants and write the average.", "Numeri boabele la câteva plante și scrii media."), "cs_grains");
+		add(l, Tr.t("Per m²", "Pe m²"), Tr.t("The app works it out from the length of row and the space between rows.", "Aplicația îl calculează din lungimea rândului și distanța dintre rânduri."), "cs_per");
+		add(l, Tr.t("Delete the sample", "Șterge proba"), Tr.t("Takes the sample out. “Undo” brings it back right after.", "Scoate proba. „Anulează” o aduce înapoi imediat după."), "cs_del");
+		save(l, "The sample is saved and you go back to the list.", "Proba se salvează și te întorci la listă.");
+		return l;
+	}
+
 	static List<Tour.Step> backup() {
 		List<Tour.Step> l = new ArrayList<Tour.Step>();
 		add(l, Tr.t("The last copy", "Ultima copie"), Tr.t("How many parcels you have and when the last copy was made. “No copy yet” means you made none.", "Câte parcele ai și când s-a făcut ultima copie. „Nicio copie încă” înseamnă că n-ai făcut niciuna."), "bk_last");

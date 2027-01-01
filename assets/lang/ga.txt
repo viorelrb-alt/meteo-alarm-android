@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Míshláintiúil do ghrúpaí íogaire
 Unhealthy	Míshláintiúil
 Very unhealthy	An-mhíshláintiúil
 Hazardous	Guaiseach
+Guide values for the mass of 1000 grains, at the count in the field.	Luachanna treorach do mhais 1000 grán, don chomhaireamh sa ghort.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Taise chaighdeánach an toraidh: 14 % do ghránaigh, arbhar indiach agus soighe, 9 % do ráib agus lus na gréine.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	“Comhair sa ghort”, ar an gcluaisín Táirgeadh: roimh an bhfómhar comhaireann tú 5 shampla ar a laghad in áiteanna éagsúla, agus measann an aip an toradh i t/ha agus i dtonnaí. Sábháiltear gach sampla láithreach, gan idirlíon.
+Field count	Comhaireamh goirt
+Estimate the yield before the harvest, from samples counted in the field.	Meas an toradh roimh an bhfómhar, ó shamplaí comhairthe sa ghort.
+Fermier 3.0 · count in the field	Fermier 3.0 · comhair sa ghort
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Le Fermier 3.0 ar siúl amháin: Táirgeadh › Comhair sa ghort. Cad a chomhairtear: diasa i gcruithneacht, eorna agus triticale, pánaclaí i gcoirce, cóbanna in arbhar indiach, cloigne i lus na gréine, faighneoga i ráib agus i soighe. Ní thaispeántar an cnaipe do phrátaí, biatas, glasraí, fíniúnacha, úllord ná alfalfa. Is luach treorach í mais 1000 grán go dtí go scríobhann tú do cheann féin. Tóg na samplaí ó áiteanna éagsúla, ní ón imeall amháin.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Tar éis an fhómhair, taispeánann Táirgeadh agus Stair an meastachán in aice leis an toradh fíor; ní chuirtear i gcomparáid iad ach má scríobhadh an taise.
+Counted in the field	Comhairthe sa ghort
+%n ears/m²	%n dias/m²
+Count in the field	Comhair sa ghort
+The subparcel	An fhodháileacht
+Each subparcel has its own samples and its own estimate.	Tá a samplaí féin agus a meastachán féin ag gach fodháileacht.
+What you count	Cad a chomhaireann tú
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	I mbarr a scríobh tú féin a ainm, roghnaíonn tú cad a chomhairtear. Is féidir é a athrú go dtí an chéad sampla.
+The estimate	An meastachán
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Ó 5 shampla ar aghaidh, taispeánann an aip a meán i t/ha agus i dtonnaí. Is iad na poncanna na samplaí, is í an líne an meán. Tugann samplaí ó na háiteanna maithe amháin meastachán ró-ard.
+Samples	Samplaí
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Sábháiltear gach sampla láithreach, gan idirlíon. Tapáil ceann lena cheartú nó lena scriosadh; cuireann an cnaipe le “+” an chéad cheann eile leis.
+The mass of 1000 grains	Mais 1000 grán
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	Luach treorach don bharr is ea “measta”. Meáigh 1000 grán agus scríobh a mais le haghaidh meastachán níos fearr.
+What stays in the field at the harvest. It is taken off the estimate.	An méid a fhanann sa ghort ag an bhfómhar. Baintear den mheastachán é.
+Moisture (optional)	Taise (roghnach)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Taise na ngrán a mheáigh tú. Léi, ríomhtar an toradh ag an taise chaighdeánach agus is féidir é a chur i gcomparáid leis an bhfómhar.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	An spás idir na sraitheanna, i cm. Tagann sé ón gcur; murar scríobh tú ansin é, scríobhann tú anseo é uair amháin.
+What you counted	Cad a chomhair tú
+Measure a length of row, count along it and write both numbers.	Tomhais fad sraithe, comhair feadh an fhaid sin agus scríobh an dá uimhir.
+The grains	Na gráin
+Count the grains on a few plants and write the average.	Comhair na gráin ar chúpla planda agus scríobh an meán.
+Per m²	In aghaidh an m²
+The app works it out from the length of row and the space between rows.	Ríomhann an aip é ó fhad na sraithe agus an spás idir na sraitheanna.
+Delete the sample	Scrios an sampla
+Takes the sample out. “Undo” brings it back right after.	Baineann sé an sampla. Tugann “Cealaigh” ar ais é díreach ina dhiaidh.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	Measann “Comhair sa ghort” an toradh ó do shamplaí: aonaid in aghaidh an m² × gráin × mais 1000 grán, lúide na caillteanais. Teastaíonn 5 shampla ar a laghad.
+Estimated and harvested	Measta agus bainte
+Estimated in the field	Measta sa ghort
+Difference	Difríocht
+Both at %s % moisture.	An dá cheann ag taise %s %.
+Written at the harvest: %a t/ha at %b %.	Scríofa ag an bhfómhar: %a t/ha ag %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Níl an taise ag an bhfómhar scríofa, mar sin ní féidir an dá cheann a chur i gcomparáid go díreach.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Níl taise na ngrán a meádh ag an gcomhaireamh scríofa, mar sin ní féidir an dá cheann a chur i gcomparáid go díreach.
+estimated in the field %s t/ha	measta sa ghort %s t/ha
+not compared: the moisture is missing	gan chomparáid: tá an taise ar iarraidh
+difference %a, at %b % moisture	difríocht %a, ag taise %b %
+%n samples	%n sampla
+estimated from %n samples	measta ó %n sampla
+no estimate yet	gan mheastachán fós
+Take 5 samples from different places of the parcel, not only from the edge.	Tóg 5 shampla ó áiteanna éagsúla den dáileacht, ní ón imeall amháin.
+Take one more sample, from another place of the parcel, not only from the edge.	Tóg sampla amháin eile ó áit eile den dáileacht, ní ón imeall amháin.
+Take %n more samples from other places of the parcel, not only from the edge.	Tóg %n sampla eile ó áiteanna eile den dáileacht, ní ón imeall amháin.
+Write the mass of 1000 grains to see the estimate.	Scríobh mais 1000 grán chun an meastachán a fheiceáil.
+the moisture of the grains weighed is not written	níl taise na ngrán a meádh scríofa
+at %s % moisture	ag taise %s %
+%a t on %b ha	%a t ar %b ha
+The samples: from %a to %b t/ha	Na samplaí: ó %a go %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	D'fhéadfadh %s g do 1000 síol a bheith i bhfad ó do bharr: meáigh 1000 síol le haghaidh meastachán maith.
+What do you count at “%s”?	Cad a chomhaireann tú i “%s”?
+Mass of 1000 grains, g	Mais 1000 grán, g
+Moisture of the grains weighed, % (optional)	Taise na ngrán a meádh, % (roghnach)
+Guide value	Luach treorach
+%n grains	%n grán
+Sample %n	Sampla %n
+not written at sowing	gan scríobh ag an gcur
+Between rows, written at sowing	Idir sraitheanna, ón gcur
+Row counted, m	Sraith chomhairthe, m
+Cobs counted	Cóbanna comhairthe
+Flower heads counted	Cloigne comhairthe
+Plants on the row	Plandaí sa tsraith
+Panicles counted	Pánaclaí comhairthe
+Ears counted	Diasa comhairthe
+Rows on a cob	Sraitheanna ar chób
+Seeds in a flower head, average	Síolta i gcloigeann, meán
+Pods on a plant	Faighneoga ar phlanda
+Grains in a panicle, average	Gráin i bpánacal, meán
+Grains in an ear, average	Gráin i ndias, meán
+Grains on one row of the cob	Gráin i sraith amháin den chób
+Grains in a pod	Gráin i bhfaighneog
+1 m² = %s m of row	1 m² = %s m de shraith
+Write the space between rows	Scríobh an spás idir na sraitheanna
+Write a number above 0	Scríobh uimhir níos mó ná 0
+Sample %n deleted	Scriosadh sampla %n
+Cobs	Cóbanna
+Flower heads	Cloigne
+Pods	Faighneoga
+Panicles	Pánaclaí
+Ears	Diasa
+%n cobs/m²	%n cób/m²
+%n heads/m²	%n cloigeann/m²
+%n pods/m²	%n faighneog/m²
+%n panicles/m²	%n pánacal/m²
+%n of 5 samples	%n as 5 shampla
+Sample	Sampla
+What was counted	Cad a comhaireadh
+Counted on the row	Comhairthe sa tsraith
+Grains in one	Gráin i gceann amháin
+Moisture of the grains weighed, %	Taise na ngrán a meádh, %

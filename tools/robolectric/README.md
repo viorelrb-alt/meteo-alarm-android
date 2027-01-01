@@ -65,3 +65,6 @@ Crop lost (v2.364): `tools/robolectric/run-lost.sh OUT TEXTSCALE DARK [tablet|sm
 
 ## The trip corrections (v3.032.06)
 `run-travel.sh` checks the location button, the region of a town found offline, the streets of the right region, the notices that follow the position, the daily test of the new warnings service and the times of the earthquake sources. The servers are answered from the test (no internet).
+
+## The count in the field (v3.040)
+`run-count.sh <prefix> <text scale> <dark> [tablet|small] [language]` (`LAND=true` starts sideways) checks the calculation, fills the two windows as a farmer does (missing row space, 5 samples, correction, delete and Undo), the harvest beside the estimate, the journal, the history, the export and a backup copy, and that every field can be scrolled clear of the robot and (?).

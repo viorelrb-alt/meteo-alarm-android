@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Нездравословно за чувстви�
 Unhealthy	Нездравословно
 Very unhealthy	Много нездравословно
 Hazardous	Опасно
+Guide values for the mass of 1000 grains, at the count in the field.	Ориентировъчни стойности за масата на 1000 зърна, при броенето на полето.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Стандартната влажност на добива: 14 % при зърнени култури, царевица и соя, 9 % при рапица и слънчоглед.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	„Брой на полето“, в раздел Продукция: преди жътвата преброявате поне 5 проби на различни места, а приложението оценява добива в t/ha и в тонове. Всяка проба се записва веднага, без интернет.
+Field count	Броене на полето
+Estimate the yield before the harvest, from samples counted in the field.	Оценете добива преди жътвата от проби, преброени на полето.
+Fermier 3.0 · count in the field	Fermier 3.0 · брой на полето
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Само с включен Fermier 3.0: Продукция › Брой на полето. Броят се: класове при пшеница, ечемик и тритикале, метлици при овес, кочани при царевица, пити при слънчоглед, шушулки при рапица и бобове при соя. При картоф, цвекло, зеленчуци, лозя, овощна градина и люцерна бутонът не се показва. Масата на 1000 зърна е ориентировъчна, докато не напишете своята. Вземете пробите от различни места, не само от края.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	След жътвата Продукция и История показват оценката до реалния добив; сравняват се само ако влажността е записана.
+Counted in the field	Преброено на полето
+%n ears/m²	%n класа/м²
+Count in the field	Брой на полето
+The subparcel	Част от парцела
+Each subparcel has its own samples and its own estimate.	Всяка част от парцела има свои проби и своя оценка.
+What you count	Какво броите
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	При култура с име, написано от вас, избирате какво се брои. Може да се промени до първата проба.
+The estimate	Оценката
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	От 5 проби нагоре приложението показва средната им стойност в t/ha и в тонове. Точките са пробите, чертата е средната стойност. Проби само от добрите места дават твърде висока оценка.
+Samples	Проби
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Всяка проба се записва веднага, без интернет. Докоснете една, за да я поправите или изтриете; бутонът с „+“ добавя следващата.
+The mass of 1000 grains	Масата на 1000 зърна
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	„Приблизително“ е ориентировъчна стойност за културата. Претеглете 1000 зърна и напишете масата им за по-добра оценка.
+What stays in the field at the harvest. It is taken off the estimate.	Това, което остава на полето при жътвата. Изважда се от оценката.
+Moisture (optional)	Влажност (по избор)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Влажността на претеглените зърна. С нея добивът се изчислява при стандартната влажност и може да се сравни с жътвата.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Разстоянието между редовете в см. Взема се от сеитбата; ако не сте го записали там, пишете го тук веднъж.
+What you counted	Какво преброихте
+Measure a length of row, count along it and write both numbers.	Измерете дължина от реда, бройте по нея и напишете двете числа.
+The grains	Зърната
+Count the grains on a few plants and write the average.	Пребройте зърната на няколко растения и напишете средното.
+Per m²	На м²
+The app works it out from the length of row and the space between rows.	Приложението го изчислява от дължината на реда и разстоянието между редовете.
+Delete the sample	Изтрий пробата
+Takes the sample out. “Undo” brings it back right after.	Премахва пробата. „Отмяна“ я връща веднага след това.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	„Брой на полето“ оценява добива от вашите проби: бройки на м² × зърна × масата на 1000 зърна, минус загубите. Нужни са поне 5 проби.
+Estimated and harvested	Оценено и ожънато
+Estimated in the field	Оценено на полето
+Difference	Разлика
+Both at %s % moisture.	И двете при влажност %s %.
+Written at the harvest: %a t/ha at %b %.	Записано при жътвата: %a t/ha при %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Влажността при жътвата не е записана, затова двете не могат да се сравнят пряко.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Влажността на зърната, претеглени при броенето, не е записана, затова двете не могат да се сравнят пряко.
+estimated in the field %s t/ha	оценено на полето %s t/ha
+not compared: the moisture is missing	не е сравнено: липсва влажността
+difference %a, at %b % moisture	разлика %a, при влажност %b %
+%n samples	%n проби
+estimated from %n samples	оценено от %n проби
+no estimate yet	още няма оценка
+Take 5 samples from different places of the parcel, not only from the edge.	Вземете 5 проби от различни места на парцела, не само от края.
+Take one more sample, from another place of the parcel, not only from the edge.	Вземете още една проба от друго място на парцела, не само от края.
+Take %n more samples from other places of the parcel, not only from the edge.	Вземете още %n проби от други места на парцела, не само от края.
+Write the mass of 1000 grains to see the estimate.	Напишете масата на 1000 зърна, за да видите оценката.
+the moisture of the grains weighed is not written	влажността на претеглените зърна не е записана
+at %s % moisture	при влажност %s %
+%a t on %b ha	%a t на %b ha
+The samples: from %a to %b t/ha	Пробите: от %a до %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g за 1000 семена може да е далеч от вашата култура: претеглете 1000 семена за добра оценка.
+What do you count at “%s”?	Какво броите при „%s“?
+Mass of 1000 grains, g	Маса на 1000 зърна, g
+Moisture of the grains weighed, % (optional)	Влажност на претеглените зърна, % (по избор)
+Guide value	Ориентировъчна стойност
+%n grains	%n зърна
+Sample %n	Проба %n
+not written at sowing	не е записано при сеитбата
+Between rows, written at sowing	Между редовете, от сеитбата
+Row counted, m	Преброен ред, m
+Cobs counted	Преброени кочани
+Flower heads counted	Преброени пити
+Plants on the row	Растения в реда
+Panicles counted	Преброени метлици
+Ears counted	Преброени класове
+Rows on a cob	Редове на кочан
+Seeds in a flower head, average	Семена в пита, средно
+Pods on a plant	Бобове на растение
+Grains in a panicle, average	Зърна в метлица, средно
+Grains in an ear, average	Зърна в клас, средно
+Grains on one row of the cob	Зърна в един ред на кочана
+Grains in a pod	Зърна в боб
+1 m² = %s m of row	1 м² = %s m ред
+Write the space between rows	Напишете разстоянието между редовете
+Write a number above 0	Напишете число над 0
+Sample %n deleted	Проба %n е изтрита
+Cobs	Кочани
+Flower heads	Пити
+Pods	Бобове
+Panicles	Метлици
+Ears	Класове
+%n cobs/m²	%n кочана/м²
+%n heads/m²	%n пити/м²
+%n pods/m²	%n боба/м²
+%n panicles/m²	%n метлици/м²
+%n of 5 samples	%n от 5 проби
+Sample	Проба
+What was counted	Какво е броено
+Counted on the row	Преброено в реда
+Grains in one	Зърна в един брой
+Moisture of the grains weighed, %	Влажност на претеглените зърна, %

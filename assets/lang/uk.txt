@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Шкідливо для чутливих груп
 Unhealthy	Шкідливо
 Very unhealthy	Дуже шкідливо
 Hazardous	Небезпечно
+Guide values for the mass of 1000 grains, at the count in the field.	Орієнтовні значення маси 1000 зерен для підрахунку в полі.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Стандартна вологість урожаю: 14 % для зернових, кукурудзи та сої, 9 % для ріпаку та соняшнику.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	«Порахувати в полі» на вкладці «Продукція»: до збирання ви рахуєте щонайменше 5 проб у різних місцях, а застосунок оцінює врожайність у т/га і в тоннах. Кожна проба зберігається одразу, без інтернету.
+Field count	Підрахунок у полі
+Estimate the yield before the harvest, from samples counted in the field.	Оцініть урожай до збирання за пробами, порахованими в полі.
+Fermier 3.0 · count in the field	Fermier 3.0 · порахувати в полі
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Лише з увімкненим Fermier 3.0: Продукція › Порахувати в полі. Що рахують: колоски в пшениці, ячменю та тритикале, волоті у вівса, качани в кукурудзи, кошики в соняшнику, стручки в ріпаку та боби в сої. Для картоплі, буряку, овочів, винограду, саду та люцерни кнопка не з'являється. Маса 1000 зерен орієнтовна, доки ви не запишете свою. Беріть проби в різних місцях, не лише з краю.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Після збирання «Продукція» та «Історія» показують оцінку поруч із реальною врожайністю; їх порівнюють, лише якщо записано вологість.
+Counted in the field	Пораховано в полі
+%n ears/m²	%n колосків/м²
+Count in the field	Порахувати в полі
+The subparcel	Частина ділянки
+Each subparcel has its own samples and its own estimate.	Кожна частина ділянки має свої проби і свою оцінку.
+What you count	Що ви рахуєте
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Для культури з назвою, яку написали ви, ви обираєте, що рахувати. Це можна змінити до першої проби.
+The estimate	Оцінка
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Від 5 проб застосунок показує їхнє середнє в т/га і в тоннах. Точки — це проби, риска — середнє. Проби лише з хороших місць дають завищену оцінку.
+Samples	Проби
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Кожна проба зберігається одразу, без інтернету. Торкніться проби, щоб виправити або видалити її; кнопка з «+» додає наступну.
+The mass of 1000 grains	Маса 1000 зерен
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	«Оцінка» — це орієнтовне значення для культури. Зважте 1000 зерен і запишіть їхню масу, щоб оцінка була точнішою.
+What stays in the field at the harvest. It is taken off the estimate.	Те, що лишається в полі під час збирання. Віднімається від оцінки.
+Moisture (optional)	Вологість (за бажанням)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Вологість зважених зерен. З нею врожайність перераховується на стандартну вологість, і її можна порівняти зі збиранням.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Відстань між рядками в см. Береться з посіву; якщо ви не записали її там, запишіть її тут один раз.
+What you counted	Що ви порахували
+Measure a length of row, count along it and write both numbers.	Відміряйте довжину рядка, порахуйте вздовж неї і запишіть обидва числа.
+The grains	Зерна
+Count the grains on a few plants and write the average.	Порахуйте зерна на кількох рослинах і запишіть середнє.
+Per m²	На м²
+The app works it out from the length of row and the space between rows.	Застосунок обчислює це за довжиною рядка та відстанню між рядками.
+Delete the sample	Видалити пробу
+Takes the sample out. “Undo” brings it back right after.	Прибирає пробу. «Скасувати» одразу повертає її.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	«Порахувати в полі» оцінює врожайність за вашими пробами: штук на м² × зерна × маса 1000 зерен, мінус втрати. Потрібно щонайменше 5 проб.
+Estimated and harvested	Оцінка і збирання
+Estimated in the field	Оцінено в полі
+Difference	Різниця
+Both at %s % moisture.	Обидві величини за вологості %s %.
+Written at the harvest: %a t/ha at %b %.	Записано під час збирання: %a т/га за %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Вологість під час збирання не записана, тому їх не можна порівняти напряму.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Вологість зерен, зважених під час підрахунку, не записана, тому їх не можна порівняти напряму.
+estimated in the field %s t/ha	оцінено в полі %s т/га
+not compared: the moisture is missing	не порівнюється: немає вологості
+difference %a, at %b % moisture	різниця %a, за вологості %b %
+%n samples	проб: %n
+estimated from %n samples	оцінка, проб: %n
+no estimate yet	оцінки ще немає
+Take 5 samples from different places of the parcel, not only from the edge.	Візьміть 5 проб у різних місцях ділянки, не лише з краю.
+Take one more sample, from another place of the parcel, not only from the edge.	Візьміть ще одну пробу в іншому місці ділянки, не лише з краю.
+Take %n more samples from other places of the parcel, not only from the edge.	Візьміть ще проби (%n) в інших місцях ділянки, не лише з краю.
+Write the mass of 1000 grains to see the estimate.	Запишіть масу 1000 зерен, щоб побачити оцінку.
+the moisture of the grains weighed is not written	вологість зважених зерен не записана
+at %s % moisture	за вологості %s %
+%a t on %b ha	%a т на %b га
+The samples: from %a to %b t/ha	Проби: від %a до %b т/га
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s г на 1000 насінин може сильно відрізнятися від вашої культури: зважте 1000 насінин для доброї оцінки.
+What do you count at “%s”?	Що ви рахуєте в «%s»?
+Mass of 1000 grains, g	Маса 1000 зерен, г
+Moisture of the grains weighed, % (optional)	Вологість зважених зерен, % (за бажанням)
+Guide value	Орієнтовне значення
+%n grains	зерен: %n
+Sample %n	Проба %n
+not written at sowing	не записано під час посіву
+Between rows, written at sowing	Між рядками, з посіву
+Row counted, m	Порахований рядок, м
+Cobs counted	Пораховано качанів
+Flower heads counted	Пораховано кошиків
+Plants on the row	Рослин у рядку
+Panicles counted	Пораховано волотей
+Ears counted	Пораховано колосків
+Rows on a cob	Рядів на качані
+Seeds in a flower head, average	Насінин у кошику, середнє
+Pods on a plant	Бобів на рослині
+Grains in a panicle, average	Зерен у волоті, середнє
+Grains in an ear, average	Зерен у колоску, середнє
+Grains on one row of the cob	Зерен в одному ряду качана
+Grains in a pod	Зерен у бобі
+1 m² = %s m of row	1 м² = %s м рядка
+Write the space between rows	Запишіть відстань між рядками
+Write a number above 0	Запишіть число, більше за 0
+Sample %n deleted	Пробу %n видалено
+Cobs	Качани
+Flower heads	Кошики
+Pods	Боби
+Panicles	Волоті
+Ears	Колоски
+%n cobs/m²	%n качанів/м²
+%n heads/m²	%n кошиків/м²
+%n pods/m²	%n бобів/м²
+%n panicles/m²	%n волотей/м²
+%n of 5 samples	%n з 5 проб
+Sample	Проба
+What was counted	Що рахували
+Counted on the row	Пораховано в рядку
+Grains in one	Зерен в одній штуці
+Moisture of the grains weighed, %	Вологість зважених зерен, %

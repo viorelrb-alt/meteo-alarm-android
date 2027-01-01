@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Neveselīgs jutīgām grupām
 Unhealthy	Neveselīgs
 Very unhealthy	Ļoti neveselīgs
 Hazardous	Bīstams
+Guide values for the mass of 1000 grains, at the count in the field.	Orientējošas 1000 graudu masas vērtības skaitīšanai uz lauka.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Ražas standarta mitrums: 14 % graudaugiem, kukurūzai un sojai, 9 % rapsim un saulespuķēm.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	“Skaitīt uz lauka”, cilnē Raža: pirms ražas novākšanas saskaitāt vismaz 5 paraugus dažādās vietās, un lietotne novērtē ražu t/ha un tonnās. Katrs paraugs tiek saglabāts uzreiz, bez interneta.
+Field count	Skaitīšana uz lauka
+Estimate the yield before the harvest, from samples counted in the field.	Novērtējiet ražu pirms novākšanas pēc uz lauka saskaitītiem paraugiem.
+Fermier 3.0 · count in the field	Fermier 3.0 · skaitīt uz lauka
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Tikai ar ieslēgtu Fermier 3.0: Raža › Skaitīt uz lauka. Ko skaita: vārpas kviešiem, miežiem un tritikālei, skaras auzām, vālītes kukurūzai, groziņus saulespuķēm, pāksteņus rapsim un pākstis sojai. Kartupeļiem, bietēm, dārzeņiem, vīnogām, augļudārzam un lucernai poga neparādās. 1000 graudu masa ir orientējoša, līdz ierakstāt savu. Ņemiet paraugus dažādās vietās, ne tikai malā.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Pēc novākšanas Raža un Vēsture rāda novērtējumu blakus īstajai ražai; tos salīdzina tikai tad, ja mitrums ir ierakstīts.
+Counted in the field	Saskaitīts uz lauka
+%n ears/m²	%n vārpas/m²
+Count in the field	Skaitīt uz lauka
+The subparcel	Lauka daļa
+Each subparcel has its own samples and its own estimate.	Katrai lauka daļai ir savi paraugi un savs novērtējums.
+What you count	Ko jūs skaitāt
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Kultūrai ar jūsu ierakstītu nosaukumu izvēlaties, ko skaitīt. To var mainīt līdz pirmajam paraugam.
+The estimate	Novērtējums
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	No 5 paraugiem lietotne rāda to vidējo t/ha un tonnās. Punkti ir paraugi, svītra ir vidējais. Paraugi tikai no labajām vietām dod pārāk augstu novērtējumu.
+Samples	Paraugi
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Katrs paraugs tiek saglabāts uzreiz, bez interneta. Pieskarieties tam, lai labotu vai dzēstu; poga ar “+” pievieno nākamo.
+The mass of 1000 grains	1000 graudu masa
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	“Aptuveni” ir orientējoša vērtība kultūrai. Nosveriet 1000 graudus un ierakstiet to masu, lai novērtējums būtu labāks.
+What stays in the field at the harvest. It is taken off the estimate.	Tas, kas paliek uz lauka novākšanas laikā. To atņem no novērtējuma.
+Moisture (optional)	Mitrums (pēc izvēles)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Nosvērto graudu mitrums. Ar to ražu aprēķina pie standarta mitruma un var salīdzināt ar novākto.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Attālums starp rindām, cm. To ņem no sējas; ja tur neierakstījāt, šeit ierakstāt vienu reizi.
+What you counted	Ko saskaitījāt
+Measure a length of row, count along it and write both numbers.	Nomēriet rindas garumu, skaitiet gar to un ierakstiet abus skaitļus.
+The grains	Graudi
+Count the grains on a few plants and write the average.	Saskaitiet graudus dažiem augiem un ierakstiet vidējo.
+Per m²	Uz m²
+The app works it out from the length of row and the space between rows.	Lietotne to aprēķina no rindas garuma un attāluma starp rindām.
+Delete the sample	Dzēst paraugu
+Takes the sample out. “Undo” brings it back right after.	Noņem paraugu. “Atsaukt” to uzreiz atgriež.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	“Skaitīt uz lauka” novērtē ražu pēc jūsu paraugiem: gabali uz m² × graudi × 1000 graudu masa, mīnus zudumi. Vajag vismaz 5 paraugus.
+Estimated and harvested	Novērtēts un novākts
+Estimated in the field	Novērtēts uz lauka
+Difference	Starpība
+Both at %s % moisture.	Abi pie %s % mitruma.
+Written at the harvest: %a t/ha at %b %.	Ierakstīts novācot: %a t/ha pie %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Mitrums novākšanas laikā nav ierakstīts, tāpēc abus nevar tieši salīdzināt.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Skaitot nosvērto graudu mitrums nav ierakstīts, tāpēc abus nevar tieši salīdzināt.
+estimated in the field %s t/ha	novērtēts uz lauka %s t/ha
+not compared: the moisture is missing	nav salīdzināts: trūkst mitruma
+difference %a, at %b % moisture	starpība %a, pie %b % mitruma
+%n samples	paraugi: %n
+estimated from %n samples	novērtēts, paraugi: %n
+no estimate yet	vēl nav novērtējuma
+Take 5 samples from different places of the parcel, not only from the edge.	Paņemiet 5 paraugus dažādās lauka vietās, ne tikai malā.
+Take one more sample, from another place of the parcel, not only from the edge.	Paņemiet vēl vienu paraugu citā lauka vietā, ne tikai malā.
+Take %n more samples from other places of the parcel, not only from the edge.	Paņemiet vēl paraugus (%n) citās lauka vietās, ne tikai malā.
+Write the mass of 1000 grains to see the estimate.	Ierakstiet 1000 graudu masu, lai redzētu novērtējumu.
+the moisture of the grains weighed is not written	nosvērto graudu mitrums nav ierakstīts
+at %s % moisture	pie %s % mitruma
+%a t on %b ha	%a t no %b ha
+The samples: from %a to %b t/ha	Paraugi: no %a līdz %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g uz 1000 sēklām var būt tālu no jūsu kultūras: labam novērtējumam nosveriet 1000 sēklas.
+What do you count at “%s”?	Ko skaitāt kultūrai “%s”?
+Mass of 1000 grains, g	1000 graudu masa, g
+Moisture of the grains weighed, % (optional)	Nosvērto graudu mitrums, % (pēc izvēles)
+Guide value	Orientējoša vērtība
+%n grains	graudi: %n
+Sample %n	Paraugs %n
+not written at sowing	nav ierakstīts sējot
+Between rows, written at sowing	Starp rindām, no sējas
+Row counted, m	Saskaitītā rinda, m
+Cobs counted	Saskaitītas vālītes
+Flower heads counted	Saskaitīti groziņi
+Plants on the row	Augi rindā
+Panicles counted	Saskaitītas skaras
+Ears counted	Saskaitītas vārpas
+Rows on a cob	Rindas uz vālītes
+Seeds in a flower head, average	Sēklas groziņā, vidēji
+Pods on a plant	Pākstis uz auga
+Grains in a panicle, average	Graudi skarā, vidēji
+Grains in an ear, average	Graudi vārpā, vidēji
+Grains on one row of the cob	Graudi vienā vālītes rindā
+Grains in a pod	Graudi pākstī
+1 m² = %s m of row	1 m² = %s m rindas
+Write the space between rows	Ierakstiet attālumu starp rindām
+Write a number above 0	Ierakstiet skaitli, lielāku par 0
+Sample %n deleted	Paraugs %n izdzēsts
+Cobs	Vālītes
+Flower heads	Groziņi
+Pods	Pākstis
+Panicles	Skaras
+Ears	Vārpas
+%n cobs/m²	%n vālītes/m²
+%n heads/m²	%n groziņi/m²
+%n pods/m²	%n pākstis/m²
+%n panicles/m²	%n skaras/m²
+%n of 5 samples	%n no 5 paraugiem
+Sample	Paraugs
+What was counted	Kas skaitīts
+Counted on the row	Saskaitīts rindā
+Grains in one	Graudi vienā
+Moisture of the grains weighed, %	Nosvērto graudu mitrums, %

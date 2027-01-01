@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Malsana per gruppi sensibili
 Unhealthy	Malsana
 Very unhealthy	Molto malsana
 Hazardous	Pericolosa
+Guide values for the mass of 1000 grains, at the count in the field.	Valori indicativi della massa di 1000 semi, per il conteggio in campo.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	L'umidità standard della produzione: 14 % per cereali, mais e soia, 9 % per colza e girasole.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	«Conta in campo», nella scheda Produzione: prima del raccolto conti almeno 5 campioni in punti diversi e l'app stima la resa in t/ha e in tonnellate. Ogni campione si salva subito, senza internet.
+Field count	Conteggio in campo
+Estimate the yield before the harvest, from samples counted in the field.	Stima la resa prima del raccolto, da campioni contati in campo.
+Fermier 3.0 · count in the field	Fermier 3.0 · conta in campo
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Solo con Fermier 3.0 attivo: Produzione › Conta in campo. Che cosa si conta: spighe per frumento, orzo e triticale, pannocchie per l'avena, spighe per il mais, capolini per il girasole, silique per la colza e baccelli per la soia. Per patata, barbabietola, ortaggi, vite, frutteto ed erba medica il pulsante non compare. La massa di 1000 semi è indicativa finché non scrivi la tua. Prendi i campioni in punti diversi, non solo sul bordo.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Dopo il raccolto, Produzione e Storico mostrano la stima accanto alla resa reale; si confrontano solo se l'umidità è stata scritta.
+Counted in the field	Contato in campo
+%n ears/m²	%n spighe/m²
+Count in the field	Conta in campo
+The subparcel	La sottoparcella
+Each subparcel has its own samples and its own estimate.	Ogni sottoparcella ha i suoi campioni e la sua stima.
+What you count	Che cosa conti
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Per una coltura con il nome scritto da te, scegli che cosa si conta. Si può cambiare fino al primo campione.
+The estimate	La stima
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Da 5 campioni in su, l'app mostra la loro media in t/ha e in tonnellate. I punti sono i campioni, la linea è la media. Campioni presi solo nei punti buoni danno una stima troppo alta.
+Samples	Campioni
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Ogni campione si salva subito, senza internet. Toccane uno per correggerlo o eliminarlo; il pulsante con «+» aggiunge il successivo.
+The mass of 1000 grains	La massa di 1000 semi
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	«Stimato» è un valore indicativo per la coltura. Pesa 1000 semi e scrivi la loro massa per una stima migliore.
+What stays in the field at the harvest. It is taken off the estimate.	Ciò che resta in campo al raccolto. Si toglie dalla stima.
+Moisture (optional)	Umidità (facoltativo)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	L'umidità dei semi che hai pesato. Con essa la resa si calcola all'umidità standard e si può confrontare con il raccolto.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	La distanza tra le file, in cm. Viene dalla semina; se non l'hai scritta lì, la scrivi qui una sola volta.
+What you counted	Che cosa hai contato
+Measure a length of row, count along it and write both numbers.	Misura un tratto di fila, conta lungo il tratto e scrivi i due numeri.
+The grains	I semi
+Count the grains on a few plants and write the average.	Conta i semi su alcune piante e scrivi la media.
+Per m²	Per m²
+The app works it out from the length of row and the space between rows.	L'app lo calcola dalla lunghezza della fila e dalla distanza tra le file.
+Delete the sample	Elimina il campione
+Takes the sample out. “Undo” brings it back right after.	Toglie il campione. «Annulla» lo riporta subito dopo.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	«Conta in campo» stima la resa dai tuoi campioni: unità per m² × semi × massa di 1000 semi, meno le perdite. Servono almeno 5 campioni.
+Estimated and harvested	Stimato e raccolto
+Estimated in the field	Stimato in campo
+Difference	Differenza
+Both at %s % moisture.	Entrambi al %s % di umidità.
+Written at the harvest: %a t/ha at %b %.	Scritto al raccolto: %a t/ha al %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	L'umidità al raccolto non è scritta, quindi i due non si possono confrontare direttamente.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	L'umidità dei semi pesati al conteggio non è scritta, quindi i due non si possono confrontare direttamente.
+estimated in the field %s t/ha	stimato in campo %s t/ha
+not compared: the moisture is missing	non confrontato: manca l'umidità
+difference %a, at %b % moisture	differenza %a, al %b % di umidità
+%n samples	%n campioni
+estimated from %n samples	stimato da %n campioni
+no estimate yet	ancora senza stima
+Take 5 samples from different places of the parcel, not only from the edge.	Prendi 5 campioni in punti diversi della parcella, non solo sul bordo.
+Take one more sample, from another place of the parcel, not only from the edge.	Prendi ancora un campione, in un altro punto della parcella, non solo sul bordo.
+Take %n more samples from other places of the parcel, not only from the edge.	Prendi ancora %n campioni in altri punti della parcella, non solo sul bordo.
+Write the mass of 1000 grains to see the estimate.	Scrivi la massa di 1000 semi per vedere la stima.
+the moisture of the grains weighed is not written	l'umidità dei semi pesati non è scritta
+at %s % moisture	al %s % di umidità
+%a t on %b ha	%a t su %b ha
+The samples: from %a to %b t/ha	I campioni: da %a a %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g per 1000 semi può essere lontano dalla tua coltura: pesa 1000 semi per una buona stima.
+What do you count at “%s”?	Che cosa conti per «%s»?
+Mass of 1000 grains, g	Massa di 1000 semi, g
+Moisture of the grains weighed, % (optional)	Umidità dei semi pesati, % (facoltativo)
+Guide value	Valore indicativo
+%n grains	%n semi
+Sample %n	Campione %n
+not written at sowing	non scritta alla semina
+Between rows, written at sowing	Tra le file, scritto alla semina
+Row counted, m	Fila contata, m
+Cobs counted	Spighe di mais contate
+Flower heads counted	Capolini contati
+Plants on the row	Piante sulla fila
+Panicles counted	Pannocchie contate
+Ears counted	Spighe contate
+Rows on a cob	Ranghi per spiga
+Seeds in a flower head, average	Semi per capolino, media
+Pods on a plant	Baccelli per pianta
+Grains in a panicle, average	Semi per pannocchia, media
+Grains in an ear, average	Semi per spiga, media
+Grains on one row of the cob	Semi su un rango della spiga
+Grains in a pod	Semi per baccello
+1 m² = %s m of row	1 m² = %s m di fila
+Write the space between rows	Scrivi la distanza tra le file
+Write a number above 0	Scrivi un numero maggiore di 0
+Sample %n deleted	Campione %n eliminato
+Cobs	Spighe di mais
+Flower heads	Capolini
+Pods	Baccelli
+Panicles	Pannocchie
+Ears	Spighe
+%n cobs/m²	%n spighe di mais/m²
+%n heads/m²	%n capolini/m²
+%n pods/m²	%n baccelli/m²
+%n panicles/m²	%n pannocchie/m²
+%n of 5 samples	%n di 5 campioni
+Sample	Campione
+What was counted	Che cosa è stato contato
+Counted on the row	Contato sulla fila
+Grains in one	Semi per unità
+Moisture of the grains weighed, %	Umidità dei semi pesati, %

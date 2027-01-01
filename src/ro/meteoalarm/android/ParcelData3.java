@@ -217,7 +217,7 @@ final class ParcelData3 {
 					if (r == null) continue;
 					LinearLayout row = k.cardBox();
 					LinearLayout rr = k.row();
-					rr.addView(k.text(r.optString(0) + " · " + r.optString(1) + (r.optString(2).length() > 0 ? " · " + r.optString(2) + " t/ha" : ""), 15, k.ink, true), k.weight(0));
+					rr.addView(k.text(r.optString(0) + " · " + r.optString(1) + (r.optString(2).length() > 0 ? " · " + r.optString(2).replace('.', Tr.dot()) + " t/ha" : ""), 15, k.ink, true), k.weight(0));
 					TextView del = k.text(Tr.t("Delete", "Șterge"), 14, k.dim, true);
 					del.setPadding(k.px(12), k.px(10), k.px(4), k.px(10));
 					del.setOnClickListener(new View.OnClickListener() {

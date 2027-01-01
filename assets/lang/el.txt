@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Ανθυγιεινή για ευαίσθητες 
 Unhealthy	Ανθυγιεινή
 Very unhealthy	Πολύ ανθυγιεινή
 Hazardous	Επικίνδυνη
+Guide values for the mass of 1000 grains, at the count in the field.	Ενδεικτικές τιμές για τη μάζα 1000 κόκκων, στη μέτρηση στο χωράφι.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Η τυπική υγρασία της απόδοσης: 14 % για σιτηρά, καλαμπόκι και σόγια, 9 % για ελαιοκράμβη και ηλίανθο.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	«Μέτρηση στο χωράφι», στην καρτέλα Παραγωγή: πριν από τη συγκομιδή μετράτε τουλάχιστον 5 δείγματα σε διαφορετικά σημεία και η εφαρμογή εκτιμά την απόδοση σε t/ha και σε τόνους. Κάθε δείγμα αποθηκεύεται αμέσως, χωρίς ίντερνετ.
+Field count	Μέτρηση χωραφιού
+Estimate the yield before the harvest, from samples counted in the field.	Εκτιμήστε την απόδοση πριν από τη συγκομιδή, από δείγματα που μετρήσατε στο χωράφι.
+Fermier 3.0 · count in the field	Fermier 3.0 · μέτρηση στο χωράφι
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Μόνο με ενεργό το Fermier 3.0: Παραγωγή › Μέτρηση στο χωράφι. Τι μετράτε: στάχυα στο σιτάρι, το κριθάρι και το τριτικάλε, φόβες στη βρώμη, σπάδικες στο καλαμπόκι, κεφαλές στον ηλίανθο, κεράτια στην ελαιοκράμβη και λοβούς στη σόγια. Στην πατάτα, τα τεύτλα, τα λαχανικά, το αμπέλι, τον οπωρώνα και τη μηδική το κουμπί δεν εμφανίζεται. Η μάζα 1000 κόκκων είναι ενδεικτική μέχρι να γράψετε τη δική σας. Πάρτε τα δείγματα από διαφορετικά σημεία, όχι μόνο από την άκρη.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Μετά τη συγκομιδή, η Παραγωγή και το Ιστορικό δείχνουν την εκτίμηση δίπλα στην πραγματική απόδοση· συγκρίνονται μόνο αν έχει γραφτεί η υγρασία.
+Counted in the field	Μετρήθηκε στο χωράφι
+%n ears/m²	%n στάχυα/m²
+Count in the field	Μέτρηση στο χωράφι
+The subparcel	Το τμήμα του αγροτεμαχίου
+Each subparcel has its own samples and its own estimate.	Κάθε τμήμα έχει τα δικά του δείγματα και τη δική του εκτίμηση.
+What you count	Τι μετράτε
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Σε καλλιέργεια με όνομα που γράψατε εσείς, επιλέγετε τι μετριέται. Αλλάζει μέχρι το πρώτο δείγμα.
+The estimate	Η εκτίμηση
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Από 5 δείγματα και πάνω, η εφαρμογή δείχνει τον μέσο όρο τους σε t/ha και σε τόνους. Οι κουκκίδες είναι τα δείγματα, η γραμμή είναι ο μέσος όρος. Δείγματα μόνο από τα καλά σημεία δίνουν πολύ υψηλή εκτίμηση.
+Samples	Δείγματα
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Κάθε δείγμα αποθηκεύεται αμέσως, χωρίς ίντερνετ. Πατήστε ένα για διόρθωση ή διαγραφή· το κουμπί με το «+» προσθέτει το επόμενο.
+The mass of 1000 grains	Η μάζα 1000 κόκκων
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	Η «εκτίμηση» είναι ενδεικτική τιμή για την καλλιέργεια. Ζυγίστε 1000 κόκκους και γράψτε τη μάζα τους για καλύτερη εκτίμηση.
+What stays in the field at the harvest. It is taken off the estimate.	Ό,τι μένει στο χωράφι κατά τη συγκομιδή. Αφαιρείται από την εκτίμηση.
+Moisture (optional)	Υγρασία (προαιρετικό)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Η υγρασία των κόκκων που ζυγίσατε. Με αυτήν η απόδοση υπολογίζεται στην τυπική υγρασία και συγκρίνεται με τη συγκομιδή.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Η απόσταση μεταξύ των γραμμών σε cm. Έρχεται από τη σπορά· αν δεν τη γράψατε εκεί, τη γράφετε εδώ μία φορά.
+What you counted	Τι μετρήσατε
+Measure a length of row, count along it and write both numbers.	Μετρήστε ένα μήκος γραμμής, απαριθμήστε πάνω του και γράψτε τους δύο αριθμούς.
+The grains	Οι κόκκοι
+Count the grains on a few plants and write the average.	Μετρήστε τους κόκκους σε λίγα φυτά και γράψτε τον μέσο όρο.
+Per m²	Ανά m²
+The app works it out from the length of row and the space between rows.	Η εφαρμογή το υπολογίζει από το μήκος της γραμμής και την απόσταση μεταξύ των γραμμών.
+Delete the sample	Διαγραφή δείγματος
+Takes the sample out. “Undo” brings it back right after.	Αφαιρεί το δείγμα. Η «Αναίρεση» το επαναφέρει αμέσως μετά.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	Η «Μέτρηση στο χωράφι» εκτιμά την απόδοση από τα δείγματά σας: τεμάχια ανά m² × κόκκοι × μάζα 1000 κόκκων, μείον τις απώλειες. Χρειάζονται τουλάχιστον 5 δείγματα.
+Estimated and harvested	Εκτίμηση και συγκομιδή
+Estimated in the field	Εκτίμηση στο χωράφι
+Difference	Διαφορά
+Both at %s % moisture.	Και τα δύο σε υγρασία %s %.
+Written at the harvest: %a t/ha at %b %.	Γράφτηκε στη συγκομιδή: %a t/ha σε %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Η υγρασία στη συγκομιδή δεν έχει γραφτεί, άρα τα δύο δεν συγκρίνονται άμεσα.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Η υγρασία των κόκκων που ζυγίστηκαν στη μέτρηση δεν έχει γραφτεί, άρα τα δύο δεν συγκρίνονται άμεσα.
+estimated in the field %s t/ha	εκτίμηση στο χωράφι %s t/ha
+not compared: the moisture is missing	δεν συγκρίθηκε: λείπει η υγρασία
+difference %a, at %b % moisture	διαφορά %a, σε υγρασία %b %
+%n samples	%n δείγματα
+estimated from %n samples	εκτίμηση από %n δείγματα
+no estimate yet	ακόμη χωρίς εκτίμηση
+Take 5 samples from different places of the parcel, not only from the edge.	Πάρτε 5 δείγματα από διαφορετικά σημεία του αγροτεμαχίου, όχι μόνο από την άκρη.
+Take one more sample, from another place of the parcel, not only from the edge.	Πάρτε ακόμη ένα δείγμα από άλλο σημείο του αγροτεμαχίου, όχι μόνο από την άκρη.
+Take %n more samples from other places of the parcel, not only from the edge.	Πάρτε ακόμη %n δείγματα από άλλα σημεία του αγροτεμαχίου, όχι μόνο από την άκρη.
+Write the mass of 1000 grains to see the estimate.	Γράψτε τη μάζα 1000 κόκκων για να δείτε την εκτίμηση.
+the moisture of the grains weighed is not written	η υγρασία των κόκκων που ζυγίστηκαν δεν έχει γραφτεί
+at %s % moisture	σε υγρασία %s %
+%a t on %b ha	%a t σε %b ha
+The samples: from %a to %b t/ha	Τα δείγματα: από %a έως %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g για 1000 σπόρους μπορεί να απέχει πολύ από την καλλιέργειά σας: ζυγίστε 1000 σπόρους για καλή εκτίμηση.
+What do you count at “%s”?	Τι μετράτε στο «%s»;
+Mass of 1000 grains, g	Μάζα 1000 κόκκων, g
+Moisture of the grains weighed, % (optional)	Υγρασία των κόκκων που ζυγίστηκαν, % (προαιρετικό)
+Guide value	Ενδεικτική τιμή
+%n grains	%n κόκκοι
+Sample %n	Δείγμα %n
+not written at sowing	δεν γράφτηκε στη σπορά
+Between rows, written at sowing	Μεταξύ γραμμών, από τη σπορά
+Row counted, m	Γραμμή που μετρήθηκε, m
+Cobs counted	Σπάδικες που μετρήθηκαν
+Flower heads counted	Κεφαλές που μετρήθηκαν
+Plants on the row	Φυτά στη γραμμή
+Panicles counted	Φόβες που μετρήθηκαν
+Ears counted	Στάχυα που μετρήθηκαν
+Rows on a cob	Σειρές στον σπάδικα
+Seeds in a flower head, average	Σπόροι σε μια κεφαλή, μέσος όρος
+Pods on a plant	Λοβοί σε ένα φυτό
+Grains in a panicle, average	Κόκκοι σε μια φόβη, μέσος όρος
+Grains in an ear, average	Κόκκοι σε ένα στάχυ, μέσος όρος
+Grains on one row of the cob	Κόκκοι σε μία σειρά του σπάδικα
+Grains in a pod	Κόκκοι σε έναν λοβό
+1 m² = %s m of row	1 m² = %s m γραμμής
+Write the space between rows	Γράψτε την απόσταση μεταξύ των γραμμών
+Write a number above 0	Γράψτε αριθμό μεγαλύτερο από 0
+Sample %n deleted	Το δείγμα %n διαγράφηκε
+Cobs	Σπάδικες
+Flower heads	Κεφαλές
+Pods	Λοβοί
+Panicles	Φόβες
+Ears	Στάχυα
+%n cobs/m²	%n σπάδικες/m²
+%n heads/m²	%n κεφαλές/m²
+%n pods/m²	%n λοβοί/m²
+%n panicles/m²	%n φόβες/m²
+%n of 5 samples	%n από 5 δείγματα
+Sample	Δείγμα
+What was counted	Τι μετρήθηκε
+Counted on the row	Μετρήθηκαν στη γραμμή
+Grains in one	Κόκκοι ανά τεμάχιο
+Moisture of the grains weighed, %	Υγρασία των κόκκων που ζυγίστηκαν, %

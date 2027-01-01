@@ -126,7 +126,7 @@ The same list is in the app: ⚙︎ › About › Sources and licences.
 | Google Gemini | Glossy, Flat, Realistic, Atmospheric and Outline icons, adapted for the app | |
 | Liberation Sans | Font ([licence file](assets/fonts/LICENSE-Liberation.txt)) | SIL OFL 1.1 |
 
-Calculation methods (cited only, no code taken): FAO Irrigation and Drainage Paper 56 (Allen et al., 1998) for ET0; Hargreaves–Samani (1985) as the ET0 fallback; Stull (2011), "Wet-Bulb Temperature from Relative Humidity and Air Temperature", J. Appl. Meteor. Climatol.; the Magnus formula for the dew point.
+Calculation methods (cited only, no code taken): FAO Irrigation and Drainage Paper 56 (Allen et al., 1998) for ET0; Hargreaves–Samani (1985) as the ET0 fallback; Stull (2011), "Wet-Bulb Temperature from Relative Humidity and Air Temperature", J. Appl. Meteor. Climatol.; the Magnus formula for the dew point; the guide values for the mass of 1000 grains (field count): INCDA Fundulea, AHDB, James Hutton Institute, Purdue University, Ohio State University, USAMV, IBN, Kulturpflanzenjournal; the standard moisture of the yield: Eurostat (apro_cp).
 
 Design, ideas and testing: **Viorel-R. B.** (Romania). Code: Claude (Anthropic's AI assistant).
 

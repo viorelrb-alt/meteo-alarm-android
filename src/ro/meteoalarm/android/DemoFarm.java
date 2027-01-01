@@ -15,7 +15,7 @@ import ro.meteoalarm.android.core.Tr;
  */
 final class DemoFarm {
 	static final int FIRST = 30, SWITCH = 30, EXAMPLES = 31, DATA = 32, PLOT = 33, COORDS = 34, HOW = 35, POINTS = 36, CROPS = 37, HERE = 38,
-			TERRAIN = 39, SCALE = 40, CARDS = 41, TWIN = 42, PDF = 43;
+			TERRAIN = 39, SCALE = 40, CARDS = 41, TWIN = 42, PDF = 43, COUNT = 44;
 
 	private final DemoPage d;
 	private final LinearLayout c;
@@ -70,6 +70,21 @@ final class DemoFarm {
 			two.addView(pill(Tr.t("Terrain", "Terenul"), false), weight(8));
 			add(mark(two, "f3data"), 14);
 			break;
+		case COUNT: {
+			head(Tr.t("Production", "Producție"));
+			LinearLayout n = d.box();
+			n.addView(d.t(Tr.t("Counted in the field", "Numărat în câmp"), 12.5f, true, d.dim));
+			n.addView(d.t(ro.meteoalarm.android.core.Count.t(7.1) + " t/ha", 22, true, d.ink), d.gap(4));
+			String[] cnt = { "496", "512", "480", "528", "488" };
+			double[] est = { 7.0, 6.8, 7.0, 8.0, 6.7 };
+			for (int i = 0; i < cnt.length; i++)
+				n.addView(line((i + 1) + "   " + Tr.t("%n ears/m²", "%n spice/m²").replace("%n", cnt[i]), ro.meteoalarm.android.core.Count.t(est[i])), d.gap(i == 0 ? 8 : 6));
+			LinearLayout nb = row();
+			nb.addView(pill(Tr.t("Count in the field", "Numără în câmp"), true));
+			n.addView(nb, d.gap(10));
+			add(mark(n, "f3count"), 14);
+			break;
+		}
 		case PLOT:
 			head(Tr.t("Outline and Split", "Contur și Împarte"));
 			add(field(150), 10);

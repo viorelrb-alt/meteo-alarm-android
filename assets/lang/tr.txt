@@ -3794,3 +3794,99 @@ Unhealthy for sensitive groups	Hassas gruplar için sağlıksız
 Unhealthy	Sağlıksız
 Very unhealthy	Çok sağlıksız
 Hazardous	Tehlikeli
+Guide values for the mass of 1000 grains, at the count in the field.	Tarladaki sayım için 1000 tane ağırlığının yaklaşık değerleri.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Verimin standart nemi: tahıl, mısır ve soyada 14 %, kolza ve ayçiçeğinde 9 %.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	Üretim sekmesindeki “Tarlada say”: hasattan önce farklı yerlerde en az 5 örnek sayarsınız, uygulama verimi t/ha ve ton olarak tahmin eder. Her örnek internet olmadan hemen kaydedilir.
+Field count	Tarla sayımı
+Estimate the yield before the harvest, from samples counted in the field.	Verimi hasattan önce, tarlada sayılan örneklerden tahmin edin.
+Fermier 3.0 · count in the field	Fermier 3.0 · tarlada say
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Yalnızca Fermier 3.0 açıkken: Üretim › Tarlada say. Sayılanlar: buğday, arpa ve tritikalede başak, yulafta salkım, mısırda koçan, ayçiçeğinde tabla, kolzada harnup, soyada bakla. Patates, pancar, sebze, bağ, meyve bahçesi ve yoncada düğme görünmez. Kendi değerinizi yazana kadar 1000 tane ağırlığı yaklaşıktır. Örnekleri yalnızca kenardan değil, farklı yerlerden alın.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Hasattan sonra Üretim ve Geçmiş, tahmini gerçek verimin yanında gösterir; yalnızca nem yazıldıysa karşılaştırılır.
+Counted in the field	Tarlada sayıldı
+%n ears/m²	%n başak/m²
+Count in the field	Tarlada say
+The subparcel	Alt parsel
+Each subparcel has its own samples and its own estimate.	Her alt parselin kendi örnekleri ve kendi tahmini vardır.
+What you count	Ne sayıyorsunuz
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Adını sizin yazdığınız bir üründe neyin sayılacağını siz seçersiniz. İlk örneğe kadar değiştirilebilir.
+The estimate	Tahmin
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	5 örnekten itibaren uygulama ortalamayı t/ha ve ton olarak gösterir. Noktalar örnekler, çizgi ortalamadır. Yalnızca iyi yerlerden alınan örnekler fazla yüksek bir tahmin verir.
+Samples	Örnekler
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Her örnek internet olmadan hemen kaydedilir. Düzeltmek veya silmek için birine dokunun; “+” düğmesi sonrakini ekler.
+The mass of 1000 grains	1000 tane ağırlığı
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	“Tahmini”, ürün için yaklaşık bir değerdir. Daha iyi bir tahmin için 1000 tane tartıp ağırlığını yazın.
+What stays in the field at the harvest. It is taken off the estimate.	Hasatta tarlada kalan. Tahminden düşülür.
+Moisture (optional)	Nem (isteğe bağlı)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Tarttığınız tanelerin nemi. Bununla verim standart neme göre hesaplanır ve hasatla karşılaştırılabilir.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Sıralar arası mesafe, cm. Ekimden gelir; orada yazmadıysanız burada bir kez yazarsınız.
+What you counted	Ne saydınız
+Measure a length of row, count along it and write both numbers.	Bir sıra uzunluğu ölçün, boyunca sayın ve iki sayıyı da yazın.
+The grains	Taneler
+Count the grains on a few plants and write the average.	Birkaç bitkide taneleri sayın ve ortalamayı yazın.
+Per m²	m² başına
+The app works it out from the length of row and the space between rows.	Uygulama bunu sıra uzunluğu ve sıra arasından hesaplar.
+Delete the sample	Örneği sil
+Takes the sample out. “Undo” brings it back right after.	Örneği çıkarır. “Geri al” hemen ardından geri getirir.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	“Tarlada say”, verimi örneklerinizden tahmin eder: m² başına adet × tane × 1000 tane ağırlığı, eksi kayıplar. En az 5 örnek gerekir.
+Estimated and harvested	Tahmin ve hasat
+Estimated in the field	Tarlada tahmin
+Difference	Fark
+Both at %s % moisture.	İkisi de %s % nemde.
+Written at the harvest: %a t/ha at %b %.	Hasatta yazılan: %a t/ha, %b % nemde.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Hasattaki nem yazılmadı, bu yüzden ikisi doğrudan karşılaştırılamaz.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Sayımda tartılan tanelerin nemi yazılmadı, bu yüzden ikisi doğrudan karşılaştırılamaz.
+estimated in the field %s t/ha	tarlada tahmin %s t/ha
+not compared: the moisture is missing	karşılaştırılmadı: nem eksik
+difference %a, at %b % moisture	fark %a, %b % nemde
+%n samples	%n örnek
+estimated from %n samples	%n örnekten tahmin
+no estimate yet	henüz tahmin yok
+Take 5 samples from different places of the parcel, not only from the edge.	Parselin farklı yerlerinden 5 örnek alın, yalnızca kenardan değil.
+Take one more sample, from another place of the parcel, not only from the edge.	Parselin başka bir yerinden bir örnek daha alın, yalnızca kenardan değil.
+Take %n more samples from other places of the parcel, not only from the edge.	Parselin başka yerlerinden %n örnek daha alın, yalnızca kenardan değil.
+Write the mass of 1000 grains to see the estimate.	Tahmini görmek için 1000 tane ağırlığını yazın.
+the moisture of the grains weighed is not written	tartılan tanelerin nemi yazılmadı
+at %s % moisture	%s % nemde
+%a t on %b ha	%a t, %b ha üzerinde
+The samples: from %a to %b t/ha	Örnekler: %a ile %b t/ha arası
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	1000 tohum için %s g, ürününüzden çok farklı olabilir: iyi bir tahmin için 1000 tohum tartın.
+What do you count at “%s”?	“%s” için ne sayıyorsunuz?
+Mass of 1000 grains, g	1000 tane ağırlığı, g
+Moisture of the grains weighed, % (optional)	Tartılan tanelerin nemi, % (isteğe bağlı)
+Guide value	Yaklaşık değer
+%n grains	%n tane
+Sample %n	Örnek %n
+not written at sowing	ekimde yazılmadı
+Between rows, written at sowing	Sıra arası, ekimden
+Row counted, m	Sayılan sıra, m
+Cobs counted	Sayılan koçan
+Flower heads counted	Sayılan tabla
+Plants on the row	Sıradaki bitki
+Panicles counted	Sayılan salkım
+Ears counted	Sayılan başak
+Rows on a cob	Koçandaki sıra
+Seeds in a flower head, average	Tabladaki tohum, ortalama
+Pods on a plant	Bitkideki bakla
+Grains in a panicle, average	Salkımdaki tane, ortalama
+Grains in an ear, average	Başaktaki tane, ortalama
+Grains on one row of the cob	Koçanın bir sırasındaki tane
+Grains in a pod	Bakladaki tane
+1 m² = %s m of row	1 m² = %s m sıra
+Write the space between rows	Sıra arasını yazın
+Write a number above 0	0'dan büyük bir sayı yazın
+Sample %n deleted	Örnek %n silindi
+Cobs	Koçan
+Flower heads	Tabla
+Pods	Bakla
+Panicles	Salkım
+Ears	Başak
+%n cobs/m²	%n koçan/m²
+%n heads/m²	%n tabla/m²
+%n pods/m²	%n bakla/m²
+%n panicles/m²	%n salkım/m²
+%n of 5 samples	%n / 5 örnek
+Sample	Örnek
+What was counted	Ne sayıldı
+Counted on the row	Sırada sayılan
+Grains in one	Birindeki tane
+Moisture of the grains weighed, %	Tartılan tanelerin nemi, %

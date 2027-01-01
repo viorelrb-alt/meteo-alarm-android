@@ -1,5 +1,6 @@
-Versione attuale: v.3.032.06 · 31.12.2026
+Versione attuale: v.3.040 · 01.01.2027
 » In breve, cosa porta questa versione:
+»+ 3.040 @f3 Conta in campo|Stima la resa prima del raccolto, da campioni contati in campo.
 »+ 3.032 @book Il telefono del robot|La finestra del robot sembra un piccolo telefono, con pulsanti larghi, facili da toccare.
 »+ 3.031 @book Guida per l'agricoltore|Il robot chiede cosa vuoi fare.
 »+ 3.030.06 @help Tutorial nelle finestre|Tocca (?) e le zone della finestra si illuminano una a una, con spiegazioni.
@@ -11,6 +12,7 @@ Versione attuale: v.3.032.06 · 31.12.2026
 »+ 3.012 @mountain Rilievo dell’appezzamento|Vedi dove può raccogliersi l’acqua e quanta pendenza c’è.
 »+ 3.027 @flag Icona per una località|Riconosci a colpo d’occhio casa, lavoro o baita.
 »+ 3.029 @info Le novità in breve|Prima ciò che ti aiuta; l’elenco completo è in «Dettagli».
+»* 3.040 Correzioni e funzionamento più stabile
 »* 3.032.06 Correzioni e funzionamento più stabile
 »* 3.032.05 Miglioramenti dell’interfaccia
 »* 3.032.04 Correzioni e funzionamento più stabile
@@ -27,6 +29,7 @@ Versione attuale: v.3.032.06 · 31.12.2026
 »* 3.029.01 Miglioramenti dell’interfaccia
 »* 3.029 Miglioramenti dell’interfaccia
 »* 3.028.02 Correzioni e funzionamento più stabile
+»@f3 Fermier 3.0 · conta in campo|«Conta in campo», nella scheda Produzione: prima del raccolto conti almeno 5 campioni in punti diversi e l'app stima la resa in t/ha e in tonnellate. Ogni campione si salva subito, senza internet.
 »@book Il telefono del robot|La sua finestra sembra un piccolo telefono. Quando cambia posto, il robot vola fin lì e il telefono si riapre. Trascina il robot sull'altro lato per spostare anche il telefono. Con il tuo telefono in orizzontale, «Modifica particella» ha due colonne; finché il telefono del robot è aperto, la pagina resta sull'altra metà dello schermo. Il suo fumetto mostra il disegno del pulsante da toccare.
 »@book Guida per l'agricoltore|Nelle pagine dell'agricoltore un robot chiede cosa vuoi fare, ti porta alla finestra giusta e, dopo il salvataggio, chiede cos'altro. Toccalo per chiedere cosa significa un numero, da dove viene e quando è stato aggiornato. Tieni premuto e trascina per spostarlo. «Ferma la guida» al suo interno, o ⚙︎ › Guida per l'agricoltore, lo spegne e lo accende. Non scrive mai nulla da solo: salvi solo tu.
 »@help Un tutorial in ogni finestra|Il (?) nel titolo di una finestra avvia un giro: le zone si illuminano una a una e vedi cosa fa ciascuna. Con testo grande, le parole dei pulsanti non vengono più spezzate.

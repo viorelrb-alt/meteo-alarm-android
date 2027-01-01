@@ -1,5 +1,6 @@
-Nuværende version: v.3.032.06 · 31.12.2026
+Nuværende version: v.3.040 · 01.01.2027
 » Kort fortalt, hvad denne version bringer:
+»+ 3.040 @f3 Tæl i marken|Anslå udbyttet før høsten ud fra prøver talt i marken.
 »+ 3.032 @book Robottens telefon|Robottens vindue ligner en lille telefon med brede knapper, der er lette at trykke på.
 »+ 3.031 @book Guide til landmanden|Robotten spørger, hvad du vil gøre.
 »+ 3.030.06 @help Vejledning i vinduer|Tryk på (?), og vinduets dele lyser op én efter én med forklaringer.
@@ -11,6 +12,7 @@ Nuværende version: v.3.032.06 · 31.12.2026
 »+ 3.012 @mountain Markens terræn|Se hvor vandet kan samle sig, og hvor stejlt der er.
 »+ 3.027 @flag Ikon for en by|Kend hjemmet, arbejdet eller hytten på et øjeblik.
 »+ 3.029 @info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
+»* 3.040 Rettelser og mere stabil drift
 »* 3.032.06 Rettelser og mere stabil drift
 »* 3.032.05 Forbedringer af brugerfladen
 »* 3.032.04 Rettelser og mere stabil drift
@@ -27,6 +29,7 @@ Nuværende version: v.3.032.06 · 31.12.2026
 »* 3.029.01 Forbedringer af brugerfladen
 »* 3.029 Forbedringer af brugerfladen
 »* 3.028.02 Rettelser og mere stabil drift
+»@f3 Fermier 3.0 · tæl i marken|“Tæl i marken”, på fanen Produktion: før høsten tæller du mindst 5 prøver forskellige steder, og appen anslår udbyttet i t/ha og i ton. Hver prøve gemmes med det samme, uden internet.
 »@book Robottens telefon|Dens vindue ligner en lille telefon. Når pladsen skifter, flyver robotten derhen, og telefonen åbner igen. Træk robotten til den anden side for også at flytte telefonen. Når du holder din telefon på tværs, har »Rediger mark« to kolonner; mens robottens telefon er åben, holder siden sig til den anden halvdel af skærmen. Dens boble viser et billede af den knap, du skal trykke på.
 »@book Guide til landmanden|På landmandens sider spørger en robot, hvad du vil gøre, fører dig til det rigtige vindue og spørger efter gem, hvad du ellers vil. Tryk på den for at spørge, hvad et tal betyder, hvor det kommer fra, og hvornår det blev opdateret. Hold og træk for at flytte. »Stop guiden« i den eller ⚙︎ › Guide til landmanden slår den fra og til. Den skriver aldrig noget selv: kun du gemmer.
 »@help En vejledning i hvert vindue|(?) i et vindues titel starter en rundtur: delene lyser op én efter én, og du ser, hvad hver gør. Ved stor tekst bliver ord på knapper ikke længere brudt.

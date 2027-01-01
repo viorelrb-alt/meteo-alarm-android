@@ -119,19 +119,40 @@ public final class FullExport {
 					sown ? number(y.irrig) : "", sown ? String.valueOf(y.treats) : "", pr.toString(), y.note, when.toString(), much.toString(), why.toString() });
 		}
 		out.add(s);
+		Table n = counts(parcel, evs);
+		if (n != null) out.add(n);
 		return out;
+	}
+
+	/** v3.040: the field counts, a line for each sample; null when there is none. */
+	private static Table counts(String parcel, List<Crops.Ev> evs) {
+		Table t = null;
+		for (Crops.Ev e : evs) {
+			if (!e.kind.equals(Crops.COUNT)) continue;
+			Count c = Count.of(e);
+			int no = 0;
+			for (Count.Sample m : c.list) {
+				if (t == null) t = new Table(Tr.ro() ? "numaratori.csv" : "field-counts.csv", date(), sub(), label("crop"), Tr.t("Sample", "Proba"), label("row"),
+						Tr.t("Row counted, m", "Rând numărat, m"), Tr.t("What was counted", "Ce s-a numărat"), Tr.t("Counted on the row", "Numărate pe rând"), Tr.t("Per m²", "Pe m²"),
+						Tr.t("Grains in one", "Boabe în fiecare"), label("mass"), Tr.t("Moisture of the grains weighed, %", "Umiditatea boabelor cântărite, %"), label("loss"), label("tha"));
+				boolean pod = c.unit.equals(Count.POD);
+				t.rows.add(new String[] { e.date, where(parcel, e.where), val(e, "crop"), String.valueOf(++no), number(c.row), number(m.len),
+						Count.unitName(c.unit), number(pod ? m.n * m.a : m.n), number(c.perM2(m)), number(c.grains(m)), number(c.mass()), number(c.moist), number(c.loss), number(c.tha(m)) });
+			}
+		}
+		return t;
 	}
 
 	/** The facts' fields in their order in the log table; the others after, as met. */
 	private static final String[] KEYS = { "product", "subst", "type", "dose", "unit", "phi", "mm", "m3", "crop", "variety", "sow", "name", "phase", "tha", "t", "ha",
 			"cause", "pct", "rain", "est", "min", "max", "soil", "seen", "text", "note", "wx", "wT", "wW", "wH", "wD", "wR", "n", "lines",
-			"dens", "dunit", "row", "fert", "fertkg", "moist", "loss", "what", "amount", "when", "plants" };
+			"dens", "dunit", "row", "fert", "fertkg", "moist", "loss", "what", "amount", "when", "plants", "cnt", "mass" };
 
 	/** Every fact of the log, a line each; a column for each field that some fact has. */
 	private static Table log(String parcel, List<Crops.Ev> evs) {
 		Set<String> met = new LinkedHashSet<String>();
 		for (Crops.Ev e : evs)
-			for (String k : e.f.keySet()) if (val(e, k).length() > 0) met.add(k);
+			if (!Count.blank(e)) for (String k : e.f.keySet()) if (val(e, k).length() > 0) met.add(k);
 		List<String> keys = new ArrayList<String>();
 		for (String k : KEYS) if (met.remove(k)) keys.add(k);
 		keys.addAll(met);
@@ -143,6 +164,7 @@ public final class FullExport {
 		for (int i = 0; i < keys.size(); i++) head[4 + i] = label(keys.get(i));
 		Table t = new Table(Tr.ro() ? "jurnal.csv" : "log.csv", head);
 		for (Crops.Ev e : evs) {
+			if (Count.blank(e)) continue;
 			String[] r = new String[head.length];
 			r[0] = e.date;
 			r[1] = e.time;
@@ -157,7 +179,8 @@ public final class FullExport {
 	/** Field K of fact E as the farmer reads it ("" when it has none, or it is only the app's own). */
 	static String val(Crops.Ev e, String k) {
 		String v = e.get(k);
-		if (v.length() == 0 || k.equals("migrated")) return "";
+		if (v.length() == 0 || k.equals("migrated") || k.equals("smp") || k.equals("own")) return "";
+		if (k.equals("unit") && e.kind.equals(Crops.COUNT)) return Count.unitName(v);
 		if (k.equals("type")) {
 			// a treatment's kind; on the other facts it is the app's number of the crop's type
 			if (!e.kind.equals(Crops.TREAT)) return "";
@@ -187,7 +210,7 @@ public final class FullExport {
 		// "phase" is its number; the name is in "name"
 		if (k.equals("phase")) return e.get("name").length() > 0 ? "" : v;
 		for (String n : new String[] { "dose", "phi", "mm", "m3", "pct", "tha", "t", "ha", "rain", "est", "min", "max", "soil", "wT", "wW", "wH", "wD", "wR", "dens", "row", "fertkg", "moist",
-				"loss", "plants" })
+				"loss", "plants", "cnt", "mass" })
 			if (k.equals(n)) return number(e.num(k));
 		return v;
 	}
@@ -219,6 +242,7 @@ public final class FullExport {
 		if (k.equals(Crops.TREAT)) return Tr.t("Treatment", "Tratament");
 		if (k.equals(Crops.NOTE)) return Tr.t("Note", "Notă");
 		if (k.equals(Crops.OBS)) return Tr.t("Observation", "Observație");
+		if (k.equals(Crops.COUNT)) return Tr.t("Field count", "Numărătoare");
 		if (k.equals(Crops.PHASE)) return Tr.t("Phase seen", "Fază observată");
 		if (k.equals(Crops.SOW)) return Tr.t("Sown", "Semănat");
 		if (k.equals(Crops.CROP)) return Tr.t("Crop chosen", "Cultură aleasă");
@@ -268,6 +292,8 @@ public final class FullExport {
 		if (k.equals("what")) return Tr.t("Observed", "Observat");
 		if (k.equals("amount")) return Tr.t("How much", "Cât de mult");
 		if (k.equals("when")) return Tr.t("Counted", "Numărat");
+		if (k.equals("cnt")) return Tr.t("Samples", "Probe");
+		if (k.equals("mass")) return Tr.t("Mass of 1000 grains, g", "Masa a 1000 de boabe, g");
 		if (k.equals("plants")) return Tr.t("Plants per m²", "Plante pe m²");
 		if (k.equals("wx")) return Tr.t("Spray weather", "Vremea la stropit");
 		if (k.equals("wT")) return Tr.t("Temperature, °C", "Temperatura, °C");

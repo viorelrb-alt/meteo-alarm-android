@@ -1,5 +1,6 @@
-Jelenlegi verzió: v.3.032.06 · 31.12.2026
+Jelenlegi verzió: v.3.040 · 01.01.2027
 » Röviden, mit hoz ez a verzió:
+»+ 3.040 @f3 Számlálás a földön|Becsüld meg a termést aratás előtt, a földön megszámolt mintákból.
 »+ 3.032 @book A robot telefonja|A robot ablaka kis telefonra hasonlít, széles, könnyen megérinthető gombokkal.
 »+ 3.031 @book Útmutató gazdáknak|A robot megkérdezi, mit szeretne tenni.
 »+ 3.030.06 @help Útmutató az ablakokban|Érintsd meg a (?) jelet, és az ablak részei sorban kivilágosodnak, magyarázattal.
@@ -11,6 +12,7 @@ Jelenlegi verzió: v.3.032.06 · 31.12.2026
 »+ 3.012 @mountain A parcella domborzata|Látja, hol gyűlhet össze a víz, és milyen a lejtés.
 »+ 3.027 @flag Ikon a településhez|Egy pillantással felismeri az otthont, a munkahelyet vagy a nyaralót.
 »+ 3.029 @info Újdonságok röviden|Először ami segít; a teljes lista a „Részletek” alatt van.
+»* 3.040 Javítások és stabilabb működés
 »* 3.032.06 Javítások és stabilabb működés
 »* 3.032.05 A felület fejlesztései
 »* 3.032.04 Javítások és stabilabb működés
@@ -27,6 +29,7 @@ Jelenlegi verzió: v.3.032.06 · 31.12.2026
 »* 3.029.01 A felület fejlesztései
 »* 3.029 A felület fejlesztései
 »* 3.028.02 Javítások és stabilabb működés
+»@f3 Fermier 3.0 · számlálás a földön|„Számlálás a földön”, a Termés lapon: aratás előtt legalább 5 mintát számolsz meg különböző helyeken, és az alkalmazás megbecsüli a termést t/ha-ban és tonnában. Minden minta azonnal mentődik, internet nélkül is.
 »@book A robot telefonja|Az ablaka kis telefonra hasonlít. Ha a helye megváltozik, a robot odarepül, és a telefon újra kinyílik. Húzza a robotot a másik oldalra, hogy a telefon is átkerüljön. Ha a telefonját fekvő helyzetben tartja, a „Parcella szerk.” oldalnak két oszlopa van; amíg a robot telefonja nyitva van, az oldal a képernyő másik felén marad. A buborékja megmutatja a megérintendő gomb képét.
 »@book Útmutató gazdáknak|A gazda oldalakon egy robot megkérdezi, mit szeretne tenni, a megfelelő ablakhoz viszi, és mentés után megkérdezi, mi még. Érintse meg, hogy megkérdezze, mit jelent egy szám, honnan van és mikor frissült. Tartsa nyomva és húzza az áthelyezéshez. Az „Útmutató leállítása” benne, vagy a ⚙︎ › Útmutató gazdáknak ki- és bekapcsolja. Soha nem ír semmit magától: csak Ön ment.
 »@help Útmutató minden ablakban|Az ablak címében a (?) körútat indít: a részek sorban kivilágosodnak, és látod, mit csinál mindegyik. Nagy szövegnél a gombok szavai már nem törnek el.

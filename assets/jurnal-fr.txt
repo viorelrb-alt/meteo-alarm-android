@@ -1,5 +1,6 @@
-Version actuelle : v.3.032.06 · 31.12.2026
+Version actuelle : v.3.040 · 01.01.2027
 » En bref, ce qu’apporte cette version :
+»+ 3.040 @f3 Compter au champ|Estimez le rendement avant la récolte, à partir d'échantillons comptés au champ.
 »+ 3.032 @book Le téléphone du robot|La fenêtre du robot ressemble à un petit téléphone, avec de larges boutons faciles à toucher.
 »+ 3.031 @book Guide de l'agriculteur|Le robot demande ce que vous voulez faire.
 »+ 3.030.06 @help Tutoriel dans les fenêtres|Touche (?) et les zones de la fenêtre s’éclairent une à une, avec des explications.
@@ -11,6 +12,7 @@ Version actuelle : v.3.032.06 · 31.12.2026
 »+ 3.012 @mountain Relief de la parcelle|Voyez où l’eau peut s’accumuler et la pente.
 »+ 3.027 @flag Icône pour une ville|Reconnaissez d’un coup d’œil maison, travail ou chalet.
 »+ 3.029 @info Les nouveautés en bref|D’abord ce qui vous aide ; la liste complète est sous « Détails ».
+»* 3.040 Corrections et fonctionnement plus stable
 »* 3.032.06 Corrections et fonctionnement plus stable
 »* 3.032.05 Améliorations de l’interface
 »* 3.032.04 Corrections et fonctionnement plus stable
@@ -27,6 +29,7 @@ Version actuelle : v.3.032.06 · 31.12.2026
 »* 3.029.01 Améliorations de l’interface
 »* 3.029 Améliorations de l’interface
 »* 3.028.02 Corrections et fonctionnement plus stable
+»@f3 Fermier 3.0 · compter au champ|« Compter au champ », dans l'onglet Production : avant la récolte, vous comptez au moins 5 échantillons à des endroits différents, et l'application estime le rendement en t/ha et en tonnes. Chaque échantillon est enregistré aussitôt, sans internet.
 »@book Le téléphone du robot|Sa fenêtre ressemble à un petit téléphone. Quand sa place change, le robot y vole et le téléphone s'ouvre de nouveau. Glissez le robot de l'autre côté pour déplacer aussi le téléphone. Avec votre téléphone à l'horizontale, « Modifier parcelle » a deux colonnes ; tant que le téléphone du robot est ouvert, la page reste sur l'autre moitié de l'écran. Sa bulle montre le dessin du bouton à toucher.
 »@book Guide de l'agriculteur|Sur les pages Agriculteur, un robot demande ce que vous voulez faire, vous emmène à la bonne fenêtre et, après l'enregistrement, demande quoi d'autre. Touchez-le pour demander ce que signifie un chiffre, d'où il vient et quand il a été mis à jour. Maintenez et glissez pour le déplacer. « Arrêter le guide » dans celui-ci, ou ⚙︎ › Guide de l'agriculteur, l'éteint et l'allume. Il n'écrit jamais rien lui-même : vous seul enregistrez.
 »@help Un tutoriel dans chaque fenêtre|Le (?) du titre d’une fenêtre lance une visite : les zones s’éclairent une à une et tu vois ce que fait chacune. Avec un grand texte, les mots des boutons ne sont plus coupés.

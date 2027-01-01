@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Niezdrowe dla osób wrażliwych
 Unhealthy	Niezdrowe
 Very unhealthy	Bardzo niezdrowe
 Hazardous	Niebezpieczne
+Guide values for the mass of 1000 grains, at the count in the field.	Orientacyjne wartości masy 1000 ziaren, do liczenia w polu.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Standardowa wilgotność plonu: 14 % dla zbóż, kukurydzy i soi, 9 % dla rzepaku i słonecznika.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	„Policz w polu”, na karcie Produkcja: przed zbiorem liczysz co najmniej 5 próbek w różnych miejscach, a aplikacja szacuje plon w t/ha i w tonach. Każda próbka zapisuje się od razu, bez internetu.
+Field count	Liczenie w polu
+Estimate the yield before the harvest, from samples counted in the field.	Oszacuj plon przed zbiorem, z próbek policzonych w polu.
+Fermier 3.0 · count in the field	Fermier 3.0 · policz w polu
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Tylko z włączonym Fermier 3.0: Produkcja › Policz w polu. Co się liczy: kłosy u pszenicy, jęczmienia i pszenżyta, wiechy u owsa, kolby u kukurydzy, koszyczki u słonecznika, łuszczyny u rzepaku i strąki u soi. Przy ziemniaku, buraku, warzywach, winorośli, sadzie i lucernie przycisk się nie pojawia. Masa 1000 ziaren jest orientacyjna, dopóki nie wpiszesz swojej. Pobieraj próbki w różnych miejscach, nie tylko przy brzegu.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Po zbiorze Produkcja i Historia pokazują szacunek obok rzeczywistego plonu; są porównywane tylko, gdy zapisano wilgotność.
+Counted in the field	Policzone w polu
+%n ears/m²	%n kłosów/m²
+Count in the field	Policz w polu
+The subparcel	Część działki
+Each subparcel has its own samples and its own estimate.	Każda część działki ma własne próbki i własny szacunek.
+What you count	Co liczysz
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Przy uprawie z nazwą wpisaną przez ciebie wybierasz, co się liczy. Można to zmienić do pierwszej próbki.
+The estimate	Szacunek
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Od 5 próbek aplikacja pokazuje ich średnią w t/ha i w tonach. Kropki to próbki, kreska to średnia. Próbki tylko z dobrych miejsc dają zbyt wysoki szacunek.
+Samples	Próbki
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Każda próbka zapisuje się od razu, bez internetu. Dotknij jednej, aby ją poprawić lub usunąć; przycisk z „+” dodaje następną.
+The mass of 1000 grains	Masa 1000 ziaren
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	„Szacowane” to wartość orientacyjna dla uprawy. Zważ 1000 ziaren i wpisz ich masę, aby szacunek był lepszy.
+What stays in the field at the harvest. It is taken off the estimate.	To, co zostaje w polu przy zbiorze. Odejmuje się od szacunku.
+Moisture (optional)	Wilgotność (opcjonalnie)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Wilgotność zważonych ziaren. Dzięki niej plon liczy się przy wilgotności standardowej i można go porównać ze zbiorem.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Odstęp między rzędami, w cm. Pochodzi z siewu; jeśli go tam nie wpisano, wpisujesz go tu jeden raz.
+What you counted	Co policzono
+Measure a length of row, count along it and write both numbers.	Odmierz odcinek rzędu, policz wzdłuż niego i wpisz obie liczby.
+The grains	Ziarna
+Count the grains on a few plants and write the average.	Policz ziarna na kilku roślinach i wpisz średnią.
+Per m²	Na m²
+The app works it out from the length of row and the space between rows.	Aplikacja oblicza to z długości rzędu i odstępu między rzędami.
+Delete the sample	Usuń próbkę
+Takes the sample out. “Undo” brings it back right after.	Usuwa próbkę. „Cofnij” przywraca ją zaraz potem.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	„Policz w polu” szacuje plon z twoich próbek: sztuki na m² × ziarna × masa 1000 ziaren, minus straty. Potrzeba co najmniej 5 próbek.
+Estimated and harvested	Oszacowane i zebrane
+Estimated in the field	Oszacowane w polu
+Difference	Różnica
+Both at %s % moisture.	Oba przy wilgotności %s %.
+Written at the harvest: %a t/ha at %b %.	Zapisane przy zbiorze: %a t/ha przy %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Wilgotność przy zbiorze nie jest zapisana, więc tych dwóch nie można porównać bezpośrednio.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Wilgotność ziaren zważonych przy liczeniu nie jest zapisana, więc tych dwóch nie można porównać bezpośrednio.
+estimated in the field %s t/ha	oszacowane w polu %s t/ha
+not compared: the moisture is missing	nie porównano: brak wilgotności
+difference %a, at %b % moisture	różnica %a, przy wilgotności %b %
+%n samples	próbki: %n
+estimated from %n samples	szacowane, próbki: %n
+no estimate yet	jeszcze bez szacunku
+Take 5 samples from different places of the parcel, not only from the edge.	Pobierz 5 próbek w różnych miejscach działki, nie tylko przy brzegu.
+Take one more sample, from another place of the parcel, not only from the edge.	Pobierz jeszcze jedną próbkę w innym miejscu działki, nie tylko przy brzegu.
+Take %n more samples from other places of the parcel, not only from the edge.	Pobierz jeszcze próbki (%n) w innych miejscach działki, nie tylko przy brzegu.
+Write the mass of 1000 grains to see the estimate.	Wpisz masę 1000 ziaren, aby zobaczyć szacunek.
+the moisture of the grains weighed is not written	wilgotność zważonych ziaren nie jest zapisana
+at %s % moisture	przy wilgotności %s %
+%a t on %b ha	%a t na %b ha
+The samples: from %a to %b t/ha	Próbki: od %a do %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g na 1000 nasion może być dalekie od twojej uprawy: zważ 1000 nasion, aby szacunek był dobry.
+What do you count at “%s”?	Co liczysz przy „%s”?
+Mass of 1000 grains, g	Masa 1000 ziaren, g
+Moisture of the grains weighed, % (optional)	Wilgotność zważonych ziaren, % (opcjonalnie)
+Guide value	Wartość orientacyjna
+%n grains	ziarna: %n
+Sample %n	Próbka %n
+not written at sowing	nie zapisano przy siewie
+Between rows, written at sowing	Między rzędami, z siewu
+Row counted, m	Policzony rząd, m
+Cobs counted	Policzone kolby
+Flower heads counted	Policzone koszyczki
+Plants on the row	Rośliny w rzędzie
+Panicles counted	Policzone wiechy
+Ears counted	Policzone kłosy
+Rows on a cob	Rzędy na kolbie
+Seeds in a flower head, average	Nasiona w koszyczku, średnio
+Pods on a plant	Strąki na roślinie
+Grains in a panicle, average	Ziarna w wiesze, średnio
+Grains in an ear, average	Ziarna w kłosie, średnio
+Grains on one row of the cob	Ziarna w jednym rzędzie kolby
+Grains in a pod	Ziarna w strąku
+1 m² = %s m of row	1 m² = %s m rzędu
+Write the space between rows	Wpisz odstęp między rzędami
+Write a number above 0	Wpisz liczbę większą od 0
+Sample %n deleted	Usunięto próbkę %n
+Cobs	Kolby
+Flower heads	Koszyczki
+Pods	Strąki
+Panicles	Wiechy
+Ears	Kłosy
+%n cobs/m²	%n kolb/m²
+%n heads/m²	%n koszyczków/m²
+%n pods/m²	%n strąków/m²
+%n panicles/m²	%n wiech/m²
+%n of 5 samples	%n z 5 próbek
+Sample	Próbka
+What was counted	Co policzono
+Counted on the row	Policzone w rzędzie
+Grains in one	Ziarna w jednej sztuce
+Moisture of the grains weighed, %	Wilgotność zważonych ziaren, %

@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Kahjulik tundlikele rühmadele
 Unhealthy	Kahjulik
 Very unhealthy	Väga kahjulik
 Hazardous	Ohtlik
+Guide values for the mass of 1000 grains, at the count in the field.	1000 tera massi orienteeruvad väärtused põllul loendamisel.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Saagi standardniiskus: teraviljal, maisil ja sojal 14 %, rapsil ja päevalillel 9 %.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	„Loenda põllul“, vahekaardil Toodang: enne koristust loendad vähemalt 5 proovi eri kohtades ja rakendus hindab saaki t/ha ja tonnides. Iga proov salvestub kohe, ilma internetita.
+Field count	Põlluloendus
+Estimate the yield before the harvest, from samples counted in the field.	Hinda saaki enne koristust põllul loendatud proovide järgi.
+Fermier 3.0 · count in the field	Fermier 3.0 · loenda põllul
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Ainult siis, kui Fermier 3.0 on sees: Toodang › Loenda põllul. Mida loendatakse: pead nisul, odral ja tritikul, pöörised kaeral, tõlvikud maisil, korvõisikud päevalillel, kõdrad rapsil ja kaunad sojal. Kartuli, peedi, köögivilja, viinapuu, viljapuuaia ja lutserni puhul nuppu ei näidata. 1000 tera mass on orienteeruv, kuni kirjutad enda oma. Võta proovid eri kohtadest, mitte ainult servast.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Pärast koristust näitavad Toodang ja Ajalugu hinnangut tegeliku saagi kõrval; neid võrreldakse ainult siis, kui niiskus on kirjas.
+Counted in the field	Põllul loendatud
+%n ears/m²	%n pead/m²
+Count in the field	Loenda põllul
+The subparcel	Osapõld
+Each subparcel has its own samples and its own estimate.	Igal osapõllul on oma proovid ja oma hinnang.
+What you count	Mida loendad
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Enda kirjutatud nimega kultuuri puhul valid ise, mida loendatakse. Seda saab muuta kuni esimese proovini.
+The estimate	Hinnang
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Alates 5 proovist näitab rakendus nende keskmist t/ha ja tonnides. Punktid on proovid, joon on keskmine. Ainult headest kohtadest võetud proovid annavad liiga suure hinnangu.
+Samples	Proovid
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Iga proov salvestub kohe, ilma internetita. Puuduta proovi, et seda parandada või kustutada; nupp „+“ lisab järgmise.
+The mass of 1000 grains	1000 tera mass
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	„Hinnanguline“ on kultuuri orienteeruv väärtus. Kaalu 1000 tera ja kirjuta nende mass, siis on hinnang parem.
+What stays in the field at the harvest. It is taken off the estimate.	Mis jääb koristusel põllule. See lahutatakse hinnangust.
+Moisture (optional)	Niiskus (valikuline)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Kaalutud terade niiskus. Selle abil arvutatakse saak standardniiskusel ja seda saab koristusega võrrelda.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Reavahe sentimeetrites. See tuleb külvist; kui sa seda seal ei kirjutanud, kirjutad selle siia ühe korra.
+What you counted	Mida loendasid
+Measure a length of row, count along it and write both numbers.	Mõõda lõik rida, loenda seda mööda ja kirjuta mõlemad arvud.
+The grains	Terad
+Count the grains on a few plants and write the average.	Loenda mõne taime terad ja kirjuta keskmine.
+Per m²	m² kohta
+The app works it out from the length of row and the space between rows.	Rakendus arvutab selle rea pikkusest ja reavahest.
+Delete the sample	Kustuta proov
+Takes the sample out. “Undo” brings it back right after.	Eemaldab proovi. „Võta tagasi“ toob selle kohe pärast seda tagasi.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	„Loenda põllul“ hindab saaki sinu proovide järgi: tükke m² kohta × terad × 1000 tera mass, miinus kaod. Vaja on vähemalt 5 proovi.
+Estimated and harvested	Hinnatud ja koristatud
+Estimated in the field	Põllul hinnatud
+Difference	Erinevus
+Both at %s % moisture.	Mõlemad niiskusel %s %.
+Written at the harvest: %a t/ha at %b %.	Koristusel kirjutatud: %a t/ha niiskusel %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Koristuse niiskus pole kirjas, seega ei saa neid kahte otse võrrelda.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Loendusel kaalutud terade niiskus pole kirjas, seega ei saa neid kahte otse võrrelda.
+estimated in the field %s t/ha	põllul hinnatud %s t/ha
+not compared: the moisture is missing	ei võrreldud: niiskus puudub
+difference %a, at %b % moisture	erinevus %a, niiskusel %b %
+%n samples	%n proovi
+estimated from %n samples	hinnatud %n proovi järgi
+no estimate yet	hinnangut veel pole
+Take 5 samples from different places of the parcel, not only from the edge.	Võta 5 proovi põllu eri kohtadest, mitte ainult servast.
+Take one more sample, from another place of the parcel, not only from the edge.	Võta veel üks proov põllu teisest kohast, mitte ainult servast.
+Take %n more samples from other places of the parcel, not only from the edge.	Võta veel %n proovi põllu teistest kohtadest, mitte ainult servast.
+Write the mass of 1000 grains to see the estimate.	Kirjuta 1000 tera mass, et näha hinnangut.
+the moisture of the grains weighed is not written	kaalutud terade niiskus pole kirjas
+at %s % moisture	niiskusel %s %
+%a t on %b ha	%a t, %b ha
+The samples: from %a to %b t/ha	Proovid: %a kuni %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g 1000 seemne kohta võib sinu kultuurist kaugel olla: hea hinnangu jaoks kaalu 1000 seemet.
+What do you count at “%s”?	Mida loendad kultuuril „%s“?
+Mass of 1000 grains, g	1000 tera mass, g
+Moisture of the grains weighed, % (optional)	Kaalutud terade niiskus, % (valikuline)
+Guide value	Orienteeruv väärtus
+%n grains	%n tera
+Sample %n	Proov %n
+not written at sowing	külvil kirjutamata
+Between rows, written at sowing	Reavahe, külvist
+Row counted, m	Loendatud rida, m
+Cobs counted	Loendatud tõlvikud
+Flower heads counted	Loendatud korvõisikud
+Plants on the row	Taimi reas
+Panicles counted	Loendatud pöörised
+Ears counted	Loendatud pead
+Rows on a cob	Ridu tõlvikul
+Seeds in a flower head, average	Seemneid korvõisikus, keskmine
+Pods on a plant	Kaunu taimel
+Grains in a panicle, average	Teri pöörises, keskmine
+Grains in an ear, average	Teri peas, keskmine
+Grains on one row of the cob	Teri tõlviku ühes reas
+Grains in a pod	Teri kaunas
+1 m² = %s m of row	1 m² = %s m rida
+Write the space between rows	Kirjuta reavahe
+Write a number above 0	Kirjuta arv, mis on suurem kui 0
+Sample %n deleted	Proov %n kustutatud
+Cobs	Tõlvikud
+Flower heads	Korvõisikud
+Pods	Kaunad
+Panicles	Pöörised
+Ears	Pead
+%n cobs/m²	%n tõlvikut/m²
+%n heads/m²	%n korvõisikut/m²
+%n pods/m²	%n kauna/m²
+%n panicles/m²	%n pöörist/m²
+%n of 5 samples	%n / 5 proovi
+Sample	Proov
+What was counted	Mida loendati
+Counted on the row	Reas loendatud
+Grains in one	Teri ühes
+Moisture of the grains weighed, %	Kaalutud terade niiskus, %

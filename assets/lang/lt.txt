@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Nesveika jautrioms grupėms
 Unhealthy	Nesveika
 Very unhealthy	Labai nesveika
 Hazardous	Pavojinga
+Guide values for the mass of 1000 grains, at the count in the field.	Orientacinės 1000 grūdų masės vertės skaičiuojant lauke.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Standartinis derliaus drėgnis: 14 % javams, kukurūzams ir sojoms, 9 % rapsams ir saulėgrąžoms.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	„Skaičiuoti lauke“, skirtuke Derlius: prieš derliaus nuėmimą suskaičiuojate bent 5 mėginius skirtingose vietose, o programa įvertina derlių t/ha ir tonomis. Kiekvienas mėginys išsaugomas iškart, be interneto.
+Field count	Skaičiavimas lauke
+Estimate the yield before the harvest, from samples counted in the field.	Įvertinkite derlių prieš nuėmimą pagal lauke suskaičiuotus mėginius.
+Fermier 3.0 · count in the field	Fermier 3.0 · skaičiuoti lauke
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Tik įjungus Fermier 3.0: Derlius › Skaičiuoti lauke. Kas skaičiuojama: kviečių, miežių ir kvietrugių varpos, avižų šluotelės, kukurūzų burbuolės, saulėgrąžų graižai, rapsų ankštaros ir sojų ankštys. Bulvėms, runkeliams, daržovėms, vynuogėms, sodui ir liucernai mygtukas nerodomas. 1000 grūdų masė yra orientacinė, kol neįrašote savos. Mėginius imkite skirtingose vietose, ne tik pakraštyje.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Nuėmus derlių, Derlius ir Istorija rodo įvertinimą šalia tikrojo derliaus; jie lyginami tik tada, kai įrašyta drėgmė.
+Counted in the field	Suskaičiuota lauke
+%n ears/m²	%n varpos/m²
+Count in the field	Skaičiuoti lauke
+The subparcel	Sklypo dalis
+Each subparcel has its own samples and its own estimate.	Kiekviena sklypo dalis turi savo mėginius ir savo įvertinimą.
+What you count	Ką skaičiuojate
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Kultūrai, kurios pavadinimą įrašėte patys, pasirenkate, kas skaičiuojama. Tai galima keisti iki pirmojo mėginio.
+The estimate	Įvertinimas
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Nuo 5 mėginių programa rodo jų vidurkį t/ha ir tonomis. Taškai yra mėginiai, brūkšnys – vidurkis. Mėginiai tik iš gerų vietų duoda per didelį įvertinimą.
+Samples	Mėginiai
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Kiekvienas mėginys išsaugomas iškart, be interneto. Bakstelėkite jį, kad pataisytumėte ar ištrintumėte; mygtukas su „+“ prideda kitą.
+The mass of 1000 grains	1000 grūdų masė
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	„Apytikslis“ yra orientacinė kultūros vertė. Pasverkite 1000 grūdų ir įrašykite jų masę, kad įvertinimas būtų geresnis.
+What stays in the field at the harvest. It is taken off the estimate.	Kas lieka lauke nuimant derlių. Tai atimama iš įvertinimo.
+Moisture (optional)	Drėgmė (nebūtina)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Pasvertų grūdų drėgmė. Su ja derlius apskaičiuojamas standartinio drėgnio ir jį galima palyginti su nuimtu.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Atstumas tarp eilių cm. Jis imamas iš sėjos; jei ten neįrašėte, čia įrašote vieną kartą.
+What you counted	Ką suskaičiavote
+Measure a length of row, count along it and write both numbers.	Atmatuokite eilės ilgį, skaičiuokite išilgai jo ir įrašykite abu skaičius.
+The grains	Grūdai
+Count the grains on a few plants and write the average.	Suskaičiuokite kelių augalų grūdus ir įrašykite vidurkį.
+Per m²	Vienam m²
+The app works it out from the length of row and the space between rows.	Programa tai apskaičiuoja iš eilės ilgio ir atstumo tarp eilių.
+Delete the sample	Ištrinti mėginį
+Takes the sample out. “Undo” brings it back right after.	Pašalina mėginį. „Atšaukti“ jį iškart grąžina.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	„Skaičiuoti lauke“ įvertina derlių pagal jūsų mėginius: vienetai m² × grūdai × 1000 grūdų masė, minus nuostoliai. Reikia bent 5 mėginių.
+Estimated and harvested	Įvertinta ir nuimta
+Estimated in the field	Įvertinta lauke
+Difference	Skirtumas
+Both at %s % moisture.	Abu esant %s % drėgmei.
+Written at the harvest: %a t/ha at %b %.	Įrašyta nuimant: %a t/ha esant %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Nuėmimo drėgmė neįrašyta, todėl jų negalima tiesiogiai palyginti.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Skaičiuojant pasvertų grūdų drėgmė neįrašyta, todėl jų negalima tiesiogiai palyginti.
+estimated in the field %s t/ha	įvertinta lauke %s t/ha
+not compared: the moisture is missing	nelyginta: trūksta drėgmės
+difference %a, at %b % moisture	skirtumas %a, esant %b % drėgmei
+%n samples	mėginių: %n
+estimated from %n samples	įvertinta, mėginių: %n
+no estimate yet	įvertinimo dar nėra
+Take 5 samples from different places of the parcel, not only from the edge.	Paimkite 5 mėginius skirtingose sklypo vietose, ne tik pakraštyje.
+Take one more sample, from another place of the parcel, not only from the edge.	Paimkite dar vieną mėginį kitoje sklypo vietoje, ne tik pakraštyje.
+Take %n more samples from other places of the parcel, not only from the edge.	Paimkite dar mėginių (%n) kitose sklypo vietose, ne tik pakraštyje.
+Write the mass of 1000 grains to see the estimate.	Įrašykite 1000 grūdų masę, kad matytumėte įvertinimą.
+the moisture of the grains weighed is not written	pasvertų grūdų drėgmė neįrašyta
+at %s % moisture	esant %s % drėgmei
+%a t on %b ha	%a t iš %b ha
+The samples: from %a to %b t/ha	Mėginiai: nuo %a iki %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g 1000 sėklų gali labai skirtis nuo jūsų kultūros: geram įvertinimui pasverkite 1000 sėklų.
+What do you count at “%s”?	Ką skaičiuojate „%s“?
+Mass of 1000 grains, g	1000 grūdų masė, g
+Moisture of the grains weighed, % (optional)	Pasvertų grūdų drėgmė, % (nebūtina)
+Guide value	Orientacinė vertė
+%n grains	grūdų: %n
+Sample %n	Mėginys %n
+not written at sowing	neįrašyta sėjant
+Between rows, written at sowing	Tarp eilių, iš sėjos
+Row counted, m	Suskaičiuota eilė, m
+Cobs counted	Suskaičiuota burbuolių
+Flower heads counted	Suskaičiuota graižų
+Plants on the row	Augalų eilėje
+Panicles counted	Suskaičiuota šluotelių
+Ears counted	Suskaičiuota varpų
+Rows on a cob	Eilių burbuolėje
+Seeds in a flower head, average	Sėklų graiže, vidurkis
+Pods on a plant	Ankščių ant augalo
+Grains in a panicle, average	Grūdų šluotelėje, vidurkis
+Grains in an ear, average	Grūdų varpoje, vidurkis
+Grains on one row of the cob	Grūdų vienoje burbuolės eilėje
+Grains in a pod	Grūdų ankštyje
+1 m² = %s m of row	1 m² = %s m eilės
+Write the space between rows	Įrašykite atstumą tarp eilių
+Write a number above 0	Įrašykite skaičių, didesnį už 0
+Sample %n deleted	Mėginys %n ištrintas
+Cobs	Burbuolės
+Flower heads	Graižai
+Pods	Ankštys
+Panicles	Šluotelės
+Ears	Varpos
+%n cobs/m²	%n burbuolės/m²
+%n heads/m²	%n graižai/m²
+%n pods/m²	%n ankštys/m²
+%n panicles/m²	%n šluotelės/m²
+%n of 5 samples	%n iš 5 mėginių
+Sample	Mėginys
+What was counted	Kas skaičiuota
+Counted on the row	Suskaičiuota eilėje
+Grains in one	Grūdų viename
+Moisture of the grains weighed, %	Pasvertų grūdų drėgmė, %

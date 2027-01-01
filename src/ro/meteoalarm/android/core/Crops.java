@@ -203,7 +203,7 @@ public final class Crops {
 	/** The kinds of facts. */
 	public static final String CREATED = "created", SPLIT = "split", MERGE = "merge", SOW = "sow", PHASE = "phase", IRRIG = "irrig", MEAS = "meas",
 			TREAT = "treat", NOTE = "note", HARVEST = "harvest", CROP = "crop", LOST = "lost",
-			OBS = "obs";
+			OBS = "obs", COUNT = "count";
 
 	// --- v3.030 (Fermier 3.0, faza 3): what the full journal adds ----------------------------------
 
@@ -793,6 +793,8 @@ public final class Crops {
 		public int type = -1;
 		/** The yield (t/ha), its total (t) and the area; NaN unknown. */
 		public double tha = Double.NaN, t = Double.NaN, ha = Double.NaN;
+		/** The grain moisture (%) written at the harvest, NaN none. */
+		public double moist = Double.NaN;
 		/** Days from sowing to harvest (0 without a sowing date) and how many of them have kept weather. */
 		public int days, known;
 		/** The treatments and their products (each once), the irrigation (mm). */
@@ -844,6 +846,7 @@ public final class Crops {
 			s.tha = h.num("tha");
 			s.t = h.num("t");
 			s.ha = h.num("ha");
+			s.moist = h.num("moist");
 			String sow = h.get("sow");
 			// an older harvest has no sowing date: the season is listed without the figures of its days
 			if (sow.matches("\\d{4}-\\d{2}-\\d{2}") && h.date.compareTo(sow) >= 0) {

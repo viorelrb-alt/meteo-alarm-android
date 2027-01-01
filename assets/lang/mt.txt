@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Ħażin għal gruppi sensittivi
 Unhealthy	Ħażin għas-saħħa
 Very unhealthy	Ħażin ħafna għas-saħħa
 Hazardous	Perikoluż
+Guide values for the mass of 1000 grains, at the count in the field.	Valuri gwida għall-massa ta' 1000 żerriegħa, fl-għadd fl-għalqa.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	L-umdità standard tar-rendiment: 14 % għaċ-ċereali, il-qamħirrum u s-sojja, 9 % għall-kolza u l-ġirasol.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	“Għodd fl-għalqa”, fit-tab Produzzjoni: qabel il-ħsad tgħodd mill-inqas 5 kampjuni f'postijiet differenti, u l-app tistma r-rendiment f't/ha u f'tunnellati. Kull kampjun jiġi ssejvjat mill-ewwel, mingħajr internet.
+Field count	Għadd fl-għalqa
+Estimate the yield before the harvest, from samples counted in the field.	Stma r-rendiment qabel il-ħsad, minn kampjuni magħduda fl-għalqa.
+Fermier 3.0 · count in the field	Fermier 3.0 · għodd fl-għalqa
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Biss b'Fermier 3.0 mixgħul: Produzzjoni › Għodd fl-għalqa. X'jingħadd: sbul fil-qamħ, ix-xgħir u t-tritikali, panikli fil-ħafur, sbul tal-qamħirrum, rjus fil-ġirasol, imżiewed fil-kolza u fis-sojja. Fil-patata, il-pitravi, il-ħaxix, id-dwieli, il-ġonna tal-frott u l-alfalfa l-buttuna ma tidhirx. Il-massa ta' 1000 żerriegħa hija valur gwida sakemm tikteb tiegħek. Ħu l-kampjuni minn postijiet differenti, mhux biss mit-tarf.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Wara l-ħsad, Produzzjoni u Storja juru l-istima ħdejn ir-rendiment reali; jitqabblu biss jekk tkun inkitbet l-umdità.
+Counted in the field	Magħdud fl-għalqa
+%n ears/m²	%n sbul/m²
+Count in the field	Għodd fl-għalqa
+The subparcel	Is-sottoparċella
+Each subparcel has its own samples and its own estimate.	Kull sottoparċella għandha l-kampjuni tagħha u l-istima tagħha.
+What you count	X'tgħodd
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	F'uċuħ b'isem miktub minnek, tagħżel int x'jingħadd. Jista' jinbidel sal-ewwel kampjun.
+The estimate	L-istima
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Minn 5 kampjuni 'l fuq, l-app turi l-medja tagħhom f't/ha u f'tunnellati. It-tikek huma l-kampjuni, il-linja hija l-medja. Kampjuni mill-postijiet tajbin biss jagħtu stima għolja wisq.
+Samples	Kampjuni
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Kull kampjun jiġi ssejvjat mill-ewwel, mingħajr internet. Miss wieħed biex tikkoreġih jew tħassru; il-buttuna bil-“+” iżżid li jmiss.
+The mass of 1000 grains	Il-massa ta' 1000 żerriegħa
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	“Stmat” huwa valur gwida għall-uċuħ. Iżen 1000 żerriegħa u ikteb il-massa tagħhom għal stima aħjar.
+What stays in the field at the harvest. It is taken off the estimate.	Dak li jibqa' fl-għalqa fil-ħsad. Jitnaqqas mill-istima.
+Moisture (optional)	Umdità (mhux obbligatorju)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	L-umdità taż-żrieragħ li żint. Biha r-rendiment jinħadem fl-umdità standard u jista' jitqabbel mal-ħsad.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	L-ispazju bejn il-filati, f'cm. Jiġi miż-żrigħ; jekk ma ktibtux hemm, tiktbu hawn darba.
+What you counted	X'għaddejt
+Measure a length of row, count along it and write both numbers.	Kejjel tul ta' filliera, għodd tulu u ikteb iż-żewġ numri.
+The grains	Iż-żrieragħ
+Count the grains on a few plants and write the average.	Għodd iż-żrieragħ fuq ftit pjanti u ikteb il-medja.
+Per m²	Kull m²
+The app works it out from the length of row and the space between rows.	L-app taħdmu mit-tul tal-filliera u l-ispazju bejn il-filati.
+Delete the sample	Ħassar il-kampjun
+Takes the sample out. “Undo” brings it back right after.	Ineħħi l-kampjun. “Ikkanċella” jġibu lura eżatt wara.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	“Għodd fl-għalqa” jistma r-rendiment mill-kampjuni tiegħek: unitajiet kull m² × żrieragħ × il-massa ta' 1000 żerriegħa, nieqes it-telf. Jeħtieġ mill-inqas 5 kampjuni.
+Estimated and harvested	Stmat u maħsud
+Estimated in the field	Stmat fl-għalqa
+Difference	Differenza
+Both at %s % moisture.	It-tnejn f'umdità ta' %s %.
+Written at the harvest: %a t/ha at %b %.	Miktub fil-ħsad: %a t/ha f'%b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	L-umdità fil-ħsad mhix miktuba, għalhekk it-tnejn ma jistgħux jitqabblu direttament.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	L-umdità taż-żrieragħ miżuna fl-għadd mhix miktuba, għalhekk it-tnejn ma jistgħux jitqabblu direttament.
+estimated in the field %s t/ha	stmat fl-għalqa %s t/ha
+not compared: the moisture is missing	mhux imqabbel: nieqsa l-umdità
+difference %a, at %b % moisture	differenza %a, f'umdità ta' %b %
+%n samples	%n kampjuni
+estimated from %n samples	stmat minn %n kampjuni
+no estimate yet	għadu bla stima
+Take 5 samples from different places of the parcel, not only from the edge.	Ħu 5 kampjuni minn postijiet differenti tal-parċella, mhux biss mit-tarf.
+Take one more sample, from another place of the parcel, not only from the edge.	Ħu kampjun ieħor minn post ieħor tal-parċella, mhux biss mit-tarf.
+Take %n more samples from other places of the parcel, not only from the edge.	Ħu %n kampjuni oħra minn postijiet oħra tal-parċella, mhux biss mit-tarf.
+Write the mass of 1000 grains to see the estimate.	Ikteb il-massa ta' 1000 żerriegħa biex tara l-istima.
+the moisture of the grains weighed is not written	l-umdità taż-żrieragħ miżuna mhix miktuba
+at %s % moisture	f'umdità ta' %s %
+%a t on %b ha	%a t fuq %b ha
+The samples: from %a to %b t/ha	Il-kampjuni: minn %a sa %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g għal 1000 żerriegħa jistgħu jkunu 'l bogħod mill-uċuħ tiegħek: iżen 1000 żerriegħa għal stima tajba.
+What do you count at “%s”?	X'tgħodd f'“%s”?
+Mass of 1000 grains, g	Massa ta' 1000 żerriegħa, g
+Moisture of the grains weighed, % (optional)	Umdità taż-żrieragħ miżuna, % (mhux obbligatorju)
+Guide value	Valur gwida
+%n grains	%n żrieragħ
+Sample %n	Kampjun %n
+not written at sowing	mhux miktub fiż-żrigħ
+Between rows, written at sowing	Bejn il-filati, miż-żrigħ
+Row counted, m	Filliera magħduda, m
+Cobs counted	Sbul tal-qamħirrum magħdud
+Flower heads counted	Rjus magħduda
+Plants on the row	Pjanti fil-filliera
+Panicles counted	Panikli magħduda
+Ears counted	Sbul magħdud
+Rows on a cob	Filliera f'sbula
+Seeds in a flower head, average	Żrieragħ f'ras, medja
+Pods on a plant	Imżiewed fuq pjanta
+Grains in a panicle, average	Żrieragħ f'paniklu, medja
+Grains in an ear, average	Żrieragħ f'sbula, medja
+Grains on one row of the cob	Żrieragħ f'filliera waħda tas-sbula
+Grains in a pod	Żrieragħ f'miżwed
+1 m² = %s m of row	1 m² = %s m ta' filliera
+Write the space between rows	Ikteb l-ispazju bejn il-filati
+Write a number above 0	Ikteb numru akbar minn 0
+Sample %n deleted	Kampjun %n tħassar
+Cobs	Sbul tal-qamħirrum
+Flower heads	Rjus
+Pods	Imżiewed
+Panicles	Panikli
+Ears	Sbul
+%n cobs/m²	%n sbul tal-qamħirrum/m²
+%n heads/m²	%n rjus/m²
+%n pods/m²	%n imżiewed/m²
+%n panicles/m²	%n panikli/m²
+%n of 5 samples	%n minn 5 kampjuni
+Sample	Kampjun
+What was counted	X'ingħadd
+Counted on the row	Magħdud fil-filliera
+Grains in one	Żrieragħ f'waħda
+Moisture of the grains weighed, %	Umdità taż-żrieragħ miżuna, %

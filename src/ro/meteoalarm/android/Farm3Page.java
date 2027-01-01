@@ -23,6 +23,7 @@ import java.util.List;
 import java.util.Locale;
 
 import ro.meteoalarm.android.core.Agro;
+import ro.meteoalarm.android.core.Count;
 import ro.meteoalarm.android.core.Crops;
 import ro.meteoalarm.android.core.Farm;
 import ro.meteoalarm.android.core.Tr;
@@ -65,8 +66,10 @@ final class Farm3Page {
 	private long focus;
 	private int filter;
 	private boolean rest;
-	private UiKit.Sheet sheet;
+	UiKit.Sheet sheet;
 	private ScrollView sv;
+	/** v3.040: the windows of the field count. */
+	private final CountUi count;
 
 	Farm3Page(FarmActivity act, UiKit k, FrameLayout root, CropUi crops, Host host) {
 		this.act = act;
@@ -74,6 +77,7 @@ final class Farm3Page {
 		this.root = root;
 		this.crops = crops;
 		this.host = host;
+		count = new CountUi(act, k, root, this);
 	}
 
 	/** The height the tabs under the page take (upright), 0 sideways. */
@@ -87,11 +91,18 @@ final class Farm3Page {
 
 	boolean closeSheet() {
 		if (sheet != null && sheet.open()) {
-			sheet.close();
-			sheet = null;
+			UiKit.Sheet s = sheet;
+			sheet = null; // first: a sample's window opens the list of samples again when it closes
+			s.close();
 			return true;
 		}
 		return crops.closeSheet();
+	}
+
+	/** Another window is about to open, or the page changes: the open one goes without what it does when the farmer closes it. */
+	void drop() {
+		if (sheet != null) sheet.onClose = null;
+		closeSheet();
 	}
 
 	// --- The page ------------------------------------------------------------------------------
@@ -343,7 +354,7 @@ final class Farm3Page {
 	// --- Small parts ----------------------------------------------------------------------------
 
 	/** A button as wide as its word, with its icon. */
-	private LinearLayout word(String icon, String label, boolean filled, final Runnable run) {
+	LinearLayout word(String icon, String label, boolean filled, final Runnable run) {
 		LinearLayout b = k.row();
 		b.setGravity(Gravity.CENTER);
 		b.setMinimumHeight(k.px(filled ? 44 : 48));
@@ -374,20 +385,20 @@ final class Farm3Page {
 		return w;
 	}
 
-	private TextView chip(String t, int col) {
+	TextView chip(String t, int col) {
 		TextView v = k.text(t, 11.5f, col, true);
 		v.setPadding(k.px(9), k.px(2), k.px(9), k.px(2));
 		v.setBackground(k.round(0, k.px(12), col));
 		return v;
 	}
 
-	private String cropName(Crops.Sub s) {
+	String cropName(Crops.Sub s) {
 		Agro.Crop c = s.crop();
 		return c != null ? c.name() : s.crop;
 	}
 
 	private String ha(double v) {
-		return Double.isNaN(v) ? "" : String.format(Locale.ROOT, "%.2f ha", v).replace('.', Tr.ro() ? ',' : '.');
+		return Double.isNaN(v) ? "" : String.format(Locale.ROOT, "%.2f ha", v).replace('.', Tr.dot());
 	}
 
 	private String dm(String iso) {
@@ -658,7 +669,7 @@ final class Farm3Page {
 		final List<Object[]> rows = new ArrayList<Object[]>();
 		for (Parcels.Parcel p : Parcels.sorted(act))
 			for (Crops.Ev e : CropStore.events(act, p.id)) {
-				if (e.kind.equals(Crops.CREATED) || e.kind.equals(Crops.SPLIT) || e.kind.equals(Crops.MERGE)) continue;
+				if (e.kind.equals(Crops.CREATED) || e.kind.equals(Crops.SPLIT) || e.kind.equals(Crops.MERGE) || Count.blank(e)) continue;
 				boolean main = e.kind.equals(Crops.TREAT) || e.kind.equals(Crops.SOW) || e.kind.equals(Crops.HARVEST);
 				if (filter >= 1 && filter <= 3 && !e.kind.equals(KINDS[filter])) continue;
 				if (filter == 4 && !e.kind.equals(Crops.OBS)) continue;
@@ -709,6 +720,7 @@ final class Farm3Page {
 	}
 
 	private static String kindIcon(String kind) {
+		if (kind.equals(Crops.COUNT)) return "tally";
 		if (kind.equals(Crops.OBS)) return "eye";
 		if (kind.equals(Crops.TREAT)) return "spray";
 		if (kind.equals(Crops.SOW)) return "sprout";
@@ -722,6 +734,7 @@ final class Farm3Page {
 	}
 
 	private static String kindName(String kind) {
+		if (kind.equals(Crops.COUNT)) return Tr.t("Field count", "Numărătoare");
 		if (kind.equals(Crops.OBS)) return Tr.t("Observation", "Observație");
 		if (kind.equals(Crops.TREAT)) return Tr.t("Sprayed", "Stropit");
 		if (kind.equals(Crops.SOW)) return Tr.t("Sown", "Semănat");
@@ -749,8 +762,9 @@ final class Farm3Page {
 			x += e.kind.equals(Crops.SOW) ? Crops.sowExtra(e) : e.kind.equals(Crops.HARVEST) ? Crops.harvestExtra(e) : "";
 		} else if (e.kind.equals(Crops.IRRIG)) {
 			x = e.get("mm").length() > 0 ? dec(e.get("mm")) + " mm" : dec(e.get("m3")) + " m³";
-		} else if (e.kind.equals(Crops.NOTE)) x = e.get("note");
+		} else if (e.kind.equals(Crops.NOTE)) x = e.get("text");
 		else if (e.kind.equals(Crops.OBS)) x = Crops.seenText(e);
+		else if (e.kind.equals(Crops.COUNT)) x = Count.line(e);
 		else if (e.kind.equals(Crops.LOST)) x = Crops.causeName(e.get("cause"));
 		return b + (x.length() > 0 ? " · " + x : "");
 	}
@@ -795,7 +809,7 @@ final class Farm3Page {
 			LinearLayout y = k.col();
 			y.addView(k.text(Tr.t("Yield in a good year", "Producția într-un an bun"), 12.5f, k.dim, false));
 			LinearLayout yr = k.row();
-			yr.addView(k.text(good.length() > 0 ? good + " t/ha" : "–", 17, k.ink, true));
+			yr.addView(k.text(good.length() > 0 ? good.replace('.', Tr.dot()) + " t/ha" : "–", 17, k.ink, true));
 			TextView src = chip(good.length() > 0 ? Tr.t("from you", "de la tine") : Tr.t("to fill in", "de completat"), good.length() > 0 ? (k.dark ? k.good : 0xFF15803D) : k.dim);
 			LinearLayout.LayoutParams sl = new LinearLayout.LayoutParams(-2, -2);
 			sl.leftMargin = k.px(8);
@@ -805,10 +819,10 @@ final class Farm3Page {
 			List<Crops.Season> ss = Crops.seasons(CropStore.events(act, p.id), days);
 			if (!ss.isEmpty()) {
 				Crops.Season s = ss.get(0);
-				String t = Double.isNaN(s.tha) ? Tr.t("no yield written", "fără producție scrisă") : Crops.num(s.tha) + " t/ha";
+				String t = Double.isNaN(s.tha) ? Tr.t("no yield written", "fără producție scrisă") : Count.n(s.tha, 2) + " t/ha";
 				c.addView(k.text(Tr.t("Last harvest: %s", "Ultima recoltă: %s").replace("%s", (s.agro() != null ? s.agro().name() : s.crop) + " · " + dm(s.harvest) + " · " + t), 13.5f, k.ink, false), k.lp(-1, -2, 8));
 			}
-			c.addView(TextSize.fixed(k.text(Tr.t("Yield forecast: in a later phase.", "Prognoza producției: într-o fază următoare."), 12.5f, k.dim, false), 12.5f), k.lp(-1, -2, 8));
+			count.card(c, p, st, ss);
 			c.addView(buttons(word(null, Tr.t("Parcel data", "Datele parcelei"), false, new Runnable() {
 				public void run() {
 					host.data(p);
@@ -843,7 +857,8 @@ final class Farm3Page {
 		}));
 		out.add(f);
 		final Parcels.Parcel p = all.get(on);
-		List<Crops.Season> ss = Crops.seasons(CropStore.events(act, p.id), CropStore.days(act, p.id));
+		List<Crops.Ev> evs = CropStore.events(act, p.id);
+		List<Crops.Season> ss = Crops.seasons(evs, CropStore.days(act, p.id));
 		if (ss.isEmpty()) {
 			LinearLayout c = k.cardBox();
 			c.setBackground(k.round(Glass.alpha(k.card, 0.96f), k.px(18), k.edge));
@@ -859,8 +874,10 @@ final class Farm3Page {
 			t.addView(k.text(year + " · " + (s.agro() != null ? s.agro().name() : s.crop), 16, k.ink, true));
 			t.addView(k.text((s.sow.length() == 10 ? Tr.t("sown ", "semănat ") + dm(s.sow) + " · " : "") + (s.lost ? Tr.t("lost ", "pierdută ") : Tr.t("harvested ", "recoltat ")) + dm(s.harvest)
 					+ (s.treats > 0 ? " · " + s.treats + " " + Tr.t("treatments", "tratamente") : ""), 12.5f, k.dim, false));
+			String vs = CountUi.versusLine(Count.versus(s, evs));
+			if (vs.length() > 0) t.addView(k.text(vs, 12.5f, k.dim, false));
 			r.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
-			r.addView(k.text(s.lost ? Tr.t("lost", "pierdută") : Double.isNaN(s.tha) ? "–" : Crops.num(s.tha) + " t/ha", 16, k.ink, true));
+			r.addView(k.text(s.lost ? Tr.t("lost", "pierdută") : Double.isNaN(s.tha) ? "–" : Count.n(s.tha, 2) + " t/ha", 16, k.ink, true));
 			c.addView(r);
 			out.add(c);
 		}
@@ -886,7 +903,7 @@ final class Farm3Page {
 	}
 
 	private void exportSheet(final Parcels.Parcel p) {
-		closeSheet();
+		drop();
 		sheet = k.new Sheet(root, "upload", Tr.t("Export", "Exportă") + " · " + p.name);
 		sheet.compact = true;
 		LinearLayout c = k.col();
@@ -894,19 +911,19 @@ final class Farm3Page {
 		UiKit.Strip w = new UiKit.Strip(act, k.px(8));
 		w.add(word(null, "PDF", false, new Runnable() {
 			public void run() {
-				closeSheet();
+				drop();
 				host.export(p, 0);
 			}
 		}));
 		w.add(word(null, "Excel (CSV)", false, new Runnable() {
 			public void run() {
-				closeSheet();
+				drop();
 				host.export(p, 1);
 			}
 		}));
 		w.add(word(null, Tr.t("Everything (ZIP)", "Tot (ZIP)"), false, new Runnable() {
 			public void run() {
-				closeSheet();
+				drop();
 				host.export(p, 2);
 			}
 		}));
@@ -922,7 +939,7 @@ final class Farm3Page {
 
 	/** "Note": what kind of note, then its sheet; P is the parcel (null: the one in focus, with the choice of parcel). */
 	private void chooser(final Parcels.Parcel p0) {
-		closeSheet();
+		drop();
 		final List<Parcels.Parcel> all = Parcels.sorted(act);
 		if (all.isEmpty()) return;
 		final Parcels.Parcel[] cur = { p0 != null ? p0 : Parcels.get(act, focus) != null ? Parcels.get(act, focus) : all.get(0) };
@@ -954,7 +971,7 @@ final class Farm3Page {
 			w.add(word(opts[i][0], opts[i][1], false, new Runnable() {
 				public void run() {
 					Parcels.Parcel p = cur[0];
-					closeSheet();
+					drop();
 					crops.attach(root);
 					if (which == 0) spraySheet(p);
 					else if (which == 1) sowChoose(p);
@@ -973,7 +990,7 @@ final class Farm3Page {
 
 	/** v3.031: the companion opens the window of one kind of note (the numbers of the "Note" sheet), on the parcel P. */
 	void noteKind(int which, Parcels.Parcel p) {
-		closeSheet();
+		drop();
 		crops.attach(root);
 		if (which == 0) spraySheet(p);
 		else if (which == 1) sowChoose(p);
@@ -1015,7 +1032,7 @@ final class Farm3Page {
 	}
 
 	private void spraySheet(final Parcels.Parcel p) {
-		closeSheet();
+		drop();
 		crops.attach(root);
 		sheet = k.new Sheet(root, "spray", Tr.t("Sprayed", "Stropit") + " · " + p.name);
 		sheet.compact = true;
@@ -1078,7 +1095,7 @@ final class Farm3Page {
 		ViewGroup more = new UiKit.Wrap(act, k.px(8));
 		more.addView(word(null, Tr.t("Another product, more details", "Alt produs, mai multe detalii") + " ›", false, new Runnable() {
 			public void run() {
-				closeSheet();
+				drop();
 				crops.attach(root);
 				crops.treatment(p, null);
 				// v3.032.01 (Viorel 31.12): the full form's Save notes the spraying; "Sprayed" does not come back (a second Save noted it twice)
@@ -1121,7 +1138,7 @@ sheet.tour(WinTours.spray());
 
 	/** Sown today: the crop as planned; one tap on Save. */
 	private void sowSheet(final Parcels.Parcel p, final int sub) {
-		closeSheet();
+		drop();
 		crops.attach(root);
 		final Crops.State st = CropStore.state(act, p);
 		if (sub < 0 || sub >= st.subs.size() || st.subs.get(sub).crop.length() == 0) {
@@ -1180,7 +1197,7 @@ sheet.tour(WinTours.spray());
 		c.addView(Tour.mark(add, "sw_more"), k.lp(-1, -2, 10));
 		LinearLayout more = word(null, Tr.t("Another crop or date", "Altă cultură sau dată") + "\u00a0›", false, new Runnable() {
 			public void run() {
-				closeSheet();
+				drop();
 				host.edit(p);
 			}
 		});
@@ -1209,7 +1226,7 @@ sheet.tour(WinTours.sow());
 	}
 
 	/** Cancel / Save: held at the bottom of a small phone or with large text, so it is seen without scrolling. */
-	private void pin(LinearLayout c, String label, Runnable run) {
+	void pin(LinearLayout c, String label, Runnable run) {
 		android.util.DisplayMetrics m = act.getResources().getDisplayMetrics();
 		boolean tight = m.widthPixels < k.px(600) && (m.heightPixels < k.px(700) || TextSize.get(act) * act.getResources().getConfiguration().fontScale > 1);
 		if (!tight) {
@@ -1224,7 +1241,7 @@ sheet.tour(WinTours.sow());
 	// ---- v3.030 (faza 3.b): an observation: weeds, diseases, pests, plants per square metre ----
 
 	private void observe(final Parcels.Parcel p) {
-		closeSheet();
+		drop();
 		crops.attach(root);
 		sheet = k.new Sheet(root, "eye", Tr.t("Observation", "Observație") + " · " + p.name);
 		sheet.compact = true;
@@ -1320,7 +1337,7 @@ sheet.tour(WinTours.sow());
 		if (changed != null) changed.run();
 	}
 
-	private void showUndo(String msg, Runnable undo) {
+	void showUndo(String msg, Runnable undo) {
 		dropUndo();
 		if (undo != null) undoBar(msg, undo, android.os.SystemClock.uptimeMillis() + 8000);
 	}
@@ -1366,9 +1383,15 @@ sheet.tour(WinTours.sow());
 		}, Math.max(0, end - android.os.SystemClock.uptimeMillis()));
 	}
 
-	private void dropUndo() {
+	void dropUndo() {
 		if (undoBar != null && undoBar.getParent() == root) root.removeView(undoBar);
 		undoBar = null;
+	}
+
+	/** v3.040: a count changed and its window is closed: the page shows it, the companion asks what else. */
+	void counted() {
+		refresh();
+		if (changed != null) changed.run();
 	}
 
 	/** Redraws the page (a record was saved elsewhere). */

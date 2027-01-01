@@ -155,6 +155,8 @@ final class DemoPage {
 		// v3.030 (Fermier 3.0, faza 3): the full journal and the trial date
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("The full journal: at sowing you can add the density, the rows and the fertiliser; “Note” has Observation, for weeds, diseases, pests and plants per m²; at harvest you can write the moisture and the losses. Oats are in the crop list.",
 				"Jurnalul complet: la semănat poți adăuga densitatea, rândurile și îngrășământul; „Notează” are Observație, pentru buruieni, boli, dăunători și plante pe m²; la recoltare poți scrie umiditatea și pierderile. Ovăzul e în lista de culturi."), "examples", DemoFarm.EXAMPLES));
+		// v3.040 (faza 4): the count in the field
+		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), countText(), "f3count", DemoFarm.COUNT));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("“Trial date”, on the example parcels screen: choose a day and the examples behave as if it were that day, with the weather of the same day of the year before. “Back to today” ends it.",
 				"„Data de probă”, pe ecranul parcelelor de exemplu: alegi o zi și exemplele se poartă ca atunci, cu vremea din aceeași zi a anului trecut. „Înapoi la azi” o încheie."), "examples", DemoFarm.EXAMPLES));
 		st.add(new Tour.Step(t3, Tr.t("Tutorial", "Tutorial"), Tr.t("The Trial log, opened from the example parcels screen, records only what Fermier 3.0 does. Save it on the phone and send it for analysis.",
@@ -559,5 +561,10 @@ final class DemoPage {
 			c.addView(Tour.mark(records(r), "record"), gap(6));
 		}
 		sv.addView(c, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
+	}
+
+	/** v3.040: what "Count in the field" is for (the tutorials). */
+	static String countText() {
+		return Tr.t("“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.", "„Numără în câmp”, în fila Producție: înainte de recoltare numeri cel puțin 5 probe în locuri diferite, iar aplicația estimează producția în t/ha și în tone. Fiecare probă se salvează imediat, fără internet.");
 	}
 }

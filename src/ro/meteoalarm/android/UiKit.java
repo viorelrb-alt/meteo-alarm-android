@@ -467,6 +467,12 @@ final class UiKit {
 			h.moveTo(4, 10); h.lineTo(20, 10); h.moveTo(8.5f, 3.5f); h.lineTo(8.5f, 7); h.moveTo(15.5f, 3.5f); h.lineTo(15.5f, 7);
 			h.moveTo(9, 15); h.lineTo(11.3f, 17.3f); h.lineTo(15.3f, 13);
 			break;
+		case "tally": // v3.040: the field count (four strokes and one across)
+			for (int i = 0; i < 4; i++) {
+				h.moveTo(6 + i * 4, 5); h.lineTo(6 + i * 4, 19);
+			}
+			h.moveTo(3.5f, 16); h.lineTo(20.5f, 8);
+			break;
 		case "chart":
 			h.moveTo(4, 4); h.lineTo(4, 20); h.lineTo(20, 20);
 			h.moveTo(8, 16); h.lineTo(8, 12); h.moveTo(12, 16); h.lineTo(12, 8); h.moveTo(16, 16); h.lineTo(16, 10.5f);

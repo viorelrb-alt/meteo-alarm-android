@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Ongezond voor gevoelige groepen
 Unhealthy	Ongezond
 Very unhealthy	Zeer ongezond
 Hazardous	Gevaarlijk
+Guide values for the mass of 1000 grains, at the count in the field.	Richtwaarden voor de massa van 1000 korrels, bij de telling op het veld.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Het standaardvocht van de opbrengst: 14 % voor granen, mais en soja, 9 % voor koolzaad en zonnebloem.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	“Tellen op het veld”, op het tabblad Productie: voor de oogst tel je minstens 5 monsters op verschillende plekken en de app schat de opbrengst in t/ha en in ton. Elk monster wordt meteen bewaard, zonder internet.
+Field count	Veldtelling
+Estimate the yield before the harvest, from samples counted in the field.	Schat de opbrengst voor de oogst, uit monsters geteld op het veld.
+Fermier 3.0 · count in the field	Fermier 3.0 · tellen op het veld
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Alleen met Fermier 3.0 aan: Productie › Tellen op het veld. Wat wordt geteld: aren bij tarwe, gerst en triticale, pluimen bij haver, kolven bij mais, hoofdjes bij zonnebloem, hauwen bij koolzaad en peulen bij soja. Bij aardappel, biet, groenten, wijnstok, boomgaard en luzerne verschijnt de knop niet. De massa van 1000 korrels is een richtwaarde tot je die van jou opschrijft. Neem de monsters op verschillende plekken, niet alleen aan de rand.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Na de oogst tonen Productie en Geschiedenis de schatting naast de echte opbrengst; ze worden alleen vergeleken als het vocht is opgeschreven.
+Counted in the field	Geteld op het veld
+%n ears/m²	%n aren/m²
+Count in the field	Tellen op het veld
+The subparcel	Het deelperceel
+Each subparcel has its own samples and its own estimate.	Elk deelperceel heeft zijn eigen monsters en zijn eigen schatting.
+What you count	Wat je telt
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Bij een gewas met een zelf geschreven naam kies je wat wordt geteld. Je kunt het wijzigen tot het eerste monster.
+The estimate	De schatting
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Vanaf 5 monsters toont de app hun gemiddelde in t/ha en in ton. De punten zijn de monsters, de streep is het gemiddelde. Monsters van alleen de goede plekken geven een te hoge schatting.
+Samples	Monsters
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Elk monster wordt meteen bewaard, zonder internet. Tik er een aan om het te verbeteren of te verwijderen; de knop met “+” voegt het volgende toe.
+The mass of 1000 grains	De massa van 1000 korrels
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	“Geschat” is een richtwaarde voor het gewas. Weeg 1000 korrels en schrijf hun massa op voor een betere schatting.
+What stays in the field at the harvest. It is taken off the estimate.	Wat bij de oogst op het veld blijft. Het gaat van de schatting af.
+Moisture (optional)	Vocht (optioneel)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Het vocht van de korrels die je hebt gewogen. Daarmee wordt de opbrengst bij het standaardvocht berekend en is ze met de oogst te vergelijken.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	De afstand tussen de rijen, in cm. Die komt van het zaaien; heb je hem daar niet opgeschreven, dan doe je dat hier één keer.
+What you counted	Wat je hebt geteld
+Measure a length of row, count along it and write both numbers.	Meet een lengte rij af, tel erlangs en schrijf beide getallen op.
+The grains	De korrels
+Count the grains on a few plants and write the average.	Tel de korrels van enkele planten en schrijf het gemiddelde op.
+Per m²	Per m²
+The app works it out from the length of row and the space between rows.	De app berekent het uit de rijlengte en de afstand tussen de rijen.
+Delete the sample	Monster verwijderen
+Takes the sample out. “Undo” brings it back right after.	Haalt het monster weg. “Ongedaan maken” brengt het direct daarna terug.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	“Tellen op het veld” schat de opbrengst uit je monsters: stuks per m² × korrels × de massa van 1000 korrels, min de verliezen. Er zijn minstens 5 monsters nodig.
+Estimated and harvested	Geschat en geoogst
+Estimated in the field	Geschat op het veld
+Difference	Verschil
+Both at %s % moisture.	Beide bij %s % vocht.
+Written at the harvest: %a t/ha at %b %.	Opgeschreven bij de oogst: %a t/ha bij %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Het vocht bij de oogst is niet opgeschreven, dus de twee zijn niet direct te vergelijken.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Het vocht van de bij de telling gewogen korrels is niet opgeschreven, dus de twee zijn niet direct te vergelijken.
+estimated in the field %s t/ha	geschat op het veld %s t/ha
+not compared: the moisture is missing	niet vergeleken: het vocht ontbreekt
+difference %a, at %b % moisture	verschil %a, bij %b % vocht
+%n samples	%n monsters
+estimated from %n samples	geschat uit %n monsters
+no estimate yet	nog geen schatting
+Take 5 samples from different places of the parcel, not only from the edge.	Neem 5 monsters op verschillende plekken van het perceel, niet alleen aan de rand.
+Take one more sample, from another place of the parcel, not only from the edge.	Neem nog een monster, op een andere plek van het perceel, niet alleen aan de rand.
+Take %n more samples from other places of the parcel, not only from the edge.	Neem nog %n monsters op andere plekken van het perceel, niet alleen aan de rand.
+Write the mass of 1000 grains to see the estimate.	Schrijf de massa van 1000 korrels op om de schatting te zien.
+the moisture of the grains weighed is not written	het vocht van de gewogen korrels is niet opgeschreven
+at %s % moisture	bij %s % vocht
+%a t on %b ha	%a t op %b ha
+The samples: from %a to %b t/ha	De monsters: van %a tot %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g voor 1000 zaden kan ver van je gewas liggen: weeg 1000 zaden voor een goede schatting.
+What do you count at “%s”?	Wat tel je bij “%s”?
+Mass of 1000 grains, g	Massa van 1000 korrels, g
+Moisture of the grains weighed, % (optional)	Vocht van de gewogen korrels, % (optioneel)
+Guide value	Richtwaarde
+%n grains	%n korrels
+Sample %n	Monster %n
+not written at sowing	niet opgeschreven bij het zaaien
+Between rows, written at sowing	Tussen rijen, van het zaaien
+Row counted, m	Getelde rij, m
+Cobs counted	Getelde kolven
+Flower heads counted	Getelde hoofdjes
+Plants on the row	Planten in de rij
+Panicles counted	Getelde pluimen
+Ears counted	Getelde aren
+Rows on a cob	Rijen op een kolf
+Seeds in a flower head, average	Zaden per hoofdje, gemiddeld
+Pods on a plant	Peulen per plant
+Grains in a panicle, average	Korrels per pluim, gemiddeld
+Grains in an ear, average	Korrels per aar, gemiddeld
+Grains on one row of the cob	Korrels op één rij van de kolf
+Grains in a pod	Korrels per peul
+1 m² = %s m of row	1 m² = %s m rij
+Write the space between rows	Schrijf de afstand tussen de rijen op
+Write a number above 0	Schrijf een getal boven 0
+Sample %n deleted	Monster %n verwijderd
+Cobs	Kolven
+Flower heads	Hoofdjes
+Pods	Peulen
+Panicles	Pluimen
+Ears	Aren
+%n cobs/m²	%n kolven/m²
+%n heads/m²	%n hoofdjes/m²
+%n pods/m²	%n peulen/m²
+%n panicles/m²	%n pluimen/m²
+%n of 5 samples	%n van 5 monsters
+Sample	Monster
+What was counted	Wat is geteld
+Counted on the row	Geteld in de rij
+Grains in one	Korrels per stuk
+Moisture of the grains weighed, %	Vocht van de gewogen korrels, %
