@@ -12,6 +12,7 @@ Trenutna različica: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Relief parcele|Vidite, kje se lahko nabira voda in kakšen je naklon.
 »+ 3.027 @flag Ikona za kraj|Dom, službo ali vikend prepoznate na prvi pogled.
 »+ 3.029 @info Novosti na kratko|Najprej to, kar vam pomaga; celoten seznam je pod »Podrobnosti«.
+»* 3.040 Popravki in stabilnejše delovanje
 »* 3.032.06 Popravki in stabilnejše delovanje
 »* 3.032.05 Izboljšave vmesnika
 »* 3.032.04 Popravki in stabilnejše delovanje

@@ -517,6 +517,23 @@ public class CountShotTest {
 		open(id, 1);
 		check(find(root(), Count.t(want) + " t/ha") != null || false, "in the journal");
 		end("10-jurnal");
+		// a note written in its window is read in the journal, a long one too (the row showed only the date)
+		String n1 = "Rugină pe frunze, la canal", n2 = "Am văzut mistreți lângă canal, în colțul de nord. Gardul electric e rupt pe vreo zece metri și trebuie reparat înainte de recoltare.";
+		for (String n : new String[] { n1, n2 }) {
+			ui().note(Parcels.get(app, id), null);
+			ShadowLooper.idleMainLooper();
+			field(Tr.t("Note", "Notă")).setText(n);
+			button(save);
+			close();
+		}
+		open(id, 1);
+		check(sees(" · " + n1) && sees(" · " + n2), "the notes' text in the journal");
+		end("10b-nota");
+		turn(!land);
+		open(id, 1);
+		check(sees(" · " + n1) && sees(" · " + n2), "the notes' text, turned");
+		shot("10c-nota-rotita");
+		turn(!land);
 		String csv = text(FullExport.tables("P", CropStore.events(a, id), null, null));
 		check(csv.contains(Tr.t("Ears", "Spice")) && !csv.contains("62:1:32"), "export " + csv);
 

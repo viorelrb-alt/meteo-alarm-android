@@ -12,6 +12,7 @@ Obecna wersja: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Rzeźba działki|Zobacz, gdzie może stać woda i jaki jest spadek.
 »+ 3.027 @flag Ikona miejscowości|Dom, pracę czy domek rozpoznasz od razu.
 »+ 3.029 @info Nowości w skrócie|Najpierw to, co pomaga; pełna lista jest pod „Szczegóły”.
+»* 3.040 Poprawki i stabilniejsze działanie
 »* 3.032.06 Poprawki i stabilniejsze działanie
 »* 3.032.05 Ulepszenia interfejsu
 »* 3.032.04 Poprawki i stabilniejsze działanie

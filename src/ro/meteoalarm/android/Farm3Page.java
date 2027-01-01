@@ -762,7 +762,7 @@ final class Farm3Page {
 			x += e.kind.equals(Crops.SOW) ? Crops.sowExtra(e) : e.kind.equals(Crops.HARVEST) ? Crops.harvestExtra(e) : "";
 		} else if (e.kind.equals(Crops.IRRIG)) {
 			x = e.get("mm").length() > 0 ? dec(e.get("mm")) + " mm" : dec(e.get("m3")) + " m³";
-		} else if (e.kind.equals(Crops.NOTE)) x = e.get("note");
+		} else if (e.kind.equals(Crops.NOTE)) x = e.get("text");
 		else if (e.kind.equals(Crops.OBS)) x = Crops.seenText(e);
 		else if (e.kind.equals(Crops.COUNT)) x = Count.line(e);
 		else if (e.kind.equals(Crops.LOST)) x = Crops.causeName(e.get("cause"));

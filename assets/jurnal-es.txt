@@ -12,6 +12,7 @@ Versión actual: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Relieve de la parcela|Ves dónde puede acumularse el agua y cuánta pendiente hay.
 »+ 3.027 @flag Icono para una localidad|Distingues de un vistazo tu casa, trabajo o cabaña.
 »+ 3.029 @info Novedades en breve|Primero lo que te ayuda; la lista completa está en «Detalles».
+»* 3.040 Correcciones y funcionamiento más estable
 »* 3.032.06 Correcciones y funcionamiento más estable
 »* 3.032.05 Mejoras de la interfaz
 »* 3.032.04 Correcciones y funcionamiento más estable

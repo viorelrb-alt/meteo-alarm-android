@@ -11,7 +11,9 @@ Funcții noi:
 ### Detalii
 #### v3.040
 + Numără în câmp: Estimezi producția înainte de recoltare, din probe numărate în câmp.
+* fix
 - Fermier 3.0 · numără în câmp: „Numără în câmp”, în fila Producție: înainte de recoltare numeri cel puțin 5 probe în locuri diferite, iar aplicația estimează producția în t/ha și în tone. Fiecare probă se salvează imediat, fără internet.
+- Corecturi și funcționare mai stabilă
 #### v3.032.06
 * fix
 - Corecturi și funcționare mai stabilă
@@ -81,7 +83,9 @@ Improvements:
 ### Details
 #### v3.040
 + Count in the field: Estimate the yield before the harvest, from samples counted in the field.
+* fix
 - Fermier 3.0 · count in the field: “Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.
+- Fixes and more stable running
 #### v3.032.06
 * fix
 - Fixes and more stable running
@@ -154,7 +158,9 @@ Improvements:
 ### Подробности
 #### v3.040
 + Брой на полето: Оценете добива преди жътвата от проби, преброени на полето.
+* fix
 - Fermier 3.0 · брой на полето: „Брой на полето“, в раздел Продукция: преди жътвата преброявате поне 5 проби на различни места, а приложението оценява добива в t/ha и в тонове. Всяка проба се записва веднага, без интернет.
+- Корекции и по-стабилна работа
 #### v3.032.06
 * fix
 - Корекции и по-стабилна работа
@@ -224,7 +230,9 @@ Vylepšení:
 ### Podrobnosti
 #### v3.040
 + Počítat na poli: Odhadněte výnos před sklizní ze vzorků spočítaných na poli.
+* fix
 - Fermier 3.0 · počítat na poli: „Počítat na poli“, na kartě Produkce: před sklizní spočítáte aspoň 5 vzorků na různých místech a aplikace odhadne výnos v t/ha a v tunách. Každý vzorek se uloží hned, bez internetu.
+- Opravy a stabilnější chod
 #### v3.032.06
 * fix
 - Opravy a stabilnější chod
@@ -294,7 +302,9 @@ Forbedringer:
 ### Detaljer
 #### v3.040
 + Tæl i marken: Anslå udbyttet før høsten ud fra prøver talt i marken.
+* fix
 - Fermier 3.0 · tæl i marken: “Tæl i marken”, på fanen Produktion: før høsten tæller du mindst 5 prøver forskellige steder, og appen anslår udbyttet i t/ha og i ton. Hver prøve gemmes med det samme, uden internet.
+- Rettelser og mere stabil drift
 #### v3.032.06
 * fix
 - Rettelser og mere stabil drift
@@ -364,7 +374,9 @@ Verbesserungen:
 ### Details
 #### v3.040
 + Auf dem Feld zählen: Schätze den Ertrag vor der Ernte, aus auf dem Feld gezählten Proben.
+* fix
 - Fermier 3.0 · auf dem Feld zählen: „Auf dem Feld zählen“, auf der Seite Ertrag: Vor der Ernte zählst du mindestens 5 Proben an verschiedenen Stellen, und die App schätzt den Ertrag in t/ha und in Tonnen. Jede Probe wird sofort gespeichert, ohne Internet.
+- Korrekturen und stabilerer Betrieb
 #### v3.032.06
 * fix
 - Korrekturen und stabilerer Betrieb
@@ -434,7 +446,9 @@ Verbesserungen:
 ### Λεπτομέρειες
 #### v3.040
 + Μέτρηση στο χωράφι: Εκτιμήστε την απόδοση πριν από τη συγκομιδή, από δείγματα που μετρήσατε στο χωράφι.
+* fix
 - Fermier 3.0 · μέτρηση στο χωράφι: «Μέτρηση στο χωράφι», στην καρτέλα Παραγωγή: πριν από τη συγκομιδή μετράτε τουλάχιστον 5 δείγματα σε διαφορετικά σημεία και η εφαρμογή εκτιμά την απόδοση σε t/ha και σε τόνους. Κάθε δείγμα αποθηκεύεται αμέσως, χωρίς ίντερνετ.
+- Διορθώσεις και πιο σταθερή λειτουργία
 #### v3.032.06
 * fix
 - Διορθώσεις και πιο σταθερή λειτουργία
@@ -504,7 +518,9 @@ Mejoras:
 ### Detalles
 #### v3.040
 + Contar en el campo: Estima el rendimiento antes de la cosecha, con muestras contadas en el campo.
+* fix
 - Fermier 3.0 · contar en el campo: «Contar en el campo», en la pestaña Producción: antes de la cosecha cuentas al menos 5 muestras en sitios distintos y la aplicación estima el rendimiento en t/ha y en toneladas. Cada muestra se guarda al momento, sin internet.
+- Correcciones y funcionamiento más estable
 #### v3.032.06
 * fix
 - Correcciones y funcionamiento más estable
@@ -574,7 +590,9 @@ Täiustused:
 ### Üksikasjad
 #### v3.040
 + Loenda põllul: Hinda saaki enne koristust põllul loendatud proovide järgi.
+* fix
 - Fermier 3.0 · loenda põllul: „Loenda põllul“, vahekaardil Toodang: enne koristust loendad vähemalt 5 proovi eri kohtades ja rakendus hindab saaki t/ha ja tonnides. Iga proov salvestub kohe, ilma internetita.
+- Parandused ja stabiilsem töö
 #### v3.032.06
 * fix
 - Parandused ja stabiilsem töö
@@ -644,7 +662,9 @@ Parannukset:
 ### Tiedot
 #### v3.040
 + Laske pellolla: Arvioi sato ennen korjuuta pellolla lasketuista näytteistä.
+* fix
 - Fermier 3.0 · laske pellolla: ”Laske pellolla”, välilehdellä Tuotanto: ennen korjuuta lasket vähintään 5 näytettä eri paikoista, ja sovellus arvioi sadon t/ha ja tonneina. Jokainen näyte tallentuu heti, ilman internetiä.
+- Korjauksia ja vakaampi toiminta
 #### v3.032.06
 * fix
 - Korjauksia ja vakaampi toiminta
@@ -714,7 +734,9 @@ Améliorations:
 ### Détails
 #### v3.040
 + Compter au champ: Estimez le rendement avant la récolte, à partir d'échantillons comptés au champ.
+* fix
 - Fermier 3.0 · compter au champ: « Compter au champ », dans l'onglet Production : avant la récolte, vous comptez au moins 5 échantillons à des endroits différents, et l'application estime le rendement en t/ha et en tonnes. Chaque échantillon est enregistré aussitôt, sans internet.
+- Corrections et fonctionnement plus stable
 #### v3.032.06
 * fix
 - Corrections et fonctionnement plus stable
@@ -784,7 +806,9 @@ Feabhsúcháin:
 ### Sonraí
 #### v3.040
 + Comhair sa ghort: Meas an toradh roimh an bhfómhar, ó shamplaí comhairthe sa ghort.
+* fix
 - Fermier 3.0 · comhair sa ghort: “Comhair sa ghort”, ar an gcluaisín Táirgeadh: roimh an bhfómhar comhaireann tú 5 shampla ar a laghad in áiteanna éagsúla, agus measann an aip an toradh i t/ha agus i dtonnaí. Sábháiltear gach sampla láithreach, gan idirlíon.
+- Ceartúcháin agus oibriú níos cobhsaí
 #### v3.032.06
 * fix
 - Ceartúcháin agus oibriú níos cobhsaí
@@ -854,7 +878,9 @@ Poboljšanja:
 ### Pojedinosti
 #### v3.040
 + Broji na polju: Procijenite prinos prije žetve, iz uzoraka izbrojenih na polju.
+* fix
 - Fermier 3.0 · broji na polju: „Broji na polju”, na kartici Proizvodnja: prije žetve brojite najmanje 5 uzoraka na različitim mjestima, a aplikacija procjenjuje prinos u t/ha i u tonama. Svaki se uzorak sprema odmah, bez interneta.
+- Ispravci i stabilniji rad
 #### v3.032.06
 * fix
 - Ispravci i stabilniji rad
@@ -924,7 +950,9 @@ Fejlesztések:
 ### Részletek
 #### v3.040
 + Számlálás a földön: Becsüld meg a termést aratás előtt, a földön megszámolt mintákból.
+* fix
 - Fermier 3.0 · számlálás a földön: „Számlálás a földön”, a Termés lapon: aratás előtt legalább 5 mintát számolsz meg különböző helyeken, és az alkalmazás megbecsüli a termést t/ha-ban és tonnában. Minden minta azonnal mentődik, internet nélkül is.
+- Javítások és stabilabb működés
 #### v3.032.06
 * fix
 - Javítások és stabilabb működés
@@ -994,7 +1022,9 @@ Miglioramenti:
 ### Dettagli
 #### v3.040
 + Conta in campo: Stima la resa prima del raccolto, da campioni contati in campo.
+* fix
 - Fermier 3.0 · conta in campo: «Conta in campo», nella scheda Produzione: prima del raccolto conti almeno 5 campioni in punti diversi e l'app stima la resa in t/ha e in tonnellate. Ogni campione si salva subito, senza internet.
+- Correzioni e funzionamento più stabile
 #### v3.032.06
 * fix
 - Correzioni e funzionamento più stabile
@@ -1064,7 +1094,9 @@ Patobulinimai:
 ### Išsamiau
 #### v3.040
 + Skaičiuoti lauke: Įvertinkite derlių prieš nuėmimą pagal lauke suskaičiuotus mėginius.
+* fix
 - Fermier 3.0 · skaičiuoti lauke: „Skaičiuoti lauke“, skirtuke Derlius: prieš derliaus nuėmimą suskaičiuojate bent 5 mėginius skirtingose vietose, o programa įvertina derlių t/ha ir tonomis. Kiekvienas mėginys išsaugomas iškart, be interneto.
+- Pataisymai ir stabilesnis veikimas
 #### v3.032.06
 * fix
 - Pataisymai ir stabilesnis veikimas
@@ -1134,7 +1166,9 @@ Uzlabojumi:
 ### Sīkāk
 #### v3.040
 + Skaitīt uz lauka: Novērtējiet ražu pirms novākšanas pēc uz lauka saskaitītiem paraugiem.
+* fix
 - Fermier 3.0 · skaitīt uz lauka: “Skaitīt uz lauka”, cilnē Raža: pirms ražas novākšanas saskaitāt vismaz 5 paraugus dažādās vietās, un lietotne novērtē ražu t/ha un tonnās. Katrs paraugs tiek saglabāts uzreiz, bez interneta.
+- Labojumi un stabilāka darbība
 #### v3.032.06
 * fix
 - Labojumi un stabilāka darbība
@@ -1204,7 +1238,9 @@ Titjib:
 ### Dettalji
 #### v3.040
 + Għodd fl-għalqa: Stma r-rendiment qabel il-ħsad, minn kampjuni magħduda fl-għalqa.
+* fix
 - Fermier 3.0 · għodd fl-għalqa: “Għodd fl-għalqa”, fit-tab Produzzjoni: qabel il-ħsad tgħodd mill-inqas 5 kampjuni f'postijiet differenti, u l-app tistma r-rendiment f't/ha u f'tunnellati. Kull kampjun jiġi ssejvjat mill-ewwel, mingħajr internet.
+- Tiswijiet u tħaddim aktar stabbli
 #### v3.032.06
 * fix
 - Tiswijiet u tħaddim aktar stabbli
@@ -1274,7 +1310,9 @@ Verbeteringen:
 ### Details
 #### v3.040
 + Tellen op het veld: Schat de opbrengst voor de oogst, uit monsters geteld op het veld.
+* fix
 - Fermier 3.0 · tellen op het veld: “Tellen op het veld”, op het tabblad Productie: voor de oogst tel je minstens 5 monsters op verschillende plekken en de app schat de opbrengst in t/ha en in ton. Elk monster wordt meteen bewaard, zonder internet.
+- Fouten hersteld en stabielere werking
 #### v3.032.06
 * fix
 - Fouten hersteld en stabielere werking
@@ -1344,7 +1382,9 @@ Ulepszenia:
 ### Szczegóły
 #### v3.040
 + Policz w polu: Oszacuj plon przed zbiorem, z próbek policzonych w polu.
+* fix
 - Fermier 3.0 · policz w polu: „Policz w polu”, na karcie Produkcja: przed zbiorem liczysz co najmniej 5 próbek w różnych miejscach, a aplikacja szacuje plon w t/ha i w tonach. Każda próbka zapisuje się od razu, bez internetu.
+- Poprawki i stabilniejsze działanie
 #### v3.032.06
 * fix
 - Poprawki i stabilniejsze działanie
@@ -1414,7 +1454,9 @@ Melhorias:
 ### Detalhes
 #### v3.040
 + Contar no campo: Estime a produção antes da colheita, com amostras contadas no campo.
+* fix
 - Fermier 3.0 · contar no campo: «Contar no campo», no separador Produção: antes da colheita conta pelo menos 5 amostras em locais diferentes e a aplicação estima a produção em t/ha e em toneladas. Cada amostra é guardada logo, sem internet.
+- Correções e funcionamento mais estável
 #### v3.032.06
 * fix
 - Correções e funcionamento mais estável
@@ -1484,7 +1526,9 @@ Melhorias:
 ### Подробнее
 #### v3.040
 + Посчитать в поле: Оцените урожай до уборки по пробам, подсчитанным в поле.
+* fix
 - Fermier 3.0 · посчитать в поле: «Посчитать в поле» на вкладке «Продукция»: до уборки вы считаете не менее 5 проб в разных местах, а приложение оценивает урожайность в т/га и в тоннах. Каждая проба сохраняется сразу, без интернета.
+- Исправления и более стабильная работа
 #### v3.032.06
 * fix
 - Исправления и более стабильная работа
@@ -1554,7 +1598,9 @@ Vylepšenia:
 ### Podrobnosti
 #### v3.040
 + Počítať na poli: Odhadnite úrodu pred zberom zo vzoriek spočítaných na poli.
+* fix
 - Fermier 3.0 · počítať na poli: „Počítať na poli“, na karte Produkcia: pred zberom spočítate aspoň 5 vzoriek na rôznych miestach a aplikácia odhadne úrodu v t/ha a v tonách. Každá vzorka sa uloží hneď, bez internetu.
+- Opravy a stabilnejší chod
 #### v3.032.06
 * fix
 - Opravy a stabilnejší chod
@@ -1624,7 +1670,9 @@ Izboljšave:
 ### Podrobnosti
 #### v3.040
 + Štej na polju: Ocenite pridelek pred žetvijo iz vzorcev, preštetih na polju.
+* fix
 - Fermier 3.0 · štej na polju: »Štej na polju«, na zavihku Pridelek: pred žetvijo preštejete vsaj 5 vzorcev na različnih mestih, aplikacija pa oceni pridelek v t/ha in v tonah. Vsak vzorec se shrani takoj, brez interneta.
+- Popravki in stabilnejše delovanje
 #### v3.032.06
 * fix
 - Popravki in stabilnejše delovanje
@@ -1694,7 +1742,9 @@ Izboljšave:
 ### Детаљи
 #### v3.040
 + Броји на њиви: Процените принос пре жетве, из узорака избројаних на њиви.
+* fix
 - Fermier 3.0 · броји на њиви: „Броји на њиви”, на картици Proizvodnja: пре жетве бројите најмање 5 узорака на различитим местима, а апликација процењује принос у t/ha и у тонама. Сваки узорак се чува одмах, без интернета.
+- Исправке и стабилнији рад
 #### v3.032.06
 * fix
 - Исправке и стабилнији рад
@@ -1764,7 +1814,9 @@ Förbättringar:
 ### Detaljer
 #### v3.040
 + Räkna i fält: Uppskatta skörden i förväg, från prover räknade i fält.
+* fix
 - Fermier 3.0 · räkna i fält: ”Räkna i fält”, på fliken Produktion: före skörden räknar du minst 5 prover på olika ställen, och appen uppskattar skörden i t/ha och i ton. Varje prov sparas direkt, utan internet.
+- Rättningar och stabilare drift
 #### v3.032.06
 * fix
 - Rättningar och stabilare drift
@@ -1834,7 +1886,9 @@ Yeni özellikler:
 ### Ayrıntılar
 #### v3.040
 + Tarlada say: Verimi hasattan önce, tarlada sayılan örneklerden tahmin edin.
+* fix
 - Fermier 3.0 · tarlada say: Üretim sekmesindeki “Tarlada say”: hasattan önce farklı yerlerde en az 5 örnek sayarsınız, uygulama verimi t/ha ve ton olarak tahmin eder. Her örnek internet olmadan hemen kaydedilir.
+- Düzeltmeler ve daha kararlı çalışma
 #### v3.032.06
 * fix
 - Düzeltmeler ve daha kararlı çalışma
@@ -1904,7 +1958,9 @@ Yeni özellikler:
 ### Докладніше
 #### v3.040
 + Порахувати в полі: Оцініть урожай до збирання за пробами, порахованими в полі.
+* fix
 - Fermier 3.0 · порахувати в полі: «Порахувати в полі» на вкладці «Продукція»: до збирання ви рахуєте щонайменше 5 проб у різних місцях, а застосунок оцінює врожайність у т/га і в тоннах. Кожна проба зберігається одразу, без інтернету.
+- Виправлення та стабільніша робота
 #### v3.032.06
 * fix
 - Виправлення та стабільніша робота

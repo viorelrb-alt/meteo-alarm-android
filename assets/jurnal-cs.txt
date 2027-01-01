@@ -12,6 +12,7 @@ Současná verze: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Reliéf pozemku|Uvidíte, kde se může držet voda a jaký je sklon.
 »+ 3.027 @flag Ikona místa|Domov, práci nebo chatu poznáte na první pohled.
 »+ 3.029 @info Novinky stručně|Nejprve to, co vám pomůže; úplný seznam je pod „Podrobnosti“.
+»* 3.040 Opravy a stabilnější chod
 »* 3.032.06 Opravy a stabilnější chod
 »* 3.032.05 Vylepšení rozhraní
 »* 3.032.04 Opravy a stabilnější chod

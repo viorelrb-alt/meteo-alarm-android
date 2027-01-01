@@ -12,6 +12,7 @@ Verżjoni attwali: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Ir-riljev tar-raba’|Ara fejn jista’ jinġabar l-ilma u kemm hu wieqaf.
 »+ 3.027 @flag Ikona għal post|Agħraf id-dar, ix-xogħol jew il-kabina f’daqqa t’għajn.
 »+ 3.029 @info L-aħbarijiet fil-qosor|L-ewwel dak li jgħinek; il-lista sħiħa tinsab f’“Dettalji”.
+»* 3.040 Tiswijiet u tħaddim aktar stabbli
 »* 3.032.06 Tiswijiet u tħaddim aktar stabbli
 »* 3.032.05 Titjib fl-interfaċċja
 »* 3.032.04 Tiswijiet u tħaddim aktar stabbli

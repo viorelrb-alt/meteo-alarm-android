@@ -12,6 +12,7 @@ Leagan reatha: v.3.040 · 01.01.2027
 »+ 3.012 @mountain Rilíf na páirce|Feic cá bhféadfadh uisce bailiú agus cé chomh géar is atá an fhána.
 »+ 3.027 @flag Deilbhín do bhaile|Aithin an teach, an obair nó an cábán le súil amháin.
 »+ 3.029 @info An nuacht go gairid|Ar dtús an rud a chabhraíonn leat; tá an liosta iomlán faoi “Sonraí”.
+»* 3.040 Ceartúcháin agus oibriú níos cobhsaí
 »* 3.032.06 Ceartúcháin agus oibriú níos cobhsaí
 »* 3.032.05 Feabhsuithe ar an gcomhéadan
 »* 3.032.04 Ceartúcháin agus oibriú níos cobhsaí
