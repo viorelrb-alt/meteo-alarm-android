@@ -1,4 +1,4 @@
-Nuværende version: v.3.040.01 · 01.01.2027
+Nuværende version: v.3.040.02 · 01.01.2027
 » Kort fortalt, hvad denne version bringer:
 »+ 3.040 @f3 Tæl i marken|Anslå udbyttet før høsten ud fra prøver talt i marken.
 »+ 3.032 @book Robottens telefon|Robottens vindue ligner en lille telefon med brede knapper, der er lette at trykke på.
@@ -12,6 +12,7 @@ Nuværende version: v.3.040.01 · 01.01.2027
 »+ 3.012 @mountain Markens terræn|Se hvor vandet kan samle sig, og hvor stejlt der er.
 »+ 3.027 @flag Ikon for en by|Kend hjemmet, arbejdet eller hytten på et øjeblik.
 »+ 3.029 @info Nyheder kort fortalt|Først det der hjælper dig; den fulde liste er under „Detaljer“.
+»* 3.040.02 Rettelser og mere stabil drift
 »* 3.040.01 Rettelser og mere stabil drift
 »* 3.040 Rettelser og mere stabil drift
 »* 3.032.06 Rettelser og mere stabil drift
