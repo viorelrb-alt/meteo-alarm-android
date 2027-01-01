@@ -1,4 +1,4 @@
-Versão atual: v.3.040.01 · 01.01.2027
+Versão atual: v.3.040.02 · 01.01.2027
 » Em resumo, o que traz esta versão:
 »+ 3.040 @f3 Contar no campo|Estime a produção antes da colheita, com amostras contadas no campo.
 »+ 3.032 @book O telefone do robô|A janela do robô parece um pequeno telefone, com botões largos, fáceis de tocar.
@@ -12,6 +12,7 @@ Versão atual: v.3.040.01 · 01.01.2027
 »+ 3.012 @mountain Relevo da parcela|Veja onde a água se pode acumular e qual é o declive.
 »+ 3.027 @flag Ícone para uma localidade|Reconheça casa, trabalho ou cabana num relance.
 »+ 3.029 @info Novidades em resumo|Primeiro o que o ajuda; a lista completa está em «Detalhes».
+»* 3.040.02 Correções e funcionamento mais estável
 »* 3.040.01 Correções e funcionamento mais estável
 »* 3.040 Correções e funcionamento mais estável
 »* 3.032.06 Correções e funcionamento mais estável

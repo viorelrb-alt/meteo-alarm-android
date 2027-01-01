@@ -541,7 +541,22 @@ public class CountShotTest {
 			button(save);
 			close();
 		}
+		// v3.040.02: a phase seen, chosen in its window
+		String[] ph = Agro.stageNames(CropStore.state(app, Parcels.get(app, id)).subs.get(0).crop().type);
+		String f1 = ph[ph.length - 2].toLowerCase(new Locale(lang));
+		// (seen today, so its row is at the top of the journal)
+		Crops.State sp = CropStore.state(app, Parcels.get(app, id));
+		sp.subs.get(0).seenOn = "";
+		CropStore.save(app, Parcels.get(app, id), sp);
+		ui().phase(Parcels.get(app, id), 0);
+		ShadowLooper.idleMainLooper();
+		button(f1);
+		button(save);
+		close();
+		check(last(id, Crops.PHASE).get("name").equals(ph[ph.length - 2]), "the phase is saved");
 		open(id, 1);
+		shot("10a-faza");
+		check(sees(" · " + f1), "the phase's name in the journal: " + f1);
 		check(sees(" · " + n1) && sees(" · " + n2), "the notes' text in the journal");
 		check(sees(" · " + m1) && sees(" · " + m2), "the measured values in the journal: " + m1);
 		end("10b-nota");
@@ -549,6 +564,7 @@ public class CountShotTest {
 		open(id, 1);
 		check(sees(" · " + n1) && sees(" · " + n2), "the notes' text, turned");
 		check(sees(" · " + m1), "the measured values, turned");
+		check(sees(" · " + f1), "the phase's name, turned");
 		shot("10c-nota-rotita");
 		turn(!land);
 		String csv = text(FullExport.tables("P", CropStore.events(a, id), null, null));
