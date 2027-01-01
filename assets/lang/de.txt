@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Ungesund für empfindliche Gruppen
 Unhealthy	Ungesund
 Very unhealthy	Sehr ungesund
 Hazardous	Gefährlich
+Guide values for the mass of 1000 grains, at the count in the field.	Richtwerte für die Masse von 1000 Körnern bei der Feldzählung.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Die Standardfeuchte des Ertrags: 14 % bei Getreide, Mais und Soja, 9 % bei Raps und Sonnenblume.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	„Auf dem Feld zählen“, auf der Seite Ertrag: Vor der Ernte zählst du mindestens 5 Proben an verschiedenen Stellen, und die App schätzt den Ertrag in t/ha und in Tonnen. Jede Probe wird sofort gespeichert, ohne Internet.
+Field count	Feldzählung
+Estimate the yield before the harvest, from samples counted in the field.	Schätze den Ertrag vor der Ernte, aus auf dem Feld gezählten Proben.
+Fermier 3.0 · count in the field	Fermier 3.0 · auf dem Feld zählen
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Nur mit eingeschaltetem Fermier 3.0: Ertrag › Auf dem Feld zählen. Gezählt werden: Ähren bei Weizen, Gerste und Triticale, Rispen bei Hafer, Kolben bei Mais, Körbe bei Sonnenblume, Schoten bei Raps und Hülsen bei Soja. Bei Kartoffel, Rübe, Gemüse, Reben, Obst und Luzerne erscheint der Knopf nicht. Die Masse von 1000 Körnern ist ein Richtwert, bis du deine einträgst. Nimm die Proben an verschiedenen Stellen, nicht nur am Rand.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Nach der Ernte zeigen Ertrag und Verlauf die Schätzung neben dem echten Ertrag; verglichen wird nur, wenn die Feuchte eingetragen ist.
+Counted in the field	Auf dem Feld gezählt
+%n ears/m²	%n Ähren/m²
+Count in the field	Auf dem Feld zählen
+The subparcel	Die Teilparzelle
+Each subparcel has its own samples and its own estimate.	Jede Teilparzelle hat ihre eigenen Proben und ihre eigene Schätzung.
+What you count	Was du zählst
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Bei einer Kultur mit eigenem Namen wählst du, was gezählt wird. Das lässt sich bis zur ersten Probe ändern.
+The estimate	Die Schätzung
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Ab 5 Proben zeigt die App ihren Mittelwert in t/ha und in Tonnen. Die Punkte sind die Proben, der Strich ist der Mittelwert. Proben nur von guten Stellen ergeben eine zu hohe Schätzung.
+Samples	Proben
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Jede Probe wird sofort gespeichert, ohne Internet. Tippe eine an, um sie zu ändern oder zu löschen; der Knopf mit „+“ fügt die nächste hinzu.
+The mass of 1000 grains	Die Masse von 1000 Körnern
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	„Geschätzt“ ist ein Richtwert für die Kultur. Wiege 1000 Körner und trage ihre Masse ein, für eine bessere Schätzung.
+What stays in the field at the harvest. It is taken off the estimate.	Was bei der Ernte auf dem Feld bleibt. Es wird von der Schätzung abgezogen.
+Moisture (optional)	Feuchte (optional)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Die Feuchte der gewogenen Körner. Damit wird der Ertrag bei Standardfeuchte berechnet und lässt sich mit der Ernte vergleichen.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Der Reihenabstand in cm. Er kommt von der Saat; hast du ihn dort nicht eingetragen, trägst du ihn hier einmal ein.
+What you counted	Was du gezählt hast
+Measure a length of row, count along it and write both numbers.	Miss eine Reihenlänge ab, zähle auf ihr und trage beide Zahlen ein.
+The grains	Die Körner
+Count the grains on a few plants and write the average.	Zähle die Körner an einigen Pflanzen und trage den Mittelwert ein.
+Per m²	Pro m²
+The app works it out from the length of row and the space between rows.	Die App berechnet es aus der Reihenlänge und dem Reihenabstand.
+Delete the sample	Probe löschen
+Takes the sample out. “Undo” brings it back right after.	Entfernt die Probe. „Rückgängig“ holt sie gleich danach zurück.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	„Auf dem Feld zählen“ schätzt den Ertrag aus deinen Proben: Stück pro m² × Körner × Masse von 1000 Körnern, minus die Verluste. Es braucht mindestens 5 Proben.
+Estimated and harvested	Geschätzt und geerntet
+Estimated in the field	Auf dem Feld geschätzt
+Difference	Unterschied
+Both at %s % moisture.	Beide bei %s % Feuchte.
+Written at the harvest: %a t/ha at %b %.	Bei der Ernte eingetragen: %a t/ha bei %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Die Feuchte bei der Ernte ist nicht eingetragen, daher lassen sich die beiden nicht direkt vergleichen.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Die Feuchte der bei der Zählung gewogenen Körner ist nicht eingetragen, daher lassen sich die beiden nicht direkt vergleichen.
+estimated in the field %s t/ha	auf dem Feld geschätzt %s t/ha
+not compared: the moisture is missing	nicht verglichen: die Feuchte fehlt
+difference %a, at %b % moisture	Unterschied %a, bei %b % Feuchte
+%n samples	%n Proben
+estimated from %n samples	geschätzt aus %n Proben
+no estimate yet	noch keine Schätzung
+Take 5 samples from different places of the parcel, not only from the edge.	Nimm 5 Proben an verschiedenen Stellen der Parzelle, nicht nur am Rand.
+Take one more sample, from another place of the parcel, not only from the edge.	Nimm noch eine Probe an einer anderen Stelle der Parzelle, nicht nur am Rand.
+Take %n more samples from other places of the parcel, not only from the edge.	Nimm noch %n Proben an anderen Stellen der Parzelle, nicht nur am Rand.
+Write the mass of 1000 grains to see the estimate.	Trage die Masse von 1000 Körnern ein, um die Schätzung zu sehen.
+the moisture of the grains weighed is not written	die Feuchte der gewogenen Körner ist nicht eingetragen
+at %s % moisture	bei %s % Feuchte
+%a t on %b ha	%a t auf %b ha
+The samples: from %a to %b t/ha	Die Proben: von %a bis %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g für 1000 Kerne können weit von deiner Kultur entfernt sein: Wiege 1000 Kerne für eine gute Schätzung.
+What do you count at “%s”?	Was zählst du bei „%s“?
+Mass of 1000 grains, g	Masse von 1000 Körnern, g
+Moisture of the grains weighed, % (optional)	Feuchte der gewogenen Körner, % (optional)
+Guide value	Richtwert
+%n grains	%n Körner
+Sample %n	Probe %n
+not written at sowing	bei der Saat nicht eingetragen
+Between rows, written at sowing	Reihenabstand, von der Saat
+Row counted, m	Gezählte Reihe, m
+Cobs counted	Gezählte Kolben
+Flower heads counted	Gezählte Körbe
+Plants on the row	Pflanzen in der Reihe
+Panicles counted	Gezählte Rispen
+Ears counted	Gezählte Ähren
+Rows on a cob	Reihen am Kolben
+Seeds in a flower head, average	Kerne pro Korb, Mittelwert
+Pods on a plant	Hülsen pro Pflanze
+Grains in a panicle, average	Körner pro Rispe, Mittelwert
+Grains in an ear, average	Körner pro Ähre, Mittelwert
+Grains on one row of the cob	Körner in einer Kolbenreihe
+Grains in a pod	Körner pro Hülse
+1 m² = %s m of row	1 m² = %s m Reihe
+Write the space between rows	Trage den Reihenabstand ein
+Write a number above 0	Trage eine Zahl über 0 ein
+Sample %n deleted	Probe %n gelöscht
+Cobs	Kolben
+Flower heads	Körbe
+Pods	Hülsen
+Panicles	Rispen
+Ears	Ähren
+%n cobs/m²	%n Kolben/m²
+%n heads/m²	%n Körbe/m²
+%n pods/m²	%n Hülsen/m²
+%n panicles/m²	%n Rispen/m²
+%n of 5 samples	%n von 5 Proben
+Sample	Probe
+What was counted	Was gezählt wurde
+Counted on the row	In der Reihe gezählt
+Grains in one	Körner pro Stück
+Moisture of the grains weighed, %	Feuchte der gewogenen Körner, %

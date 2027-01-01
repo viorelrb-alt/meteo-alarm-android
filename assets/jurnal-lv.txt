@@ -1,5 +1,6 @@
-Pašreizējā versija: v.3.032.06 · 31.12.2026
+Pašreizējā versija: v.3.040 · 01.01.2027
 » Īsumā, ko sniedz šī versija:
+»+ 3.040 @f3 Skaitīt uz lauka|Novērtējiet ražu pirms novākšanas pēc uz lauka saskaitītiem paraugiem.
 »+ 3.032 @book Robota tālrunis|Robota logs izskatās kā mazs tālrunis ar platām, viegli pieskaramām pogām.
 »+ 3.031 @book Lauksaimnieka pavadonis|Robots jautā, ko vēlaties darīt.
 »+ 3.030.06 @help Pamācība logos|Pieskaries (?) un loga daļas pa vienai iedegas ar paskaidrojumiem.
@@ -27,6 +28,7 @@ Pašreizējā versija: v.3.032.06 · 31.12.2026
 »* 3.029.01 Saskarnes uzlabojumi
 »* 3.029 Saskarnes uzlabojumi
 »* 3.028.02 Labojumi un stabilāka darbība
+»@f3 Fermier 3.0 · skaitīt uz lauka|“Skaitīt uz lauka”, cilnē Raža: pirms ražas novākšanas saskaitāt vismaz 5 paraugus dažādās vietās, un lietotne novērtē ražu t/ha un tonnās. Katrs paraugs tiek saglabāts uzreiz, bez interneta.
 »@book Robota tālrunis|Tā logs izskatās kā mazs tālrunis. Kad vieta mainās, robots aizlido turp un tālrunis atkal atveras. Velciet robotu uz otru pusi, lai pārvietotu arī tālruni. Turot savu tālruni horizontāli, “Rediģēt lauku” ir divas kolonnas; kamēr robota tālrunis ir atvērts, lapa paliek otrā ekrāna pusē. Tā burbulis parāda pogas attēlu, kurai jāpieskaras.
 »@book Lauksaimnieka pavadonis|Lauksaimnieka lapās robots jautā, ko vēlaties darīt, aizved uz vajadzīgo logu un pēc saglabāšanas jautā, ko vēl. Pieskarieties tam, lai pajautātu, ko skaitlis nozīmē, no kurienes tas ir un kad atjaunināts. Turiet un velciet, lai pārvietotu. “Apturēt pavadoni” tajā vai ⚙︎ › Lauksaimnieka pavadonis to izslēdz un ieslēdz. Tas nekad pats neko neraksta: saglabājat tikai jūs.
 »@help Pamācība katrā logā|(?) loga virsrakstā sāk apskati: daļas pa vienai iedegas, un redzi, ko katra dara. Lielam tekstam vārdi uz pogām vairs netiek lauzti.

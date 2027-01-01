@@ -1,5 +1,6 @@
-Geçerli sürüm: v.3.032.06 · 31.12.2026
+Geçerli sürüm: v.3.040 · 01.01.2027
 » Kısaca, bu sürümün getirdikleri:
+»+ 3.040 @f3 Tarlada say|Verimi hasattan önce, tarlada sayılan örneklerden tahmin edin.
 »+ 3.032 @book Robotun telefonu|Robotun penceresi küçük bir telefona benzer; geniş düğmelerine kolayca dokunulur.
 »+ 3.031 @book Çiftçi rehberi|Robot ne yapmak istediğinizi sorar.
 »+ 3.030.06 @help Pencerelerde rehber|(?) simgesine dokun, pencerenin bölümleri sırayla ışıklanır ve açıklanır.
@@ -27,6 +28,7 @@ Geçerli sürüm: v.3.032.06 · 31.12.2026
 »* 3.029.01 Arayüz iyileştirmeleri
 »* 3.029 Arayüz iyileştirmeleri
 »* 3.028.02 Düzeltmeler ve daha kararlı çalışma
+»@f3 Fermier 3.0 · tarlada say|Üretim sekmesindeki “Tarlada say”: hasattan önce farklı yerlerde en az 5 örnek sayarsınız, uygulama verimi t/ha ve ton olarak tahmin eder. Her örnek internet olmadan hemen kaydedilir.
 »@book Robotun telefonu|Penceresi küçük bir telefona benzer. Yeri değişince robot oraya uçar ve telefon yeniden açılır. Telefonu da taşımak için robotu diğer tarafa sürükleyin. Telefonunuzu yatay tuttuğunuzda “Parseli düzenle” iki sütunludur; robotun telefonu açıkken sayfa ekranın diğer yarısında kalır. Baloncuğu, dokunmanız gereken düğmenin resmini gösterir.
 »@book Çiftçi rehberi|Çiftçi sayfalarında bir robot ne yapmak istediğinizi sorar, sizi doğru pencereye götürür ve kaydettikten sonra başka ne istediğinizi sorar. Bir sayının ne anlama geldiğini, nereden geldiğini ve ne zaman güncellendiğini sormak için dokunun. Taşımak için basılı tutup sürükleyin. İçindeki “Rehberi durdur” ya da ⚙︎ › Çiftçi rehberi onu kapatır ve açar. Kendi başına asla bir şey yazmaz: yalnızca siz kaydedersiniz.
 »@help Her pencerede bir rehber|Bir pencerenin başlığındaki (?) bir tur başlatır: bölümler sırayla ışıklanır ve her birinin ne yaptığını görürsün. Büyük metinde düğmelerdeki sözcükler artık bölünmez.

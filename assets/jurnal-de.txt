@@ -1,5 +1,6 @@
-Aktuelle Version: v.3.032.06 · 31.12.2026
+Aktuelle Version: v.3.040 · 01.01.2027
 » Kurz gesagt, was diese Version bringt:
+»+ 3.040 @f3 Auf dem Feld zählen|Schätze den Ertrag vor der Ernte, aus auf dem Feld gezählten Proben.
 »+ 3.032 @book Das Telefon des Roboters|Das Fenster des Roboters sieht aus wie ein kleines Telefon, mit breiten, leicht zu tippenden Tasten.
 »+ 3.031 @book Ratgeber für Landwirte|Der Roboter fragt, was Sie tun möchten.
 »+ 3.030.06 @help Anleitung in Fenstern|Tippe auf (?) und die Teile des Fensters leuchten nacheinander auf, mit Erklärungen.
@@ -27,6 +28,7 @@ Aktuelle Version: v.3.032.06 · 31.12.2026
 »* 3.029.01 Verbesserungen der Oberfläche
 »* 3.029 Verbesserungen der Oberfläche
 »* 3.028.02 Korrekturen und stabilerer Betrieb
+»@f3 Fermier 3.0 · auf dem Feld zählen|„Auf dem Feld zählen“, auf der Seite Ertrag: Vor der Ernte zählst du mindestens 5 Proben an verschiedenen Stellen, und die App schätzt den Ertrag in t/ha und in Tonnen. Jede Probe wird sofort gespeichert, ohne Internet.
 »@book Das Telefon des Roboters|Sein Fenster sieht aus wie ein kleines Telefon. Wenn sich sein Platz ändert, fliegt der Roboter dorthin und das Telefon öffnet sich wieder. Ziehen Sie den Roboter auf die andere Seite, um auch das Telefon zu verschieben. Wenn Sie Ihr Telefon quer halten, hat „Parzelle ändern“ zwei Spalten; solange das Telefon des Roboters offen ist, bleibt die Seite auf der anderen Hälfte des Bildschirms. Seine Sprechblase zeigt das Bild der Taste, auf die Sie tippen sollen.
 »@book Ratgeber für Landwirte|Auf den Landwirt-Seiten fragt ein Roboter, was Sie tun möchten, bringt Sie zum richtigen Fenster und fragt nach dem Speichern, was noch. Tippen Sie ihn an, um zu fragen, was eine Zahl bedeutet, woher sie kommt und wann sie aktualisiert wurde. Gedrückt halten und ziehen zum Verschieben. „Ratgeber beenden“ darin oder ⚙︎ › Ratgeber für Landwirte schaltet ihn aus und ein. Er schreibt nie selbst etwas: Nur Sie speichern.
 »@help Eine Anleitung in jedem Fenster|Das (?) im Titel eines Fensters startet eine Tour: Die Teile leuchten nacheinander auf und du siehst, was jedes tut. Bei großer Schrift werden Wörter auf Schaltflächen nicht mehr getrennt.

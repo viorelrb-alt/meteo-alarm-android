@@ -1,5 +1,6 @@
-Praegune versioon: v.3.032.06 · 31.12.2026
+Praegune versioon: v.3.040 · 01.01.2027
 » Lühidalt, mida see versioon toob:
+»+ 3.040 @f3 Loenda põllul|Hinda saaki enne koristust põllul loendatud proovide järgi.
 »+ 3.032 @book Roboti telefon|Roboti aken näeb välja nagu väike telefon, laiade nuppudega, mida on lihtne puudutada.
 »+ 3.031 @book Põllumehe juhend|Robot küsib, mida soovite teha.
 »+ 3.030.06 @help Juhend akendes|Puuduta (?) ja akna osad süttivad ükshaaval selgitustega.
@@ -27,6 +28,7 @@ Praegune versioon: v.3.032.06 · 31.12.2026
 »* 3.029.01 Kasutajaliidese täiustused
 »* 3.029 Kasutajaliidese täiustused
 »* 3.028.02 Parandused ja stabiilsem töö
+»@f3 Fermier 3.0 · loenda põllul|„Loenda põllul“, vahekaardil Toodang: enne koristust loendad vähemalt 5 proovi eri kohtades ja rakendus hindab saaki t/ha ja tonnides. Iga proov salvestub kohe, ilma internetita.
 »@book Roboti telefon|Selle aken näeb välja nagu väike telefon. Kui koht muutub, lendab robot sinna ja telefon avaneb uuesti. Lohistage robot teisele poole, et ka telefoni liigutada. Kui hoiate oma telefoni külili, on lehel „Muuda põldu“ kaks veergu; kuni roboti telefon on avatud, jääb leht ekraani teisele poolele. Tema jutumull näitab selle nupu pilti, mida puudutada.
 »@book Põllumehe juhend|Põllumehe lehtedel küsib robot, mida soovite teha, viib õigesse aknasse ja pärast salvestamist küsib, mida veel. Puudutage seda, et küsida, mida number tähendab, kust see tuleb ja millal uuendati. Hoidke ja lohistage liigutamiseks. „Peata juhend“ selles või ⚙︎ › Põllumehe juhend lülitab selle välja ja sisse. See ei kirjuta kunagi ise midagi: salvestate ainult teie.
 »@help Juhend igas aknas|Akna pealkirja (?) käivitab ringkäigu: osad süttivad ükshaaval ja näed, mida iga teeb. Suure teksti korral ei katkestata nuppude sõnu enam.

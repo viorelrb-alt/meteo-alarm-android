@@ -399,6 +399,7 @@ public final class FarmActivity extends Activity implements UiKit.Banded {
 					"Toate înregistrările tuturor parcelelor, cele noi primele. Butoanele de sus filtrează după fel."), "list"));
 			l.add(step(Tr.t("Production", "Producție"), Tr.t("The expected harvest day and what it is made of; the yield in a good year from Parcel data. A yield forecast as a range comes in a later phase.",
 					"Ziua de recoltă așteptată și din ce e făcută; producția dintr-un an bun din Datele parcelei. Prognoza producției, ca interval, vine într-o fază următoare."), "chart"));
+			l.add(step(Tr.t("Count in the field", "Numără în câmp"), DemoPage.countText(), Tour.find(root, "f3_count") != null ? "f3_count" : "chart"));
 			l.add(step(Tr.t("History", "Istoric"), Tr.t("The seasons of the parcel, the comparison between them, all the records and the exports.",
 					"Sezoanele parcelei, compararea lor, toate înregistrările și exporturile."), "history"));
 		} else if (screen.equals("plist")) {

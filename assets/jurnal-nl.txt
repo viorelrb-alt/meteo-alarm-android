@@ -1,5 +1,6 @@
-Huidige versie: v.3.032.06 · 31.12.2026
+Huidige versie: v.3.040 · 01.01.2027
 » Kort gezegd, wat deze versie brengt:
+»+ 3.040 @f3 Tellen op het veld|Schat de opbrengst voor de oogst, uit monsters geteld op het veld.
 »+ 3.032 @book De telefoon van de robot|Het venster van de robot lijkt op een kleine telefoon, met brede knoppen die makkelijk aan te tikken zijn.
 »+ 3.031 @book Gids voor de boer|De robot vraagt wat u wilt doen.
 »+ 3.030.06 @help Uitleg in vensters|Tik op (?) en de delen van het venster lichten een voor een op, met uitleg.
@@ -27,6 +28,7 @@ Huidige versie: v.3.032.06 · 31.12.2026
 »* 3.029.01 Verbeteringen aan de interface
 »* 3.029 Verbeteringen aan de interface
 »* 3.028.02 Fouten hersteld en stabielere werking
+»@f3 Fermier 3.0 · tellen op het veld|“Tellen op het veld”, op het tabblad Productie: voor de oogst tel je minstens 5 monsters op verschillende plekken en de app schat de opbrengst in t/ha en in ton. Elk monster wordt meteen bewaard, zonder internet.
 »@book De telefoon van de robot|Zijn venster lijkt op een kleine telefoon. Als de plaats verandert, vliegt de robot erheen en gaat de telefoon weer open. Sleep de robot naar de andere kant om ook de telefoon te verplaatsen. Houdt u uw telefoon dwars, dan heeft „Perceel bewerken” twee kolommen; zolang de telefoon van de robot open is, blijft de pagina op de andere helft van het scherm. Zijn tekstballon toont de afbeelding van de knop die u moet aantikken.
 »@book Gids voor de boer|Op de boerenpagina's vraagt een robot wat u wilt doen, brengt u naar het juiste venster en vraagt na het opslaan wat nog meer. Tik erop om te vragen wat een getal betekent, waar het vandaan komt en wanneer het is bijgewerkt. Houd ingedrukt en sleep om te verplaatsen. „Gids stoppen” erin, of ⚙︎ › Gids voor de boer, zet hem uit en aan. Hij schrijft nooit zelf iets: alleen u slaat op.
 »@help Uitleg in elk venster|De (?) in de titel van een venster start een rondleiding: de delen lichten een voor een op en je ziet wat elk doet. Bij grote tekst worden woorden op knoppen niet meer afgebroken.

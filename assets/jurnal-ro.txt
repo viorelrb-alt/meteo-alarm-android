@@ -1,5 +1,6 @@
-Versiunea curentă: v.3.032.06 · 31.12.2026
+Versiunea curentă: v.3.040 · 01.01.2027
 » Pe scurt, ce aduce această versiune:
+»+ 3.040 @f3 Numără în câmp|Estimezi producția înainte de recoltare, din probe numărate în câmp.
 »+ 3.032 @book Telefonul robotului|Fereastra robotului arată ca un telefon mic, cu butoane late, ușor de atins.
 »+ 3.031 @book Ghid pentru fermier|Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită și îți explică ce vezi, în Fermier 2.0 și 3.0.
 »+ 3.030.06 @help Tutorial în ferestre|Atingi (?) și zonele ferestrei se luminează pe rând, cu explicații.
@@ -27,6 +28,7 @@ Versiunea curentă: v.3.032.06 · 31.12.2026
 »* 3.029.01 Îmbunătățiri ale interfeței
 »* 3.029 Îmbunătățiri ale interfeței
 »* 3.028.02 Corecturi și funcționare mai stabilă
+»@f3 Fermier 3.0 · numără în câmp|„Numără în câmp”, în fila Producție: înainte de recoltare numeri cel puțin 5 probe în locuri diferite, iar aplicația estimează producția în t/ha și în tone. Fiecare probă se salvează imediat, fără internet.
 »@book Telefonul robotului|Fereastra lui arată ca un telefon mic. Când își schimbă locul, robotul zboară acolo și telefonul se deschide din nou. Trage robotul pe partea cealaltă ca să muți și telefonul. Cu telefonul tău ținut orizontal, „Editează parcela” are două coloane; cât e deschis telefonul robotului, pagina stă pe cealaltă jumătate a ecranului. Bula lui îți arată desenul butonului pe care să-l apeși.
 »@book Ghid pentru fermier|Robotul te întreabă ce vrei să faci, te duce la fereastra potrivită, îți arată ce poți completa acolo și îți explică ce înseamnă o cifră, de unde vine și când s-a actualizat. Îl muți cu degetul, iar panoul rămâne mereu în ecran. Îl oprești din panou sau din Setări › Ghid pentru fermier.
 »@help Tutorial în fiecare fereastră|(?) din titlul ferestrelor pornește un tur: zonele se luminează pe rând și vezi ce face fiecare. La text mare, cuvintele din butoane nu se mai rup.

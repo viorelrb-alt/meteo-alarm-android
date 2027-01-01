@@ -447,7 +447,7 @@ public class TourShotTest {
 		ShadowLooper.idleMainLooper();
 		if (land) turn(true);
 		String only = System.getProperty("only", "");
-		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare", "f3-export", "f3-chooser", "f3-spray", "f3-sow", "f3-observe", "backup", "which", "import", "pdata", "trialday", "triallog", "bin", "editrec" };
+		String[] names = { "irrigation", "measurement", "treatment", "note", "phase", "harvest", "lost", "history", "seasons", "compare", "f3-export", "f3-chooser", "f3-spray", "f3-sow", "f3-observe", "count-list", "count-sample", "backup", "which", "import", "pdata", "trialday", "triallog", "bin", "editrec" };
 		for (String nm : names) {
 			if (only.length() > 0 && !only.contains(nm)) continue;
 			Parcels.Parcel q = Parcels.get(a, 7);
@@ -461,6 +461,22 @@ public class TourShotTest {
 				else f3("observe", pp, q);
 				walk(nm);
 				f3Sheet().close();
+				ShadowLooper.idleMainLooper();
+				continue;
+			}
+			if (nm.startsWith("count-")) { // v3.040
+				java.lang.reflect.Field cf = Farm3Page.class.getDeclaredField("count");
+				cf.setAccessible(true);
+				Parcels.Parcel w = null;
+				for (Parcels.Parcel x : Parcels.all(a)) if (ro.meteoalarm.android.core.Count.fits(CropStore.state(a, x).subs.get(0))) w = x;
+				check(w != null, "a parcel to count on");
+				f3Of();
+				((CountUi) cf.get(f3Of())).open(w, 0);
+				ShadowLooper.idleMainLooper();
+				if (nm.equals("count-sample")) tap(ro.meteoalarm.android.core.Tr.t("Sample %n", "Proba %n").replace("%n", "1"));
+				walk(nm);
+				((Farm3Page) f3Of()).closeSheet();
+				((Farm3Page) f3Of()).closeSheet();
 				ShadowLooper.idleMainLooper();
 				continue;
 			}

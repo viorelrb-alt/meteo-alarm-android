@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Egészségtelen az érzékenyeknek
 Unhealthy	Egészségtelen
 Very unhealthy	Nagyon egészségtelen
 Hazardous	Veszélyes
+Guide values for the mass of 1000 grains, at the count in the field.	Irányértékek az 1000 szem tömegéhez, a szántóföldi számláláshoz.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	A termés szabványos nedvessége: 14 % a gabonáknál, a kukoricánál és a szójánál, 9 % a repcénél és a napraforgónál.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	„Számlálás a földön”, a Termés lapon: aratás előtt legalább 5 mintát számolsz meg különböző helyeken, és az alkalmazás megbecsüli a termést t/ha-ban és tonnában. Minden minta azonnal mentődik, internet nélkül is.
+Field count	Szántóföldi számlálás
+Estimate the yield before the harvest, from samples counted in the field.	Becsüld meg a termést aratás előtt, a földön megszámolt mintákból.
+Fermier 3.0 · count in the field	Fermier 3.0 · számlálás a földön
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Csak bekapcsolt Fermier 3.0 mellett: Termés › Számlálás a földön. Amit számolsz: kalász a búzánál, árpánál és tritikálénál, buga a zabnál, cső a kukoricánál, tányér a napraforgónál, becő a repcénél és hüvely a szójánál. Burgonyánál, répánál, zöldségnél, szőlőnél, gyümölcsösnél és lucernánál a gomb nem jelenik meg. Az 1000 szem tömege irányérték, amíg be nem írod a sajátodat. A mintákat különböző helyekről vedd, ne csak a szélről.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Aratás után a Termés és az Előzmények a becslést a valódi termés mellett mutatja; csak akkor hasonlítja össze, ha a nedvesség be van írva.
+Counted in the field	A földön számolva
+%n ears/m²	%n kalász/m²
+Count in the field	Számlálás a földön
+The subparcel	A részparcella
+Each subparcel has its own samples and its own estimate.	Minden részparcellának saját mintái és saját becslése van.
+What you count	Mit számolsz
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Saját névvel beírt kultúránál te választod ki, mit számolsz. Az első mintáig módosítható.
+The estimate	A becslés
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	5 mintától az alkalmazás az átlagukat mutatja t/ha-ban és tonnában. A pontok a minták, a vonal az átlag. A csak jó helyekről vett minták túl magas becslést adnak.
+Samples	Minták
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Minden minta azonnal mentődik, internet nélkül is. Koppints egyre a javításhoz vagy törléshez; a „+” gomb a következőt adja hozzá.
+The mass of 1000 grains	Az 1000 szem tömege
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	A „becsült” a kultúra irányértéke. Mérj le 1000 szemet, és írd be a tömegüket a jobb becsléshez.
+What stays in the field at the harvest. It is taken off the estimate.	Ami aratáskor a földön marad. A becslésből levonódik.
+Moisture (optional)	Nedvesség (nem kötelező)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	A lemért szemek nedvessége. Ezzel a termés a szabványos nedvességen számolódik, és összevethető az aratással.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	A sorok távolsága cm-ben. A vetésből jön; ha ott nem írtad be, itt egyszer beírod.
+What you counted	Mit számoltál meg
+Measure a length of row, count along it and write both numbers.	Mérj ki egy sorhosszt, számolj végig rajta, és írd be a két számot.
+The grains	A szemek
+Count the grains on a few plants and write the average.	Számold meg a szemeket néhány növényen, és írd be az átlagot.
+Per m²	m²-enként
+The app works it out from the length of row and the space between rows.	Az alkalmazás a sorhosszból és a sorközből számítja ki.
+Delete the sample	Minta törlése
+Takes the sample out. “Undo” brings it back right after.	Kiveszi a mintát. A „Visszavonás” rögtön utána visszahozza.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	A „Számlálás a földön” a mintáidból becsli a termést: darab m²-enként × szemek × 1000 szem tömege, mínusz a veszteség. Legalább 5 minta kell hozzá.
+Estimated and harvested	Becsült és betakarított
+Estimated in the field	A földön becsülve
+Difference	Különbség
+Both at %s % moisture.	Mindkettő %s % nedvességen.
+Written at the harvest: %a t/ha at %b %.	Aratáskor beírva: %a t/ha, %b % mellett.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Az aratáskori nedvesség nincs beírva, ezért a kettő nem hasonlítható össze közvetlenül.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	A számláláskor lemért szemek nedvessége nincs beírva, ezért a kettő nem hasonlítható össze közvetlenül.
+estimated in the field %s t/ha	a földön becsülve %s t/ha
+not compared: the moisture is missing	nincs összevetve: hiányzik a nedvesség
+difference %a, at %b % moisture	különbség %a, %b % nedvességen
+%n samples	%n minta
+estimated from %n samples	%n mintából becsülve
+no estimate yet	még nincs becslés
+Take 5 samples from different places of the parcel, not only from the edge.	Végy 5 mintát a parcella különböző helyeiről, ne csak a szélről.
+Take one more sample, from another place of the parcel, not only from the edge.	Végy még egy mintát a parcella más helyéről, ne csak a szélről.
+Take %n more samples from other places of the parcel, not only from the edge.	Végy még %n mintát a parcella más helyeiről, ne csak a szélről.
+Write the mass of 1000 grains to see the estimate.	Írd be az 1000 szem tömegét, hogy lásd a becslést.
+the moisture of the grains weighed is not written	a lemért szemek nedvessége nincs beírva
+at %s % moisture	%s % nedvességen
+%a t on %b ha	%a t, %b ha-on
+The samples: from %a to %b t/ha	A minták: %a és %b t/ha között
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g 1000 szemre távol lehet a te növényedtől: a jó becsléshez mérj le 1000 szemet.
+What do you count at “%s”?	Mit számolsz ennél: „%s”?
+Mass of 1000 grains, g	1000 szem tömege, g
+Moisture of the grains weighed, % (optional)	A lemért szemek nedvessége, % (nem kötelező)
+Guide value	Irányérték
+%n grains	%n szem
+Sample %n	%n. minta
+not written at sowing	vetéskor nem lett beírva
+Between rows, written at sowing	Sorköz, a vetésből
+Row counted, m	Megszámolt sor, m
+Cobs counted	Megszámolt csövek
+Flower heads counted	Megszámolt tányérok
+Plants on the row	Növények a sorban
+Panicles counted	Megszámolt bugák
+Ears counted	Megszámolt kalászok
+Rows on a cob	Szemsorok egy csövön
+Seeds in a flower head, average	Szemek egy tányérban, átlag
+Pods on a plant	Hüvelyek egy növényen
+Grains in a panicle, average	Szemek egy bugában, átlag
+Grains in an ear, average	Szemek egy kalászban, átlag
+Grains on one row of the cob	Szemek a cső egy sorában
+Grains in a pod	Szemek egy hüvelyben
+1 m² = %s m of row	1 m² = %s m sor
+Write the space between rows	Írd be a sorközt
+Write a number above 0	Írj be 0-nál nagyobb számot
+Sample %n deleted	%n. minta törölve
+Cobs	Csövek
+Flower heads	Tányérok
+Pods	Hüvelyek
+Panicles	Bugák
+Ears	Kalászok
+%n cobs/m²	%n cső/m²
+%n heads/m²	%n tányér/m²
+%n pods/m²	%n hüvely/m²
+%n panicles/m²	%n buga/m²
+%n of 5 samples	%n / 5 minta
+Sample	Minta
+What was counted	Mit számoltak
+Counted on the row	A sorban megszámolva
+Grains in one	Szemek egy darabban
+Moisture of the grains weighed, %	A lemért szemek nedvessége, %

@@ -1,5 +1,6 @@
-Dabartinė versija: v.3.032.06 · 31.12.2026
+Dabartinė versija: v.3.040 · 01.01.2027
 » Trumpai, ką atneša ši versija:
+»+ 3.040 @f3 Skaičiuoti lauke|Įvertinkite derlių prieš nuėmimą pagal lauke suskaičiuotus mėginius.
 »+ 3.032 @book Roboto telefonas|Roboto langas atrodo kaip mažas telefonas su plačiais, lengvai paliečiamais mygtukais.
 »+ 3.031 @book Ūkininko gidas|Robotas klausia, ką norite daryti.
 »+ 3.030.06 @help Pamoka languose|Palies (?) ir lango dalys po vieną sušvinta su paaiškinimais.
@@ -27,6 +28,7 @@ Dabartinė versija: v.3.032.06 · 31.12.2026
 »* 3.029.01 Sąsajos patobulinimai
 »* 3.029 Sąsajos patobulinimai
 »* 3.028.02 Pataisymai ir stabilesnis veikimas
+»@f3 Fermier 3.0 · skaičiuoti lauke|„Skaičiuoti lauke“, skirtuke Derlius: prieš derliaus nuėmimą suskaičiuojate bent 5 mėginius skirtingose vietose, o programa įvertina derlių t/ha ir tonomis. Kiekvienas mėginys išsaugomas iškart, be interneto.
 »@book Roboto telefonas|Jo langas atrodo kaip mažas telefonas. Kai vieta pasikeičia, robotas ten nuskrenda ir telefonas vėl atsidaro. Nutempkite robotą į kitą pusę, kad persikeltų ir telefonas. Kai savo telefoną laikote horizontaliai, „Redaguoti lauką“ turi du stulpelius; kol roboto telefonas atidarytas, puslapis lieka kitoje ekrano pusėje. Jo debesėlis rodo mygtuko, kurį reikia paliesti, paveikslėlį.
 »@book Ūkininko gidas|Ūkininko puslapiuose robotas klausia, ką norite daryti, nuveda į reikiamą langą ir po išsaugojimo klausia, ko dar. Palieskite jį, kad paklaustumėte, ką skaičius reiškia, iš kur jis ir kada atnaujintas. Palaikykite ir tempkite perkelti. „Sustabdyti gidą“ jame arba ⚙︎ › Ūkininko gidas jį išjungia ir įjungia. Jis niekada pats nieko neįrašo: išsaugote tik jūs.
 »@help Pamoka kiekviename lange|(?) lango pavadinime paleidžia apžvalgą: dalys po vieną sušvinta ir matai, ką kiekviena daro. Esant dideliam tekstui žodžiai ant mygtukų nebelaužomi.

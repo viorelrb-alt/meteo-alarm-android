@@ -1336,6 +1336,8 @@ final class CropUi {
 			return new String[] { "note", Tr.t("Note", "Notă"), e.get("text") + where };
 		case Crops.OBS:
 			return new String[] { "eye", Tr.t("Observation", "Observație"), ro.meteoalarm.android.core.Crops.seenText(e) + where };
+		case Crops.COUNT:
+			return new String[] { "tally", Tr.t("Field count", "Numărătoare"), ro.meteoalarm.android.core.Count.line(e) + where };
 		case Crops.PHASE:
 			return new String[] { "eye", Tr.t("Phase seen", "Fază observată"), e.get("name").toLowerCase(loc()) + where };
 		case Crops.SOW:
@@ -1421,6 +1423,7 @@ final class CropUi {
 		sheet.full = wholeScreen();
 		LinearLayout c = k.col();
 		List<Crops.Ev> evs = CropStore.events(a, p.id);
+		for (java.util.Iterator<Crops.Ev> it = evs.iterator(); it.hasNext();) if (ro.meteoalarm.android.core.Count.blank(it.next())) it.remove();
 		// v2.360 (plan phase 9): the harvested crops, one season each
 		TextView seasons = link(Tr.t("Seasons ›", "Sezoane ›"), new Runnable() {
 			public void run() {

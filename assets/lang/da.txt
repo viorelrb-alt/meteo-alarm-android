@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Usundt for følsomme grupper
 Unhealthy	Usundt
 Very unhealthy	Meget usundt
 Hazardous	Farligt
+Guide values for the mass of 1000 grains, at the count in the field.	Vejledende værdier for massen af 1000 kerner, ved tællingen i marken.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Udbyttets standardvandindhold: 14 % for korn, majs og soja, 9 % for raps og solsikke.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	“Tæl i marken”, på fanen Produktion: før høsten tæller du mindst 5 prøver forskellige steder, og appen anslår udbyttet i t/ha og i ton. Hver prøve gemmes med det samme, uden internet.
+Field count	Marktælling
+Estimate the yield before the harvest, from samples counted in the field.	Anslå udbyttet før høsten ud fra prøver talt i marken.
+Fermier 3.0 · count in the field	Fermier 3.0 · tæl i marken
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Kun med Fermier 3.0 slået til: Produktion › Tæl i marken. Der tælles: aks ved hvede, byg og triticale, toppe ved havre, kolber ved majs, kurve ved solsikke, skulper ved raps og bælge ved soja. Ved kartoffel, roe, grøntsager, vin, frugtplantage og lucerne vises knappen ikke. Massen af 1000 kerner er vejledende, indtil du skriver din egen. Tag prøverne forskellige steder, ikke kun ved kanten.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Efter høsten viser Produktion og Historik skønnet ved siden af det virkelige udbytte; de sammenlignes kun, hvis vandindholdet er skrevet.
+Counted in the field	Talt i marken
+%n ears/m²	%n aks/m²
+Count in the field	Tæl i marken
+The subparcel	Delparcellen
+Each subparcel has its own samples and its own estimate.	Hver delparcel har sine egne prøver og sit eget skøn.
+What you count	Hvad du tæller
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Ved en afgrøde med et navn, du selv har skrevet, vælger du, hvad der tælles. Det kan ændres indtil den første prøve.
+The estimate	Skønnet
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Fra 5 prøver viser appen deres gennemsnit i t/ha og i ton. Prikkerne er prøverne, stregen er gennemsnittet. Prøver kun fra de gode steder giver et for højt skøn.
+Samples	Prøver
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Hver prøve gemmes med det samme, uden internet. Tryk på en for at rette eller slette den; knappen med “+” tilføjer den næste.
+The mass of 1000 grains	Massen af 1000 kerner
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	“Anslået” er en vejledende værdi for afgrøden. Vej 1000 kerner, og skriv deres masse for et bedre skøn.
+What stays in the field at the harvest. It is taken off the estimate.	Det, der bliver i marken ved høsten. Det trækkes fra skønnet.
+Moisture (optional)	Vandindhold (valgfrit)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Vandindholdet i de kerner, du vejede. Med det beregnes udbyttet ved standardvandindholdet og kan sammenlignes med høsten.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Afstanden mellem rækkerne i cm. Den kommer fra såningen; skrev du den ikke der, skriver du den her én gang.
+What you counted	Hvad du har talt
+Measure a length of row, count along it and write both numbers.	Mål en længde af rækken, tæl langs den, og skriv begge tal.
+The grains	Kernerne
+Count the grains on a few plants and write the average.	Tæl kernerne på nogle planter, og skriv gennemsnittet.
+Per m²	Pr. m²
+The app works it out from the length of row and the space between rows.	Appen beregner det ud fra rækkelængden og afstanden mellem rækkerne.
+Delete the sample	Slet prøven
+Takes the sample out. “Undo” brings it back right after.	Fjerner prøven. “Fortryd” henter den tilbage lige efter.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	“Tæl i marken” anslår udbyttet ud fra dine prøver: antal pr. m² × kerner × massen af 1000 kerner, minus tabet. Det kræver mindst 5 prøver.
+Estimated and harvested	Anslået og høstet
+Estimated in the field	Anslået i marken
+Difference	Forskel
+Both at %s % moisture.	Begge ved %s % vandindhold.
+Written at the harvest: %a t/ha at %b %.	Skrevet ved høsten: %a t/ha ved %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Vandindholdet ved høsten er ikke skrevet, så de to kan ikke sammenlignes direkte.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Vandindholdet i de kerner, der blev vejet ved tællingen, er ikke skrevet, så de to kan ikke sammenlignes direkte.
+estimated in the field %s t/ha	anslået i marken %s t/ha
+not compared: the moisture is missing	ikke sammenlignet: vandindholdet mangler
+difference %a, at %b % moisture	forskel %a, ved %b % vandindhold
+%n samples	%n prøver
+estimated from %n samples	anslået ud fra %n prøver
+no estimate yet	intet skøn endnu
+Take 5 samples from different places of the parcel, not only from the edge.	Tag 5 prøver forskellige steder i parcellen, ikke kun ved kanten.
+Take one more sample, from another place of the parcel, not only from the edge.	Tag en prøve mere et andet sted i parcellen, ikke kun ved kanten.
+Take %n more samples from other places of the parcel, not only from the edge.	Tag %n prøver mere andre steder i parcellen, ikke kun ved kanten.
+Write the mass of 1000 grains to see the estimate.	Skriv massen af 1000 kerner for at se skønnet.
+the moisture of the grains weighed is not written	vandindholdet i de vejede kerner er ikke skrevet
+at %s % moisture	ved %s % vandindhold
+%a t on %b ha	%a t på %b ha
+The samples: from %a to %b t/ha	Prøverne: fra %a til %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g for 1000 frø kan ligge langt fra din afgrøde: vej 1000 frø for et godt skøn.
+What do you count at “%s”?	Hvad tæller du ved “%s”?
+Mass of 1000 grains, g	Massen af 1000 kerner, g
+Moisture of the grains weighed, % (optional)	Vandindhold i de vejede kerner, % (valgfrit)
+Guide value	Vejledende værdi
+%n grains	%n kerner
+Sample %n	Prøve %n
+not written at sowing	ikke skrevet ved såning
+Between rows, written at sowing	Mellem rækker, fra såningen
+Row counted, m	Talt række, m
+Cobs counted	Talte kolber
+Flower heads counted	Talte kurve
+Plants on the row	Planter i rækken
+Panicles counted	Talte toppe
+Ears counted	Talte aks
+Rows on a cob	Rækker på en kolbe
+Seeds in a flower head, average	Frø i en kurv, gennemsnit
+Pods on a plant	Bælge på en plante
+Grains in a panicle, average	Kerner i en top, gennemsnit
+Grains in an ear, average	Kerner i et aks, gennemsnit
+Grains on one row of the cob	Kerner på én række af kolben
+Grains in a pod	Kerner i en bælg
+1 m² = %s m of row	1 m² = %s m række
+Write the space between rows	Skriv afstanden mellem rækkerne
+Write a number above 0	Skriv et tal over 0
+Sample %n deleted	Prøve %n slettet
+Cobs	Kolber
+Flower heads	Kurve
+Pods	Bælge
+Panicles	Toppe
+Ears	Aks
+%n cobs/m²	%n kolber/m²
+%n heads/m²	%n kurve/m²
+%n pods/m²	%n bælge/m²
+%n panicles/m²	%n toppe/m²
+%n of 5 samples	%n af 5 prøver
+Sample	Prøve
+What was counted	Hvad der blev talt
+Counted on the row	Talt i rækken
+Grains in one	Kerner pr. stk.
+Moisture of the grains weighed, %	Vandindhold i de vejede kerner, %

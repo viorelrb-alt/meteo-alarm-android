@@ -1,5 +1,6 @@
-Nuvarande version: v.3.032.06 · 31.12.2026
+Nuvarande version: v.3.040 · 01.01.2027
 » Kort sagt, vad den här versionen ger:
+»+ 3.040 @f3 Räkna i fält|Uppskatta skörden i förväg, från prover räknade i fält.
 »+ 3.032 @book Robotens telefon|Robotens fönster ser ut som en liten telefon, med breda knappar som är lätta att trycka på.
 »+ 3.031 @book Guide för lantbrukaren|Roboten frågar vad du vill göra.
 »+ 3.030.06 @help Guide i fönstren|Tryck på (?) så lyser fönstrets delar upp en efter en, med förklaringar.
@@ -27,6 +28,7 @@ Nuvarande version: v.3.032.06 · 31.12.2026
 »* 3.029.01 Förbättringar av gränssnittet
 »* 3.029 Förbättringar av gränssnittet
 »* 3.028.02 Rättningar och stabilare drift
+»@f3 Fermier 3.0 · räkna i fält|”Räkna i fält”, på fliken Produktion: före skörden räknar du minst 5 prover på olika ställen, och appen uppskattar skörden i t/ha och i ton. Varje prov sparas direkt, utan internet.
 »@book Robotens telefon|Dess fönster ser ut som en liten telefon. När platsen ändras flyger roboten dit och telefonen öppnas igen. Dra roboten till andra sidan för att flytta telefonen också. När du håller din telefon på tvären har ”Redigera skifte” två kolumner; medan robotens telefon är öppen håller sig sidan till andra halvan av skärmen. Dess bubbla visar en bild av knappen du ska trycka på.
 »@book Guide för lantbrukaren|På lantbrukarens sidor frågar en robot vad du vill göra, för dig till rätt fönster och frågar efter sparandet vad mer. Tryck på den för att fråga vad en siffra betyder, varifrån den kommer och när den uppdaterades. Håll och dra för att flytta. ”Stoppa guiden” i den eller ⚙︎ › Guide för lantbrukaren stänger av och slår på den. Den skriver aldrig något själv: bara du sparar.
 »@help En guide i varje fönster|(?) i ett fönsters titel startar en rundtur: delarna lyser upp en efter en och du ser vad var och en gör. Vid stor text bryts orden på knapparna inte längre.

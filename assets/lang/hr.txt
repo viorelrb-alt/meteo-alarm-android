@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Nezdravo za osjetljive skupine
 Unhealthy	Nezdravo
 Very unhealthy	Vrlo nezdravo
 Hazardous	Opasno
+Guide values for the mass of 1000 grains, at the count in the field.	Okvirne vrijednosti mase 1000 zrna, za brojanje na polju.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Standardna vlaga prinosa: 14 % za žitarice, kukuruz i soju, 9 % za uljanu repicu i suncokret.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	„Broji na polju”, na kartici Proizvodnja: prije žetve brojite najmanje 5 uzoraka na različitim mjestima, a aplikacija procjenjuje prinos u t/ha i u tonama. Svaki se uzorak sprema odmah, bez interneta.
+Field count	Brojanje na polju
+Estimate the yield before the harvest, from samples counted in the field.	Procijenite prinos prije žetve, iz uzoraka izbrojenih na polju.
+Fermier 3.0 · count in the field	Fermier 3.0 · broji na polju
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Samo s uključenim Fermier 3.0: Proizvodnja › Broji na polju. Broje se: klasovi kod pšenice, ječma i tritikala, metlice kod zobi, klipovi kod kukuruza, glavice kod suncokreta, komuške kod uljane repice i mahune kod soje. Kod krumpira, repe, povrća, vinove loze, voćnjaka i lucerne gumb se ne prikazuje. Masa 1000 zrna je okvirna dok ne upišete svoju. Uzmite uzorke na različitim mjestima, ne samo uz rub.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Nakon žetve Proizvodnja i Povijest prikazuju procjenu uz stvarni prinos; uspoređuju se samo ako je vlaga upisana.
+Counted in the field	Izbrojeno na polju
+%n ears/m²	%n klasova/m²
+Count in the field	Broji na polju
+The subparcel	Dio parcele
+Each subparcel has its own samples and its own estimate.	Svaki dio parcele ima svoje uzorke i svoju procjenu.
+What you count	Što brojite
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Kod kulture s imenom koje ste sami upisali birate što se broji. Može se promijeniti do prvog uzorka.
+The estimate	Procjena
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Od 5 uzoraka aplikacija prikazuje njihov prosjek u t/ha i u tonama. Točke su uzorci, crta je prosjek. Uzorci samo s dobrih mjesta daju previsoku procjenu.
+Samples	Uzorci
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Svaki se uzorak sprema odmah, bez interneta. Dodirnite ga za ispravak ili brisanje; gumb s „+” dodaje sljedeći.
+The mass of 1000 grains	Masa 1000 zrna
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	„Procijenjeno” je okvirna vrijednost za kulturu. Izvažite 1000 zrna i upišite njihovu masu za bolju procjenu.
+What stays in the field at the harvest. It is taken off the estimate.	Ono što ostane na polju pri žetvi. Oduzima se od procjene.
+Moisture (optional)	Vlaga (neobavezno)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Vlaga zrna koja ste izvagali. S njom se prinos računa na standardnoj vlazi i može se usporediti sa žetvom.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Razmak između redova u cm. Uzima se iz sjetve; ako ga ondje niste upisali, ovdje ga upisujete jednom.
+What you counted	Što ste izbrojili
+Measure a length of row, count along it and write both numbers.	Izmjerite duljinu reda, brojite duž nje i upišite oba broja.
+The grains	Zrna
+Count the grains on a few plants and write the average.	Izbrojite zrna na nekoliko biljaka i upišite prosjek.
+Per m²	Po m²
+The app works it out from the length of row and the space between rows.	Aplikacija to računa iz duljine reda i razmaka između redova.
+Delete the sample	Izbriši uzorak
+Takes the sample out. “Undo” brings it back right after.	Uklanja uzorak. „Poništi” ga vraća odmah nakon toga.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	„Broji na polju” procjenjuje prinos iz vaših uzoraka: komada po m² × zrna × masa 1000 zrna, minus gubici. Potrebno je najmanje 5 uzoraka.
+Estimated and harvested	Procijenjeno i požnjeveno
+Estimated in the field	Procijenjeno na polju
+Difference	Razlika
+Both at %s % moisture.	Oboje pri vlazi %s %.
+Written at the harvest: %a t/ha at %b %.	Upisano pri žetvi: %a t/ha pri %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Vlaga pri žetvi nije upisana, pa se to dvoje ne može izravno usporediti.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Vlaga zrna izvaganih pri brojanju nije upisana, pa se to dvoje ne može izravno usporediti.
+estimated in the field %s t/ha	procijenjeno na polju %s t/ha
+not compared: the moisture is missing	nije uspoređeno: nedostaje vlaga
+difference %a, at %b % moisture	razlika %a, pri vlazi %b %
+%n samples	uzoraka: %n
+estimated from %n samples	procijenjeno, uzoraka: %n
+no estimate yet	još bez procjene
+Take 5 samples from different places of the parcel, not only from the edge.	Uzmite 5 uzoraka na različitim mjestima parcele, ne samo uz rub.
+Take one more sample, from another place of the parcel, not only from the edge.	Uzmite još jedan uzorak na drugom mjestu parcele, ne samo uz rub.
+Take %n more samples from other places of the parcel, not only from the edge.	Uzmite još uzoraka (%n) na drugim mjestima parcele, ne samo uz rub.
+Write the mass of 1000 grains to see the estimate.	Upišite masu 1000 zrna da vidite procjenu.
+the moisture of the grains weighed is not written	vlaga izvaganih zrna nije upisana
+at %s % moisture	pri vlazi %s %
+%a t on %b ha	%a t na %b ha
+The samples: from %a to %b t/ha	Uzorci: od %a do %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g za 1000 sjemenki može biti daleko od vaše kulture: izvažite 1000 sjemenki za dobru procjenu.
+What do you count at “%s”?	Što brojite kod „%s”?
+Mass of 1000 grains, g	Masa 1000 zrna, g
+Moisture of the grains weighed, % (optional)	Vlaga izvaganih zrna, % (neobavezno)
+Guide value	Okvirna vrijednost
+%n grains	%n zrna
+Sample %n	Uzorak %n
+not written at sowing	nije upisano pri sjetvi
+Between rows, written at sowing	Između redova, iz sjetve
+Row counted, m	Izbrojeni red, m
+Cobs counted	Izbrojeni klipovi
+Flower heads counted	Izbrojene glavice
+Plants on the row	Biljke u redu
+Panicles counted	Izbrojene metlice
+Ears counted	Izbrojeni klasovi
+Rows on a cob	Redovi na klipu
+Seeds in a flower head, average	Sjemenke u glavici, prosjek
+Pods on a plant	Mahune na biljci
+Grains in a panicle, average	Zrna u metlici, prosjek
+Grains in an ear, average	Zrna u klasu, prosjek
+Grains on one row of the cob	Zrna u jednom redu klipa
+Grains in a pod	Zrna u mahuni
+1 m² = %s m of row	1 m² = %s m reda
+Write the space between rows	Upišite razmak između redova
+Write a number above 0	Upišite broj veći od 0
+Sample %n deleted	Uzorak %n izbrisan
+Cobs	Klipovi
+Flower heads	Glavice
+Pods	Mahune
+Panicles	Metlice
+Ears	Klasovi
+%n cobs/m²	%n klipova/m²
+%n heads/m²	%n glavica/m²
+%n pods/m²	%n mahuna/m²
+%n panicles/m²	%n metlica/m²
+%n of 5 samples	%n od 5 uzoraka
+Sample	Uzorak
+What was counted	Što je brojeno
+Counted on the row	Izbrojeno u redu
+Grains in one	Zrna u jednom komadu
+Moisture of the grains weighed, %	Vlaga izvaganih zrna, %

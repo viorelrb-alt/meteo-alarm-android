@@ -1,5 +1,6 @@
-Trenutačna verzija: v.3.032.06 · 31.12.2026
+Trenutačna verzija: v.3.040 · 01.01.2027
 » Ukratko, što donosi ova verzija:
+»+ 3.040 @f3 Broji na polju|Procijenite prinos prije žetve, iz uzoraka izbrojenih na polju.
 »+ 3.032 @book Robotov telefon|Robotov prozor izgleda kao mali telefon, sa širokim gumbima koje je lako dodirnuti.
 »+ 3.031 @book Vodič za poljoprivrednika|Robot pita što želite učiniti.
 »+ 3.030.06 @help Vodič u prozorima|Dodirni (?) i dijelovi prozora redom se osvijetle, uz objašnjenja.
@@ -27,6 +28,7 @@ Trenutačna verzija: v.3.032.06 · 31.12.2026
 »* 3.029.01 Poboljšanja sučelja
 »* 3.029 Poboljšanja sučelja
 »* 3.028.02 Ispravci i stabilniji rad
+»@f3 Fermier 3.0 · broji na polju|„Broji na polju”, na kartici Proizvodnja: prije žetve brojite najmanje 5 uzoraka na različitim mjestima, a aplikacija procjenjuje prinos u t/ha i u tonama. Svaki se uzorak sprema odmah, bez interneta.
 »@book Robotov telefon|Njegov prozor izgleda kao mali telefon. Kad se mjesto promijeni, robot onamo odleti i telefon se ponovno otvori. Povucite robota na drugu stranu da premjestite i telefon. Kad svoj telefon držite vodoravno, „Uredi parcelu“ ima dva stupca; dok je robotov telefon otvoren, stranica ostaje na drugoj polovici zaslona. Njegov oblačić pokazuje sličicu gumba koji treba dodirnuti.
 »@book Vodič za poljoprivrednika|Na stranicama poljoprivrednika robot pita što želite učiniti, vodi vas do pravog prozora i nakon spremanja pita što još. Dodirnite ga da pitate što broj znači, odakle dolazi i kada je ažuriran. Držite i povucite za pomicanje. „Zaustavi vodič“ u njemu ili ⚙︎ › Vodič za poljoprivrednika isključuje ga i uključuje. Nikad sam ništa ne zapisuje: spremate samo vi.
 »@help Vodič u svakom prozoru|(?) u naslovu prozora pokreće obilazak: dijelovi se redom osvijetle i vidiš što koji radi. Kod velikog teksta riječi na gumbima se više ne lome.

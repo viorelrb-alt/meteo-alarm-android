@@ -1,5 +1,6 @@
-Current version: v.3.032.06 · 31.12.2026
+Current version: v.3.040 · 01.01.2027
 » In short, what this version brings:
+»+ 3.040 @f3 Count in the field|Estimate the yield before the harvest, from samples counted in the field.
 »+ 3.032 @book The robot's phone|The robot's window looks like a small phone, with wide buttons that are easy to touch.
 »+ 3.031 @book Guide for the farmer|The robot asks what you want to do, takes you to the right window and explains what you see, in Fermier 2.0 and 3.0.
 »+ 3.030.06 @help Tutorial in windows|Tap (?) and the parts of the window light up one by one, with explanations.
@@ -27,6 +28,7 @@ Current version: v.3.032.06 · 31.12.2026
 »* 3.029.01 Interface improvements
 »* 3.029 Interface improvements
 »* 3.028.02 Fixes and more stable running
+»@f3 Fermier 3.0 · count in the field|“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.
 »@book The robot's phone|Its window looks like a small phone. When its place changes, the robot flies there and the phone opens again. Drag the robot to the other side to move the phone too. With your phone held sideways, “Edit parcel” has two columns; while the robot's phone is open, the page keeps to the other half of the screen. Its bubble shows the picture of the button to touch.
 »@book Guide for the farmer|The robot asks what you want to do, takes you to the right window, shows what you can fill in there and explains what a number means, where it comes from and when it was updated. You move it with your finger and its panel always stays on the screen. You stop it from the panel or from Settings › Guide for the farmer.
 »@help A tutorial in every window|The (?) in a window's title starts a tour: the parts light up one by one and you see what each does. At a large text the words on buttons are no longer broken.

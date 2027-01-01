@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Ohälsosamt för känsliga grupper
 Unhealthy	Ohälsosamt
 Very unhealthy	Mycket ohälsosamt
 Hazardous	Farligt
+Guide values for the mass of 1000 grains, at the count in the field.	Riktvärden för massan av 1000 kärnor, vid räkningen i fält.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Skördens standardvattenhalt: 14 % för spannmål, majs och soja, 9 % för raps och solros.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	”Räkna i fält”, på fliken Produktion: före skörden räknar du minst 5 prover på olika ställen, och appen uppskattar skörden i t/ha och i ton. Varje prov sparas direkt, utan internet.
+Field count	Fälträkning
+Estimate the yield before the harvest, from samples counted in the field.	Uppskatta skörden i förväg, från prover räknade i fält.
+Fermier 3.0 · count in the field	Fermier 3.0 · räkna i fält
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Bara med Fermier 3.0 på: Produktion › Räkna i fält. Det som räknas: ax hos vete, korn och rågvete, vippor hos havre, kolvar hos majs, korgar hos solros, skidor hos raps och baljor hos soja. För potatis, beta, grönsaker, vin, fruktodling och lusern visas inte knappen. Massan av 1000 kärnor är ett riktvärde tills du skriver din egen. Ta proverna på olika ställen, inte bara vid kanten.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Efter skörden visar Produktion och Historik uppskattningen bredvid den verkliga skörden; de jämförs bara om vattenhalten är skriven.
+Counted in the field	Räknat i fält
+%n ears/m²	%n ax/m²
+Count in the field	Räkna i fält
+The subparcel	Delskiftet
+Each subparcel has its own samples and its own estimate.	Varje delskifte har egna prover och en egen uppskattning.
+What you count	Vad du räknar
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	För en gröda med ett namn du själv skrivit väljer du vad som räknas. Det kan ändras fram till det första provet.
+The estimate	Uppskattningen
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Från 5 prover visar appen deras medelvärde i t/ha och i ton. Prickarna är proverna, strecket är medelvärdet. Prover bara från bra ställen ger en för hög uppskattning.
+Samples	Prover
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Varje prov sparas direkt, utan internet. Tryck på ett för att rätta eller radera det; knappen med ”+” lägger till nästa.
+The mass of 1000 grains	Massan av 1000 kärnor
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	”Uppskattat” är ett riktvärde för grödan. Väg 1000 kärnor och skriv deras massa för en bättre uppskattning.
+What stays in the field at the harvest. It is taken off the estimate.	Det som blir kvar i fält vid skörden. Det dras från uppskattningen.
+Moisture (optional)	Vattenhalt (valfritt)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Vattenhalten i kärnorna du vägde. Med den räknas skörden om till standardvattenhalten och kan jämföras med den verkliga skörden.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Avståndet mellan raderna i cm. Det kommer från sådden; skrev du det inte där skriver du det här en gång.
+What you counted	Vad du har räknat
+Measure a length of row, count along it and write both numbers.	Mät en radlängd, räkna längs den och skriv båda talen.
+The grains	Kärnorna
+Count the grains on a few plants and write the average.	Räkna kärnorna på några plantor och skriv medelvärdet.
+Per m²	Per m²
+The app works it out from the length of row and the space between rows.	Appen räknar ut det från radlängden och avståndet mellan raderna.
+Delete the sample	Radera provet
+Takes the sample out. “Undo” brings it back right after.	Tar bort provet. ”Ångra” hämtar tillbaka det direkt efteråt.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	”Räkna i fält” uppskattar skörden från dina prover: antal per m² × kärnor × massan av 1000 kärnor, minus förlusterna. Det krävs minst 5 prover.
+Estimated and harvested	Uppskattat och skördat
+Estimated in the field	Uppskattat i fält
+Difference	Skillnad
+Both at %s % moisture.	Båda vid %s % vattenhalt.
+Written at the harvest: %a t/ha at %b %.	Skrivet vid skörden: %a t/ha vid %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Vattenhalten vid skörden är inte skriven, så de två kan inte jämföras direkt.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Vattenhalten i kärnorna som vägdes vid räkningen är inte skriven, så de två kan inte jämföras direkt.
+estimated in the field %s t/ha	uppskattat i fält %s t/ha
+not compared: the moisture is missing	inte jämfört: vattenhalten saknas
+difference %a, at %b % moisture	skillnad %a, vid %b % vattenhalt
+%n samples	%n prover
+estimated from %n samples	uppskattat från %n prover
+no estimate yet	ingen uppskattning än
+Take 5 samples from different places of the parcel, not only from the edge.	Ta 5 prover på olika ställen på skiftet, inte bara vid kanten.
+Take one more sample, from another place of the parcel, not only from the edge.	Ta ett prov till, på ett annat ställe på skiftet, inte bara vid kanten.
+Take %n more samples from other places of the parcel, not only from the edge.	Ta %n prover till på andra ställen på skiftet, inte bara vid kanten.
+Write the mass of 1000 grains to see the estimate.	Skriv massan av 1000 kärnor för att se uppskattningen.
+the moisture of the grains weighed is not written	vattenhalten i de vägda kärnorna är inte skriven
+at %s % moisture	vid %s % vattenhalt
+%a t on %b ha	%a t på %b ha
+The samples: from %a to %b t/ha	Proverna: från %a till %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g för 1000 frön kan ligga långt från din gröda: väg 1000 frön för en bra uppskattning.
+What do you count at “%s”?	Vad räknar du hos ”%s”?
+Mass of 1000 grains, g	Massan av 1000 kärnor, g
+Moisture of the grains weighed, % (optional)	Vattenhalt i de vägda kärnorna, % (valfritt)
+Guide value	Riktvärde
+%n grains	%n kärnor
+Sample %n	Prov %n
+not written at sowing	inte skrivet vid sådden
+Between rows, written at sowing	Mellan rader, från sådden
+Row counted, m	Räknad rad, m
+Cobs counted	Räknade kolvar
+Flower heads counted	Räknade korgar
+Plants on the row	Plantor i raden
+Panicles counted	Räknade vippor
+Ears counted	Räknade ax
+Rows on a cob	Rader på en kolv
+Seeds in a flower head, average	Frön i en korg, medelvärde
+Pods on a plant	Baljor på en planta
+Grains in a panicle, average	Kärnor i en vippa, medelvärde
+Grains in an ear, average	Kärnor i ett ax, medelvärde
+Grains on one row of the cob	Kärnor på en rad av kolven
+Grains in a pod	Kärnor i en balja
+1 m² = %s m of row	1 m² = %s m rad
+Write the space between rows	Skriv avståndet mellan raderna
+Write a number above 0	Skriv ett tal över 0
+Sample %n deleted	Prov %n raderat
+Cobs	Kolvar
+Flower heads	Korgar
+Pods	Baljor
+Panicles	Vippor
+Ears	Ax
+%n cobs/m²	%n kolvar/m²
+%n heads/m²	%n korgar/m²
+%n pods/m²	%n baljor/m²
+%n panicles/m²	%n vippor/m²
+%n of 5 samples	%n av 5 prover
+Sample	Prov
+What was counted	Vad som räknades
+Counted on the row	Räknat i raden
+Grains in one	Kärnor per styck
+Moisture of the grains weighed, %	Vattenhalt i de vägda kärnorna, %

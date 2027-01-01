@@ -3888,3 +3888,99 @@ Caution	Precaución
 Choose the county / country ›	Elige la provincia / el país ›
 Tap what you noticed: hoarfrost, hail, glaze ice or pooling.	Toca lo que notaste: escarcha, granizo, hielo o encharcamiento.
 gendarmerie	gendarmería
+Guide values for the mass of 1000 grains, at the count in the field.	Valores orientativos de la masa de 1000 granos, para el conteo en el campo.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	La humedad estándar de la producción: 14 % en cereales, maíz y soja, 9 % en colza y girasol.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	«Contar en el campo», en la pestaña Producción: antes de la cosecha cuentas al menos 5 muestras en sitios distintos y la aplicación estima el rendimiento en t/ha y en toneladas. Cada muestra se guarda al momento, sin internet.
+Field count	Conteo en el campo
+Estimate the yield before the harvest, from samples counted in the field.	Estima el rendimiento antes de la cosecha, con muestras contadas en el campo.
+Fermier 3.0 · count in the field	Fermier 3.0 · contar en el campo
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Solo con Fermier 3.0 activado: Producción › Contar en el campo. Qué se cuenta: espigas en trigo, cebada y triticale, panículas en avena, mazorcas en maíz, capítulos en girasol, silicuas en colza y vainas en soja. En patata, remolacha, hortalizas, vid, frutales y alfalfa el botón no aparece. La masa de 1000 granos es orientativa hasta que escribas la tuya. Toma las muestras en sitios distintos, no solo en el borde.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Después de la cosecha, Producción e Historial muestran la estimación junto al rendimiento real; solo se comparan si se anotó la humedad.
+Counted in the field	Contado en el campo
+%n ears/m²	%n espigas/m²
+Count in the field	Contar en el campo
+The subparcel	La subparcela
+Each subparcel has its own samples and its own estimate.	Cada subparcela tiene sus muestras y su estimación.
+What you count	Qué cuentas
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	En un cultivo con nombre escrito por ti, eliges qué se cuenta. Se puede cambiar hasta la primera muestra.
+The estimate	La estimación
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	A partir de 5 muestras, la aplicación muestra su media en t/ha y en toneladas. Los puntos son las muestras, la línea es la media. Las muestras tomadas solo en los sitios buenos dan una estimación demasiado alta.
+Samples	Muestras
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Cada muestra se guarda al momento, sin internet. Toca una para corregirla o borrarla; el botón con «+» añade la siguiente.
+The mass of 1000 grains	La masa de 1000 granos
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	«Estimado» es un valor orientativo del cultivo. Pesa 1000 granos y escribe su masa para una mejor estimación.
+What stays in the field at the harvest. It is taken off the estimate.	Lo que queda en el campo al cosechar. Se resta de la estimación.
+Moisture (optional)	Humedad (opcional)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	La humedad de los granos que pesaste. Con ella, el rendimiento se calcula a la humedad estándar y se puede comparar con la cosecha.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	La distancia entre hileras, en cm. Viene de la siembra; si no la escribiste allí, la escribes aquí una sola vez.
+What you counted	Qué has contado
+Measure a length of row, count along it and write both numbers.	Mide un tramo de hilera, cuenta en él y escribe los dos números.
+The grains	Los granos
+Count the grains on a few plants and write the average.	Cuenta los granos de algunas plantas y escribe la media.
+Per m²	Por m²
+The app works it out from the length of row and the space between rows.	La aplicación lo calcula con la longitud de la hilera y la distancia entre hileras.
+Delete the sample	Borrar la muestra
+Takes the sample out. “Undo” brings it back right after.	Quita la muestra. «Deshacer» la recupera justo después.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	«Contar en el campo» estima el rendimiento con tus muestras: unidades por m² × granos × masa de 1000 granos, menos las pérdidas. Necesita al menos 5 muestras.
+Estimated and harvested	Estimado y cosechado
+Estimated in the field	Estimado en el campo
+Difference	Diferencia
+Both at %s % moisture.	Ambos al %s % de humedad.
+Written at the harvest: %a t/ha at %b %.	Escrito en la cosecha: %a t/ha al %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	La humedad de la cosecha no está escrita, así que los dos no se pueden comparar directamente.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	La humedad de los granos pesados en el conteo no está escrita, así que los dos no se pueden comparar directamente.
+estimated in the field %s t/ha	estimado en el campo %s t/ha
+not compared: the moisture is missing	sin comparar: falta la humedad
+difference %a, at %b % moisture	diferencia %a, al %b % de humedad
+%n samples	%n muestras
+estimated from %n samples	estimado con %n muestras
+no estimate yet	aún sin estimación
+Take 5 samples from different places of the parcel, not only from the edge.	Toma 5 muestras en sitios distintos de la parcela, no solo en el borde.
+Take one more sample, from another place of the parcel, not only from the edge.	Toma una muestra más, en otro sitio de la parcela, no solo en el borde.
+Take %n more samples from other places of the parcel, not only from the edge.	Toma %n muestras más en otros sitios de la parcela, no solo en el borde.
+Write the mass of 1000 grains to see the estimate.	Escribe la masa de 1000 granos para ver la estimación.
+the moisture of the grains weighed is not written	la humedad de los granos pesados no está escrita
+at %s % moisture	al %s % de humedad
+%a t on %b ha	%a t en %b ha
+The samples: from %a to %b t/ha	Las muestras: de %a a %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g por 1000 semillas puede estar lejos de tu cultivo: pesa 1000 semillas para una buena estimación.
+What do you count at “%s”?	¿Qué cuentas en «%s»?
+Mass of 1000 grains, g	Masa de 1000 granos, g
+Moisture of the grains weighed, % (optional)	Humedad de los granos pesados, % (opcional)
+Guide value	Valor orientativo
+%n grains	%n granos
+Sample %n	Muestra %n
+not written at sowing	no escrita en la siembra
+Between rows, written at sowing	Entre hileras, escrito en la siembra
+Row counted, m	Hilera contada, m
+Cobs counted	Mazorcas contadas
+Flower heads counted	Capítulos contados
+Plants on the row	Plantas en la hilera
+Panicles counted	Panículas contadas
+Ears counted	Espigas contadas
+Rows on a cob	Hileras por mazorca
+Seeds in a flower head, average	Semillas por capítulo, media
+Pods on a plant	Vainas por planta
+Grains in a panicle, average	Granos por panícula, media
+Grains in an ear, average	Granos por espiga, media
+Grains on one row of the cob	Granos en una hilera de la mazorca
+Grains in a pod	Granos por vaina
+1 m² = %s m of row	1 m² = %s m de hilera
+Write the space between rows	Escribe la distancia entre hileras
+Write a number above 0	Escribe un número mayor que 0
+Sample %n deleted	Muestra %n borrada
+Cobs	Mazorcas
+Flower heads	Capítulos
+Pods	Vainas
+Panicles	Panículas
+Ears	Espigas
+%n cobs/m²	%n mazorcas/m²
+%n heads/m²	%n capítulos/m²
+%n pods/m²	%n vainas/m²
+%n panicles/m²	%n panículas/m²
+%n of 5 samples	%n de 5 muestras
+Sample	Muestra
+What was counted	Qué se contó
+Counted on the row	Contado en la hilera
+Grains in one	Granos por unidad
+Moisture of the grains weighed, %	Humedad de los granos pesados, %

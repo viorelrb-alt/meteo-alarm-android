@@ -1,5 +1,6 @@
-Nykyinen versio: v.3.032.06 · 31.12.2026
+Nykyinen versio: v.3.040 · 01.01.2027
 » Lyhyesti, mitä tämä versio tuo:
+»+ 3.040 @f3 Laske pellolla|Arvioi sato ennen korjuuta pellolla lasketuista näytteistä.
 »+ 3.032 @book Robotin puhelin|Robotin ikkuna näyttää pieneltä puhelimelta, jossa on leveät, helposti napautettavat painikkeet.
 »+ 3.031 @book Viljelijän opas|Robotti kysyy, mitä haluat tehdä.
 »+ 3.030.06 @help Opas ikkunoissa|Napauta (?), niin ikkunan osat syttyvät yksi kerrallaan selityksineen.
@@ -27,6 +28,7 @@ Nykyinen versio: v.3.032.06 · 31.12.2026
 »* 3.029.01 Käyttöliittymän parannuksia
 »* 3.029 Käyttöliittymän parannuksia
 »* 3.028.02 Korjauksia ja vakaampi toiminta
+»@f3 Fermier 3.0 · laske pellolla|”Laske pellolla”, välilehdellä Tuotanto: ennen korjuuta lasket vähintään 5 näytettä eri paikoista, ja sovellus arvioi sadon t/ha ja tonneina. Jokainen näyte tallentuu heti, ilman internetiä.
 »@book Robotin puhelin|Sen ikkuna näyttää pieneltä puhelimelta. Kun paikka vaihtuu, robotti lentää sinne ja puhelin avautuu uudelleen. Vedä robotti toiselle puolelle, niin puhelinkin siirtyy. Kun pidät puhelintasi vaakasuunnassa, sivulla ”Muokkaa lohkoa” on kaksi palstaa; kun robotin puhelin on auki, sivu pysyy näytön toisella puoliskolla. Sen puhekupla näyttää kuvan painikkeesta, jota napauttaa.
 »@book Viljelijän opas|Viljelijän sivuilla robotti kysyy, mitä haluat tehdä, vie oikeaan ikkunaan ja tallennuksen jälkeen kysyy, mitä vielä. Napauta sitä kysyäksesi, mitä luku tarkoittaa, mistä se tulee ja milloin se päivitettiin. Siirrä pitämällä painettuna ja vetämällä. ”Pysäytä opas” siinä tai ⚙︎ › Viljelijän opas sammuttaa ja kytkee sen. Se ei koskaan kirjoita mitään itse: vain sinä tallennat.
 »@help Opas jokaisessa ikkunassa|Ikkunan otsikon (?) käynnistää kierroksen: osat syttyvät yksi kerrallaan ja näet, mitä kukin tekee. Suurella tekstillä painikkeiden sanoja ei enää katkota.

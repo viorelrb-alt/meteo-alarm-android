@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Mauvais pour les groupes sensibles
 Unhealthy	Mauvais
 Very unhealthy	Très mauvais
 Hazardous	Dangereux
+Guide values for the mass of 1000 grains, at the count in the field.	Valeurs indicatives de la masse de 1000 grains, pour le comptage au champ.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	L'humidité standard de la production : 14 % pour les céréales, le maïs et le soja, 9 % pour le colza et le tournesol.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	« Compter au champ », dans l'onglet Production : avant la récolte, vous comptez au moins 5 échantillons à des endroits différents, et l'application estime le rendement en t/ha et en tonnes. Chaque échantillon est enregistré aussitôt, sans internet.
+Field count	Comptage au champ
+Estimate the yield before the harvest, from samples counted in the field.	Estimez le rendement avant la récolte, à partir d'échantillons comptés au champ.
+Fermier 3.0 · count in the field	Fermier 3.0 · compter au champ
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Seulement avec Fermier 3.0 activé : Production › Compter au champ. On compte : les épis pour le blé, l'orge et le triticale, les panicules pour l'avoine, les épis de maïs, les capitules pour le tournesol, les siliques du colza et les gousses du soja. Pour la pomme de terre, la betterave, les légumes, la vigne, le verger et la luzerne, le bouton n'apparaît pas. La masse de 1000 grains est une valeur indicative jusqu'à ce que vous écriviez la vôtre. Prenez les échantillons à des endroits différents, pas seulement au bord.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Après la récolte, Production et Historique montrent l'estimation à côté du rendement réel ; ils ne sont comparés que si l'humidité a été notée.
+Counted in the field	Compté au champ
+%n ears/m²	%n épis/m²
+Count in the field	Compter au champ
+The subparcel	La sous-parcelle
+Each subparcel has its own samples and its own estimate.	Chaque sous-parcelle a ses propres échantillons et sa propre estimation.
+What you count	Ce que vous comptez
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Pour une culture au nom écrit par vous, vous choisissez ce qui est compté. Modifiable jusqu'au premier échantillon.
+The estimate	L'estimation
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	À partir de 5 échantillons, l'application montre leur moyenne en t/ha et en tonnes. Les points sont les échantillons, le trait est la moyenne. Des échantillons pris seulement aux bons endroits donnent une estimation trop haute.
+Samples	Échantillons
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Chaque échantillon est enregistré aussitôt, sans internet. Touchez-en un pour le corriger ou le supprimer ; le bouton « + » ajoute le suivant.
+The mass of 1000 grains	La masse de 1000 grains
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	« Estimé » est une valeur indicative pour la culture. Pesez 1000 grains et notez leur masse pour une meilleure estimation.
+What stays in the field at the harvest. It is taken off the estimate.	Ce qui reste au champ à la récolte. Cela est retiré de l'estimation.
+Moisture (optional)	Humidité (facultatif)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	L'humidité des grains pesés. Avec elle, le rendement est calculé à l'humidité standard et peut être comparé à la récolte.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	L'espace entre les rangs, en cm. Il vient du semis ; si vous ne l'y avez pas noté, vous l'écrivez ici une seule fois.
+What you counted	Ce que vous avez compté
+Measure a length of row, count along it and write both numbers.	Mesurez une longueur de rang, comptez dessus et notez les deux nombres.
+The grains	Les grains
+Count the grains on a few plants and write the average.	Comptez les grains sur quelques plantes et notez la moyenne.
+Per m²	Par m²
+The app works it out from the length of row and the space between rows.	L'application le calcule à partir de la longueur de rang et de l'espace entre les rangs.
+Delete the sample	Supprimer l'échantillon
+Takes the sample out. “Undo” brings it back right after.	Retire l'échantillon. « Annuler » le ramène juste après.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	« Compter au champ » estime le rendement à partir de vos échantillons : unités par m² × grains × masse de 1000 grains, moins les pertes. Il faut au moins 5 échantillons.
+Estimated and harvested	Estimé et récolté
+Estimated in the field	Estimé au champ
+Difference	Différence
+Both at %s % moisture.	Les deux à %s % d'humidité.
+Written at the harvest: %a t/ha at %b %.	Noté à la récolte : %a t/ha à %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	L'humidité à la récolte n'est pas notée, donc les deux ne peuvent pas être comparés directement.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	L'humidité des grains pesés au comptage n'est pas notée, donc les deux ne peuvent pas être comparés directement.
+estimated in the field %s t/ha	estimé au champ %s t/ha
+not compared: the moisture is missing	non comparé : l'humidité manque
+difference %a, at %b % moisture	différence %a, à %b % d'humidité
+%n samples	%n échantillons
+estimated from %n samples	estimé sur %n échantillons
+no estimate yet	pas encore d'estimation
+Take 5 samples from different places of the parcel, not only from the edge.	Prenez 5 échantillons à des endroits différents de la parcelle, pas seulement au bord.
+Take one more sample, from another place of the parcel, not only from the edge.	Prenez encore un échantillon, à un autre endroit de la parcelle, pas seulement au bord.
+Take %n more samples from other places of the parcel, not only from the edge.	Prenez encore %n échantillons à d'autres endroits de la parcelle, pas seulement au bord.
+Write the mass of 1000 grains to see the estimate.	Notez la masse de 1000 grains pour voir l'estimation.
+the moisture of the grains weighed is not written	l'humidité des grains pesés n'est pas notée
+at %s % moisture	à %s % d'humidité
+%a t on %b ha	%a t sur %b ha
+The samples: from %a to %b t/ha	Les échantillons : de %a à %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g pour 1000 graines peut être loin de votre culture : pesez 1000 graines pour une bonne estimation.
+What do you count at “%s”?	Que comptez-vous pour « %s » ?
+Mass of 1000 grains, g	Masse de 1000 grains, g
+Moisture of the grains weighed, % (optional)	Humidité des grains pesés, % (facultatif)
+Guide value	Valeur indicative
+%n grains	%n grains
+Sample %n	Échantillon %n
+not written at sowing	pas noté au semis
+Between rows, written at sowing	Entre rangs, noté au semis
+Row counted, m	Rang compté, m
+Cobs counted	Épis de maïs comptés
+Flower heads counted	Capitules comptés
+Plants on the row	Plantes sur le rang
+Panicles counted	Panicules comptées
+Ears counted	Épis comptés
+Rows on a cob	Rangées par épi
+Seeds in a flower head, average	Graines par capitule, moyenne
+Pods on a plant	Gousses par plante
+Grains in a panicle, average	Grains par panicule, moyenne
+Grains in an ear, average	Grains par épi, moyenne
+Grains on one row of the cob	Grains sur une rangée de l'épi
+Grains in a pod	Grains par gousse
+1 m² = %s m of row	1 m² = %s m de rang
+Write the space between rows	Notez l'espace entre les rangs
+Write a number above 0	Écrivez un nombre supérieur à 0
+Sample %n deleted	Échantillon %n supprimé
+Cobs	Épis de maïs
+Flower heads	Capitules
+Pods	Gousses
+Panicles	Panicules
+Ears	Épis
+%n cobs/m²	%n épis de maïs/m²
+%n heads/m²	%n capitules/m²
+%n pods/m²	%n gousses/m²
+%n panicles/m²	%n panicules/m²
+%n of 5 samples	%n sur 5 échantillons
+Sample	Échantillon
+What was counted	Ce qui a été compté
+Counted on the row	Compté sur le rang
+Grains in one	Grains par unité
+Moisture of the grains weighed, %	Humidité des grains pesés, %

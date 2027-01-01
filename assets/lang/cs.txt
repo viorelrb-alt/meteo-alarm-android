@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Nezdravé pro citlivé skupiny
 Unhealthy	Nezdravé
 Very unhealthy	Velmi nezdravé
 Hazardous	Nebezpečné
+Guide values for the mass of 1000 grains, at the count in the field.	Orientační hodnoty hmotnosti 1000 zrn, pro počítání na poli.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Standardní vlhkost výnosu: 14 % u obilnin, kukuřice a sóji, 9 % u řepky a slunečnice.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	„Počítat na poli“, na kartě Produkce: před sklizní spočítáte aspoň 5 vzorků na různých místech a aplikace odhadne výnos v t/ha a v tunách. Každý vzorek se uloží hned, bez internetu.
+Field count	Počítání na poli
+Estimate the yield before the harvest, from samples counted in the field.	Odhadněte výnos před sklizní ze vzorků spočítaných na poli.
+Fermier 3.0 · count in the field	Fermier 3.0 · počítat na poli
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Jen se zapnutým Fermier 3.0: Produkce › Počítat na poli. Počítají se: klasy u pšenice, ječmene a tritikale, laty u ovsa, palice u kukuřice, úbory u slunečnice, šešule u řepky a lusky u sóji. U brambor, řepy, zeleniny, vinné révy, sadu a vojtěšky se tlačítko nezobrazí. Hmotnost 1000 zrn je orientační, dokud nezapíšete svou. Vzorky berte na různých místech, nejen na okraji.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Po sklizni Produkce a Historie ukazují odhad vedle skutečného výnosu; porovnávají se, jen když je zapsaná vlhkost.
+Counted in the field	Spočítáno na poli
+%n ears/m²	%n klasů/m²
+Count in the field	Počítat na poli
+The subparcel	Část parcely
+Each subparcel has its own samples and its own estimate.	Každá část parcely má své vzorky a svůj odhad.
+What you count	Co počítáte
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	U plodiny s názvem, který jste napsali, vyberete, co se počítá. Dá se to změnit do prvního vzorku.
+The estimate	Odhad
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Od 5 vzorků aplikace ukazuje jejich průměr v t/ha a v tunách. Tečky jsou vzorky, čárka je průměr. Vzorky jen z dobrých míst dávají příliš vysoký odhad.
+Samples	Vzorky
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Každý vzorek se uloží hned, bez internetu. Klepnutím ho opravíte nebo smažete; tlačítko s „+“ přidá další.
+The mass of 1000 grains	Hmotnost 1000 zrn
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	„Odhad“ je orientační hodnota pro plodinu. Zvažte 1000 zrn a zapište jejich hmotnost, odhad bude lepší.
+What stays in the field at the harvest. It is taken off the estimate.	Co zůstane na poli při sklizni. Odečítá se od odhadu.
+Moisture (optional)	Vlhkost (nepovinné)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Vlhkost zrn, která jste zvážili. S ní se výnos počítá při standardní vlhkosti a dá se porovnat se sklizní.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Vzdálenost mezi řádky v cm. Bere se ze setí; pokud jste ji tam nezapsali, zapíšete ji tady jednou.
+What you counted	Co jste spočítali
+Measure a length of row, count along it and write both numbers.	Odměřte délku řádku, počítejte podél ní a zapište obě čísla.
+The grains	Zrna
+Count the grains on a few plants and write the average.	Spočítejte zrna na několika rostlinách a zapište průměr.
+Per m²	Na m²
+The app works it out from the length of row and the space between rows.	Aplikace to vypočítá z délky řádku a vzdálenosti mezi řádky.
+Delete the sample	Smazat vzorek
+Takes the sample out. “Undo” brings it back right after.	Odstraní vzorek. „Zpět“ ho hned poté vrátí.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	„Počítat na poli“ odhaduje výnos z vašich vzorků: kusy na m² × zrna × hmotnost 1000 zrn, minus ztráty. Potřebuje aspoň 5 vzorků.
+Estimated and harvested	Odhad a sklizeň
+Estimated in the field	Odhad na poli
+Difference	Rozdíl
+Both at %s % moisture.	Obojí při vlhkosti %s %.
+Written at the harvest: %a t/ha at %b %.	Zapsáno při sklizni: %a t/ha při %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Vlhkost při sklizni není zapsaná, proto se obojí nedá přímo porovnat.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Vlhkost zrn zvážených při počítání není zapsaná, proto se obojí nedá přímo porovnat.
+estimated in the field %s t/ha	odhad na poli %s t/ha
+not compared: the moisture is missing	neporovnáno: chybí vlhkost
+difference %a, at %b % moisture	rozdíl %a, při vlhkosti %b %
+%n samples	vzorky: %n
+estimated from %n samples	odhad, vzorky: %n
+no estimate yet	zatím bez odhadu
+Take 5 samples from different places of the parcel, not only from the edge.	Vezměte 5 vzorků na různých místech parcely, nejen na okraji.
+Take one more sample, from another place of the parcel, not only from the edge.	Vezměte ještě jeden vzorek na jiném místě parcely, nejen na okraji.
+Take %n more samples from other places of the parcel, not only from the edge.	Vezměte ještě vzorky (%n) na jiných místech parcely, nejen na okraji.
+Write the mass of 1000 grains to see the estimate.	Zapište hmotnost 1000 zrn, abyste viděli odhad.
+the moisture of the grains weighed is not written	vlhkost zvážených zrn není zapsaná
+at %s % moisture	při vlhkosti %s %
+%a t on %b ha	%a t na %b ha
+The samples: from %a to %b t/ha	Vzorky: od %a do %b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g na 1000 semen může být daleko od vaší plodiny: pro dobrý odhad zvažte 1000 semen.
+What do you count at “%s”?	Co počítáte u „%s“?
+Mass of 1000 grains, g	Hmotnost 1000 zrn, g
+Moisture of the grains weighed, % (optional)	Vlhkost zvážených zrn, % (nepovinné)
+Guide value	Orientační hodnota
+%n grains	%n zrn
+Sample %n	Vzorek %n
+not written at sowing	nezapsáno při setí
+Between rows, written at sowing	Mezi řádky, zapsáno při setí
+Row counted, m	Spočítaný řádek, m
+Cobs counted	Spočítané palice
+Flower heads counted	Spočítané úbory
+Plants on the row	Rostliny v řádku
+Panicles counted	Spočítané laty
+Ears counted	Spočítané klasy
+Rows on a cob	Řady na palici
+Seeds in a flower head, average	Semena v úboru, průměr
+Pods on a plant	Lusky na rostlině
+Grains in a panicle, average	Zrna v latě, průměr
+Grains in an ear, average	Zrna v klasu, průměr
+Grains on one row of the cob	Zrna v jedné řadě palice
+Grains in a pod	Zrna v lusku
+1 m² = %s m of row	1 m² = %s m řádku
+Write the space between rows	Zapište vzdálenost mezi řádky
+Write a number above 0	Zapište číslo větší než 0
+Sample %n deleted	Vzorek %n smazán
+Cobs	Palice
+Flower heads	Úbory
+Pods	Lusky
+Panicles	Laty
+Ears	Klasy
+%n cobs/m²	%n palic/m²
+%n heads/m²	%n úborů/m²
+%n pods/m²	%n lusků/m²
+%n panicles/m²	%n lat/m²
+%n of 5 samples	%n z 5 vzorků
+Sample	Vzorek
+What was counted	Co se počítalo
+Counted on the row	Spočítáno v řádku
+Grains in one	Zrna v jednom kusu
+Moisture of the grains weighed, %	Vlhkost zvážených zrn, %

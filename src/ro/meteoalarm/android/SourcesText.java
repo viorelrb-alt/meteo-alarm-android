@@ -85,6 +85,10 @@ final class SourcesText {
 		entry(b, ink, "Stull (2011), J. Appl. Meteor. Climatol.", Tr.t("Wet-bulb temperature, for spraying.",
 				"Temperatura bulbului umed, pentru stropire."));
 		entry(b, ink, "Magnus", Tr.t("Dew point, for wet leaves.", "Punctul de rouă, pentru frunza udă."));
+		entry(b, ink, "INCDA Fundulea · AHDB · James Hutton Institute · Purdue University · Ohio State University · USAMV · IBN · Kulturpflanzenjournal", Tr.t("Guide values for the mass of 1000 grains, at the count in the field.",
+				"Valorile orientative pentru masa a 1000 de boabe, la numărătoarea din câmp."));
+		entry(b, ink, "Eurostat (apro_cp)", Tr.t("The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.",
+				"Umiditatea standard a producției: 14 % la cereale, porumb și soia, 9 % la rapiță și floarea-soarelui."));
 		return c;
 	}
 

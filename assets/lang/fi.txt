@@ -3860,3 +3860,99 @@ Unhealthy for sensitive groups	Haitallinen herkille ryhmille
 Unhealthy	Haitallinen
 Very unhealthy	Erittäin haitallinen
 Hazardous	Vaarallinen
+Guide values for the mass of 1000 grains, at the count in the field.	Ohjearvot 1000 jyvän massalle pellolla laskettaessa.
+The standard moisture of the yield: 14 % for cereals, maize and soybean, 9 % for rapeseed and sunflower.	Sadon vakiokosteus: viljat, maissi ja soija 14 %, rapsi ja auringonkukka 9 %.
+“Count in the field”, on the Production tab: before the harvest you count at least 5 samples in different places, and the app estimates the yield in t/ha and in tonnes. Each sample is saved at once, without internet.	”Laske pellolla”, välilehdellä Tuotanto: ennen korjuuta lasket vähintään 5 näytettä eri paikoista, ja sovellus arvioi sadon t/ha ja tonneina. Jokainen näyte tallentuu heti, ilman internetiä.
+Field count	Peltolaskenta
+Estimate the yield before the harvest, from samples counted in the field.	Arvioi sato ennen korjuuta pellolla lasketuista näytteistä.
+Fermier 3.0 · count in the field	Fermier 3.0 · laske pellolla
+Only with Fermier 3.0 on: Production › Count in the field. What is counted: ears at wheat, barley and triticale, panicles at oats, cobs at maize, flower heads at sunflower, pods at rapeseed and soybean. At potato, beet, vegetables, vines, orchard and alfalfa the button does not show. The mass of 1000 grains is a guide value until you write yours. Take the samples from different places, not only from the edge.	Vain kun Fermier 3.0 on päällä: Tuotanto › Laske pellolla. Mitä lasketaan: tähkät vehnällä, ohralla ja ruisvehnällä, röyhyt kauralla, tähkät maissilla, mykeröt auringonkukalla, lidut rapsilla ja palot soijalla. Perunalla, juurikkaalla, vihanneksilla, viinillä, hedelmätarhalla ja sinimailasella painike ei näy. 1000 jyvän massa on ohjearvo, kunnes kirjoitat omasi. Ota näytteet eri paikoista, ei vain reunalta.
+After the harvest, Production and History show the estimate next to the real yield; they are compared only when the moisture was written.	Korjuun jälkeen Tuotanto ja Historia näyttävät arvion todellisen sadon vieressä; niitä verrataan vain, jos kosteus on kirjattu.
+Counted in the field	Laskettu pellolla
+%n ears/m²	%n tähkää/m²
+Count in the field	Laske pellolla
+The subparcel	Osalohko
+Each subparcel has its own samples and its own estimate.	Jokaisella osalohkolla on omat näytteet ja oma arvio.
+What you count	Mitä lasket
+For a crop with a name written by you, you choose what is counted. It can be changed until the first sample.	Kasvilla, jonka nimen kirjoitit itse, valitset mitä lasketaan. Sen voi vaihtaa ensimmäiseen näytteeseen asti.
+The estimate	Arvio
+From 5 samples on, the app shows their average in t/ha and in tonnes. The dots are the samples, the line is the average. Samples only from the good places give too high an estimate.	Viidestä näytteestä alkaen sovellus näyttää niiden keskiarvon t/ha ja tonneina. Pisteet ovat näytteet, viiva on keskiarvo. Vain hyvistä paikoista otetut näytteet antavat liian suuren arvion.
+Samples	Näytteet
+Each sample is saved at once, without internet. Tap one to correct or delete it; the button with “+” adds the next one.	Jokainen näyte tallentuu heti, ilman internetiä. Napauta näytettä korjataksesi tai poistaaksesi sen; painike ”+” lisää seuraavan.
+The mass of 1000 grains	1000 jyvän massa
+“Estimated” is a guide value for the crop. Weigh 1000 grains and write their mass for a better estimate.	”Arvio” on kasvin ohjearvo. Punnitse 1000 jyvää ja kirjoita niiden massa, niin arvio on parempi.
+What stays in the field at the harvest. It is taken off the estimate.	Se, mikä jää pellolle korjuussa. Se vähennetään arviosta.
+Moisture (optional)	Kosteus (valinnainen)
+The moisture of the grains you weighed. With it, the yield is worked out at the standard moisture and can be compared with the harvest.	Punnitsemiesi jyvien kosteus. Sen avulla sato lasketaan vakiokosteudessa ja sitä voi verrata korjuuseen.
+The space between rows, in cm. It comes from the sowing; if you did not write it there, you write it here once.	Riviväli senttimetreinä. Se tulee kylvöstä; jos et kirjoittanut sitä siellä, kirjoitat sen tähän kerran.
+What you counted	Mitä laskit
+Measure a length of row, count along it and write both numbers.	Mittaa pätkä riviä, laske sitä pitkin ja kirjoita molemmat luvut.
+The grains	Jyvät
+Count the grains on a few plants and write the average.	Laske jyvät muutamasta kasvista ja kirjoita keskiarvo.
+Per m²	Per m²
+The app works it out from the length of row and the space between rows.	Sovellus laskee sen rivin pituudesta ja rivivälistä.
+Delete the sample	Poista näyte
+Takes the sample out. “Undo” brings it back right after.	Poistaa näytteen. ”Kumoa” palauttaa sen heti perään.
+“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.	”Laske pellolla” arvioi sadon näytteistäsi: kappaleet per m² × jyvät × 1000 jyvän massa, miinus hävikki. Tarvitaan vähintään 5 näytettä.
+Estimated and harvested	Arvioitu ja korjattu
+Estimated in the field	Arvioitu pellolla
+Difference	Ero
+Both at %s % moisture.	Molemmat kosteudessa %s %.
+Written at the harvest: %a t/ha at %b %.	Kirjattu korjuussa: %a t/ha, kosteus %b %.
+The moisture at the harvest is not written, so the two cannot be compared directly.	Korjuun kosteutta ei ole kirjattu, joten näitä kahta ei voi verrata suoraan.
+The moisture of the grains weighed at the count is not written, so the two cannot be compared directly.	Laskennassa punnittujen jyvien kosteutta ei ole kirjattu, joten näitä kahta ei voi verrata suoraan.
+estimated in the field %s t/ha	arvioitu pellolla %s t/ha
+not compared: the moisture is missing	ei verrattu: kosteus puuttuu
+difference %a, at %b % moisture	ero %a, kosteudessa %b %
+%n samples	%n näytettä
+estimated from %n samples	arvio %n näytteestä
+no estimate yet	ei vielä arviota
+Take 5 samples from different places of the parcel, not only from the edge.	Ota 5 näytettä lohkon eri paikoista, ei vain reunalta.
+Take one more sample, from another place of the parcel, not only from the edge.	Ota vielä yksi näyte lohkon toisesta paikasta, ei vain reunalta.
+Take %n more samples from other places of the parcel, not only from the edge.	Ota vielä %n näytettä lohkon muista paikoista, ei vain reunalta.
+Write the mass of 1000 grains to see the estimate.	Kirjoita 1000 jyvän massa nähdäksesi arvion.
+the moisture of the grains weighed is not written	punnittujen jyvien kosteutta ei ole kirjattu
+at %s % moisture	kosteudessa %s %
+%a t on %b ha	%a t, %b ha
+The samples: from %a to %b t/ha	Näytteet: %a–%b t/ha
+%s g for 1000 seeds can be far from your crop: weigh 1000 seeds for a good estimate.	%s g / 1000 siementä voi olla kaukana omasta kasvistasi: punnitse 1000 siementä hyvää arviota varten.
+What do you count at “%s”?	Mitä lasket kasvilla ”%s”?
+Mass of 1000 grains, g	1000 jyvän massa, g
+Moisture of the grains weighed, % (optional)	Punnittujen jyvien kosteus, % (valinnainen)
+Guide value	Ohjearvo
+%n grains	%n jyvää
+Sample %n	Näyte %n
+not written at sowing	ei kirjattu kylvössä
+Between rows, written at sowing	Riviväli, kylvöstä
+Row counted, m	Laskettu rivi, m
+Cobs counted	Maissintähkiä laskettu
+Flower heads counted	Mykeröitä laskettu
+Plants on the row	Kasveja rivissä
+Panicles counted	Röyhyjä laskettu
+Ears counted	Tähkiä laskettu
+Rows on a cob	Rivejä maissintähkässä
+Seeds in a flower head, average	Siemeniä mykerössä, keskiarvo
+Pods on a plant	Palkoja kasvissa
+Grains in a panicle, average	Jyviä röyhyssä, keskiarvo
+Grains in an ear, average	Jyviä tähkässä, keskiarvo
+Grains on one row of the cob	Jyviä maissintähkän yhdessä rivissä
+Grains in a pod	Jyviä palossa
+1 m² = %s m of row	1 m² = %s m riviä
+Write the space between rows	Kirjoita riviväli
+Write a number above 0	Kirjoita lukua 0 suurempi luku
+Sample %n deleted	Näyte %n poistettu
+Cobs	Maissintähkät
+Flower heads	Mykeröt
+Pods	Palot
+Panicles	Röyhyt
+Ears	Tähkät
+%n cobs/m²	%n maissintähkää/m²
+%n heads/m²	%n mykeröä/m²
+%n pods/m²	%n palkoa/m²
+%n panicles/m²	%n röyhyä/m²
+%n of 5 samples	%n / 5 näytettä
+Sample	Näyte
+What was counted	Mitä laskettiin
+Counted on the row	Laskettu rivissä
+Grains in one	Jyviä yhdessä
+Moisture of the grains weighed, %	Punnittujen jyvien kosteus, %

@@ -95,7 +95,9 @@ final class CompanionText {
 						"Jurnal: toate înregistrările tuturor parcelelor, cele noi primele. Butoanele de sus le filtrează după fel.");
 			case 2:
 				return Tr.t("Production: the expected harvest day, worked out from the growing degree days since sowing, or the date you set in Edit parcel.",
-						"Producție: ziua de recoltă așteptată, calculată din gradele-zile de la semănat, sau data pusă de tine în Editare parcelă.");
+						"Producție: ziua de recoltă așteptată, calculată din gradele-zile de la semănat, sau data pusă de tine în Editare parcelă.")
+						+ " " + Tr.t("“Count in the field” estimates the yield from your samples: units per m² × grains × the mass of 1000 grains, less the losses. It needs at least 5 samples.",
+								"„Numără în câmp” estimează producția din probele tale: bucăți pe m² × boabe × masa a 1000 de boabe, minus pierderile. Cere cel puțin 5 probe.");
 			default:
 				return Tr.t("History: the seasons of the parcel, the comparison between them, all the records and the exports.",
 						"Istoric: sezoanele parcelei, compararea lor, toate înregistrările și exporturile.");
